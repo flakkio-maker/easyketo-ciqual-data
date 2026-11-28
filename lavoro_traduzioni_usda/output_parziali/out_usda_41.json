@@ -1,0 +1,352 @@
+{
+  "11920": {
+    "it": "Spezie, pepe rosso o di Cayenna",
+    "fr": "Épices, poivre rouge ou de Cayenne",
+    "es": "Especias, pimienta roja o de Cayena",
+    "de": "Gewürze, roter Pfeffer oder Cayennepfeffer",
+    "pt": "Especiarias, pimenta-vermelha ou caiena"
+  },
+  "11921": {
+    "it": "Spezie, pepe bianco",
+    "fr": "Épices, poivre blanc",
+    "es": "Especias, pimienta blanca",
+    "de": "Gewürze, weißer Pfeffer",
+    "pt": "Especiarias, pimenta-branca"
+  },
+  "11922": {
+    "it": "Spezie, semi di papavero",
+    "fr": "Épices, graines de pavot",
+    "es": "Especias, semillas de amapola",
+    "de": "Gewürze, Mohnsamen",
+    "pt": "Especiarias, sementes de papoula"
+  },
+  "11923": {
+    "it": "Spezie, miscela di condimenti per pollame",
+    "fr": "Épices, mélange d'assaisonnement pour volaille",
+    "es": "Especias, mezcla de condimentos para aves",
+    "de": "Gewürze, Geflügelgewürzmischung",
+    "pt": "Especiarias, mistura de temperos para aves"
+  },
+  "11924": {
+    "it": "Spezie, miscela di spezie per torta di zucca",
+    "fr": "Épices, mélange d'épices pour tarte à la citrouille",
+    "es": "Especias, mezcla de especias para pastel de calabaza",
+    "de": "Gewürze, Kürbiskuchengewürz",
+    "pt": "Especiarias, mistura de especiarias para torta de abóbora"
+  },
+  "11925": {
+    "it": "Spezie, rosmarino, essiccato",
+    "fr": "Épices, romarin, séché",
+    "es": "Especias, romero, seco",
+    "de": "Gewürze, Rosmarin, getrocknet",
+    "pt": "Especiarias, alecrim, seco"
+  },
+  "11926": {
+    "it": "Spezie, zafferano",
+    "fr": "Épices, safran",
+    "es": "Especias, azafrán",
+    "de": "Gewürze, Safran",
+    "pt": "Especiarias, açafrão"
+  },
+  "11927": {
+    "it": "Spezie, salvia, macinata",
+    "fr": "Épices, sauge, moulue",
+    "es": "Especias, salvia, molida",
+    "de": "Gewürze, Salbei, gemahlen",
+    "pt": "Especiarias, sálvia, moída"
+  },
+  "11928": {
+    "it": "Spezie, santoreggia, macinata",
+    "fr": "Épices, sarriette, moulue",
+    "es": "Especias, ajedrea, molida",
+    "de": "Gewürze, Bohnenkraut, gemahlen",
+    "pt": "Especiarias, segurelha, moída"
+  },
+  "11929": {
+    "it": "Spezie, dragoncello, essiccato",
+    "fr": "Épices, estragon, séché",
+    "es": "Especias, estragón, seco",
+    "de": "Gewürze, Estragon, getrocknet",
+    "pt": "Especiarias, estragão, seco"
+  },
+  "11930": {
+    "it": "Spezie, timo, essiccato",
+    "fr": "Épices, thym, séché",
+    "es": "Especias, tomillo, seco",
+    "de": "Gewürze, Thymian, getrocknet",
+    "pt": "Especiarias, tomilho, seco"
+  },
+  "11931": {
+    "it": "Spezie, curcuma, macinata",
+    "fr": "Épices, curcuma, moulue",
+    "es": "Especias, cúrcuma, molida",
+    "de": "Gewürze, Kurkuma, gemahlen",
+    "pt": "Especiarias, cúrcuma, moída"
+  },
+  "11932": {
+    "it": "Salsa da intingere di spinaci e carciofi",
+    "fr": "Trempette aux épinards et aux artichauts",
+    "es": "Dip de espinacas y alcachofas",
+    "de": "Spinat-Artischocken-Dip",
+    "pt": "Molho para petiscar de espinafre e alcachofra"
+  },
+  "11933": {
+    "it": "Sformato di spinaci e formaggio",
+    "fr": "Gratin d'épinards et de fromage",
+    "es": "Cazuela de espinacas y queso",
+    "de": "Spinat-Käse-Auflauf",
+    "pt": "Assado de espinafre e queijo"
+  },
+  "11934": {
+    "it": "Salsa da intingere di spinaci, light",
+    "fr": "Trempette aux épinards, allégée",
+    "es": "Dip de espinacas, light",
+    "de": "Spinat-Dip, leicht",
+    "pt": "Molho para petiscar de espinafre, light"
+  },
+  "11935": {
+    "it": "Salsa da intingere di spinaci, normale",
+    "fr": "Trempette aux épinards, classique",
+    "es": "Dip de espinacas, regular",
+    "de": "Spinat-Dip, normal",
+    "pt": "Molho para petiscar de espinafre, tradicional"
+  },
+  "11936": {
+    "it": "Salsa da intingere di spinaci a base di yogurt",
+    "fr": "Trempette aux épinards à base de yaourt",
+    "es": "Dip de espinacas a base de yogur",
+    "de": "Spinat-Dip auf Joghurtbasis",
+    "pt": "Molho para petiscar de espinafre à base de iogurte"
+  },
+  "11937": {
+    "it": "Quiche di spinaci, senza carne",
+    "fr": "Quiche aux épinards, sans viande",
+    "es": "Quiche de espinacas, sin carne",
+    "de": "Spinatquiche, fleischlos",
+    "pt": "Quiche de espinafre, sem carne"
+  },
+  "11938": {
+    "it": "Insalata di spinaci, senza condimento",
+    "fr": "Salade d'épinards, sans sauce",
+    "es": "Ensalada de espinacas, sin aderezo",
+    "de": "Spinatsalat, ohne Dressing",
+    "pt": "Salada de espinafre, sem molho"
+  },
+  "11939": {
+    "it": "Soufflé di spinaci",
+    "fr": "Soufflé aux épinards",
+    "es": "Soufflé de espinacas",
+    "de": "Spinatsoufflé",
+    "pt": "Suflê de espinafre"
+  },
+  "11940": {
+    "it": "Spinaci novelli",
+    "fr": "Jeunes pousses d'épinards",
+    "es": "Espinacas baby",
+    "de": "Babyspinat",
+    "pt": "Espinafre baby"
+  },
+  "11941": {
+    "it": "Spinaci, in scatola, cotti con burro o margarina",
+    "fr": "Épinards, en conserve, cuits avec beurre ou margarine",
+    "es": "Espinacas, en conserva, cocidas con mantequilla o margarina",
+    "de": "Spinat, aus der Dose, mit Butter oder Margarine gegart",
+    "pt": "Espinafre, enlatado, cozido com manteiga ou margarina"
+  },
+  "11942": {
+    "it": "Spinaci, in scatola, cotti con olio",
+    "fr": "Épinards, en conserve, cuits avec huile",
+    "es": "Espinacas, en conserva, cocidas con aceite",
+    "de": "Spinat, aus der Dose, mit Öl gegart",
+    "pt": "Espinafre, enlatado, cozido com óleo"
+  },
+  "11943": {
+    "it": "Spinaci, in scatola, cotti, con grassi aggiunti, tipo di grasso non specificato",
+    "fr": "Épinards, en conserve, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Espinacas, en conserva, cocidas, con grasa añadida, tipo no especificado",
+    "de": "Spinat, aus der Dose, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Espinafre, enlatado, cozido, com gordura adicionada, tipo não especificado"
+  },
+  "11944": {
+    "it": "Spinaci, in scatola, cotti, senza grassi aggiunti",
+    "fr": "Épinards, en conserve, cuits, sans matières grasses ajoutées",
+    "es": "Espinacas, en conserva, cocidas, sin grasa añadida",
+    "de": "Spinat, aus der Dose, gegart, ohne zugesetztes Fett",
+    "pt": "Espinafre, enlatado, cozido, sem gordura adicionada"
+  },
+  "11945": {
+    "it": "Spinaci, in scatola, senza sale aggiunto, solidi e liquidi",
+    "fr": "Épinards, en conserve, sans sel ajouté, solides et liquides",
+    "es": "Espinacas, en conserva, sin sal añadida, sólidos y líquidos",
+    "de": "Spinat, aus der Dose, ohne zugesetztes Salz, feste und flüssige Bestandteile",
+    "pt": "Espinafre, enlatado, sem sal adicionado, sólidos e líquidos"
+  },
+  "11946": {
+    "it": "Spinaci, in scatola, confezione normale, solidi sgocciolati",
+    "fr": "Épinards, en conserve, emballage classique, solides égouttés",
+    "es": "Espinacas, en conserva, envase normal, sólidos escurridos",
+    "de": "Spinat, aus der Dose, normale Packung, feste Bestandteile abgetropft",
+    "pt": "Espinafre, enlatado, embalagem tradicional, sólidos escorridos"
+  },
+  "11947": {
+    "it": "Spinaci, in scatola, confezione normale, solidi e liquidi",
+    "fr": "Épinards, en conserve, emballage classique, solides et liquides",
+    "es": "Espinacas, en conserva, envase normal, sólidos y líquidos",
+    "de": "Spinat, aus der Dose, normale Packung, feste und flüssige Bestandteile",
+    "pt": "Espinafre, enlatado, embalagem tradicional, sólidos e líquidos"
+  },
+  "11948": {
+    "it": "Spinaci, cotti, come ingrediente",
+    "fr": "Épinards, cuits, comme ingrédient",
+    "es": "Espinacas, cocidas, como ingrediente",
+    "de": "Spinat, gekocht, als Zutat",
+    "pt": "Espinafre, cozido, como ingrediente"
+  },
+  "11949": {
+    "it": "Spinaci, cotti, bolliti, sgocciolati, con sale",
+    "fr": "Épinards, cuits, bouillis, égouttés, avec sel",
+    "es": "Espinacas, cocidas, hervidas, escurridas, con sal",
+    "de": "Spinat, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Espinafre, cozido, fervido, escorrido, com sal"
+  },
+  "11950": {
+    "it": "Spinaci, cotti, bolliti, sgocciolati, senza sale",
+    "fr": "Épinards, cuits, bouillis, égouttés, sans sel",
+    "es": "Espinacas, cocidas, hervidas, escurridas, sin sal",
+    "de": "Spinat, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Espinafre, cozido, fervido, escorrido, sem sal"
+  },
+  "11951": {
+    "it": "Spinaci alla panna",
+    "fr": "Épinards à la crème",
+    "es": "Espinacas a la crema",
+    "de": "Rahmspinat",
+    "pt": "Espinafre cremoso"
+  },
+  "11952": {
+    "it": "Spinaci, per farcire un sandwich",
+    "fr": "Épinards, pour garnir un sandwich",
+    "es": "Espinacas, para usar en un sándwich",
+    "de": "Spinat, als Sandwichbelag",
+    "pt": "Espinafre, para usar em sanduíche"
+  },
+  "11953": {
+    "it": "Spinaci freschi, cotti con burro o margarina",
+    "fr": "Épinards frais, cuits avec beurre ou margarine",
+    "es": "Espinacas frescas, cocidas con mantequilla o margarina",
+    "de": "Frischer Spinat, mit Butter oder Margarine gegart",
+    "pt": "Espinafre fresco, cozido com manteiga ou margarina"
+  },
+  "11954": {
+    "it": "Spinaci freschi, cotti con olio",
+    "fr": "Épinards frais, cuits avec huile",
+    "es": "Espinacas frescas, cocidas con aceite",
+    "de": "Frischer Spinat, mit Öl gegart",
+    "pt": "Espinafre fresco, cozido com óleo"
+  },
+  "11955": {
+    "it": "Spinaci freschi, cotti, con grassi aggiunti, tipo di grasso non specificato",
+    "fr": "Épinards frais, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Espinacas frescas, cocidas, con grasa añadida, tipo no especificado",
+    "de": "Frischer Spinat, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Espinafre fresco, cozido, com gordura adicionada, tipo não especificado"
+  },
+  "11956": {
+    "it": "Spinaci freschi, cotti, senza grassi aggiunti",
+    "fr": "Épinards frais, cuits, sans matières grasses ajoutées",
+    "es": "Espinacas frescas, cocidas, sin grasa añadida",
+    "de": "Frischer Spinat, gegart, ohne zugesetztes Fett",
+    "pt": "Espinafre fresco, cozido, sem gordura adicionada"
+  },
+  "11957": {
+    "it": "Spinaci surgelati, tritati o in foglia, cotti, bolliti, sgocciolati, con sale",
+    "fr": "Épinards surgelés, hachés ou en feuilles, cuits, bouillis, égouttés, avec sel",
+    "es": "Espinacas congeladas, picadas o en hojas, cocidas, hervidas, escurridas, con sal",
+    "de": "Spinat, tiefgekühlt, gehackt oder Blattspinat, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Espinafre congelado, picado ou em folhas, cozido, fervido, escorrido, com sal"
+  },
+  "11958": {
+    "it": "Spinaci surgelati, tritati o in foglia, cotti, bolliti, sgocciolati, senza sale",
+    "fr": "Épinards surgelés, hachés ou en feuilles, cuits, bouillis, égouttés, sans sel",
+    "es": "Espinacas congeladas, picadas o en hojas, cocidas, hervidas, escurridas, sin sal",
+    "de": "Spinat, tiefgekühlt, gehackt oder Blattspinat, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Espinafre congelado, picado ou em folhas, cozido, fervido, escorrido, sem sal"
+  },
+  "11959": {
+    "it": "Spinaci surgelati, tritati o in foglia, non preparati (include alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Épinards surgelés, hachés ou en feuilles, non préparés (comprend des aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Espinacas congeladas, picadas o en hojas, sin preparar (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Spinat, tiefgekühlt, gehackt oder Blattspinat, unzubereitet (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Espinafre congelado, picado ou em folhas, não preparado (inclui alimentos do programa de distribuição de alimentos do USDA)"
+  },
+  "11960": {
+    "it": "Spinaci surgelati, cotti con burro o margarina",
+    "fr": "Épinards surgelés, cuits avec beurre ou margarine",
+    "es": "Espinacas congeladas, cocidas con mantequilla o margarina",
+    "de": "Spinat, tiefgekühlt, mit Butter oder Margarine gegart",
+    "pt": "Espinafre congelado, cozido com manteiga ou margarina"
+  },
+  "11961": {
+    "it": "Spinaci surgelati, cotti con olio",
+    "fr": "Épinards surgelés, cuits avec huile",
+    "es": "Espinacas congeladas, cocidas con aceite",
+    "de": "Spinat, tiefgekühlt, mit Öl gegart",
+    "pt": "Espinafre congelado, cozido com óleo"
+  },
+  "11962": {
+    "it": "Spinaci surgelati, cotti, con grassi aggiunti, tipo di grasso non specificato",
+    "fr": "Épinards surgelés, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Espinacas congeladas, cocidas, con grasa añadida, tipo no especificado",
+    "de": "Spinat, tiefgekühlt, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Espinafre congelado, cozido, com gordura adicionada, tipo não especificado"
+  },
+  "11963": {
+    "it": "Spinaci surgelati, cotti, senza grassi aggiunti",
+    "fr": "Épinards surgelés, cuits, sans matières grasses ajoutées",
+    "es": "Espinacas congeladas, cocidas, sin grasa añadida",
+    "de": "Spinat, tiefgekühlt, gegart, ohne zugesetztes Fett",
+    "pt": "Espinafre congelado, cozido, sem gordura adicionada"
+  },
+  "11964": {
+    "it": "Spinaci maturi",
+    "fr": "Épinards mûrs",
+    "es": "Espinacas maduras",
+    "de": "Ausgewachsener Spinat",
+    "pt": "Espinafre maduro"
+  },
+  "11965": {
+    "it": "Spinaci, forma non specificata, cotti",
+    "fr": "Épinards, forme non précisée, cuits",
+    "es": "Espinacas, forma no especificada, cocidas",
+    "de": "Spinat, Form nicht angegeben, gekocht",
+    "pt": "Espinafre, forma não especificada, cozido"
+  },
+  "11966": {
+    "it": "Spinaci, crudi",
+    "fr": "Épinards, crus",
+    "es": "Espinacas, crudas",
+    "de": "Spinat, roh",
+    "pt": "Espinafre, cru"
+  },
+  "11967": {
+    "it": "Zuppa di piselli spezzati, in scatola, a ridotto contenuto di sodio, preparata con acqua o pronta da servire",
+    "fr": "Soupe aux pois cassés, en conserve, à teneur réduite en sodium, préparée avec de l'eau ou prête à servir",
+    "es": "Sopa de guisantes partidos, en conserva, con contenido reducido de sodio, preparada con agua o lista para servir",
+    "de": "Erbsensuppe aus Schälerbsen, aus der Dose, natriumreduziert, mit Wasser zubereitet oder servierfertig",
+    "pt": "Sopa de ervilhas partidas, enlatada, com teor reduzido de sódio, preparada com água ou pronta para servir"
+  },
+  "11968": {
+    "it": "Zuppa di piselli spezzati con prosciutto, in scatola, a ridotto contenuto di sodio, preparata con acqua o pronta da servire",
+    "fr": "Soupe aux pois cassés et au jambon, en conserve, à teneur réduite en sodium, préparée avec de l'eau ou prête à servir",
+    "es": "Sopa de guisantes partidos con jamón, en conserva, con contenido reducido de sodio, preparada con agua o lista para servir",
+    "de": "Erbsensuppe aus Schälerbsen mit Schinken, aus der Dose, natriumreduziert, mit Wasser zubereitet oder servierfertig",
+    "pt": "Sopa de ervilhas partidas com presunto, enlatada, com teor reduzido de sódio, preparada com água ou pronta para servir"
+  },
+  "11969": {
+    "it": "Piselli spezzati, da secchi, con grassi aggiunti",
+    "fr": "Pois cassés, à partir de pois secs, avec matières grasses ajoutées",
+    "es": "Guisantes partidos, a partir de secos, con grasa añadida",
+    "de": "Schälerbsen, aus getrockneten Erbsen, mit zugesetztem Fett",
+    "pt": "Ervilhas partidas, de secas, com gordura adicionada"
+  }
+}
