@@ -698,5 +698,355 @@
     "es": "Snacks, M&M MARS, KUDOS Whole Grain Bar, chocolate con leche M&M's",
     "de": "Snacks, M&M MARS, KUDOS Whole Grain Bar, M&M's Milchschokolade",
     "pt": "Snacks, M&M MARS, KUDOS Whole Grain Bar, chocolate ao leite M&M's"
+  },
+  "11424": {
+    "it": "Snack, M&M MARS, KUDOS Whole Grain Bars, burro di arachidi",
+    "fr": "Snacks, M&M MARS, KUDOS Whole Grain Bars, beurre d'arachide",
+    "es": "Snacks, M&M MARS, KUDOS Whole Grain Bars, mantequilla de cacahuate",
+    "de": "Snacks, M&M MARS, KUDOS Whole Grain Bars, Erdnussbutter",
+    "pt": "Snacks, M&M MARS, KUDOS Whole Grain Bars, pasta de amendoim"
+  },
+  "11425": {
+    "it": "Snack, NUTRI-GRAIN FRUIT AND NUT BAR",
+    "fr": "Snacks, NUTRI-GRAIN FRUIT AND NUT BAR",
+    "es": "Snacks, NUTRI-GRAIN FRUIT AND NUT BAR",
+    "de": "Snacks, NUTRI-GRAIN FRUIT AND NUT BAR",
+    "pt": "Snacks, NUTRI-GRAIN FRUIT AND NUT BAR"
+  },
+  "11426": {
+    "it": "Snack, mix orientale a base di riso",
+    "fr": "Snacks, mélange oriental à base de riz",
+    "es": "Snacks, mezcla oriental a base de arroz",
+    "de": "Snacks, orientalische Reismischung",
+    "pt": "Snacks, mistura oriental à base de arroz"
+  },
+  "11427": {
+    "it": "Snack, piselli tostati, gusto wasabi",
+    "fr": "Snacks, pois grillés, saveur wasabi",
+    "es": "Snacks, guisantes tostados, sabor wasabi",
+    "de": "Snacks, geröstete Erbsen, Wasabi-Geschmack",
+    "pt": "Snacks, ervilhas torradas, sabor wasabi"
+  },
+  "11428": {
+    "it": "Snack, chips di pita, salati",
+    "fr": "Snacks, chips de pita, salées",
+    "es": "Snacks, chips de pita, saladas",
+    "de": "Snacks, Pitachips, gesalzen",
+    "pt": "Snacks, chips de pita, salgados"
+  },
+  "11429": {
+    "it": "Snack, chips di platano, salate",
+    "fr": "Snacks, chips de banane plantain, salées",
+    "es": "Snacks, chips de plátano, saladas",
+    "de": "Snacks, Kochbananenchips, gesalzen",
+    "pt": "Snacks, chips de banana-da-terra, salgados"
+  },
+  "11430": {
+    "it": "Snack, popcorn, scoppiato ad aria",
+    "fr": "Snacks, pop-corn, éclaté à l'air",
+    "es": "Snacks, palomitas de maíz, hechas con aire caliente",
+    "de": "Snacks, Popcorn, luftgepoppt",
+    "pt": "Snacks, pipoca, estourada com ar quente"
+  },
+  "11431": {
+    "it": "Snack, popcorn, scoppiato ad aria (senza sale)",
+    "fr": "Snacks, pop-corn, éclaté à l'air (sans sel)",
+    "es": "Snacks, palomitas de maíz, hechas con aire caliente (sin sal)",
+    "de": "Snacks, Popcorn, luftgepoppt (ungesalzen)",
+    "pt": "Snacks, pipoca, estourada com ar quente (sem sal)"
+  },
+  "11432": {
+    "it": "Snack, gallette di popcorn",
+    "fr": "Snacks, galettes de pop-corn",
+    "es": "Snacks, tortitas de palomitas de maíz",
+    "de": "Snacks, Popcorn-Kuchen",
+    "pt": "Snacks, bolinhos de pipoca"
+  },
+  "11433": {
+    "it": "Snack, popcorn, ricoperto di caramello, con arachidi",
+    "fr": "Snacks, pop-corn, enrobé de caramel, avec arachides",
+    "es": "Snacks, palomitas de maíz, cubiertas de caramelo, con cacahuates",
+    "de": "Snacks, Popcorn, karamellüberzogen, mit Erdnüssen",
+    "pt": "Snacks, pipoca, coberta com caramelo, com amendoins"
+  },
+  "11434": {
+    "it": "Snack, popcorn, ricoperto di caramello, senza arachidi",
+    "fr": "Snacks, pop-corn, enrobé de caramel, sans arachides",
+    "es": "Snacks, palomitas de maíz, cubiertas de caramelo, sin cacahuates",
+    "de": "Snacks, Popcorn, karamellüberzogen, ohne Erdnüsse",
+    "pt": "Snacks, pipoca, coberta com caramelo, sem amendoins"
+  },
+  "11435": {
+    "it": "Snack, popcorn, gusto formaggio",
+    "fr": "Snacks, pop-corn, saveur fromage",
+    "es": "Snacks, palomitas de maíz, sabor queso",
+    "de": "Snacks, Popcorn, Käsegeschmack",
+    "pt": "Snacks, pipoca, sabor queijo"
+  },
+  "11436": {
+    "it": "Snack, popcorn, preparato in casa, scoppiato in olio, non salato",
+    "fr": "Snacks, pop-corn, préparé à la maison, éclaté dans l'huile, non salé",
+    "es": "Snacks, palomitas de maíz, preparadas en casa, hechas en aceite, sin sal",
+    "de": "Snacks, Popcorn, hausgemacht, in Öl gepoppt, ungesalzen",
+    "pt": "Snacks, pipoca, preparada em casa, estourada em óleo, sem sal"
+  },
+  "11437": {
+    "it": "Snack, popcorn, microonde, 94% senza grassi",
+    "fr": "Snacks, pop-corn, micro-ondes, 94 % sans matières grasses",
+    "es": "Snacks, palomitas de maíz, microondas, 94 % sin grasa",
+    "de": "Snacks, Popcorn, Mikrowelle, 94 % fettfrei",
+    "pt": "Snacks, pipoca, micro-ondas, 94% sem gordura"
+  },
+  "11438": {
+    "it": "Snack, popcorn, microonde, a basso contenuto di grassi",
+    "fr": "Snacks, pop-corn, micro-ondes, pauvre en matières grasses",
+    "es": "Snacks, palomitas de maíz, microondas, bajas en grasa",
+    "de": "Snacks, Popcorn, Mikrowelle, fettarm",
+    "pt": "Snacks, pipoca, micro-ondas, com baixo teor de gordura"
+  },
+  "11439": {
+    "it": "Snack, popcorn, microonde, gusto classico (burro), preparato con olio parzialmente idrogenato",
+    "fr": "Snacks, pop-corn, micro-ondes, saveur classique (beurre), préparé avec huile partiellement hydrogénée",
+    "es": "Snacks, palomitas de maíz, microondas, sabor clásico (mantequilla), elaboradas con aceite parcialmente hidrogenado",
+    "de": "Snacks, Popcorn, Mikrowelle, klassischer Geschmack (Butter), mit teilweise gehärtetem Öl zubereitet",
+    "pt": "Snacks, pipoca, micro-ondas, sabor tradicional (manteiga), feita com óleo parcialmente hidrogenado"
+  },
+  "11440": {
+    "it": "Snack, popcorn, scoppiato in olio, microonde, gusto classico, senza grassi trans",
+    "fr": "Snacks, pop-corn, éclaté dans l'huile, micro-ondes, saveur classique, sans gras trans",
+    "es": "Snacks, palomitas de maíz, hechas en aceite, microondas, sabor clásico, sin grasas trans",
+    "de": "Snacks, Popcorn, in Öl gepoppt, Mikrowelle, klassischer Geschmack, ohne Transfette",
+    "pt": "Snacks, pipoca, estourada em óleo, micro-ondas, sabor tradicional, sem gordura trans"
+  },
+  "11441": {
+    "it": "Snack, popcorn bianco, scoppiato in olio, con sale aggiunto",
+    "fr": "Snacks, pop-corn blanc, éclaté dans l'huile, avec sel ajouté",
+    "es": "Snacks, palomitas de maíz blancas, hechas en aceite, con sal añadida",
+    "de": "Snacks, weißes Popcorn, in Öl gepoppt, mit zugesetztem Salz",
+    "pt": "Snacks, pipoca branca, estourada em óleo, com sal adicionado"
+  },
+  "11442": {
+    "it": "Snack, cotenne di maiale, gusto barbecue",
+    "fr": "Snacks, couennes de porc, saveur barbecue",
+    "es": "Snacks, cortezas de cerdo, sabor barbacoa",
+    "de": "Snacks, Schweineschwarten, Barbecue-Geschmack",
+    "pt": "Snacks, torresmo, sabor barbecue"
+  },
+  "11443": {
+    "it": "Snack, cotenne di maiale, semplici",
+    "fr": "Snacks, couennes de porc, nature",
+    "es": "Snacks, cortezas de cerdo, simples",
+    "de": "Snacks, Schweineschwarten, natur",
+    "pt": "Snacks, torresmo, simples"
+  },
+  "11444": {
+    "it": "Snack, patatine, gusto barbecue",
+    "fr": "Snacks, chips de pommes de terre, saveur barbecue",
+    "es": "Snacks, papas fritas, sabor barbacoa",
+    "de": "Snacks, Kartoffelchips, Barbecue-Geschmack",
+    "pt": "Snacks, batatas chips, sabor barbecue"
+  },
+  "11445": {
+    "it": "Snack, patatine, gusto formaggio",
+    "fr": "Snacks, chips de pommes de terre, saveur fromage",
+    "es": "Snacks, papas fritas, sabor queso",
+    "de": "Snacks, Kartoffelchips, Käsegeschmack",
+    "pt": "Snacks, batatas chips, sabor queijo"
+  },
+  "11446": {
+    "it": "Snack, patatine, senza grassi, salate",
+    "fr": "Snacks, chips de pommes de terre, sans matières grasses, salées",
+    "es": "Snacks, papas fritas, sin grasa, saladas",
+    "de": "Snacks, Kartoffelchips, fettfrei, gesalzen",
+    "pt": "Snacks, batatas chips, sem gordura, salgadas"
+  },
+  "11447": {
+    "it": "Snack, patatine, senza grassi, preparate con olestra",
+    "fr": "Snacks, chips de pommes de terre, sans matières grasses, préparées avec de l'olestra",
+    "es": "Snacks, papas fritas, sin grasa, elaboradas con olestra",
+    "de": "Snacks, Kartoffelchips, fettfrei, mit Olestra zubereitet",
+    "pt": "Snacks, batatas chips, sem gordura, feitas com olestra"
+  },
+  "11448": {
+    "it": "Snack, patatine, leggermente salate",
+    "fr": "Snacks, chips de pommes de terre, légèrement salées",
+    "es": "Snacks, papas fritas, ligeramente saladas",
+    "de": "Snacks, Kartoffelchips, leicht gesalzen",
+    "pt": "Snacks, batatas chips, levemente salgadas"
+  },
+  "11449": {
+    "it": "Snack, patatine preparate con patate disidratate (preformate), multicereali",
+    "fr": "Snacks, chips de pommes de terre préparées à partir de pommes de terre déshydratées (préformées), mult céréales",
+    "es": "Snacks, papas fritas elaboradas con papas deshidratadas (preformadas), multicereales",
+    "de": "Snacks, Kartoffelchips aus getrockneten Kartoffeln (geformt), Mehrkorn",
+    "pt": "Snacks, batatas chips feitas de batatas desidratadas (pré-formadas), multigrãos"
+  },
+  "11450": {
+    "it": "Snack, patatine preparate con patate disidratate, gusto formaggio",
+    "fr": "Snacks, chips de pommes de terre préparées à partir de pommes de terre déshydratées, saveur fromage",
+    "es": "Snacks, papas fritas elaboradas con papas deshidratadas, sabor queso",
+    "de": "Snacks, Kartoffelchips aus getrockneten Kartoffeln, Käsegeschmack",
+    "pt": "Snacks, batatas chips feitas de batatas desidratadas, sabor queijo"
+  },
+  "11451": {
+    "it": "Snack, patatine preparate con patate disidratate, senza grassi, con olestra",
+    "fr": "Snacks, chips de pommes de terre préparées à partir de pommes de terre déshydratées, sans matières grasses, avec olestra",
+    "es": "Snacks, papas fritas elaboradas con papas deshidratadas, sin grasa, con olestra",
+    "de": "Snacks, Kartoffelchips aus getrockneten Kartoffeln, fettfrei, mit Olestra",
+    "pt": "Snacks, batatas chips feitas de batatas desidratadas, sem gordura, com olestra"
+  },
+  "11452": {
+    "it": "Snack, patatine preparate con patate disidratate, a ridotto contenuto di grassi",
+    "fr": "Snacks, chips de pommes de terre préparées à partir de pommes de terre déshydratées, à teneur réduite en matières grasses",
+    "es": "Snacks, papas fritas elaboradas con papas deshidratadas, reducidas en grasa",
+    "de": "Snacks, Kartoffelchips aus getrockneten Kartoffeln, fettreduziert",
+    "pt": "Snacks, batatas chips feitas de batatas desidratadas, com teor reduzido de gordura"
+  },
+  "11453": {
+    "it": "Snack, patatine preparate con patate disidratate, gusto panna acida e cipolla",
+    "fr": "Snacks, chips de pommes de terre préparées à partir de pommes de terre déshydratées, saveur crème aigre et oignon",
+    "es": "Snacks, papas fritas elaboradas con papas deshidratadas, sabor crema agria y cebolla",
+    "de": "Snacks, Kartoffelchips aus getrockneten Kartoffeln, Sauerrahm-Zwiebel-Geschmack",
+    "pt": "Snacks, batatas chips feitas de batatas desidratadas, sabor creme azedo e cebola"
+  },
+  "11454": {
+    "it": "Snack, patatine semplici, preparate con olio di soia parzialmente idrogenato, salate",
+    "fr": "Snacks, chips nature, préparées avec huile de soja partiellement hydrogénée, salées",
+    "es": "Snacks, papas fritas simples, elaboradas con aceite de soja parcialmente hidrogenado, saladas",
+    "de": "Snacks, Kartoffelchips natur, mit teilweise gehärtetem Sojaöl zubereitet, gesalzen",
+    "pt": "Snacks, batatas chips simples, feitas com óleo de soja parcialmente hidrogenado, salgadas"
+  },
+  "11455": {
+    "it": "Snack, patatine semplici, preparate con olio di soia parzialmente idrogenato, non salate",
+    "fr": "Snacks, chips nature, préparées avec huile de soja partiellement hydrogénée, non salées",
+    "es": "Snacks, papas fritas simples, elaboradas con aceite de soja parcialmente hidrogenado, sin sal",
+    "de": "Snacks, Kartoffelchips natur, mit teilweise gehärtetem Sojaöl zubereitet, ungesalzen",
+    "pt": "Snacks, batatas chips simples, feitas com óleo de soja parcialmente hidrogenado, sem sal"
+  },
+  "11456": {
+    "it": "Snack, patatine semplici, salate",
+    "fr": "Snacks, chips nature, salées",
+    "es": "Snacks, papas fritas simples, saladas",
+    "de": "Snacks, Kartoffelchips natur, gesalzen",
+    "pt": "Snacks, batatas chips simples, salgadas"
+  },
+  "11457": {
+    "it": "Snack, patatine semplici, non salate",
+    "fr": "Snacks, chips nature, non salées",
+    "es": "Snacks, papas fritas simples, sin sal",
+    "de": "Snacks, Kartoffelchips natur, ungesalzen",
+    "pt": "Snacks, batatas chips simples, sem sal"
+  },
+  "11458": {
+    "it": "Snack, patatine, a ridotto contenuto di grassi",
+    "fr": "Snacks, chips de pommes de terre, à teneur réduite en matières grasses",
+    "es": "Snacks, papas fritas, reducidas en grasa",
+    "de": "Snacks, Kartoffelchips, fettreduziert",
+    "pt": "Snacks, batatas chips, com teor reduzido de gordura"
+  },
+  "11459": {
+    "it": "Snack, patatine, gusto panna acida e cipolla",
+    "fr": "Snacks, chips de pommes de terre, saveur crème aigre et oignon",
+    "es": "Snacks, papas fritas, sabor crema agria y cebolla",
+    "de": "Snacks, Kartoffelchips, Sauerrahm-Zwiebel-Geschmack",
+    "pt": "Snacks, batatas chips, sabor creme azedo e cebola"
+  },
+  "11460": {
+    "it": "Snack, patatine bianche ristrutturate, al forno",
+    "fr": "Snacks, chips blanches restructurées, cuites au four",
+    "es": "Snacks, papas fritas blancas reconstituidas, horneadas",
+    "de": "Snacks, weiße Kartoffelchips, rekonstituiert, gebacken",
+    "pt": "Snacks, batatas chips brancas reconstituídas, assadas no forno"
+  },
+  "11461": {
+    "it": "Snack, bastoncini di patate",
+    "fr": "Snacks, bâtonnets de pommes de terre",
+    "es": "Snacks, palitos de papa",
+    "de": "Snacks, Kartoffelsticks",
+    "pt": "Snacks, palitos de batata"
+  },
+  "11462": {
+    "it": "Snack, pretzel senza glutine, preparati con amido di mais e farina di patate",
+    "fr": "Snacks, bretzels sans gluten, préparés avec amidon de maïs et farine de pomme de terre",
+    "es": "Snacks, pretzels sin gluten, elaborados con almidón de maíz y harina de papa",
+    "de": "Snacks, glutenfreie Brezeln, aus Maisstärke und Kartoffelmehl",
+    "pt": "Snacks, pretzels sem glúten, feitos com amido de milho e farinha de batata"
+  },
+  "11463": {
+    "it": "Snack, pretzel duri, ricoperti di glassa al gusto cioccolato",
+    "fr": "Snacks, bretzels durs, enrobés d'un glaçage au chocolat",
+    "es": "Snacks, pretzels duros, cubiertos con glaseado sabor chocolate",
+    "de": "Snacks, harte Brezeln, mit Schokoladenglasur überzogen",
+    "pt": "Snacks, pretzels duros, cobertos com cobertura sabor chocolate"
+  },
+  "11464": {
+    "it": "Snack, pretzel duri, semplici, preparati con farina arricchita, non salati",
+    "fr": "Snacks, bretzels durs, nature, préparés avec farine enrichie, non salés",
+    "es": "Snacks, pretzels duros, simples, elaborados con harina enriquecida, sin sal",
+    "de": "Snacks, harte Brezeln, natur, aus angereichertem Mehl, ungesalzen",
+    "pt": "Snacks, pretzels duros, simples, feitos com farinha enriquecida, sem sal"
+  },
+  "11465": {
+    "it": "Snack, pretzel duri, semplici, preparati con farina non arricchita, salati",
+    "fr": "Snacks, bretzels durs, nature, préparés avec farine non enrichie, salés",
+    "es": "Snacks, pretzels duros, simples, elaborados con harina no enriquecida, salados",
+    "de": "Snacks, harte Brezeln, natur, aus nicht angereichertem Mehl, gesalzen",
+    "pt": "Snacks, pretzels duros, simples, feitos com farinha não enriquecida, salgados"
+  },
+  "11466": {
+    "it": "Snack, pretzel duri, semplici, preparati con farina non arricchita, non salati",
+    "fr": "Snacks, bretzels durs, nature, préparés avec farine non enrichie, non salés",
+    "es": "Snacks, pretzels duros, simples, elaborados con harina no enriquecida, sin sal",
+    "de": "Snacks, harte Brezeln, natur, aus nicht angereichertem Mehl, ungesalzen",
+    "pt": "Snacks, pretzels duros, simples, feitos com farinha não enriquecida, sem sal"
+  },
+  "11467": {
+    "it": "Snack, pretzel duri, semplici, salati",
+    "fr": "Snacks, bretzels durs, nature, salés",
+    "es": "Snacks, pretzels duros, simples, salados",
+    "de": "Snacks, harte Brezeln, natur, gesalzen",
+    "pt": "Snacks, pretzels duros, simples, salgados"
+  },
+  "11468": {
+    "it": "Snack, pretzel duri, integrali, sia salati che non salati",
+    "fr": "Snacks, bretzels durs, au blé complet, salés et non salés",
+    "es": "Snacks, pretzels duros, integrales, tanto salados como sin sal",
+    "de": "Snacks, harte Vollkornbrezeln, gesalzen und ungesalzen",
+    "pt": "Snacks, pretzels duros, integrais, salgados e sem sal"
+  },
+  "11469": {
+    "it": "Snack, gallette di riso, riso integrale e grano saraceno",
+    "fr": "Snacks, galettes de riz, riz complet et sarrasin",
+    "es": "Snacks, tortitas de arroz, arroz integral y trigo sarraceno",
+    "de": "Snacks, Reiswaffeln, Vollkornreis und Buchweizen",
+    "pt": "Snacks, bolachas de arroz, arroz integral e trigo-sarraceno"
+  },
+  "11470": {
+    "it": "Snack, gallette di riso, riso integrale e grano saraceno, non salate",
+    "fr": "Snacks, galettes de riz, riz complet et sarrasin, non salées",
+    "es": "Snacks, tortitas de arroz, arroz integral y trigo sarraceno, sin sal",
+    "de": "Snacks, Reiswaffeln, Vollkornreis und Buchweizen, ungesalzen",
+    "pt": "Snacks, bolachas de arroz, arroz integral e trigo-sarraceno, sem sal"
+  },
+  "11471": {
+    "it": "Snack, gallette di riso, riso integrale e mais",
+    "fr": "Snacks, galettes de riz, riz complet et maïs",
+    "es": "Snacks, tortitas de arroz, arroz integral y maíz",
+    "de": "Snacks, Reiswaffeln, Vollkornreis und Mais",
+    "pt": "Snacks, bolachas de arroz, arroz integral e milho"
+  },
+  "11472": {
+    "it": "Snack, gallette di riso, riso integrale e multicereali",
+    "fr": "Snacks, galettes de riz, riz complet et mult céréales",
+    "es": "Snacks, tortitas de arroz, arroz integral y multicereales",
+    "de": "Snacks, Reiswaffeln, Vollkornreis und Mehrkorn",
+    "pt": "Snacks, bolachas de arroz, arroz integral e multigrãos"
+  },
+  "11473": {
+    "it": "Snack, gallette di riso, riso integrale e multicereali, non salate",
+    "fr": "Snacks, galettes de riz, riz complet et mult céréales, non salées",
+    "es": "Snacks, tortitas de arroz, arroz integral y multicereales, sin sal",
+    "de": "Snacks, Reiswaffeln, Vollkornreis und Mehrkorn, ungesalzen",
+    "pt": "Snacks, bolachas de arroz, arroz integral e multigrãos, sem sal"
   }
 }
