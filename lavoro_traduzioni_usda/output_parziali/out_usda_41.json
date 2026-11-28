@@ -1748,5 +1748,341 @@
     "es": "Calabaza de verano, verde, cruda",
     "de": "Sommerkürbis, grün, roh",
     "pt": "Abóbora de verão, verde, crua"
+  },
+  "12170": {
+    "it": "Zucca estiva, gialla o verde, in scatola, cotta, con grassi aggiunti, tipo di grasso non specificato",
+    "fr": "Courge d'été, jaune ou verte, en conserve, cuite, avec matières grasses ajoutées, type non précisé",
+    "es": "Calabaza de verano, amarilla o verde, en conserva, cocida, con grasa añadida, tipo no especificado",
+    "de": "Sommerkürbis, gelb oder grün, aus der Dose, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Abóbora de verão, amarela ou verde, enlatada, cozida, com gordura adicionada, tipo não especificado"
+  },
+  "12171": {
+    "it": "Zucca estiva, gialla o verde, fresca, cotta con burro o margarina",
+    "fr": "Courge d'été, jaune ou verte, fraîche, cuite avec beurre ou margarine",
+    "es": "Calabaza de verano, amarilla o verde, fresca, cocida con mantequilla o margarina",
+    "de": "Sommerkürbis, gelb oder grün, frisch, mit Butter oder Margarine gegart",
+    "pt": "Abóbora de verão, amarela ou verde, fresca, cozida com manteiga ou margarina"
+  },
+  "12172": {
+    "it": "Zucca estiva, gialla o verde, fresca, cotta con olio",
+    "fr": "Courge d'été, jaune ou verte, fraîche, cuite avec huile",
+    "es": "Calabaza de verano, amarilla o verde, fresca, cocida con aceite",
+    "de": "Sommerkürbis, gelb oder grün, frisch, mit Öl gegart",
+    "pt": "Abóbora de verão, amarela ou verde, fresca, cozida com óleo"
+  },
+  "12173": {
+    "it": "Zucca estiva, gialla o verde, fresca, cotta, con grassi aggiunti, tipo di grasso non specificato",
+    "fr": "Courge d'été, jaune ou verte, fraîche, cuite, avec matières grasses ajoutées, type non précisé",
+    "es": "Calabaza de verano, amarilla o verde, fresca, cocida, con grasa añadida, tipo no especificado",
+    "de": "Sommerkürbis, gelb oder grün, frisch, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Abóbora de verão, amarela ou verde, fresca, cozida, com gordura adicionada, tipo não especificado"
+  },
+  "12174": {
+    "it": "Zucca estiva, gialla o verde, fresca, cotta, senza grassi aggiunti",
+    "fr": "Courge d'été, jaune ou verte, fraîche, cuite, sans matières grasses ajoutées",
+    "es": "Calabaza de verano, amarilla o verde, fresca, cocida, sin grasa añadida",
+    "de": "Sommerkürbis, gelb oder grün, frisch, gegart, ohne zugesetztes Fett",
+    "pt": "Abóbora de verão, amarela ou verde, fresca, cozida, sem gordura adicionada"
+  },
+  "12175": {
+    "it": "Zucca estiva, gialla o verde, surgelata, cotta con burro o margarina",
+    "fr": "Courge d'été, jaune ou verte, surgelée, cuite avec beurre ou margarine",
+    "es": "Calabaza de verano, amarilla o verde, congelada, cocida con mantequilla o margarina",
+    "de": "Sommerkürbis, gelb oder grün, tiefgekühlt, mit Butter oder Margarine gegart",
+    "pt": "Abóbora de verão, amarela ou verde, congelada, cozida com manteiga ou margarina"
+  },
+  "12176": {
+    "it": "Zucca estiva, gialla o verde, surgelata, cotta con olio",
+    "fr": "Courge d'été, jaune ou verte, surgelée, cuite avec huile",
+    "es": "Calabaza de verano, amarilla o verde, congelada, cocida con aceite",
+    "de": "Sommerkürbis, gelb oder grün, tiefgekühlt, mit Öl gegart",
+    "pt": "Abóbora de verão, amarela ou verde, congelada, cozida com óleo"
+  },
+  "12177": {
+    "it": "Zucca estiva, gialla o verde, surgelata, cotta, con grassi aggiunti, tipo di grasso non specificato",
+    "fr": "Courge d'été, jaune ou verte, surgelée, cuite, avec matières grasses ajoutées, type non précisé",
+    "es": "Calabaza de verano, amarilla o verde, congelada, cocida, con grasa añadida, tipo no especificado",
+    "de": "Sommerkürbis, gelb oder grün, tiefgekühlt, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Abóbora de verão, amarela ou verde, congelada, cozida, com gordura adicionada, tipo não especificado"
+  },
+  "12178": {
+    "it": "Zucca estiva, gialla o verde, surgelata, cotta, senza grassi aggiunti",
+    "fr": "Courge d'été, jaune ou verte, surgelée, cuite, sans matières grasses ajoutées",
+    "es": "Calabaza de verano, amarilla o verde, congelada, cocida, sin grasa añadida",
+    "de": "Sommerkürbis, gelb oder grün, tiefgekühlt, gegart, ohne zugesetztes Fett",
+    "pt": "Abóbora de verão, amarela ou verde, congelada, cozida, sem gordura adicionada"
+  },
+  "12179": {
+    "it": "Zucca estiva, gialla o verde, forma non specificata, cotta",
+    "fr": "Courge d'été, jaune ou verte, forme non précisée, cuite",
+    "es": "Calabaza de verano, amarilla o verde, forma no especificada, cocida",
+    "de": "Sommerkürbis, gelb oder grün, Form nicht angegeben, gegart",
+    "pt": "Abóbora de verão, amarela ou verde, forma não especificada, cozida"
+  },
+  "12180": {
+    "it": "Zucca estiva, gialla, cruda",
+    "fr": "Courge d'été, jaune, crue",
+    "es": "Calabaza de verano, amarilla, cruda",
+    "de": "Sommerkürbis, gelb, roh",
+    "pt": "Abóbora de verão, amarela, crua"
+  },
+  "12181": {
+    "it": "Pomodori essiccati al sole",
+    "fr": "Tomates séchées au soleil",
+    "es": "Tomates secados al sol",
+    "de": "Sonnengetrocknete Tomaten",
+    "pt": "Tomates secos ao sol"
+  },
+  "12182": {
+    "it": "Olio di girasole",
+    "fr": "Huile de tournesol",
+    "es": "Aceite de girasol",
+    "de": "Sonnenblumenöl",
+    "pt": "Óleo de girassol"
+  },
+  "12183": {
+    "it": "Semi di girasole, aromatizzati",
+    "fr": "Graines de tournesol, aromatisées",
+    "es": "Semillas de girasol, saborizadas",
+    "de": "Sonnenblumenkerne, gewürzt",
+    "pt": "Sementes de girassol, saborizadas"
+  },
+  "12184": {
+    "it": "Semi di girasole, non ulteriormente specificati",
+    "fr": "Graines de tournesol, non précisées",
+    "es": "Semillas de girasol, no especificadas",
+    "de": "Sonnenblumenkerne, nicht näher bezeichnet",
+    "pt": "Sementes de girassol, não especificadas"
+  },
+  "12185": {
+    "it": "Semi di girasole, semplici, salati",
+    "fr": "Graines de tournesol, nature, salées",
+    "es": "Semillas de girasol, simples, saladas",
+    "de": "Sonnenblumenkerne, natur, gesalzen",
+    "pt": "Sementes de girassol, simples, salgadas"
+  },
+  "12186": {
+    "it": "Semi di girasole, semplici, non salati",
+    "fr": "Graines de tournesol, nature, non salées",
+    "es": "Semillas de girasol, simples, sin sal",
+    "de": "Sonnenblumenkerne, natur, ungesalzen",
+    "pt": "Sementes de girassol, simples, sem sal"
+  },
+  "12187": {
+    "it": "Rotolo di sushi al tonno",
+    "fr": "Rouleau de sushi au thon",
+    "es": "Rollo de sushi de atún",
+    "de": "Thunfisch-Sushirolle",
+    "pt": "Rolo de sushi de atum"
+  },
+  "12188": {
+    "it": "Rotolo di sushi all'avocado",
+    "fr": "Rouleau de sushi à l'avocat",
+    "es": "Rollo de sushi de aguacate",
+    "de": "Avocado-Sushirolle",
+    "pt": "Rolo de sushi de abacate"
+  },
+  "12189": {
+    "it": "Rotolo di sushi California",
+    "fr": "Rouleau de sushi California",
+    "es": "Rollo de sushi California",
+    "de": "California-Sushirolle",
+    "pt": "Rolo de sushi California"
+  },
+  "12190": {
+    "it": "Rotolo di sushi all'anguilla",
+    "fr": "Rouleau de sushi à l'anguille",
+    "es": "Rollo de sushi de anguila",
+    "de": "Aal-Sushirolle",
+    "pt": "Rolo de sushi de enguia"
+  },
+  "12191": {
+    "it": "Rotolo di sushi al salmone",
+    "fr": "Rouleau de sushi au saumon",
+    "es": "Rollo de sushi de salmón",
+    "de": "Lachs-Sushirolle",
+    "pt": "Rolo de sushi de salmão"
+  },
+  "12192": {
+    "it": "Rotolo di sushi ai gamberi",
+    "fr": "Rouleau de sushi aux crevettes",
+    "es": "Rollo de sushi de camarón",
+    "de": "Garnelen-Sushirolle",
+    "pt": "Rolo de sushi de camarão"
+  },
+  "12193": {
+    "it": "Rotolo di sushi alle verdure",
+    "fr": "Rouleau de sushi aux légumes",
+    "es": "Rollo de sushi de verduras",
+    "de": "Gemüse-Sushirolle",
+    "pt": "Rolo de sushi de vegetais"
+  },
+  "12194": {
+    "it": "Sushi, non ulteriormente specificato",
+    "fr": "Sushi, non précisé",
+    "es": "Sushi, no especificado",
+    "de": "Sushi, nicht näher bezeichnet",
+    "pt": "Sushi, não especificado"
+  },
+  "12195": {
+    "it": "Sushi, guarnito con granchio",
+    "fr": "Sushi, garni de crabe",
+    "es": "Sushi, cubierto con cangrejo",
+    "de": "Sushi, mit Krabben belegt",
+    "pt": "Sushi, coberto com caranguejo"
+  },
+  "12196": {
+    "it": "Sushi, guarnito con anguilla",
+    "fr": "Sushi, garni d'anguille",
+    "es": "Sushi, cubierto con anguila",
+    "de": "Sushi, mit Aal belegt",
+    "pt": "Sushi, coberto com enguia"
+  },
+  "12197": {
+    "it": "Sushi, guarnito con uovo",
+    "fr": "Sushi, garni d'œuf",
+    "es": "Sushi, cubierto con huevo",
+    "de": "Sushi, mit Ei belegt",
+    "pt": "Sushi, coberto com ovo"
+  },
+  "12198": {
+    "it": "Sushi, guarnito con salmone",
+    "fr": "Sushi, garni de saumon",
+    "es": "Sushi, cubierto con salmón",
+    "de": "Sushi, mit Lachs belegt",
+    "pt": "Sushi, coberto com salmão"
+  },
+  "12199": {
+    "it": "Sushi, guarnito con gamberi",
+    "fr": "Sushi, garni de crevettes",
+    "es": "Sushi, cubierto con camarones",
+    "de": "Sushi, mit Garnelen belegt",
+    "pt": "Sushi, coberto com camarão"
+  },
+  "12200": {
+    "it": "Sushi, guarnito con tonno",
+    "fr": "Sushi, garni de thon",
+    "es": "Sushi, cubierto con atún",
+    "de": "Sushi, mit Thunfisch belegt",
+    "pt": "Sushi, coberto com atum"
+  },
+  "12201": {
+    "it": "Polpette svedesi con salsa alla panna o bianca",
+    "fr": "Boulettes suédoises avec sauce à la crème ou blanche",
+    "es": "Albóndigas suecas con salsa de crema o blanca",
+    "de": "Schwedische Fleischbällchen mit Sahne- oder weißer Sauce",
+    "pt": "Almôndegas suecas com molho branco ou cremoso"
+  },
+  "12202": {
+    "it": "Pollo o tacchino in agrodolce",
+    "fr": "Poulet ou dinde aigre-doux",
+    "es": "Pollo o pavo agridulce",
+    "de": "Hähnchen oder Pute süß-sauer",
+    "pt": "Frango ou peru agridoce"
+  },
+  "12203": {
+    "it": "Pollo o tacchino in agrodolce, senza verdure",
+    "fr": "Poulet ou dinde aigre-doux, sans légumes",
+    "es": "Pollo o pavo agridulce, sin verduras",
+    "de": "Hähnchen oder Pute süß-sauer, ohne Gemüse",
+    "pt": "Frango ou peru agridoce, sem vegetais"
+  },
+  "12204": {
+    "it": "Maiale in agrodolce",
+    "fr": "Porc aigre-doux",
+    "es": "Cerdo agridulce",
+    "de": "Schweinefleisch süß-sauer",
+    "pt": "Porco agridoce"
+  },
+  "12205": {
+    "it": "Maiale in agrodolce con riso",
+    "fr": "Porc aigre-doux avec riz",
+    "es": "Cerdo agridulce con arroz",
+    "de": "Schweinefleisch süß-sauer mit Reis",
+    "pt": "Porco agridoce com arroz"
+  },
+  "12206": {
+    "it": "Salsa agrodolce",
+    "fr": "Sauce aigre-douce",
+    "es": "Salsa agridulce",
+    "de": "Süß-saure Sauce",
+    "pt": "Molho agridoce"
+  },
+  "12207": {
+    "it": "Gamberi in agrodolce",
+    "fr": "Crevettes aigre-douce",
+    "es": "Camarones agridulces",
+    "de": "Garnelen süß-sauer",
+    "pt": "Camarão agridoce"
+  },
+  "12208": {
+    "it": "Chips di patata dolce",
+    "fr": "Chips de patate douce",
+    "es": "Chips de batata dulce",
+    "de": "Süßkartoffelchips",
+    "pt": "Chips de batata-doce"
+  },
+  "12209": {
+    "it": "Patatine di patata dolce, fast food / ristorante",
+    "fr": "Frites de patate douce, restauration rapide / restaurant",
+    "es": "Papas fritas de batata dulce, comida rápida / restaurante",
+    "de": "Süßkartoffelpommes, Fast Food / Restaurant",
+    "pt": "Batatas fritas de batata-doce, fast-food / restaurante"
+  },
+  "12210": {
+    "it": "Patatine di patata dolce, da prodotto fresco",
+    "fr": "Frites de patate douce, à partir de produit frais",
+    "es": "Papas fritas de batata dulce, de producto fresco",
+    "de": "Süßkartoffelpommes, aus frischer Ware",
+    "pt": "Batatas fritas de batata-doce, feitas de produto fresco"
+  },
+  "12211": {
+    "it": "Patatine di patata dolce, surgelate",
+    "fr": "Frites de patate douce, surgelées",
+    "es": "Papas fritas de batata dulce, congeladas",
+    "de": "Süßkartoffelpommes, tiefgekühlt",
+    "pt": "Batatas fritas de batata-doce, congeladas"
+  },
+  "12212": {
+    "it": "Patatine di patata dolce, non ulteriormente specificate",
+    "fr": "Frites de patate douce, non précisées",
+    "es": "Papas fritas de batata dulce, no especificadas",
+    "de": "Süßkartoffelpommes, nicht näher bezeichnet",
+    "pt": "Batatas fritas de batata-doce, não especificadas"
+  },
+  "12213": {
+    "it": "Patatine di patata dolce, mensa scolastica",
+    "fr": "Frites de patate douce, restauration scolaire",
+    "es": "Papas fritas de batata dulce, comedor escolar",
+    "de": "Süßkartoffelpommes, Schulverpflegung",
+    "pt": "Batatas fritas de batata-doce, merenda escolar"
+  },
+  "12214": {
+    "it": "Foglie di patata dolce, cotte, al vapore, con sale",
+    "fr": "Feuilles de patate douce, cuites à la vapeur, avec sel",
+    "es": "Hojas de batata dulce, cocidas al vapor, con sal",
+    "de": "Süßkartoffelblätter, gedämpft, mit Salz",
+    "pt": "Folhas de batata-doce, cozidas no vapor, com sal"
+  },
+  "12215": {
+    "it": "Foglie di patata dolce, cotte, al vapore, senza sale",
+    "fr": "Feuilles de patate douce, cuites à la vapeur, sans sel",
+    "es": "Hojas de batata dulce, cocidas al vapor, sin sal",
+    "de": "Süßkartoffelblätter, gedämpft, ohne Salz",
+    "pt": "Folhas de batata-doce, cozidas no vapor, sem sal"
+  },
+  "12216": {
+    "it": "Foglie di patata dolce, crude",
+    "fr": "Feuilles de patate douce, crues",
+    "es": "Hojas de batata dulce, crudas",
+    "de": "Süßkartoffelblätter, roh",
+    "pt": "Folhas de batata-doce, cruas"
+  },
+  "12217": {
+    "it": "Pasta di patata dolce",
+    "fr": "Pâte de patate douce",
+    "es": "Pasta de batata dulce",
+    "de": "Süßkartoffelpaste",
+    "pt": "Pasta de batata-doce"
   }
 }
