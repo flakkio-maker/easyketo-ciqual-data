@@ -1398,5 +1398,355 @@
     "es": "Refresco, cola, sabor fruta o vainilla, dietético",
     "de": "Erfrischungsgetränk, Cola, Frucht- oder Vanillegeschmack, Diät",
     "pt": "Refrigerante, cola, sabor frutas ou baunilha, diet"
+  },
+  "11524": {
+    "it": "Bevanda gassata, cream soda",
+    "fr": "Boisson gazeuse, cream soda",
+    "es": "Refresco, cream soda",
+    "de": "Erfrischungsgetränk, Cream Soda",
+    "pt": "Refrigerante, cream soda"
+  },
+  "11525": {
+    "it": "Bevanda gassata, cream soda, dietetica",
+    "fr": "Boisson gazeuse, cream soda, diététique",
+    "es": "Refresco, cream soda, dietético",
+    "de": "Erfrischungsgetränk, Cream Soda, Diät",
+    "pt": "Refrigerante, cream soda, diet"
+  },
+  "11526": {
+    "it": "Bevanda gassata, aromatizzata alla frutta, contenente caffeina",
+    "fr": "Boisson gazeuse, aromatisée aux fruits, contenant de la caféine",
+    "es": "Refresco, sabor fruta, con cafeína",
+    "de": "Erfrischungsgetränk, Fruchtgeschmack, koffeinhaltig",
+    "pt": "Refrigerante, sabor frutas, com cafeína"
+  },
+  "11527": {
+    "it": "Bevanda gassata, aromatizzata alla frutta, contenente caffeina, dietetica",
+    "fr": "Boisson gazeuse, aromatisée aux fruits, contenant de la caféine, diététique",
+    "es": "Refresco, sabor fruta, con cafeína, dietético",
+    "de": "Erfrischungsgetränk, Fruchtgeschmack, koffeinhaltig, Diät",
+    "pt": "Refrigerante, sabor frutas, com cafeína, diet"
+  },
+  "11528": {
+    "it": "Bevanda gassata, aromatizzata alla frutta, senza caffeina",
+    "fr": "Boisson gazeuse, aromatisée aux fruits, sans caféine",
+    "es": "Refresco, sabor fruta, sin cafeína",
+    "de": "Erfrischungsgetränk, Fruchtgeschmack, koffeinfrei",
+    "pt": "Refrigerante, sabor frutas, sem cafeína"
+  },
+  "11529": {
+    "it": "Bevanda gassata, aromatizzata alla frutta, dietetica, senza caffeina",
+    "fr": "Boisson gazeuse, aromatisée aux fruits, diététique, sans caféine",
+    "es": "Refresco, sabor fruta, dietético, sin cafeína",
+    "de": "Erfrischungsgetränk, Fruchtgeschmack, Diät, koffeinfrei",
+    "pt": "Refrigerante, sabor frutas, diet, sem cafeína"
+  },
+  "11530": {
+    "it": "Bevanda gassata, ginger ale",
+    "fr": "Boisson gazeuse, ginger ale",
+    "es": "Refresco, ginger ale",
+    "de": "Erfrischungsgetränk, Ginger Ale",
+    "pt": "Refrigerante, ginger ale"
+  },
+  "11531": {
+    "it": "Bevanda gassata, ginger ale, dietetica",
+    "fr": "Boisson gazeuse, ginger ale, diététique",
+    "es": "Refresco, ginger ale, dietético",
+    "de": "Erfrischungsgetränk, Ginger Ale, Diät",
+    "pt": "Refrigerante, ginger ale, diet"
+  },
+  "11532": {
+    "it": "Bevanda gassata, non ulteriormente specificata",
+    "fr": "Boisson gazeuse, non précisée",
+    "es": "Refresco, no especificado",
+    "de": "Erfrischungsgetränk, nicht näher bezeichnet",
+    "pt": "Refrigerante, não especificado"
+  },
+  "11533": {
+    "it": "Bevanda gassata, non ulteriormente specificata, dietetica",
+    "fr": "Boisson gazeuse, non précisée, diététique",
+    "es": "Refresco, no especificado, dietético",
+    "de": "Erfrischungsgetränk, nicht näher bezeichnet, Diät",
+    "pt": "Refrigerante, não especificado, diet"
+  },
+  "11534": {
+    "it": "Bevanda gassata, tipo pepper",
+    "fr": "Boisson gazeuse, type pepper",
+    "es": "Refresco, tipo pepper",
+    "de": "Erfrischungsgetränk, Pepper-Art",
+    "pt": "Refrigerante, tipo pepper"
+  },
+  "11535": {
+    "it": "Bevanda gassata, tipo pepper, decaffeinata",
+    "fr": "Boisson gazeuse, type pepper, décaféinée",
+    "es": "Refresco, tipo pepper, descafeinado",
+    "de": "Erfrischungsgetränk, Pepper-Art, koffeinfrei",
+    "pt": "Refrigerante, tipo pepper, descafeinado"
+  },
+  "11536": {
+    "it": "Bevanda gassata, tipo pepper, decaffeinata, dietetica",
+    "fr": "Boisson gazeuse, type pepper, décaféinée, diététique",
+    "es": "Refresco, tipo pepper, descafeinado, dietético",
+    "de": "Erfrischungsgetränk, Pepper-Art, koffeinfrei, Diät",
+    "pt": "Refrigerante, tipo pepper, descafeinado, diet"
+  },
+  "11537": {
+    "it": "Bevanda gassata, tipo pepper, dietetica",
+    "fr": "Boisson gazeuse, type pepper, diététique",
+    "es": "Refresco, tipo pepper, dietético",
+    "de": "Erfrischungsgetränk, Pepper-Art, Diät",
+    "pt": "Refrigerante, tipo pepper, diet"
+  },
+  "11538": {
+    "it": "Bevanda gassata, root beer",
+    "fr": "Boisson gazeuse, root beer",
+    "es": "Refresco, root beer",
+    "de": "Erfrischungsgetränk, Root Beer",
+    "pt": "Refrigerante, root beer"
+  },
+  "11539": {
+    "it": "Bevanda gassata, root beer, dietetica",
+    "fr": "Boisson gazeuse, root beer, diététique",
+    "es": "Refresco, root beer, dietético",
+    "de": "Erfrischungsgetränk, Root Beer, Diät",
+    "pt": "Refrigerante, root beer, diet"
+  },
+  "11540": {
+    "it": "Gelato soft, miscelato con caramelle o biscotti, da fast food",
+    "fr": "Crème glacée molle, mélangée à des bonbons ou des biscuits, de restauration rapide",
+    "es": "Helado suave, mezclado con dulces o galletas, de comida rápida",
+    "de": "Softeis, mit Süßigkeiten oder Keksen gemischt, aus Fast Food",
+    "pt": "Sorvete soft, misturado com doces ou biscoitos, de fast-food"
+  },
+  "11541": {
+    "it": "Sopaipilla con sciroppo o miele",
+    "fr": "Sopaipilla avec sirop ou miel",
+    "es": "Sopaipilla con jarabe o miel",
+    "de": "Sopaipilla mit Sirup oder Honig",
+    "pt": "Sopaipilla com xarope ou mel"
+  },
+  "11542": {
+    "it": "Sopaipilla, senza sciroppo né miele",
+    "fr": "Sopaipilla, sans sirop ni miel",
+    "es": "Sopaipilla, sin jarabe ni miel",
+    "de": "Sopaipilla, ohne Sirup und Honig",
+    "pt": "Sopaipilla, sem xarope nem mel"
+  },
+  "11543": {
+    "it": "Sorbetto",
+    "fr": "Sorbet",
+    "es": "Sorbete",
+    "de": "Sorbet",
+    "pt": "Sorvete de fruta"
+  },
+  "11544": {
+    "it": "Crusca di sorgo, bianca, non arricchita, secca, cruda",
+    "fr": "Son de sorgho, blanc, non enrichi, sec, cru",
+    "es": "Salvado de sorgo, blanco, no enriquecido, seco, crudo",
+    "de": "Sorghumkleie, weiß, nicht angereichert, trocken, roh",
+    "pt": "Farelo de sorgo, branco, não enriquecido, seco, cru"
+  },
+  "11545": {
+    "it": "Farina di sorgo, raffinata, non arricchita",
+    "fr": "Farine de sorgho, raffinée, non enrichie",
+    "es": "Harina de sorgo, refinada, no enriquecida",
+    "de": "Sorghummehl, raffiniert, nicht angereichert",
+    "pt": "Farinha de sorgo, refinada, não enriquecida"
+  },
+  "11546": {
+    "it": "Farina di sorgo bianco perlato, non arricchita, secca, cruda",
+    "fr": "Farine de sorgho blanc perlé, non enrichie, sèche, crue",
+    "es": "Harina de sorgo blanco perlado, no enriquecida, seca, cruda",
+    "de": "Weißes Perl-Sorghummehl, nicht angereichert, trocken, roh",
+    "pt": "Farinha de sorgo branco perolado, não enriquecida, seca, crua"
+  },
+  "11547": {
+    "it": "Farina di sorgo integrale",
+    "fr": "Farine de sorgho complet",
+    "es": "Harina de sorgo integral",
+    "de": "Vollkorn-Sorghummehl",
+    "pt": "Farinha de sorgo integral"
+  },
+  "11548": {
+    "it": "Sorgo, chicco",
+    "fr": "Sorgho, grain",
+    "es": "Sorgo, grano",
+    "de": "Sorghum, Korn",
+    "pt": "Sorgo, grão"
+  },
+  "11549": {
+    "it": "Sorgo bianco perlato, non arricchito, secco, crudo",
+    "fr": "Sorgho blanc perlé, non enrichi, sec, cru",
+    "es": "Sorgo blanco perlado, no enriquecido, seco, crudo",
+    "de": "Weißer Perl-Sorghum, nicht angereichert, trocken, roh",
+    "pt": "Sorgo branco perolado, não enriquecido, seco, cru"
+  },
+  "11550": {
+    "it": "Sorgo, farina, pregelatinizzata",
+    "fr": "Sorgho, farine, prégélatinisée",
+    "es": "Sorgo, harina, pregelatinizada",
+    "de": "Sorghum, Mehl, vorgelatiniert",
+    "pt": "Sorgo, farinha, pré-gelatinizada"
+  },
+  "11551": {
+    "it": "Sorgo, farina, pregelatinizzata, biologica",
+    "fr": "Sorgho, farine, prégélatinisée, biologique",
+    "es": "Sorgo, harina, pregelatinizada, ecológica",
+    "de": "Sorghum, Mehl, vorgelatiniert, biologisch",
+    "pt": "Sorgo, farinha, pré-gelatinizada, orgânica"
+  },
+  "11552": {
+    "it": "Sorgo, soffiato",
+    "fr": "Sorgho soufflé",
+    "es": "Sorgo inflado",
+    "de": "Sorghum, gepufft",
+    "pt": "Sorgo tufado"
+  },
+  "11553": {
+    "it": "Sorgo, soffiato, biologico",
+    "fr": "Sorgho soufflé, biologique",
+    "es": "Sorgo inflado, ecológico",
+    "de": "Sorghum, gepufft, biologisch",
+    "pt": "Sorgo tufado, orgânico"
+  },
+  "11554": {
+    "it": "Sorgo integrale bianco, secco, crudo",
+    "fr": "Sorgho complet blanc, sec, cru",
+    "es": "Sorgo integral blanco, seco, crudo",
+    "de": "Weißer Vollkorn-Sorghum, trocken, roh",
+    "pt": "Sorgo integral branco, seco, cru"
+  },
+  "11555": {
+    "it": "Zuppa d'orzo",
+    "fr": "Soupe à l'orge",
+    "es": "Sopa de cebada",
+    "de": "Gerstensuppe",
+    "pt": "Sopa de cevada"
+  },
+  "11556": {
+    "it": "Zuppa di fagioli",
+    "fr": "Soupe aux haricots",
+    "es": "Sopa de frijoles",
+    "de": "Bohnensuppe",
+    "pt": "Sopa de feijão"
+  },
+  "11557": {
+    "it": "Zuppa di fagioli e prosciutto, in scatola, a ridotto contenuto di sodio, preparata con acqua o pronta da servire",
+    "fr": "Soupe aux haricots et au jambon, en conserve, à teneur réduite en sodium, préparée avec de l'eau ou prête à servir",
+    "es": "Sopa de frijoles y jamón, en conserva, con contenido reducido de sodio, preparada con agua o lista para servir",
+    "de": "Bohnen-Schinken-Suppe, aus der Dose, natriumreduziert, mit Wasser zubereitet oder servierfertig",
+    "pt": "Sopa de feijão e presunto, enlatada, com teor reduzido de sódio, preparada com água ou pronta para servir"
+  },
+  "11558": {
+    "it": "Zuppa di fagioli con bacon, concentrata, marca singola",
+    "fr": "Soupe aux haricots et au bacon, concentrée, marque unique",
+    "es": "Sopa de frijoles con tocino, concentrada, marca única",
+    "de": "Bohnensuppe mit Speck, konzentriert, Einzelmarke",
+    "pt": "Sopa de feijão com bacon, concentrada, marca única"
+  },
+  "11559": {
+    "it": "Zuppa di fagioli con würstel, in scatola, concentrata",
+    "fr": "Soupe aux haricots et aux saucisses de Francfort, en conserve, concentrée",
+    "es": "Sopa de frijoles con salchichas tipo frankfurt, en conserva, concentrada",
+    "de": "Bohnensuppe mit Frankfurter Würstchen, aus der Dose, konzentriert",
+    "pt": "Sopa de feijão com salsichas tipo frankfurter, enlatada, concentrada"
+  },
+  "11560": {
+    "it": "Zuppa di fagioli con würstel, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe aux haricots et aux saucisses de Francfort, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de frijoles con salchichas tipo frankfurt, en conserva, preparada con igual volumen de agua",
+    "de": "Bohnensuppe mit Frankfurter Würstchen, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de feijão com salsichas tipo frankfurter, enlatada, preparada com igual volume de água"
+  },
+  "11561": {
+    "it": "Zuppa di fagioli con prosciutto, in scatola, rustica, pronta da servire",
+    "fr": "Soupe aux haricots et au jambon, en conserve, épaisse, prête à servir",
+    "es": "Sopa de frijoles con jamón, en conserva, espesa, lista para servir",
+    "de": "Bohnensuppe mit Schinken, aus der Dose, stückig, servierfertig",
+    "pt": "Sopa de feijão com presunto, enlatada, encorpada, pronta para servir"
+  },
+  "11562": {
+    "it": "Zuppa di fagioli con maiale, in scatola, concentrata",
+    "fr": "Soupe aux haricots et au porc, en conserve, concentrée",
+    "es": "Sopa de frijoles con cerdo, en conserva, concentrada",
+    "de": "Bohnensuppe mit Schweinefleisch, aus der Dose, konzentriert",
+    "pt": "Sopa de feijão com porco, enlatada, concentrada"
+  },
+  "11563": {
+    "it": "Zuppa di fagioli con maiale, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe aux haricots et au porc, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de frijoles con cerdo, en conserva, preparada con igual volumen de agua",
+    "de": "Bohnensuppe mit Schweinefleisch, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de feijão com porco, enlatada, preparada com igual volume de água"
+  },
+  "11564": {
+    "it": "Zuppa di fagioli, in scatola",
+    "fr": "Soupe aux haricots, en conserve",
+    "es": "Sopa de frijoles, en conserva",
+    "de": "Bohnensuppe, aus der Dose",
+    "pt": "Sopa de feijão, enlatada"
+  },
+  "11565": {
+    "it": "Zuppa di fagioli, in scatola, a ridotto contenuto di sodio",
+    "fr": "Soupe aux haricots, en conserve, à teneur réduite en sodium",
+    "es": "Sopa de frijoles, en conserva, con contenido reducido de sodio",
+    "de": "Bohnensuppe, aus der Dose, natriumreduziert",
+    "pt": "Sopa de feijão, enlatada, com teor reduzido de sódio"
+  },
+  "11566": {
+    "it": "Zuppa di fagioli, con carne",
+    "fr": "Soupe aux haricots, avec viande",
+    "es": "Sopa de frijoles, con carne",
+    "de": "Bohnensuppe, mit Fleisch",
+    "pt": "Sopa de feijão, com carne"
+  },
+  "11567": {
+    "it": "Zuppa di manzo",
+    "fr": "Soupe au bœuf",
+    "es": "Sopa de res",
+    "de": "Rindfleischsuppe",
+    "pt": "Sopa de carne bovina"
+  },
+  "11568": {
+    "it": "Zuppa di manzo e funghi, a basso contenuto di sodio, rustica",
+    "fr": "Soupe au bœuf et aux champignons, pauvre en sodium, épaisse",
+    "es": "Sopa de res y champiñones, baja en sodio, espesa",
+    "de": "Rindfleisch-Pilz-Suppe, natriumarm, stückig",
+    "pt": "Sopa de carne bovina e cogumelos, com baixo teor de sódio, encorpada"
+  },
+  "11569": {
+    "it": "Zuppa di manzo e verdure, in scatola, pronta da servire",
+    "fr": "Soupe au bœuf et aux légumes, en conserve, prête à servir",
+    "es": "Sopa de res y verduras, en conserva, lista para servir",
+    "de": "Rindfleisch-Gemüsesuppe, aus der Dose, servierfertig",
+    "pt": "Sopa de carne bovina e vegetais, enlatada, pronta para servir"
+  },
+  "11570": {
+    "it": "Zuppa di manzo e verdure, a ridotto contenuto di sodio, in scatola, pronta da servire",
+    "fr": "Soupe au bœuf et aux légumes, à teneur réduite en sodium, en conserve, prête à servir",
+    "es": "Sopa de res y verduras, con contenido reducido de sodio, en conserva, lista para servir",
+    "de": "Rindfleisch-Gemüsesuppe, natriumreduziert, aus der Dose, servierfertig",
+    "pt": "Sopa de carne bovina e vegetais, com teor reduzido de sódio, enlatada, pronta para servir"
+  },
+  "11571": {
+    "it": "Zuppa di manzo e orzo, pronta da servire",
+    "fr": "Soupe au bœuf et à l'orge, prête à servir",
+    "es": "Sopa de res y cebada, lista para servir",
+    "de": "Rindfleisch-Gerstensuppe, servierfertig",
+    "pt": "Sopa de carne bovina e cevada, pronta para servir"
+  },
+  "11572": {
+    "it": "Brodo di manzo, dado da brodo e consommé, in scatola, concentrato",
+    "fr": "Bouillon de bœuf, cube de bouillon et consommé, en conserve, concentré",
+    "es": "Caldo de res, cubo de caldo y consomé, en conserva, concentrado",
+    "de": "Rinderbrühe, Brühwürfel und Consommé, aus der Dose, konzentriert",
+    "pt": "Caldo de carne bovina, cubo de caldo e consommé, enlatado, concentrado"
+  },
+  "11573": {
+    "it": "Brodo di manzo o dado da brodo, in scatola, pronto da servire",
+    "fr": "Bouillon de bœuf ou cube de bouillon, en conserve, prêt à servir",
+    "es": "Caldo de res o cubo de caldo, en conserva, listo para servir",
+    "de": "Rinderbrühe oder Brühwürfel, aus der Dose, servierfertig",
+    "pt": "Caldo de carne bovina ou cubo de caldo, enlatado, pronto para servir"
   }
 }
