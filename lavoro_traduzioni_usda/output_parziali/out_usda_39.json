@@ -1,0 +1,352 @@
+{
+  "11324": {
+    "it": "SILK, bevanda di soia naturale",
+    "fr": "SILK, boisson au soja nature",
+    "es": "SILK, bebida de soja natural",
+    "de": "SILK, Sojadrink Natur",
+    "pt": "SILK, bebida de soja natural"
+  },
+  "11325": {
+    "it": "SILK Plus Fiber, bevanda di soia",
+    "fr": "SILK Plus Fiber, boisson au soja",
+    "es": "SILK Plus Fiber, bebida de soja",
+    "de": "SILK Plus Fiber, Sojadrink",
+    "pt": "SILK Plus Fiber, bebida de soja"
+  },
+  "11326": {
+    "it": "SILK Plus for Bone Health, bevanda di soia",
+    "fr": "SILK Plus for Bone Health, boisson au soja",
+    "es": "SILK Plus for Bone Health, bebida de soja",
+    "de": "SILK Plus for Bone Health, Sojadrink",
+    "pt": "SILK Plus for Bone Health, bebida de soja"
+  },
+  "11327": {
+    "it": "SILK Plus Omega-3 DHA, bevanda di soia",
+    "fr": "SILK Plus Omega-3 DHA, boisson au soja",
+    "es": "SILK Plus Omega-3 DHA, bebida de soja",
+    "de": "SILK Plus Omega-3 DHA, Sojadrink",
+    "pt": "SILK Plus Omega-3 DHA, bebida de soja"
+  },
+  "11328": {
+    "it": "SILK, yogurt di soia al lampone",
+    "fr": "SILK, yaourt au soja à la framboise",
+    "es": "SILK, yogur de soja de frambuesa",
+    "de": "SILK, Sojajoghurt Himbeere",
+    "pt": "SILK, iogurte de soja de framboesa"
+  },
+  "11329": {
+    "it": "SILK, yogurt di soia alla fragola",
+    "fr": "SILK, yaourt au soja à la fraise",
+    "es": "SILK, yogur de soja de fresa",
+    "de": "SILK, Sojajoghurt Erdbeere",
+    "pt": "SILK, iogurte de soja de morango"
+  },
+  "11330": {
+    "it": "SILK, bevanda di soia non zuccherata",
+    "fr": "SILK, boisson au soja non sucrée",
+    "es": "SILK, bebida de soja sin azúcar",
+    "de": "SILK, ungesüßter Sojadrink",
+    "pt": "SILK, bebida de soja sem açúcar"
+  },
+  "11331": {
+    "it": "SILK, yogurt di soia alla vaniglia (formato famiglia)",
+    "fr": "SILK, yaourt au soja à la vanille (format familial)",
+    "es": "SILK, yogur de soja de vainilla (tamaño familiar)",
+    "de": "SILK, Sojajoghurt Vanille (Familiengröße)",
+    "pt": "SILK, iogurte de soja de baunilha (tamanho família)"
+  },
+  "11332": {
+    "it": "SILK, yogurt di soia alla vaniglia (monoporzione)",
+    "fr": "SILK, yaourt au soja à la vanille (portion individuelle)",
+    "es": "SILK, yogur de soja de vainilla (porción individual)",
+    "de": "SILK, Sojajoghurt Vanille (Einzelportion)",
+    "pt": "SILK, iogurte de soja de baunilha (porção individual)"
+  },
+  "11333": {
+    "it": "SILK, bevanda di soia alla vaniglia",
+    "fr": "SILK, boisson au soja à la vanille",
+    "es": "SILK, bebida de soja de vainilla",
+    "de": "SILK, Vanille-Sojadrink",
+    "pt": "SILK, bebida de soja de baunilha"
+  },
+  "11334": {
+    "it": "SILK, bevanda di soia Very Vanilla",
+    "fr": "SILK, boisson au soja Very Vanilla",
+    "es": "SILK, bebida de soja Very Vanilla",
+    "de": "SILK, Sojadrink Very Vanilla",
+    "pt": "SILK, bebida de soja Very Vanilla"
+  },
+  "11335": {
+    "it": "Sciroppo semplice",
+    "fr": "Sirop simple",
+    "es": "Jarabe simple",
+    "de": "Zuckersirup",
+    "pt": "Xarope simples"
+  },
+  "11336": {
+    "it": "Singapore Sling",
+    "fr": "Singapore Sling",
+    "es": "Singapore Sling",
+    "de": "Singapore Sling",
+    "pt": "Singapore Sling"
+  },
+  "11337": {
+    "it": "Gin fizz al prugnolo",
+    "fr": "Gin fizz à la prunelle",
+    "es": "Gin fizz de endrina",
+    "de": "Schlehen-Gin-Fizz",
+    "pt": "Gin fizz de abrunho"
+  },
+  "11338": {
+    "it": "Panino sloppy joe, su panino di frumento",
+    "fr": "Sandwich sloppy joe, sur pain de blé",
+    "es": "Sándwich sloppy joe, en pan de trigo",
+    "de": "Sloppy-Joe-Sandwich auf Weizenbrötchen",
+    "pt": "Sanduíche sloppy joe, no pão de trigo"
+  },
+  "11339": {
+    "it": "Panino sloppy joe, su panino bianco",
+    "fr": "Sandwich sloppy joe, sur pain blanc",
+    "es": "Sándwich sloppy joe, en pan blanco",
+    "de": "Sloppy-Joe-Sandwich auf Weißbrötchen",
+    "pt": "Sanduíche sloppy joe, no pão branco"
+  },
+  "11340": {
+    "it": "Sloppy joe, senza panino",
+    "fr": "Sloppy joe, sans pain",
+    "es": "Sloppy joe, sin pan",
+    "de": "Sloppy Joe, ohne Brötchen",
+    "pt": "Sloppy joe, sem pão"
+  },
+  "11341": {
+    "it": "Bevanda ghiacciata tipo slush",
+    "fr": "Boisson glacée de type slush",
+    "es": "Bebida helada tipo granizado",
+    "de": "Slush-Eisgetränk",
+    "pt": "Bebida gelada tipo raspadinha"
+  },
+  "11342": {
+    "it": "Bevanda ghiacciata tipo slush, senza zuccheri aggiunti",
+    "fr": "Boisson glacée de type slush, sans sucres ajoutés",
+    "es": "Bebida helada tipo granizado, sin azúcar añadida",
+    "de": "Slush-Eisgetränk, ohne Zuckerzusatz",
+    "pt": "Bebida gelada tipo raspadinha, sem açúcar adicionado"
+  },
+  "11343": {
+    "it": "SMART SOUP, lenticchie francesi",
+    "fr": "SMART SOUP, lentilles françaises",
+    "es": "SMART SOUP, lentejas francesas",
+    "de": "SMART SOUP, französische Linsen",
+    "pt": "SMART SOUP, lentilhas francesas"
+  },
+  "11344": {
+    "it": "SMART SOUP, minestrone greco",
+    "fr": "SMART SOUP, minestrone grec",
+    "es": "SMART SOUP, minestrone griego",
+    "de": "SMART SOUP, griechische Minestrone",
+    "pt": "SMART SOUP, minestrone grego"
+  },
+  "11345": {
+    "it": "SMART SOUP, masala indiano di fagioli",
+    "fr": "SMART SOUP, masala indien aux haricots",
+    "es": "SMART SOUP, masala indio de frijoles",
+    "de": "SMART SOUP, indisches Bohnen-Masala",
+    "pt": "SMART SOUP, masala indiano de feijão"
+  },
+  "11346": {
+    "it": "SMART SOUP, ceci marocchini",
+    "fr": "SMART SOUP, pois chiches marocains",
+    "es": "SMART SOUP, garbanzos marroquíes",
+    "de": "SMART SOUP, marokkanische Kichererbsen",
+    "pt": "SMART SOUP, grão-de-bico marroquino"
+  },
+  "11347": {
+    "it": "SMART SOUP, zuppa di mais Santa Fe",
+    "fr": "SMART SOUP, chowder de maïs Santa Fe",
+    "es": "SMART SOUP, crema de maíz Santa Fe",
+    "de": "SMART SOUP, Santa-Fe-Maissuppe",
+    "pt": "SMART SOUP, sopa cremosa de milho Santa Fe"
+  },
+  "11348": {
+    "it": "SMART SOUP, curry thailandese al cocco",
+    "fr": "SMART SOUP, curry thaï à la noix de coco",
+    "es": "SMART SOUP, curry tailandés de coco",
+    "de": "SMART SOUP, thailändisches Kokos-Curry",
+    "pt": "SMART SOUP, curry tailandês de coco"
+  },
+  "11349": {
+    "it": "SMART SOUP, carote e citronella vietnamite",
+    "fr": "SMART SOUP, carottes et citronnelle vietnamiennes",
+    "es": "SMART SOUP, zanahoria y hierba limón vietnamitas",
+    "de": "SMART SOUP, vietnamesische Karotten-Zitronengrassuppe",
+    "pt": "SMART SOUP, cenoura e capim-limão vietnamita"
+  },
+  "11350": {
+    "it": "Osmeride, essiccata (popolazioni native dell'Alaska)",
+    "fr": "Éperlan, séché (peuples autochtones d'Alaska)",
+    "es": "Eperlano, seco (pueblos nativos de Alaska)",
+    "de": "Stint, getrocknet (indigene Bevölkerung Alaskas)",
+    "pt": "Eperlano, seco (povos nativos do Alasca)"
+  },
+  "11351": {
+    "it": "Barretta snack, all'avena",
+    "fr": "Barre snack, à l'avoine",
+    "es": "Barra de aperitivo, de avena",
+    "de": "Snackriegel, Hafer",
+    "pt": "Barra de lanche, de aveia"
+  },
+  "11352": {
+    "it": "Merendina, al cioccolato",
+    "fr": "Gâteau snack, au chocolat",
+    "es": "Pastelito, de chocolate",
+    "de": "Snackkuchen, Schokolade",
+    "pt": "Bolo tipo snack, de chocolate"
+  },
+  "11353": {
+    "it": "Merendina, bianca",
+    "fr": "Gâteau snack, blanc",
+    "es": "Pastelito, blanco",
+    "de": "Snackkuchen, weiß",
+    "pt": "Bolo tipo snack, branco"
+  },
+  "11354": {
+    "it": "Mix di snack",
+    "fr": "Mélange de snacks",
+    "es": "Mezcla de aperitivos",
+    "de": "Snackmischung",
+    "pt": "Mistura de snacks"
+  },
+  "11355": {
+    "it": "Mix di snack, semplice (Chex Mix)",
+    "fr": "Mélange de snacks, nature (Chex Mix)",
+    "es": "Mezcla de aperitivos, simple (Chex Mix)",
+    "de": "Snackmischung, natur (Chex Mix)",
+    "pt": "Mistura de snacks, simples (Chex Mix)"
+  },
+  "11356": {
+    "it": "Snack, BALANCE, barretta originale",
+    "fr": "Snack, BALANCE, barre originale",
+    "es": "Snack, BALANCE, barra original",
+    "de": "Snack, BALANCE, Originalriegel",
+    "pt": "Snack, BALANCE, barra original"
+  },
+  "11357": {
+    "it": "Snack, barretta ai frutti di bosco misti",
+    "fr": "Snack, barre aux fruits rouges mélangés",
+    "es": "Snack, barra de frutos del bosque variados",
+    "de": "Snack, Riegel mit gemischten Beeren",
+    "pt": "Snack, barra de frutas vermelhas variadas"
+  },
+  "11358": {
+    "it": "Snack, patatine, preparate con patate disidratate, semplici",
+    "fr": "Snack, chips, préparées à partir de pommes de terre déshydratées, nature",
+    "es": "Snack, papas fritas, elaboradas con papas deshidratadas, simples",
+    "de": "Snack, Kartoffelchips aus getrockneten Kartoffeln, natur",
+    "pt": "Snack, batatas chips feitas de batatas desidratadas, simples"
+  },
+  "11359": {
+    "it": "Snack, pretzel duri ricoperti di cioccolato",
+    "fr": "Snack, bretzels durs enrobés de chocolat",
+    "es": "Snack, pretzels duros cubiertos de chocolate",
+    "de": "Snack, harte Brezeln mit Schokoladenüberzug",
+    "pt": "Snack, pretzels duros cobertos com chocolate"
+  },
+  "11360": {
+    "it": "Snack, chips di bagel, semplici",
+    "fr": "Snack, chips de bagel, nature",
+    "es": "Snack, chips de bagel, simples",
+    "de": "Snack, Bagel-Chips, natur",
+    "pt": "Snack, chips de bagel, simples"
+  },
+  "11361": {
+    "it": "Snack, chips di banana",
+    "fr": "Snack, chips de banane",
+    "es": "Snack, chips de plátano",
+    "de": "Snack, Bananenchips",
+    "pt": "Snack, chips de banana"
+  },
+  "11362": {
+    "it": "Snack, carne secca di manzo, tritata e ricomposta",
+    "fr": "Snack, viande de bœuf séchée, hachée et reconstituée",
+    "es": "Snack, carne seca de res, picada y moldeada",
+    "de": "Snack, Rindfleisch-Jerky, gehackt und geformt",
+    "pt": "Snack, carne bovina seca, picada e moldada"
+  },
+  "11363": {
+    "it": "Snack, bastoncini di manzo, affumicati",
+    "fr": "Snack, bâtonnets de bœuf, fumés",
+    "es": "Snack, palitos de res, ahumados",
+    "de": "Snack, Rindfleischsticks, geräuchert",
+    "pt": "Snack, palitos de carne bovina, defumados"
+  },
+  "11364": {
+    "it": "Snack, chips di riso integrale",
+    "fr": "Snack, chips de riz complet",
+    "es": "Snack, chips de arroz integral",
+    "de": "Snack, Vollkornreis-Chips",
+    "pt": "Snack, chips de arroz integral"
+  },
+  "11365": {
+    "it": "Snack, confetti ricoperti di yogurt con vitamina C",
+    "fr": "Snack, confiseries enrobées de yaourt avec vitamine C",
+    "es": "Snack, trocitos de caramelo cubiertos de yogur con vitamina C",
+    "de": "Snack, Süßigkeitenstücke mit Joghurtüberzug und Vitamin C",
+    "pt": "Snack, confeitos cobertos com iogurte e vitamina C"
+  },
+  "11366": {
+    "it": "Snack, rotolini di caramella ricoperti di yogurt, gusto frutta, ad alto contenuto di vitamina C",
+    "fr": "Snack, rouleaux de bonbons enrobés de yaourt, saveur fruit, riches en vitamine C",
+    "es": "Snack, rollos de caramelo cubiertos de yogur, sabor fruta, con alto contenido de vitamina C",
+    "de": "Snack, Fruchtbonbonrollen mit Joghurtüberzug, hoher Vitamin-C-Gehalt",
+    "pt": "Snack, rolinhos de doce cobertos com iogurte, sabor frutas, ricos em vitamina C"
+  },
+  "11367": {
+    "it": "Snack, CLIF BAR, gusti assortiti",
+    "fr": "Snack, CLIF BAR, saveurs assorties",
+    "es": "Snack, CLIF BAR, sabores variados",
+    "de": "Snack, CLIF BAR, verschiedene Geschmacksrichtungen",
+    "pt": "Snack, CLIF BAR, sabores variados"
+  },
+  "11368": {
+    "it": "Snack, gallette di mais",
+    "fr": "Snack, galettes de maïs",
+    "es": "Snack, tortitas de maíz",
+    "de": "Snack, Maiskuchen",
+    "pt": "Snack, bolinhos de milho"
+  },
+  "11369": {
+    "it": "Snack, gallette di mais, a bassissimo contenuto di sodio",
+    "fr": "Snack, galettes de maïs, très pauvres en sodium",
+    "es": "Snack, tortitas de maíz, muy bajas en sodio",
+    "de": "Snack, Maiskuchen, sehr natriumarm",
+    "pt": "Snack, bolinhos de milho, com teor muito baixo de sódio"
+  },
+  "11370": {
+    "it": "Snack, chips estrusi a base di mais, gusto barbecue",
+    "fr": "Snack, chips extrudées à base de maïs, saveur barbecue",
+    "es": "Snack, chips extruidos a base de maíz, sabor barbacoa",
+    "de": "Snack, extrudierte Maissnacks, Barbecue-Geschmack",
+    "pt": "Snack, chips extrudados à base de milho, sabor barbecue"
+  },
+  "11371": {
+    "it": "Snack, chips estrusi a base di mais, gusto barbecue, preparati con farina di masa arricchita",
+    "fr": "Snack, chips extrudées à base de maïs, saveur barbecue, préparées avec farine de masa enrichie",
+    "es": "Snack, chips extruidos a base de maíz, sabor barbacoa, elaborados con harina de masa enriquecida",
+    "de": "Snack, extrudierte Maissnacks, Barbecue-Geschmack, aus angereichertem Masa-Mehl",
+    "pt": "Snack, chips extrudados à base de milho, sabor barbecue, feitos com farinha de masa enriquecida"
+  },
+  "11372": {
+    "it": "Snack, chips estrusi a base di mais, semplici",
+    "fr": "Snack, chips extrudées à base de maïs, nature",
+    "es": "Snack, chips extruidos a base de maíz, simples",
+    "de": "Snack, extrudierte Maissnacks, natur",
+    "pt": "Snack, chips extrudados à base de milho, simples"
+  },
+  "11373": {
+    "it": "Snack, chips estrusi a base di mais, non salati",
+    "fr": "Snack, chips extrudées à base de maïs, non salées",
+    "es": "Snack, chips extruidos a base de maíz, sin sal",
+    "de": "Snack, extrudierte Maissnacks, ungesalzen",
+    "pt": "Snack, chips extrudados à base de milho, sem sal"
+  }
+}
