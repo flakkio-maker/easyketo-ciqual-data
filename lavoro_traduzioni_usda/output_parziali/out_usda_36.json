@@ -698,5 +698,355 @@
     "es": "Restaurante chino, rollitos de primavera variados",
     "de": "Chinesisches Restaurant, verschiedene Frühlingsrollen",
     "pt": "Restaurante chinês, rolinhos primavera variados"
+  },
+  "10530": {
+    "it": "Ristorante cinese, riso fritto, senza carne",
+    "fr": "Restaurant chinois, riz frit, sans viande",
+    "es": "Restaurante chino, arroz frito, sin carne",
+    "de": "Chinesisches Restaurant, gebratener Reis, ohne Fleisch",
+    "pt": "Restaurante chinês, arroz frito, sem carne"
+  },
+  "10531": {
+    "it": "Ristorante cinese, pollo del generale Tso",
+    "fr": "Restaurant chinois, poulet du général Tso",
+    "es": "Restaurante chino, pollo del general Tso",
+    "de": "Chinesisches Restaurant, General-Tso-Hähnchen",
+    "pt": "Restaurante chinês, frango do general Tso"
+  },
+  "10532": {
+    "it": "Ristorante cinese, pollo kung pao",
+    "fr": "Restaurant chinois, poulet kung pao",
+    "es": "Restaurante chino, pollo kung pao",
+    "de": "Chinesisches Restaurant, Kung-Pao-Hähnchen",
+    "pt": "Restaurante chinês, frango kung pao"
+  },
+  "10533": {
+    "it": "Ristorante cinese, pollo al limone",
+    "fr": "Restaurant chinois, poulet au citron",
+    "es": "Restaurante chino, pollo al limón",
+    "de": "Chinesisches Restaurant, Zitronenhähnchen",
+    "pt": "Restaurante chinês, frango ao limão"
+  },
+  "10534": {
+    "it": "Ristorante cinese, pollo all'arancia",
+    "fr": "Restaurant chinois, poulet à l'orange",
+    "es": "Restaurante chino, pollo a la naranja",
+    "de": "Chinesisches Restaurant, Orangenhähnchen",
+    "pt": "Restaurante chinês, frango à laranja"
+  },
+  "10535": {
+    "it": "Ristorante cinese, pollo al sesamo",
+    "fr": "Restaurant chinois, poulet au sésame",
+    "es": "Restaurante chino, pollo con sésamo",
+    "de": "Chinesisches Restaurant, Sesamhähnchen",
+    "pt": "Restaurante chinês, frango com gergelim"
+  },
+  "10536": {
+    "it": "Ristorante cinese, gamberi e verdure",
+    "fr": "Restaurant chinois, crevettes et légumes",
+    "es": "Restaurante chino, camarones y verduras",
+    "de": "Chinesisches Restaurant, Garnelen und Gemüse",
+    "pt": "Restaurante chinês, camarão e legumes"
+  },
+  "10537": {
+    "it": "Ristorante cinese, pollo in agrodolce",
+    "fr": "Restaurant chinois, poulet aigre-doux",
+    "es": "Restaurante chino, pollo agridulce",
+    "de": "Chinesisches Restaurant, süß-saures Hähnchen",
+    "pt": "Restaurante chinês, frango agridoce"
+  },
+  "10538": {
+    "it": "Ristorante cinese, maiale in agrodolce",
+    "fr": "Restaurant chinois, porc aigre-doux",
+    "es": "Restaurante chino, cerdo agridulce",
+    "de": "Chinesisches Restaurant, süß-saures Schweinefleisch",
+    "pt": "Restaurante chinês, porco agridoce"
+  },
+  "10539": {
+    "it": "Ristorante cinese, chow mein alle verdure, senza carne né noodles",
+    "fr": "Restaurant chinois, chow mein aux légumes, sans viande ni nouilles",
+    "es": "Restaurante chino, chow mein de verduras, sin carne ni fideos",
+    "de": "Chinesisches Restaurant, Gemüse-Chow-Mein, ohne Fleisch und Nudeln",
+    "pt": "Restaurante chinês, chow mein de legumes, sem carne nem macarrão"
+  },
+  "10540": {
+    "it": "Ristorante cinese, lo mein alle verdure, senza carne",
+    "fr": "Restaurant chinois, lo mein aux légumes, sans viande",
+    "es": "Restaurante chino, lo mein de verduras, sin carne",
+    "de": "Chinesisches Restaurant, Gemüse-Lo-Mein, ohne Fleisch",
+    "pt": "Restaurante chinês, lo mein de legumes, sem carne"
+  },
+  "10541": {
+    "it": "Ristorante familiare, bocconcini di pollo, dal menu bambini",
+    "fr": "Restaurant familial, bouchées de poulet, menu enfant",
+    "es": "Restaurante familiar, trozos de pollo, del menú infantil",
+    "de": "Familienrestaurant, Hähnchenstücke, aus der Kinderkarte",
+    "pt": "Restaurante familiar, pedaços de frango, do menu infantil"
+  },
+  "10542": {
+    "it": "Ristorante familiare, straccetti di pollo",
+    "fr": "Restaurant familial, lanières de poulet",
+    "es": "Restaurante familiar, tiras de pollo",
+    "de": "Familienrestaurant, Hähnchenstreifen",
+    "pt": "Restaurante familiar, tiras de frango"
+  },
+  "10543": {
+    "it": "Ristorante familiare, chili con carne e fagioli",
+    "fr": "Restaurant familial, chili à la viande et aux haricots",
+    "es": "Restaurante familiar, chili con carne y frijoles",
+    "de": "Familienrestaurant, Chili mit Fleisch und Bohnen",
+    "pt": "Restaurante familiar, chili com carne e feijão"
+  },
+  "10544": {
+    "it": "Ristorante familiare, insalata di cavolo",
+    "fr": "Restaurant familial, salade de chou",
+    "es": "Restaurante familiar, ensalada de col",
+    "de": "Familienrestaurant, Krautsalat",
+    "pt": "Restaurante familiar, salada de repolho"
+  },
+  "10545": {
+    "it": "Ristorante familiare, filetto di pesce in pastella o impanato, fritto",
+    "fr": "Restaurant familial, filet de poisson en pâte à frire ou pané, frit",
+    "es": "Restaurante familiar, filete de pescado rebozado o empanado, frito",
+    "de": "Familienrestaurant, Fischfilet im Teigmantel oder paniert, frittiert",
+    "pt": "Restaurante familiar, filé de peixe empanado ou envolto em massa, frito"
+  },
+  "10546": {
+    "it": "Ristorante familiare, patatine fritte",
+    "fr": "Restaurant familial, frites",
+    "es": "Restaurante familiar, papas fritas",
+    "de": "Familienrestaurant, Pommes frites",
+    "pt": "Restaurante familiar, batatas fritas"
+  },
+  "10547": {
+    "it": "Ristorante familiare, bastoncini di mozzarella fritti",
+    "fr": "Restaurant familial, bâtonnets de mozzarella frits",
+    "es": "Restaurante familiar, palitos de mozzarella fritos",
+    "de": "Familienrestaurant, frittierte Mozzarella-Sticks",
+    "pt": "Restaurante familiar, palitos de muçarela fritos"
+  },
+  "10548": {
+    "it": "Ristorante familiare, patate grattugiate e rosolate",
+    "fr": "Restaurant familial, pommes de terre râpées et dorées",
+    "es": "Restaurante familiar, patatas ralladas y doradas",
+    "de": "Familienrestaurant, geröstete Kartoffelraspel",
+    "pt": "Restaurante familiar, batata ralada e dourada"
+  },
+  "10549": {
+    "it": "Ristorante familiare, maccheroni al formaggio, dal menu bambini",
+    "fr": "Restaurant familial, macaronis au fromage, menu enfant",
+    "es": "Restaurante familiar, macarrones con queso, del menú infantil",
+    "de": "Familienrestaurant, Makkaroni mit Käse, aus der Kinderkarte",
+    "pt": "Restaurante familiar, macarrão com queijo, do menu infantil"
+  },
+  "10550": {
+    "it": "Ristorante familiare, anelli di cipolla",
+    "fr": "Restaurant familial, rondelles d'oignon",
+    "es": "Restaurante familiar, aros de cebolla",
+    "de": "Familienrestaurant, Zwiebelringe",
+    "pt": "Restaurante familiar, anéis de cebola"
+  },
+  "10551": {
+    "it": "Ristorante familiare, gamberi impanati e fritti",
+    "fr": "Restaurant familial, crevettes panées et frites",
+    "es": "Restaurante familiar, camarones empanizados y fritos",
+    "de": "Familienrestaurant, panierte und frittierte Garnelen",
+    "pt": "Restaurante familiar, camarões empanados e fritos"
+  },
+  "10552": {
+    "it": "Ristorante familiare, bistecca di controfiletto",
+    "fr": "Restaurant familial, steak de faux-filet",
+    "es": "Restaurante familiar, bistec de solomillo",
+    "de": "Familienrestaurant, Rumpsteak",
+    "pt": "Restaurante familiar, bife de contrafilé"
+  },
+  "10553": {
+    "it": "Ristorante familiare, spaghetti e polpette",
+    "fr": "Restaurant familial, spaghetti et boulettes de viande",
+    "es": "Restaurante familiar, espaguetis con albóndigas",
+    "de": "Familienrestaurant, Spaghetti mit Fleischbällchen",
+    "pt": "Restaurante familiar, espaguete com almôndegas"
+  },
+  "10554": {
+    "it": "Ristorante italiano, ravioli al formaggio con salsa marinara",
+    "fr": "Restaurant italien, raviolis au fromage avec sauce marinara",
+    "es": "Restaurante italiano, raviolis de queso con salsa marinara",
+    "de": "Italienisches Restaurant, Käseravioli mit Marinara-Sauce",
+    "pt": "Restaurante italiano, ravióli de queijo com molho marinara"
+  },
+  "10555": {
+    "it": "Ristorante italiano, pollo alla parmigiana senza pasta",
+    "fr": "Restaurant italien, poulet à la parmigiana sans pâtes",
+    "es": "Restaurante italiano, pollo a la parmesana sin pasta",
+    "de": "Italienisches Restaurant, Hähnchen Parmigiana ohne Pasta",
+    "pt": "Restaurante italiano, frango à parmegiana sem massa"
+  },
+  "10556": {
+    "it": "Ristorante italiano, lasagne alla carne",
+    "fr": "Restaurant italien, lasagnes à la viande",
+    "es": "Restaurante italiano, lasaña de carne",
+    "de": "Italienisches Restaurant, Lasagne mit Fleisch",
+    "pt": "Restaurante italiano, lasanha com carne"
+  },
+  "10557": {
+    "it": "Ristorante italiano, spaghetti al ragù",
+    "fr": "Restaurant italien, spaghetti à la sauce à la viande",
+    "es": "Restaurante italiano, espaguetis con salsa de carne",
+    "de": "Italienisches Restaurant, Spaghetti mit Fleischsauce",
+    "pt": "Restaurante italiano, espaguete com molho de carne"
+  },
+  "10558": {
+    "it": "Ristorante italiano, spaghetti al pomodoro (senza carne)",
+    "fr": "Restaurant italien, spaghetti à la sauce pomodoro (sans viande)",
+    "es": "Restaurante italiano, espaguetis con salsa pomodoro (sin carne)",
+    "de": "Italienisches Restaurant, Spaghetti mit Pomodoro-Sauce (ohne Fleisch)",
+    "pt": "Restaurante italiano, espaguete ao molho pomodoro (sem carne)"
+  },
+  "10559": {
+    "it": "Ristorante latinoamericano, arepa (pane di mais non lievitato)",
+    "fr": "Restaurant latino, arepa (pain de maïs sans levain)",
+    "es": "Restaurante latino, arepa (pan de maíz sin levadura)",
+    "de": "Lateinamerikanisches Restaurant, Arepa (ungesäuertes Maisbrot)",
+    "pt": "Restaurante latino, arepa (pão de milho sem fermento)"
+  },
+  "10560": {
+    "it": "Ristorante latinoamericano, arroz con frijoles negros (riso e fagioli neri)",
+    "fr": "Restaurant latino, arroz con frijoles negros (riz et haricots noirs)",
+    "es": "Restaurante latino, arroz con frijoles negros (arroz y frijoles negros)",
+    "de": "Lateinamerikanisches Restaurant, Arroz con frijoles negros (Reis und schwarze Bohnen)",
+    "pt": "Restaurante latino, arroz con frijoles negros (arroz e feijão-preto)"
+  },
+  "10561": {
+    "it": "Ristorante latinoamericano, arroz con gandules (riso e piselli del pigeon pea)",
+    "fr": "Restaurant latino, arroz con gandules (riz et pois d'Angole)",
+    "es": "Restaurante latino, arroz con gandules (arroz y guandules)",
+    "de": "Lateinamerikanisches Restaurant, Arroz con gandules (Reis und Straucherbsen)",
+    "pt": "Restaurante latino, arroz con gandules (arroz e guandu)"
+  },
+  "10562": {
+    "it": "Ristorante latinoamericano, arroz con habichuelas coloradas (riso e fagioli rossi)",
+    "fr": "Restaurant latino, arroz con habichuelas coloradas (riz et haricots rouges)",
+    "es": "Restaurante latino, arroz con habichuelas coloradas (arroz y frijoles rojos)",
+    "de": "Lateinamerikanisches Restaurant, Arroz con habichuelas coloradas (Reis und rote Bohnen)",
+    "pt": "Restaurante latino, arroz con habichuelas coloradas (arroz e feijão-vermelho)"
+  },
+  "10563": {
+    "it": "Ristorante latinoamericano, arroz con leche (budino di riso)",
+    "fr": "Restaurant latino, arroz con leche (riz au lait)",
+    "es": "Restaurante latino, arroz con leche (arroz con leche)",
+    "de": "Lateinamerikanisches Restaurant, Arroz con leche (Milchreis)",
+    "pt": "Restaurante latino, arroz con leche (arroz-doce)"
+  },
+  "10564": {
+    "it": "Ristorante latinoamericano, zuppa di fagioli neri",
+    "fr": "Restaurant latino, soupe aux haricots noirs",
+    "es": "Restaurante latino, sopa de frijoles negros",
+    "de": "Lateinamerikanisches Restaurant, schwarze Bohnensuppe",
+    "pt": "Restaurante latino, sopa de feijão-preto"
+  },
+  "10565": {
+    "it": "Ristorante latinoamericano, buñuelos (pane fritto lievitato)",
+    "fr": "Restaurant latino, buñuelos (pain levé frit)",
+    "es": "Restaurante latino, buñuelos (pan de levadura frito)",
+    "de": "Lateinamerikanisches Restaurant, Buñuelos (frittiertes Hefebrot)",
+    "pt": "Restaurante latino, buñuelos (pão fermentado frito)"
+  },
+  "10566": {
+    "it": "Ristorante latinoamericano, pollo e riso, piatto principale, preparato",
+    "fr": "Restaurant latino, poulet et riz, plat principal, préparé",
+    "es": "Restaurante latino, pollo y arroz, plato principal, preparado",
+    "de": "Lateinamerikanisches Restaurant, Hähnchen mit Reis, Hauptgericht, zubereitet",
+    "pt": "Restaurante latino, frango com arroz, prato principal, preparado"
+  },
+  "10567": {
+    "it": "Ristorante latinoamericano, empanadas di manzo, preparate",
+    "fr": "Restaurant latino, empanadas au bœuf, préparées",
+    "es": "Restaurante latino, empanadas de carne de res, preparadas",
+    "de": "Lateinamerikanisches Restaurant, Empanadas mit Rindfleisch, zubereitet",
+    "pt": "Restaurante latino, empanadas de carne bovina, preparadas"
+  },
+  "10568": {
+    "it": "Ristorante latinoamericano, pupusas con frijoles (pupusas ai fagioli)",
+    "fr": "Restaurant latino, pupusas con frijoles (pupusas aux haricots)",
+    "es": "Restaurante latino, pupusas con frijoles (pupusas de frijoles)",
+    "de": "Lateinamerikanisches Restaurant, Pupusas con frijoles (Bohnen-Pupusas)",
+    "pt": "Restaurante latino, pupusas con frijoles (pupusas de feijão)"
+  },
+  "10569": {
+    "it": "Ristorante latinoamericano, pupusas con queso (pupusas al formaggio)",
+    "fr": "Restaurant latino, pupusas con queso (pupusas au fromage)",
+    "es": "Restaurante latino, pupusas con queso (pupusas de queso)",
+    "de": "Lateinamerikanisches Restaurant, Pupusas con queso (Käse-Pupusas)",
+    "pt": "Restaurante latino, pupusas con queso (pupusas de queijo)"
+  },
+  "10570": {
+    "it": "Ristorante latinoamericano, pupusas del cerdo (pupusas al maiale)",
+    "fr": "Restaurant latino, pupusas del cerdo (pupusas au porc)",
+    "es": "Restaurante latino, pupusas del cerdo (pupusas de cerdo)",
+    "de": "Lateinamerikanisches Restaurant, Pupusas del cerdo (Schweinefleisch-Pupusas)",
+    "pt": "Restaurante latino, pupusas del cerdo (pupusas de porco)"
+  },
+  "10571": {
+    "it": "Ristorante latinoamericano, tamale, mais",
+    "fr": "Restaurant latino, tamale, maïs",
+    "es": "Restaurante latino, tamal, maíz",
+    "de": "Lateinamerikanisches Restaurant, Tamale, Mais",
+    "pt": "Restaurante latino, tamale, milho"
+  },
+  "10572": {
+    "it": "Ristorante latinoamericano, tamale, maiale",
+    "fr": "Restaurant latino, tamale, porc",
+    "es": "Restaurante latino, tamal, cerdo",
+    "de": "Lateinamerikanisches Restaurant, Tamale, Schweinefleisch",
+    "pt": "Restaurante latino, tamale, porco"
+  },
+  "10573": {
+    "it": "Ristorante latinoamericano, zuppa di trippa",
+    "fr": "Restaurant latino, soupe de tripes",
+    "es": "Restaurante latino, sopa de mondongo",
+    "de": "Lateinamerikanisches Restaurant, Kuttelsuppe",
+    "pt": "Restaurante latino, sopa de dobradinha"
+  },
+  "10574": {
+    "it": "Ristorante messicano, enchilada al formaggio",
+    "fr": "Restaurant mexicain, enchilada au fromage",
+    "es": "Restaurante mexicano, enchilada de queso",
+    "de": "Mexikanisches Restaurant, Käse-Enchilada",
+    "pt": "Restaurante mexicano, enchilada de queijo"
+  },
+  "10575": {
+    "it": "Ristorante messicano, quesadilla al formaggio",
+    "fr": "Restaurant mexicain, quesadilla au fromage",
+    "es": "Restaurante mexicano, quesadilla de queso",
+    "de": "Mexikanisches Restaurant, Käse-Quesadilla",
+    "pt": "Restaurante mexicano, quesadilla de queijo"
+  },
+  "10576": {
+    "it": "Ristorante messicano, tamales al formaggio",
+    "fr": "Restaurant mexicain, tamales au fromage",
+    "es": "Restaurante mexicano, tamales de queso",
+    "de": "Mexikanisches Restaurant, Käse-Tamales",
+    "pt": "Restaurante mexicano, tamales de queijo"
+  },
+  "10577": {
+    "it": "Ristorante messicano, fagioli refritos",
+    "fr": "Restaurant mexicain, haricots frits en purée",
+    "es": "Restaurante mexicano, frijoles refritos",
+    "de": "Mexikanisches Restaurant, Refried Beans",
+    "pt": "Restaurante mexicano, feijão refrito"
+  },
+  "10578": {
+    "it": "Ristorante messicano, taco morbido con manzo macinato, formaggio e lattuga",
+    "fr": "Restaurant mexicain, taco souple au bœuf haché, fromage et laitue",
+    "es": "Restaurante mexicano, taco blando con carne molida, queso y lechuga",
+    "de": "Mexikanisches Restaurant, weicher Taco mit Rinderhack, Käse und Salat",
+    "pt": "Restaurante mexicano, taco macio com carne bovina moída, queijo e alface"
+  },
+  "10579": {
+    "it": "Ristorante messicano, riso alla spagnola",
+    "fr": "Restaurant mexicain, riz à l'espagnole",
+    "es": "Restaurante mexicano, arroz a la española",
+    "de": "Mexikanisches Restaurant, spanischer Reis",
+    "pt": "Restaurante mexicano, arroz à espanhola"
   }
 }
