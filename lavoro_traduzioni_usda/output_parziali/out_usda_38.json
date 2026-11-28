@@ -698,5 +698,355 @@
     "es": "Scrapple, de cerdo",
     "de": "Scrapple, Schwein",
     "pt": "Scrapple, de porco"
+  },
+  "11126": {
+    "it": "Screwdriver",
+    "fr": "Screwdriver",
+    "es": "Screwdriver",
+    "de": "Screwdriver",
+    "pt": "Screwdriver"
+  },
+  "11127": {
+    "it": "Spigola cilena, surgelata, pescata in natura",
+    "fr": "Bar chilien, surgelé, pêché à l'état sauvage",
+    "es": "Lubina chilena, congelada, capturada en estado silvestre",
+    "de": "Chilenischer Wolfsbarsch, tiefgekühlt, wild gefangen",
+    "pt": "Robalo-chileno, congelado, capturado na natureza"
+  },
+  "11128": {
+    "it": "Cetriolo di mare, yane (popolazioni native dell'Alaska)",
+    "fr": "Concombre de mer, yane (peuples autochtones d'Alaska)",
+    "es": "Pepino de mar, yane (pueblos nativos de Alaska)",
+    "de": "Seegurke, Yane (indigene Bevölkerung Alaskas)",
+    "pt": "Pepino-do-mar, yane (povos nativos do Alasca)"
+  },
+  "11129": {
+    "it": "Leone marino di Steller, grasso (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, graisse (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, grasa (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Fett (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, gordura (povos nativos do Alasca)"
+  },
+  "11130": {
+    "it": "Leone marino di Steller, cuore (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, cœur (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, corazón (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Herz (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, coração (povos nativos do Alasca)"
+  },
+  "11131": {
+    "it": "Leone marino di Steller, rene (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, rein (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, riñón (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Niere (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, rim (povos nativos do Alasca)"
+  },
+  "11132": {
+    "it": "Leone marino di Steller, fegato (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, foie (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, hígado (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Leber (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, fígado (povos nativos do Alasca)"
+  },
+  "11133": {
+    "it": "Leone marino di Steller, carne (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, viande (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, carne (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Fleisch (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, carne (povos nativos do Alasca)"
+  },
+  "11134": {
+    "it": "Leone marino di Steller, carne con grasso (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, viande avec graisse (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, carne con grasa (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Fleisch mit Fett (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, carne com gordura (povos nativos do Alasca)"
+  },
+  "11135": {
+    "it": "Seabreeze",
+    "fr": "Seabreeze",
+    "es": "Seabreeze",
+    "de": "Seabreeze",
+    "pt": "Seabreeze"
+  },
+  "11136": {
+    "it": "Salsa per intingere ai frutti di mare",
+    "fr": "Sauce à tremper aux fruits de mer",
+    "es": "Dip de mariscos",
+    "de": "Meeresfrüchte-Dip",
+    "pt": "Molho para petiscar de frutos do mar"
+  },
+  "11137": {
+    "it": "Insalata mista di mare con frutti di mare, lattuga, uova, pomodoro e/o carote, altre verdure, senza condimento",
+    "fr": "Salade composée de fruits de mer avec fruits de mer, laitue, œufs, tomate et/ou carottes, autres légumes, sans sauce",
+    "es": "Ensalada de mariscos con mariscos, lechuga, huevos, tomate y/o zanahorias, otras verduras, sin aderezo",
+    "de": "Meeresfrüchte-Gartensalat mit Meeresfrüchten, Salat, Eiern, Tomaten und/oder Karotten, anderem Gemüse, ohne Dressing",
+    "pt": "Salada de frutos do mar com frutos do mar, alface, ovos, tomate e/ou cenouras, outros vegetais, sem molho"
+  },
+  "11138": {
+    "it": "Insalata mista di mare con frutti di mare, lattuga, uova, verdure escluse pomodoro e carote, senza condimento",
+    "fr": "Salade composée de fruits de mer avec fruits de mer, laitue, œufs, légumes à l'exclusion des tomates et carottes, sans sauce",
+    "es": "Ensalada de mariscos con mariscos, lechuga, huevos, verduras excepto tomate y zanahoria, sin aderezo",
+    "de": "Meeresfrüchte-Gartensalat mit Meeresfrüchten, Salat, Eiern, Gemüse ohne Tomaten und Karotten, ohne Dressing",
+    "pt": "Salada de frutos do mar com frutos do mar, alface, ovos, vegetais excluindo tomate e cenoura, sem molho"
+  },
+  "11139": {
+    "it": "Insalata mista di mare con frutti di mare, lattuga, pomodoro e/o carote, altre verdure, senza condimento",
+    "fr": "Salade composée de fruits de mer avec fruits de mer, laitue, tomate et/ou carottes, autres légumes, sans sauce",
+    "es": "Ensalada de mariscos con mariscos, lechuga, tomate y/o zanahorias, otras verduras, sin aderezo",
+    "de": "Meeresfrüchte-Gartensalat mit Meeresfrüchten, Salat, Tomaten und/oder Karotten, anderem Gemüse, ohne Dressing",
+    "pt": "Salada de frutos do mar com frutos do mar, alface, tomate e/ou cenouras, outros vegetais, sem molho"
+  },
+  "11140": {
+    "it": "Insalata mista di mare con frutti di mare, lattuga, verdure escluse pomodoro e carote, senza condimento",
+    "fr": "Salade composée de fruits de mer avec fruits de mer, laitue, légumes à l'exclusion des tomates et carottes, sans sauce",
+    "es": "Ensalada de mariscos con mariscos, lechuga, verduras excepto tomate y zanahoria, sin aderezo",
+    "de": "Meeresfrüchte-Gartensalat mit Meeresfrüchten, Salat, Gemüse ohne Tomaten und Karotten, ohne Dressing",
+    "pt": "Salada de frutos do mar com frutos do mar, alface, vegetais excluindo tomate e cenoura, sem molho"
+  },
+  "11141": {
+    "it": "Paella ai frutti di mare, stile portoricano",
+    "fr": "Paella aux fruits de mer, à la portoricaine",
+    "es": "Paella de mariscos, al estilo puertorriqueño",
+    "de": "Meeresfrüchte-Paella, puertoricanische Art",
+    "pt": "Paella de frutos do mar, ao estilo porto-riquenho"
+  },
+  "11142": {
+    "it": "Insalata di frutti di mare",
+    "fr": "Salade de fruits de mer",
+    "es": "Ensalada de mariscos",
+    "de": "Meeresfrüchtesalat",
+    "pt": "Salada de frutos do mar"
+  },
+  "11143": {
+    "it": "Panino con insalata di frutti di mare",
+    "fr": "Sandwich à la salade de fruits de mer",
+    "es": "Sándwich de ensalada de mariscos",
+    "de": "Sandwich mit Meeresfrüchtesalat",
+    "pt": "Sanduíche de salada de frutos do mar"
+  },
+  "11144": {
+    "it": "Salsa ai frutti di mare",
+    "fr": "Sauce aux fruits de mer",
+    "es": "Salsa de mariscos",
+    "de": "Meeresfrüchtesauce",
+    "pt": "Molho de frutos do mar"
+  },
+  "11145": {
+    "it": "Soufflé ai frutti di mare",
+    "fr": "Soufflé aux fruits de mer",
+    "es": "Soufflé de mariscos",
+    "de": "Meeresfrüchte-Soufflé",
+    "pt": "Suflê de frutos do mar"
+  },
+  "11146": {
+    "it": "Frutti di mare alla Thermidor",
+    "fr": "Fruits de mer à la thermidor",
+    "es": "Mariscos a la Thermidor",
+    "de": "Meeresfrüchte Thermidor",
+    "pt": "Frutos do mar à Thermidor"
+  },
+  "11147": {
+    "it": "Foca barbata (Oogruk), carne, essiccata (popolazioni native dell'Alaska)",
+    "fr": "Phoque barbu (Oogruk), viande, séchée (peuples autochtones d'Alaska)",
+    "es": "Foca barbuda (Oogruk), carne, seca (pueblos nativos de Alaska)",
+    "de": "Bartrobbe (Oogruk), Fleisch, getrocknet (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-barbuda (Oogruk), carne, seca (povos nativos do Alasca)"
+  },
+  "11148": {
+    "it": "Foca barbata (Oogruk), carne, essiccata, in olio (popolazioni native dell'Alaska)",
+    "fr": "Phoque barbu (Oogruk), viande, séchée, dans l'huile (peuples autochtones d'Alaska)",
+    "es": "Foca barbuda (Oogruk), carne, seca, en aceite (pueblos nativos de Alaska)",
+    "de": "Bartrobbe (Oogruk), Fleisch, getrocknet, in Öl (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-barbuda (Oogruk), carne, seca, em óleo (povos nativos do Alasca)"
+  },
+  "11149": {
+    "it": "Foca barbata (Oogruk), carne, parte inferiore, cruda (popolazioni native dell'Alaska)",
+    "fr": "Phoque barbu (Oogruk), viande, partie inférieure, crue (peuples autochtones d'Alaska)",
+    "es": "Foca barbuda (Oogruk), carne, cuadrante inferior, cruda (pueblos nativos de Alaska)",
+    "de": "Bartrobbe (Oogruk), Fleisch, unterer Quadrant, roh (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-barbuda (Oogruk), carne, quadrante inferior, crua (povos nativos do Alasca)"
+  },
+  "11150": {
+    "it": "Foca barbata (Oogruk), carne, parzialmente essiccata (popolazioni native dell'Alaska)",
+    "fr": "Phoque barbu (Oogruk), viande, partiellement séchée (peuples autochtones d'Alaska)",
+    "es": "Foca barbuda (Oogruk), carne, parcialmente seca (pueblos nativos de Alaska)",
+    "de": "Bartrobbe (Oogruk), Fleisch, teilweise getrocknet (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-barbuda (Oogruk), carne, parcialmente seca (povos nativos do Alasca)"
+  },
+  "11151": {
+    "it": "Foca barbata (Oogruk), carne, cruda (popolazioni native dell'Alaska)",
+    "fr": "Phoque barbu (Oogruk), viande, crue (peuples autochtones d'Alaska)",
+    "es": "Foca barbuda (Oogruk), carne, cruda (pueblos nativos de Alaska)",
+    "de": "Bartrobbe (Oogruk), Fleisch, roh (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-barbuda (Oogruk), carne, crua (povos nativos do Alasca)"
+  },
+  "11152": {
+    "it": "Foca dagli anelli, fegato (popolazioni native dell'Alaska)",
+    "fr": "Phoque annelé, foie (peuples autochtones d'Alaska)",
+    "es": "Foca anillada, hígado (pueblos nativos de Alaska)",
+    "de": "Ringelrobbe, Leber (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-anelada, fígado (povos nativos do Alasca)"
+  },
+  "11153": {
+    "it": "Foca dagli anelli, carne (popolazioni native dell'Alaska)",
+    "fr": "Phoque annelé, viande (peuples autochtones d'Alaska)",
+    "es": "Foca anillada, carne (pueblos nativos de Alaska)",
+    "de": "Ringelrobbe, Fleisch (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-anelada, carne (povos nativos do Alasca)"
+  },
+  "11154": {
+    "it": "Miscela di condimenti secca, chili, originale",
+    "fr": "Mélange d'assaisonnement sec, chili, original",
+    "es": "Mezcla de condimentos seca, chili, original",
+    "de": "Trockene Gewürzmischung, Chili, Original",
+    "pt": "Mistura de temperos seca, chili, original"
+  },
+  "11155": {
+    "it": "Miscela di condimenti secca, sazón, coriandolo e annatto",
+    "fr": "Mélange d'assaisonnement sec, sazón, coriandre et rocou",
+    "es": "Mezcla de condimentos seca, sazón, cilantro y achiote",
+    "de": "Trockene Gewürzmischung, Sazón, Koriander und Annatto",
+    "pt": "Mistura de temperos seca, sazón, coentro e urucum"
+  },
+  "11156": {
+    "it": "Miscela di condimenti secca, taco, originale",
+    "fr": "Mélange d'assaisonnement sec, taco, original",
+    "es": "Mezcla de condimentos seca, taco, original",
+    "de": "Trockene Gewürzmischung, Taco, Original",
+    "pt": "Mistura de temperos seca, taco, original"
+  },
+  "11157": {
+    "it": "Alga marina, agar, essiccata",
+    "fr": "Algue marine, agar, séchée",
+    "es": "Alga marina, agar, seca",
+    "de": "Meeresalge, Agar, getrocknet",
+    "pt": "Alga marinha, ágar, seca"
+  },
+  "11158": {
+    "it": "Alga marina, agar, cruda",
+    "fr": "Algue marine, agar, crue",
+    "es": "Alga marina, agar, cruda",
+    "de": "Meeresalge, Agar, roh",
+    "pt": "Alga marinha, ágar, crua"
+  },
+  "11159": {
+    "it": "Alga marina, EMI-TSUNOMATA coltivata in Canada, secca",
+    "fr": "Algue marine, EMI-TSUNOMATA cultivée au Canada, sèche",
+    "es": "Alga marina, EMI-TSUNOMATA cultivada en Canadá, seca",
+    "de": "Meeresalge, EMI-TSUNOMATA, in Kanada angebaut, trocken",
+    "pt": "Alga marinha, EMI-TSUNOMATA cultivada no Canadá, seca"
+  },
+  "11160": {
+    "it": "Alga marina, EMI-TSUNOMATA coltivata in Canada, reidratata",
+    "fr": "Algue marine, EMI-TSUNOMATA cultivée au Canada, réhydratée",
+    "es": "Alga marina, EMI-TSUNOMATA cultivada en Canadá, rehidratada",
+    "de": "Meeresalge, EMI-TSUNOMATA, in Kanada angebaut, rehydriert",
+    "pt": "Alga marinha, EMI-TSUNOMATA cultivada no Canadá, reidratada"
+  },
+  "11161": {
+    "it": "Alghe marine, cotte, con grassi aggiunti",
+    "fr": "Algues marines, cuites, avec matières grasses ajoutées",
+    "es": "Algas marinas, cocidas, con grasa añadida",
+    "de": "Meeresalgen, gekocht, mit zugesetztem Fett",
+    "pt": "Algas marinhas, cozidas, com gordura adicionada"
+  },
+  "11162": {
+    "it": "Alghe marine, cotte, senza grassi aggiunti",
+    "fr": "Algues marines, cuites, sans matières grasses ajoutées",
+    "es": "Algas marinas, cocidas, sin grasa añadida",
+    "de": "Meeresalgen, gekocht, ohne zugesetztes Fett",
+    "pt": "Algas marinhas, cozidas, sem gordura adicionada"
+  },
+  "11163": {
+    "it": "Alghe marine, essiccate",
+    "fr": "Algues marines, séchées",
+    "es": "Algas marinas, secas",
+    "de": "Meeresalgen, getrocknet",
+    "pt": "Algas marinhas, secas"
+  },
+  "11164": {
+    "it": "Alga marina, muschio d'Irlanda, cruda",
+    "fr": "Algue marine, mousse d'Irlande, crue",
+    "es": "Alga marina, musgo irlandés, cruda",
+    "de": "Meeresalge, Irisches Moos, roh",
+    "pt": "Alga marinha, musgo-irlandês, crua"
+  },
+  "11165": {
+    "it": "Alga marina, kelp, cruda",
+    "fr": "Algue marine, kelp, crue",
+    "es": "Alga marina, kelp, cruda",
+    "de": "Meeresalge, Kelp, roh",
+    "pt": "Alga marinha, kelp, crua"
+  },
+  "11166": {
+    "it": "Alga marina, laver, cruda",
+    "fr": "Algue marine, laver, crue",
+    "es": "Alga marina, laver, cruda",
+    "de": "Meeresalge, Laver, roh",
+    "pt": "Alga marinha, laver, crua"
+  },
+  "11167": {
+    "it": "Alghe marine, in salamoia",
+    "fr": "Algues marines, marinées",
+    "es": "Algas marinas, encurtidas",
+    "de": "Meeresalgen, eingelegt",
+    "pt": "Algas marinhas, em conserva"
+  },
+  "11168": {
+    "it": "Alghe marine, crude",
+    "fr": "Algues marines, crues",
+    "es": "Algas marinas, crudas",
+    "de": "Meeresalgen, roh",
+    "pt": "Algas marinhas, cruas"
+  },
+  "11169": {
+    "it": "Alga marina, spirulina, essiccata",
+    "fr": "Algue marine, spiruline, séchée",
+    "es": "Alga marina, espirulina, seca",
+    "de": "Meeresalge, Spirulina, getrocknet",
+    "pt": "Alga marinha, spirulina, seca"
+  },
+  "11170": {
+    "it": "Alga marina, spirulina, cruda",
+    "fr": "Algue marine, spiruline, crue",
+    "es": "Alga marina, espirulina, cruda",
+    "de": "Meeresalge, Spirulina, roh",
+    "pt": "Alga marinha, spirulina, crua"
+  },
+  "11171": {
+    "it": "Alga marina, wakame, cruda",
+    "fr": "Algue marine, wakamé, crue",
+    "es": "Alga marina, wakame, cruda",
+    "de": "Meeresalge, Wakame, roh",
+    "pt": "Alga marinha, wakame, crua"
+  },
+  "11172": {
+    "it": "Semi, semi dell'albero del pane, bolliti",
+    "fr": "Graines, graines de fruit à pain, bouillies",
+    "es": "Semillas, semillas de árbol del pan, hervidas",
+    "de": "Samen, Brotfruchtkerne, gekocht",
+    "pt": "Sementes, sementes de fruta-pão, cozidas"
+  },
+  "11173": {
+    "it": "Semi, semi dell'albero del pane, crudi",
+    "fr": "Graines, graines de fruit à pain, crues",
+    "es": "Semillas, semillas de árbol del pan, crudas",
+    "de": "Samen, Brotfruchtkerne, roh",
+    "pt": "Sementes, sementes de fruta-pão, cruas"
+  },
+  "11174": {
+    "it": "Semi, semi dell'albero del pane, tostati",
+    "fr": "Graines, graines de fruit à pain, grillées",
+    "es": "Semillas, semillas de árbol del pan, tostadas",
+    "de": "Samen, Brotfruchtkerne, geröstet",
+    "pt": "Sementes, sementes de fruta-pão, torradas"
+  },
+  "11175": {
+    "it": "Semi dell'albero del pane, essiccati",
+    "fr": "Graines de l'arbre à pain, séchées",
+    "es": "Semillas del árbol del pan, secas",
+    "de": "Brotfruchtbaumsamen, getrocknet",
+    "pt": "Sementes da fruta-pão, secas"
   }
 }
