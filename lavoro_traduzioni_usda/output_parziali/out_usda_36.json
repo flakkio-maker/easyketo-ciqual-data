@@ -1048,5 +1048,355 @@
     "es": "Restaurante mexicano, arroz a la española",
     "de": "Mexikanisches Restaurant, spanischer Reis",
     "pt": "Restaurante mexicano, arroz à espanhola"
+  },
+  "10580": {
+    "it": "Panino Reuben",
+    "fr": "Sandwich Reuben",
+    "es": "Sándwich Reuben",
+    "de": "Reuben-Sandwich",
+    "pt": "Sanduíche Reuben"
+  },
+  "10581": {
+    "it": "Rabarbaro",
+    "fr": "Rhubarbe",
+    "es": "Ruibarbo",
+    "de": "Rhabarber",
+    "pt": "Ruibarbo"
+  },
+  "10582": {
+    "it": "Rabarbaro, surgelato, cotto, con zucchero",
+    "fr": "Rhubarbe, surgelée, cuite, avec sucre",
+    "es": "Ruibarbo, congelado, cocido, con azúcar",
+    "de": "Rhabarber, tiefgekühlt, gekocht, mit Zucker",
+    "pt": "Ruibarbo, congelado, cozido, com açúcar"
+  },
+  "10583": {
+    "it": "Rabarbaro, surgelato, non cotto",
+    "fr": "Rhubarbe, surgelée, non cuite",
+    "es": "Ruibarbo, congelado, sin cocinar",
+    "de": "Rhabarber, tiefgekühlt, ungekocht",
+    "pt": "Ruibarbo, congelado, não cozido"
+  },
+  "10584": {
+    "it": "Rabarbaro, crudo",
+    "fr": "Rhubarbe, crue",
+    "es": "Ruibarbo, crudo",
+    "de": "Rhabarber, roh",
+    "pt": "Ruibarbo, cru"
+  },
+  "10585": {
+    "it": "Rabarbaro selvatico, foglie (popolazioni native dell'Alaska)",
+    "fr": "Rhubarbe sauvage, feuilles (peuples autochtones d'Alaska)",
+    "es": "Ruibarbo silvestre, hojas (pueblos nativos de Alaska)",
+    "de": "Wilder Rhabarber, Blätter (indigene Bevölkerung Alaskas)",
+    "pt": "Ruibarbo silvestre, folhas (povos nativos do Alasca)"
+  },
+  "10586": {
+    "it": "Costine, non ulteriormente specificate",
+    "fr": "Côtes, non précisées",
+    "es": "Costillas, no especificadas",
+    "de": "Rippchen, nicht näher bezeichnet",
+    "pt": "Costelas, não especificadas"
+  },
+  "10587": {
+    "it": "Miscela di riso e vermicelli, gusto manzo, preparata con margarina all'80%",
+    "fr": "Mélange de riz et de vermicelles, saveur bœuf, préparé avec de la margarine à 80 %",
+    "es": "Mezcla de arroz y fideos vermicelli, sabor a res, preparada con margarina al 80 %",
+    "de": "Reis-Vermicelli-Mischung, Rindfleischgeschmack, mit 80 % Margarine zubereitet",
+    "pt": "Mistura de arroz e aletria, sabor carne bovina, preparada com margarina a 80%"
+  },
+  "10588": {
+    "it": "Miscela di riso e vermicelli, gusto manzo, non preparata",
+    "fr": "Mélange de riz et de vermicelles, saveur bœuf, non préparé",
+    "es": "Mezcla de arroz y fideos vermicelli, sabor a res, sin preparar",
+    "de": "Reis-Vermicelli-Mischung, Rindfleischgeschmack, unzubereitet",
+    "pt": "Mistura de arroz e aletria, sabor carne bovina, não preparada"
+  },
+  "10589": {
+    "it": "Miscela di riso e vermicelli, gusto pollo, preparata con margarina all'80%",
+    "fr": "Mélange de riz et de vermicelles, saveur poulet, préparé avec de la margarine à 80 %",
+    "es": "Mezcla de arroz y fideos vermicelli, sabor a pollo, preparada con margarina al 80 %",
+    "de": "Reis-Vermicelli-Mischung, Hähnchengeschmack, mit 80 % Margarine zubereitet",
+    "pt": "Mistura de arroz e aletria, sabor frango, preparada com margarina a 80%"
+  },
+  "10590": {
+    "it": "Miscela di riso e vermicelli, gusto pilaf, preparata con margarina all'80%",
+    "fr": "Mélange de riz et de vermicelles, saveur riz pilaf, préparé avec de la margarine à 80 %",
+    "es": "Mezcla de arroz y fideos vermicelli, sabor a arroz pilaf, preparada con margarina al 80 %",
+    "de": "Reis-Vermicelli-Mischung, Reispilaw-Geschmack, mit 80 % Margarine zubereitet",
+    "pt": "Mistura de arroz e aletria, sabor arroz pilaf, preparada com margarina a 80%"
+  },
+  "10591": {
+    "it": "Miscela di riso e vermicelli, gusto pilaf, non preparata",
+    "fr": "Mélange de riz et de vermicelles, saveur riz pilaf, non préparé",
+    "es": "Mezcla de arroz y fideos vermicelli, sabor a arroz pilaf, sin preparar",
+    "de": "Reis-Vermicelli-Mischung, Reispilaw-Geschmack, unzubereitet",
+    "pt": "Mistura de arroz e aletria, sabor arroz pilaf, não preparada"
+  },
+  "10592": {
+    "it": "Barretta di cereali al riso e frumento",
+    "fr": "Barre de céréales au riz et au blé",
+    "es": "Barra de cereales de arroz y trigo",
+    "de": "Reis-Weizen-Getreideriegel",
+    "pt": "Barra de cereais de arroz e trigo"
+  },
+  "10593": {
+    "it": "Ciotola di riso con pollo, piatto pronto surgelato, preparato (include varianti fritte, teriyaki e agrodolci)",
+    "fr": "Bol de riz au poulet, plat préparé surgelé, préparé (comprend les variantes frites, teriyaki et aigre-douce)",
+    "es": "Bol de arroz con pollo, plato preparado congelado (incluye variedades fritas, teriyaki y agridulces)",
+    "de": "Reisschale mit Hähnchen, tiefgekühltes Fertiggericht, zubereitet (einschließlich frittierter, Teriyaki- und süß-saurer Varianten)",
+    "pt": "Tigela de arroz com frango, refeição congelada preparada (inclui variedades fritas, teriyaki e agridoce)"
+  },
+  "10594": {
+    "it": "Crusca di riso, grezza",
+    "fr": "Son de riz, brut",
+    "es": "Salvado de arroz, crudo",
+    "de": "Reiskleie, roh",
+    "pt": "Farelo de arroz, bruto"
+  },
+  "10595": {
+    "it": "Galletta di riso",
+    "fr": "Galette de riz",
+    "es": "Torta de arroz",
+    "de": "Reiswaffel",
+    "pt": "Biscoito de arroz"
+  },
+  "10596": {
+    "it": "Galletta di riso, tipo cracker (include mini gallette Hain)",
+    "fr": "Galette de riz, type cracker (comprend les mini-galettes de riz Hain)",
+    "es": "Torta de arroz, tipo cracker (incluye mini tortitas de arroz Hain)",
+    "de": "Reiswaffel, Cracker-Art (einschließlich Hain Mini-Reiswaffeln)",
+    "pt": "Biscoito de arroz, tipo cracker (inclui mini biscoitos de arroz Hain)"
+  },
+  "10597": {
+    "it": "Cracker di riso",
+    "fr": "Crackers de riz",
+    "es": "Galletas saladas de arroz",
+    "de": "Reiscracker",
+    "pt": "Crackers de arroz"
+  },
+  "10598": {
+    "it": "Crocchetta di riso",
+    "fr": "Croquette de riz",
+    "es": "Croqueta de arroz",
+    "de": "Reiskrokette",
+    "pt": "Croquete de arroz"
+  },
+  "10599": {
+    "it": "Dessert o insalata di riso con frutta",
+    "fr": "Dessert ou salade de riz aux fruits",
+    "es": "Postre o ensalada de arroz con fruta",
+    "de": "Reisdessert oder Reissalat mit Obst",
+    "pt": "Sobremesa ou salada de arroz com frutas"
+  },
+  "10600": {
+    "it": "Condimento per riso",
+    "fr": "Assaisonnement pour riz",
+    "es": "Aderezo para arroz",
+    "de": "Reiswürzmischung",
+    "pt": "Tempero para arroz"
+  },
+  "10601": {
+    "it": "Farina di riso integrale",
+    "fr": "Farine de riz complet",
+    "es": "Harina de arroz integral",
+    "de": "Vollkornreismehl",
+    "pt": "Farinha de arroz integral"
+  },
+  "10602": {
+    "it": "Farina di riso bianco, non arricchita",
+    "fr": "Farine de riz blanc, non enrichie",
+    "es": "Harina de arroz blanco, no enriquecida",
+    "de": "Weißreismehl, nicht angereichert",
+    "pt": "Farinha de arroz branco, não enriquecida"
+  },
+  "10603": {
+    "it": "Latte di riso",
+    "fr": "Lait de riz",
+    "es": "Leche de arroz",
+    "de": "Reismilch",
+    "pt": "Leite de arroz"
+  },
+  "10604": {
+    "it": "Miscela di riso, gusto formaggio, miscela secca, non preparata",
+    "fr": "Mélange de riz, saveur fromage, préparation sèche, non préparé",
+    "es": "Mezcla de arroz, sabor a queso, mezcla seca, sin preparar",
+    "de": "Reismischung mit Käsegeschmack, Trockenmischung, unzubereitet",
+    "pt": "Mistura de arroz, sabor queijo, mistura seca, não preparada"
+  },
+  "10605": {
+    "it": "Miscela di riso bianco e selvatico, aromatizzata, non preparata",
+    "fr": "Mélange de riz blanc et de riz sauvage, assaisonné, non préparé",
+    "es": "Mezcla de arroz blanco y salvaje, sazonada, sin preparar",
+    "de": "Gewürzte Mischung aus weißem und Wildreis, unzubereitet",
+    "pt": "Mistura de arroz branco e selvagem, temperada, não preparada"
+  },
+  "10606": {
+    "it": "Noodles di riso, cotti",
+    "fr": "Nouilles de riz, cuites",
+    "es": "Fideos de arroz, cocidos",
+    "de": "Reisnudeln, gekocht",
+    "pt": "Macarrão de arroz, cozido"
+  },
+  "10607": {
+    "it": "Noodles di riso, secchi",
+    "fr": "Nouilles de riz, sèches",
+    "es": "Fideos de arroz, secos",
+    "de": "Reisnudeln, trocken",
+    "pt": "Macarrão de arroz, seco"
+  },
+  "10608": {
+    "it": "Carta di riso",
+    "fr": "Feuille de riz",
+    "es": "Papel de arroz",
+    "de": "Reispapier",
+    "pt": "Papel de arroz"
+  },
+  "10609": {
+    "it": "Riso pilaf",
+    "fr": "Riz pilaf",
+    "es": "Arroz pilaf",
+    "de": "Reispilaw",
+    "pt": "Arroz pilaf"
+  },
+  "10610": {
+    "it": "Riso con uvetta",
+    "fr": "Riz aux raisins secs",
+    "es": "Arroz con pasas",
+    "de": "Reis mit Rosinen",
+    "pt": "Arroz com uvas-passas"
+  },
+  "10611": {
+    "it": "Riso con salsiccia spagnola, stile portoricano",
+    "fr": "Riz avec saucisse espagnole, à la portoricaine",
+    "es": "Arroz con salchicha española, al estilo puertorriqueño",
+    "de": "Reis mit spanischer Wurst, puertoricanische Art",
+    "pt": "Arroz com linguiça espanhola, ao estilo porto-riquenho"
+  },
+  "10612": {
+    "it": "Riso con calamari, stile portoricano",
+    "fr": "Riz aux calmars, à la portoricaine",
+    "es": "Arroz con calamares, al estilo puertorriqueño",
+    "de": "Reis mit Tintenfisch, puertoricanische Art",
+    "pt": "Arroz com lula, ao estilo porto-riquenho"
+  },
+  "10613": {
+    "it": "Riso con fagioli stufati, stile portoricano",
+    "fr": "Riz aux haricots mijotés, à la portoricaine",
+    "es": "Arroz con habichuelas guisadas, al estilo puertorriqueño",
+    "de": "Reis mit geschmorten Bohnen, puertoricanische Art",
+    "pt": "Arroz com feijão ensopado, ao estilo porto-riquenho"
+  },
+  "10614": {
+    "it": "Riso con würstel di Vienna, stile portoricano",
+    "fr": "Riz aux saucisses de Vienne, à la portoricaine",
+    "es": "Arroz con salchichas de Viena, al estilo puertorriqueño",
+    "de": "Reis mit Wiener Würstchen, puertoricanische Art",
+    "pt": "Arroz com salsicha tipo Viena, ao estilo porto-riquenho"
+  },
+  "10615": {
+    "it": "Riso nero, non arricchito, crudo",
+    "fr": "Riz noir, non enrichi, cru",
+    "es": "Arroz negro, no enriquecido, crudo",
+    "de": "Schwarzer Reis, nicht angereichert, roh",
+    "pt": "Arroz negro, não enriquecido, cru"
+  },
+  "10616": {
+    "it": "Riso integrale e selvatico, cotto, con grassi aggiunti",
+    "fr": "Riz complet et riz sauvage, cuits, avec matières grasses ajoutées",
+    "es": "Arroz integral y salvaje, cocidos, con grasa añadida",
+    "de": "Vollkorn- und Wildreis, gekocht, mit zugesetztem Fett",
+    "pt": "Arroz integral e selvagem, cozidos, com gordura adicionada"
+  },
+  "10617": {
+    "it": "Riso integrale e selvatico, cotto, senza grassi aggiunti",
+    "fr": "Riz complet et riz sauvage, cuits, sans matières grasses ajoutées",
+    "es": "Arroz integral y salvaje, cocidos, sin grasa añadida",
+    "de": "Vollkorn- und Wildreis, gekocht, ohne zugesetztes Fett",
+    "pt": "Arroz integral e selvagem, cozidos, sem gordura adicionada"
+  },
+  "10618": {
+    "it": "Riso integrale e selvatico, cotto, contenuto di grassi non specificato",
+    "fr": "Riz complet et riz sauvage, cuits, teneur en matières grasses non précisée",
+    "es": "Arroz integral y salvaje, cocidos, contenido de grasa no especificado",
+    "de": "Vollkorn- und Wildreis, gekocht, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral e selvagem, cozidos, teor de gordura não especificado"
+  },
+  "10619": {
+    "it": "Riso integrale, cotto, come ingrediente",
+    "fr": "Riz complet, cuit, comme ingrédient",
+    "es": "Arroz integral, cocido, como ingrediente",
+    "de": "Vollkornreis, gekocht, als Zutat",
+    "pt": "Arroz integral, cozido, como ingrediente"
+  },
+  "10620": {
+    "it": "Riso integrale, cotto, con grassi aggiunti, preparato con olio",
+    "fr": "Riz complet, cuit, avec matières grasses ajoutées, préparé avec de l'huile",
+    "es": "Arroz integral, cocido, con grasa añadida, preparado con aceite",
+    "de": "Vollkornreis, gekocht, mit zugesetztem Fett, mit Öl zubereitet",
+    "pt": "Arroz integral, cozido, com gordura adicionada, preparado com óleo"
+  },
+  "10621": {
+    "it": "Riso integrale, cotto, con grassi aggiunti, tipo di grasso non specificato",
+    "fr": "Riz complet, cuit, avec matières grasses ajoutées, type de matière grasse non précisé",
+    "es": "Arroz integral, cocido, con grasa añadida, tipo de grasa no especificado",
+    "de": "Vollkornreis, gekocht, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Arroz integral, cozido, com gordura adicionada, tipo de gordura não especificado"
+  },
+  "10622": {
+    "it": "Riso integrale, cotto, preparato con burro",
+    "fr": "Riz complet, cuit, préparé avec du beurre",
+    "es": "Arroz integral, cocido, preparado con mantequilla",
+    "de": "Vollkornreis, gekocht, mit Butter zubereitet",
+    "pt": "Arroz integral, cozido, preparado com manteiga"
+  },
+  "10623": {
+    "it": "Riso integrale, cotto, preparato con margarina",
+    "fr": "Riz complet, cuit, préparé avec de la margarine",
+    "es": "Arroz integral, cocido, preparado con margarina",
+    "de": "Vollkornreis, gekocht, mit Margarine zubereitet",
+    "pt": "Arroz integral, cozido, preparado com margarina"
+  },
+  "10624": {
+    "it": "Riso integrale, cotto, senza grassi aggiunti",
+    "fr": "Riz complet, cuit, sans matières grasses ajoutées",
+    "es": "Arroz integral, cocido, sin grasa añadida",
+    "de": "Vollkornreis, gekocht, ohne zugesetztes Fett",
+    "pt": "Arroz integral, cozido, sem gordura adicionada"
+  },
+  "10625": {
+    "it": "Riso integrale, cotto, contenuto di grassi non specificato",
+    "fr": "Riz complet, cuit, teneur en matières grasses non précisée",
+    "es": "Arroz integral, cocido, contenido de grasa no especificado",
+    "de": "Vollkornreis, gekocht, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, cozido, teor de gordura não especificado"
+  },
+  "10626": {
+    "it": "Riso integrale a chicco lungo, non arricchito, crudo",
+    "fr": "Riz complet à grain long, non enrichi, cru",
+    "es": "Arroz integral de grano largo, no enriquecido, crudo",
+    "de": "Langkorn-Vollkornreis, nicht angereichert, roh",
+    "pt": "Arroz integral de grão longo, não enriquecido, cru"
+  },
+  "10627": {
+    "it": "Riso integrale a chicco lungo, cotto (include alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Riz complet à grain long, cuit (comprend des aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Arroz integral de grano largo, cocido (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Langkorn-Vollkornreis, gekocht (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Arroz integral de grão longo, cozido (inclui alimentos do programa de distribuição de alimentos do USDA)"
+  },
+  "10628": {
+    "it": "Riso integrale a chicco lungo, crudo (include alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Riz complet à grain long, cru (comprend des aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Arroz integral de grano largo, crudo (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Langkorn-Vollkornreis, roh (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Arroz integral de grão longo, cru (inclui alimentos do programa de distribuição de alimentos do USDA)"
+  },
+  "10629": {
+    "it": "Riso integrale a chicco medio, cotto (include alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Riz complet à grain moyen, cuit (comprend des aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Arroz integral de grano medio, cocido (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Mittelkorn-Vollkornreis, gekocht (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Arroz integral de grão médio, cozido (inclui alimentos do programa de distribuição de alimentos do USDA)"
   }
 }
