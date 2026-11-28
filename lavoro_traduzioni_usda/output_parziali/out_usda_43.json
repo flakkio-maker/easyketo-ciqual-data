@@ -698,5 +698,355 @@
     "es": "Atún y arroz con salsa de champiñones",
     "de": "Thunfisch und Reis mit Pilzsauce",
     "pt": "Atum e arroz com molho de cogumelos"
+  },
+  "12616": {
+    "it": "Tortino o polpetta di tonno",
+    "fr": "Gâteau ou galette de thon",
+    "es": "Pastel o tortita de atún",
+    "de": "Thunfischküchlein oder -patty",
+    "pt": "Bolinho ou hambúrguer de atum"
+  },
+  "12617": {
+    "it": "Sformato di tonno con verdure e salsa ai funghi, senza noodles",
+    "fr": "Gratin de thon aux légumes et sauce aux champignons, sans nouilles",
+    "es": "Cazuela de atún con verduras y salsa de champiñones, sin fideos",
+    "de": "Thunfischauflauf mit Gemüse und Pilzsauce, ohne Nudeln",
+    "pt": "Assado de atum com vegetais e molho de cogumelos, sem macarrão"
+  },
+  "12618": {
+    "it": "Sformato di tonno e noodles con salsa alla panna o bianca",
+    "fr": "Gratin de thon et nouilles avec sauce à la crème ou blanche",
+    "es": "Cazuela de atún y fideos con salsa de crema o blanca",
+    "de": "Thunfisch-Nudelauflauf mit Sahne- oder weißer Sauce",
+    "pt": "Assado de atum e macarrão com molho branco ou cremoso"
+  },
+  "12619": {
+    "it": "Sformato di tonno e noodles con salsa ai funghi",
+    "fr": "Gratin de thon et nouilles avec sauce aux champignons",
+    "es": "Cazuela de atún y fideos con salsa de champiñones",
+    "de": "Thunfisch-Nudelauflauf mit Pilzsauce",
+    "pt": "Assado de atum e macarrão com molho de cogumelos"
+  },
+  "12620": {
+    "it": "Sformato di tonno e noodles con verdure e salsa ai funghi",
+    "fr": "Gratin de thon et nouilles avec légumes et sauce aux champignons",
+    "es": "Cazuela de atún y fideos con verduras y salsa de champiñones",
+    "de": "Thunfisch-Nudelauflauf mit Gemüse und Pilzsauce",
+    "pt": "Assado de atum e macarrão com vegetais e molho de cogumelos"
+  },
+  "12621": {
+    "it": "Sformato di tonno e noodles con verdure, salsa alla panna o bianca",
+    "fr": "Gratin de thon et nouilles avec légumes, sauce à la crème ou blanche",
+    "es": "Cazuela de atún y fideos con verduras, salsa de crema o blanca",
+    "de": "Thunfisch-Nudelauflauf mit Gemüse, Sahne- oder weißer Sauce",
+    "pt": "Assado de atum e macarrão com vegetais, molho branco ou cremoso"
+  },
+  "12622": {
+    "it": "Sandwich con insalata di tonno su pane integrale",
+    "fr": "Sandwich à la salade de thon sur pain de blé",
+    "es": "Sándwich de ensalada de atún en pan de trigo",
+    "de": "Thunfischsalat-Sandwich auf Weizenbrot",
+    "pt": "Sanduíche de salada de atum no pão de trigo"
+  },
+  "12623": {
+    "it": "Sandwich con insalata di tonno su pane integrale, con formaggio",
+    "fr": "Sandwich à la salade de thon sur pain de blé, avec fromage",
+    "es": "Sándwich de ensalada de atún en pan de trigo, con queso",
+    "de": "Thunfischsalat-Sandwich auf Weizenbrot, mit Käse",
+    "pt": "Sanduíche de salada de atum no pão de trigo, com queijo"
+  },
+  "12624": {
+    "it": "Sandwich con insalata di tonno su pane bianco",
+    "fr": "Sandwich à la salade de thon sur pain blanc",
+    "es": "Sándwich de ensalada de atún en pan blanco",
+    "de": "Thunfischsalat-Sandwich auf Weißbrot",
+    "pt": "Sanduíche de salada de atum no pão branco"
+  },
+  "12625": {
+    "it": "Sandwich con insalata di tonno su pane bianco, con formaggio",
+    "fr": "Sandwich à la salade de thon sur pain blanc, avec fromage",
+    "es": "Sándwich de ensalada de atún en pan blanco, con queso",
+    "de": "Thunfischsalat-Sandwich auf Weißbrot, mit Käse",
+    "pt": "Sanduíche de salada de atum no pão branco, com queijo"
+  },
+  "12626": {
+    "it": "Wrap con insalata di tonno",
+    "fr": "Wrap à la salade de thon",
+    "es": "Wrap de ensalada de atún",
+    "de": "Thunfischsalat-Wrap",
+    "pt": "Wrap de salada de atum"
+  },
+  "12627": {
+    "it": "Insalata di tonno con formaggio",
+    "fr": "Salade de thon au fromage",
+    "es": "Ensalada de atún con queso",
+    "de": "Thunfischsalat mit Käse",
+    "pt": "Salada de atum com queijo"
+  },
+  "12628": {
+    "it": "Insalata di tonno con uovo",
+    "fr": "Salade de thon à l'œuf",
+    "es": "Ensalada de atún con huevo",
+    "de": "Thunfischsalat mit Ei",
+    "pt": "Salada de atum com ovo"
+  },
+  "12629": {
+    "it": "Insalata di tonno, preparata con qualsiasi tipo di condimento senza grassi",
+    "fr": "Salade de thon, préparée avec tout type de sauce sans matières grasses",
+    "es": "Ensalada de atún, preparada con cualquier tipo de aderezo sin grasa",
+    "de": "Thunfischsalat, mit beliebigem fettfreiem Dressing zubereitet",
+    "pt": "Salada de atum, preparada com qualquer tipo de molho sem gordura"
+  },
+  "12630": {
+    "it": "Insalata di tonno, preparata con condimento cremoso",
+    "fr": "Salade de thon, préparée avec une sauce crémeuse",
+    "es": "Ensalada de atún, preparada con aderezo cremoso",
+    "de": "Thunfischsalat, mit cremigem Dressing zubereitet",
+    "pt": "Salada de atum, preparada com molho cremoso"
+  },
+  "12631": {
+    "it": "Insalata di tonno, preparata con condimento italiano",
+    "fr": "Salade de thon, préparée avec une sauce italienne",
+    "es": "Ensalada de atún, preparada con aderezo italiano",
+    "de": "Thunfischsalat, mit italienischem Dressing zubereitet",
+    "pt": "Salada de atum, preparada com molho italiano"
+  },
+  "12632": {
+    "it": "Insalata di tonno, preparata con condimento cremoso light",
+    "fr": "Salade de thon, préparée avec une sauce crémeuse allégée",
+    "es": "Ensalada de atún, preparada con aderezo cremoso light",
+    "de": "Thunfischsalat, mit leichtem cremigem Dressing zubereitet",
+    "pt": "Salada de atum, preparada com molho cremoso light"
+  },
+  "12633": {
+    "it": "Insalata di tonno, preparata con condimento italiano light",
+    "fr": "Salade de thon, préparée avec une sauce italienne allégée",
+    "es": "Ensalada de atún, preparada con aderezo italiano light",
+    "de": "Thunfischsalat, mit leichtem italienischem Dressing zubereitet",
+    "pt": "Salada de atum, preparada com molho italiano light"
+  },
+  "12634": {
+    "it": "Insalata di tonno, preparata con maionese light",
+    "fr": "Salade de thon, préparée avec mayonnaise allégée",
+    "es": "Ensalada de atún, preparada con mayonesa light",
+    "de": "Thunfischsalat, mit leichter Mayonnaise zubereitet",
+    "pt": "Salada de atum, preparada com maionese light"
+  },
+  "12635": {
+    "it": "Insalata di tonno, preparata con condimento per insalata tipo maionese light",
+    "fr": "Salade de thon, préparée avec une sauce à salade de type mayonnaise allégée",
+    "es": "Ensalada de atún, preparada con aderezo para ensalada tipo mayonesa light",
+    "de": "Thunfischsalat, mit leichtem mayonnaiseartigem Salatdressing zubereitet",
+    "pt": "Salada de atum, preparada com molho para salada tipo maionese light"
+  },
+  "12636": {
+    "it": "Insalata di tonno, preparata con maionese",
+    "fr": "Salade de thon, préparée avec mayonnaise",
+    "es": "Ensalada de atún, preparada con mayonesa",
+    "de": "Thunfischsalat, mit Mayonnaise zubereitet",
+    "pt": "Salada de atum, preparada com maionese"
+  },
+  "12637": {
+    "it": "Insalata di tonno, preparata con condimento per insalata tipo maionese",
+    "fr": "Salade de thon, préparée avec une sauce à salade de type mayonnaise",
+    "es": "Ensalada de atún, preparada con aderezo para ensalada tipo mayonesa",
+    "de": "Thunfischsalat, mit mayonnaiseartigem Salatdressing zubereitet",
+    "pt": "Salada de atum, preparada com molho para salada tipo maionese"
+  },
+  "12638": {
+    "it": "Tonno con salsa alla panna o bianca",
+    "fr": "Thon avec sauce à la crème ou blanche",
+    "es": "Atún con salsa de crema o blanca",
+    "de": "Thunfisch mit Sahne- oder weißer Sauce",
+    "pt": "Atum com molho branco ou cremoso"
+  },
+  "12639": {
+    "it": "Tonno ahi o pinna gialla, surgelato, pescato in natura",
+    "fr": "Thon ahi ou albacore, surgelé, pêché à l'état sauvage",
+    "es": "Atún ahi o de aleta amarilla, congelado, capturado en estado silvestre",
+    "de": "Ahi- oder Gelbflossenthunfisch, tiefgekühlt, wild gefangen",
+    "pt": "Atum ahi ou albacora, congelado, capturado na natureza"
+  },
+  "12640": {
+    "it": "Tacchino e sugo, surgelati",
+    "fr": "Dinde et sauce brune, surgelées",
+    "es": "Pavo y salsa de carne, congelados",
+    "de": "Pute und Bratensauce, tiefgekühlt",
+    "pt": "Peru e molho de carne, congelados"
+  },
+  "12641": {
+    "it": "Sandwich con tacchino e prosciutto su pane integrale",
+    "fr": "Sandwich à la dinde et au jambon sur pain de blé",
+    "es": "Sándwich de pavo y jamón en pan de trigo",
+    "de": "Puten-Schinken-Sandwich auf Weizenbrot",
+    "pt": "Sanduíche de peru e presunto no pão de trigo"
+  },
+  "12642": {
+    "it": "Sandwich con tacchino e prosciutto su pane integrale, con formaggio",
+    "fr": "Sandwich à la dinde et au jambon sur pain de blé, avec fromage",
+    "es": "Sándwich de pavo y jamón en pan de trigo, con queso",
+    "de": "Puten-Schinken-Sandwich auf Weizenbrot, mit Käse",
+    "pt": "Sanduíche de peru e presunto no pão de trigo, com queijo"
+  },
+  "12643": {
+    "it": "Sandwich con tacchino e prosciutto su pane bianco",
+    "fr": "Sandwich à la dinde et au jambon sur pain blanc",
+    "es": "Sándwich de pavo y jamón en pan blanco",
+    "de": "Puten-Schinken-Sandwich auf Weißbrot",
+    "pt": "Sanduíche de peru e presunto no pão branco"
+  },
+  "12644": {
+    "it": "Sandwich con tacchino e prosciutto su pane bianco, con formaggio",
+    "fr": "Sandwich à la dinde et au jambon sur pain blanc, avec fromage",
+    "es": "Sándwich de pavo y jamón en pan blanco, con queso",
+    "de": "Puten-Schinken-Sandwich auf Weißbrot, mit Käse",
+    "pt": "Sanduíche de peru e presunto no pão branco, com queijo"
+  },
+  "12645": {
+    "it": "Sandwich o sub con tacchino e prosciutto, ristorante",
+    "fr": "Sandwich ou sous-marin à la dinde et au jambon, restaurant",
+    "es": "Sándwich o bocadillo de pavo y jamón, restaurante",
+    "de": "Puten-Schinken-Sandwich oder Sub, Restaurant",
+    "pt": "Sanduíche ou sub de peru e presunto, restaurante"
+  },
+  "12646": {
+    "it": "Sandwich o sub con tacchino e prosciutto, con formaggio, ristorante",
+    "fr": "Sandwich ou sous-marin à la dinde et au jambon, avec fromage, restaurant",
+    "es": "Sándwich o bocadillo de pavo y jamón, con queso, restaurante",
+    "de": "Puten-Schinken-Sandwich oder Sub, mit Käse, Restaurant",
+    "pt": "Sanduíche ou sub de peru e presunto, com queijo, restaurante"
+  },
+  "12647": {
+    "it": "Bacon di tacchino, cotto",
+    "fr": "Bacon de dinde, cuit",
+    "es": "Tocino de pavo, cocido",
+    "de": "Puten-Bacon, gegart",
+    "pt": "Bacon de peru, cozido"
+  },
+  "12648": {
+    "it": "Bacon di tacchino, a ridotto contenuto di sodio, cotto",
+    "fr": "Bacon de dinde, à teneur réduite en sodium, cuit",
+    "es": "Tocino de pavo, con contenido reducido de sodio, cocido",
+    "de": "Puten-Bacon, natriumreduziert, gegart",
+    "pt": "Bacon de peru, com teor reduzido de sódio, cozido"
+  },
+  "12649": {
+    "it": "Petto di tacchino, a basso contenuto di sale, preconfezionato o da gastronomia, affettato",
+    "fr": "Poitrine de dinde, pauvre en sel, préemballée ou de charcuterie, en tranches",
+    "es": "Pechuga de pavo, baja en sal, preenvasada o de charcutería, en lonchas",
+    "de": "Putenbrust, salzarm, vorverpackt oder aus der Feinkosttheke, Aufschnitt",
+    "pt": "Peito de peru, com baixo teor de sal, pré-embalado ou de delicatessen, fatiado"
+  },
+  "12650": {
+    "it": "Petto di tacchino, pre-irrorato, carne e pelle, cotto, arrosto",
+    "fr": "Poitrine de dinde, pré-arrosée, viande et peau, cuite, rôtie",
+    "es": "Pechuga de pavo, preinyectada, carne y piel, cocida, asada",
+    "de": "Putenbrust, vorgewürzt/injiziert, Fleisch und Haut, gegart, gebraten",
+    "pt": "Peito de peru, pré-injetado, carne e pele, cozido, assado"
+  },
+  "12651": {
+    "it": "Petto di tacchino, affettato, preconfezionato",
+    "fr": "Poitrine de dinde, en tranches, préemballée",
+    "es": "Pechuga de pavo, en lonchas, preenvasada",
+    "de": "Putenbrust, in Scheiben, vorverpackt",
+    "pt": "Peito de peru, fatiado, pré-embalado"
+  },
+  "12652": {
+    "it": "Tacchino intero, carne chiara, carne e pelle, con soluzione aggiunta, cotto, arrosto",
+    "fr": "Dinde entière, viande blanche, viande et peau, avec solution ajoutée, cuite, rôtie",
+    "es": "Pavo entero, carne clara, carne y piel, con solución añadida, cocido, asado",
+    "de": "Ganze Pute, helles Fleisch, Fleisch und Haut, mit zugesetzter Lösung, gegart, gebraten",
+    "pt": "Peru inteiro, carne clara, carne e pele, com solução adicionada, cozido, assado"
+  },
+  "12653": {
+    "it": "Tacchino intero, carne chiara, carne e pelle, con soluzione aggiunta, crudo",
+    "fr": "Dinde entière, viande blanche, viande et peau, avec solution ajoutée, crue",
+    "es": "Pavo entero, carne clara, carne y piel, con solución añadida, crudo",
+    "de": "Ganze Pute, helles Fleisch, Fleisch und Haut, mit zugesetzter Lösung, roh",
+    "pt": "Peru inteiro, carne clara, carne e pele, com solução adicionada, cru"
+  },
+  "12654": {
+    "it": "Tacchino intero, carne chiara, solo carne, con soluzione aggiunta, cotto, arrosto",
+    "fr": "Dinde entière, viande blanche, viande seule, avec solution ajoutée, cuite, rôtie",
+    "es": "Pavo entero, carne clara, solo carne, con solución añadida, cocido, asado",
+    "de": "Ganze Pute, helles Fleisch, nur Fleisch, mit zugesetzter Lösung, gegart, gebraten",
+    "pt": "Peru inteiro, carne clara, apenas carne, com solução adicionada, cozido, assado"
+  },
+  "12655": {
+    "it": "Tacchino intero, carne chiara, solo carne, con soluzione aggiunta, crudo",
+    "fr": "Dinde entière, viande blanche, viande seule, avec solution ajoutée, crue",
+    "es": "Pavo entero, carne clara, solo carne, con solución añadida, crudo",
+    "de": "Ganze Pute, helles Fleisch, nur Fleisch, mit zugesetzter Lösung, roh",
+    "pt": "Peru inteiro, carne clara, apenas carne, com solução adicionada, cru"
+  },
+  "12656": {
+    "it": "Prosciutto di tacchino, preconfezionato o da gastronomia, affettato",
+    "fr": "Jambon de dinde, préemballé ou de charcuterie, en tranches",
+    "es": "Jamón de pavo, preenvasado o de charcutería, en lonchas",
+    "de": "Putenschinken, vorverpackt oder aus der Feinkosttheke, Aufschnitt",
+    "pt": "Presunto de peru, pré-embalado ou de delicatessen, fatiado"
+  },
+  "12657": {
+    "it": "Tacchino, carne chiara o scura, stufato, pelle consumata",
+    "fr": "Dinde, viande blanche ou brune, mijotée, peau consommée",
+    "es": "Pavo, carne clara u oscura, guisado, con piel consumida",
+    "de": "Pute, helles oder dunkles Fleisch, geschmort, Haut mitgegessen",
+    "pt": "Peru, carne clara ou escura, ensopado, pele consumida"
+  },
+  "12658": {
+    "it": "Salsiccia di tacchino o pollo e maiale",
+    "fr": "Saucisse de dinde ou de poulet et de porc",
+    "es": "Salchicha de pavo o pollo y cerdo",
+    "de": "Puten- oder Hähnchen-Schweine-Wurst",
+    "pt": "Linguiça de peru ou frango e porco"
+  },
+  "12659": {
+    "it": "Burger di tacchino o pollo, su panino integrale",
+    "fr": "Burger de dinde ou de poulet, sur pain complet",
+    "es": "Hamburguesa de pavo o pollo, en pan integral",
+    "de": "Puten- oder Hähnchenburger auf Vollkornbrötchen",
+    "pt": "Hambúrguer de peru ou frango, no pão integral"
+  },
+  "12660": {
+    "it": "Burger di tacchino o pollo, su panino bianco",
+    "fr": "Burger de dinde ou de poulet, sur pain blanc",
+    "es": "Hamburguesa de pavo o pollo, en pan blanco",
+    "de": "Puten- oder Hähnchenburger auf Weißbrötchen",
+    "pt": "Hambúrguer de peru ou frango, no pão branco"
+  },
+  "12661": {
+    "it": "Salsiccia di tacchino o pollo",
+    "fr": "Saucisse de dinde ou de poulet",
+    "es": "Salchicha de pavo o pollo",
+    "de": "Puten- oder Hähnchenwurst",
+    "pt": "Linguiça de peru ou frango"
+  },
+  "12662": {
+    "it": "Salsiccia di tacchino o pollo, a ridotto contenuto di sodio",
+    "fr": "Saucisse de dinde ou de poulet, à teneur réduite en sodium",
+    "es": "Salchicha de pavo o pollo, con contenido reducido de sodio",
+    "de": "Puten- oder Hähnchenwurst, natriumreduziert",
+    "pt": "Linguiça de peru ou frango, com teor reduzido de sódio"
+  },
+  "12663": {
+    "it": "Torta salata di tacchino, piatto pronto surgelato",
+    "fr": "Tourte à la dinde, plat préparé surgelé",
+    "es": "Pastel de pavo, plato preparado congelado",
+    "de": "Puten-Pot-Pie, tiefgekühltes Fertiggericht",
+    "pt": "Torta salgada de peru, refeição congelada"
+  },
+  "12664": {
+    "it": "Arrosto di tacchino, disossato, surgelato, condito, carne chiara e scura, crudo",
+    "fr": "Rôti de dinde, désossé, surgelé, assaisonné, viande blanche et brune, cru",
+    "es": "Asado de pavo, deshuesado, congelado, sazonado, carne clara y oscura, crudo",
+    "de": "Putenbraten, ausgelöst, tiefgekühlt, gewürzt, helles und dunkles Fleisch, roh",
+    "pt": "Assado de peru, desossado, congelado, temperado, carne clara e escura, cru"
+  },
+  "12665": {
+    "it": "Sandwich di tacchino su pane integrale",
+    "fr": "Sandwich à la dinde sur pain de blé",
+    "es": "Sándwich de pavo en pan de trigo",
+    "de": "Putensandwich auf Weizenbrot",
+    "pt": "Sanduíche de peru no pão de trigo"
   }
 }
