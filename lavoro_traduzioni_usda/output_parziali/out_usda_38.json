@@ -1398,5 +1398,355 @@
     "es": "Pollo con sésamo",
     "de": "Sesamhähnchen",
     "pt": "Frango com gergelim"
+  },
+  "11226": {
+    "it": "Condimento al sesamo",
+    "fr": "Sauce au sésame",
+    "es": "Aderezo de sésamo",
+    "de": "Sesamdressing",
+    "pt": "Molho de gergelim"
+  },
+  "11227": {
+    "it": "Condimento al sesamo, light",
+    "fr": "Sauce au sésame, allégée",
+    "es": "Aderezo de sésamo, light",
+    "de": "Sesamdressing, leicht",
+    "pt": "Molho de gergelim, light"
+  },
+  "11228": {
+    "it": "Olio di sesamo",
+    "fr": "Huile de sésame",
+    "es": "Aceite de sésamo",
+    "de": "Sesamöl",
+    "pt": "Óleo de gergelim"
+  },
+  "11229": {
+    "it": "Semi di sesamo",
+    "fr": "Graines de sésame",
+    "es": "Semillas de sésamo",
+    "de": "Sesamsamen",
+    "pt": "Sementes de gergelim"
+  },
+  "11230": {
+    "it": "Fiore di sesbania, cotto, al vapore, con sale",
+    "fr": "Fleur de sesbania, cuite à la vapeur, avec sel",
+    "es": "Flor de sesbania, cocida al vapor, con sal",
+    "de": "Sesbanienblüte, gedämpft, mit Salz",
+    "pt": "Flor de sesbânia, cozida no vapor, com sal"
+  },
+  "11231": {
+    "it": "Fiore di sesbania, cotto, al vapore, senza sale",
+    "fr": "Fleur de sesbania, cuite à la vapeur, sans sel",
+    "es": "Flor de sesbania, cocida al vapor, sin sal",
+    "de": "Sesbanienblüte, gedämpft, ohne Salz",
+    "pt": "Flor de sesbânia, cozida no vapor, sem sal"
+  },
+  "11232": {
+    "it": "Fiore di sesbania, crudo",
+    "fr": "Fleur de sesbania, crue",
+    "es": "Flor de sesbania, cruda",
+    "de": "Sesbanienblüte, roh",
+    "pt": "Flor de sesbânia, crua"
+  },
+  "11233": {
+    "it": "Seven and Seven",
+    "fr": "Seven and Seven",
+    "es": "Seven and Seven",
+    "de": "Seven and Seven",
+    "pt": "Seven and Seven"
+  },
+  "11234": {
+    "it": "Insalata a sette strati, insalata di lattuga preparata con cipolla, sedano, peperone verde, piselli, maionese, formaggio, uova e/o bacon",
+    "fr": "Salade à sept couches, salade de laitue préparée avec oignon, céleri, poivron vert, pois, mayonnaise, fromage, œufs et/ou bacon",
+    "es": "Ensalada de siete capas, ensalada de lechuga preparada con cebolla, apio, pimiento verde, guisantes, mayonesa, queso, huevos y/o tocino",
+    "de": "Sieben-Schichten-Salat, Blattsalat mit Zwiebeln, Sellerie, grüner Paprika, Erbsen, Mayonnaise, Käse, Eiern und/oder Speck",
+    "pt": "Salada de sete camadas, salada de alface preparada com cebola, aipo, pimentão verde, ervilhas, maionese, queijo, ovos e/ou bacon"
+  },
+  "11235": {
+    "it": "Frullato, fast food, vaniglia",
+    "fr": "Milk-shake, restauration rapide, vanille",
+    "es": "Batido, comida rápida, vainilla",
+    "de": "Shake, Fast Food, Vanille",
+    "pt": "Milk-shake, fast-food, baunilha"
+  },
+  "11236": {
+    "it": "Scalogni, liofilizzati",
+    "fr": "Échalotes, lyophilisées",
+    "es": "Chalotas, liofilizadas",
+    "de": "Schalotten, gefriergetrocknet",
+    "pt": "Chalotas, liofilizadas"
+  },
+  "11237": {
+    "it": "Scalogni, crudi",
+    "fr": "Échalotes, crues",
+    "es": "Chalotas, crudas",
+    "de": "Schalotten, roh",
+    "pt": "Chalotas, cruas"
+  },
+  "11238": {
+    "it": "Molluschi e noodles con salsa a base di pomodoro",
+    "fr": "Mollusques et nouilles avec sauce à base de tomate",
+    "es": "Mariscos y fideos con salsa a base de tomate",
+    "de": "Meeresfrüchte und Nudeln mit Tomatensauce",
+    "pt": "Moluscos e macarrão com molho à base de tomate"
+  },
+  "11239": {
+    "it": "Mix di molluschi e verdure escluse carote, broccoli e verdure a foglia verde scuro; senza patate, salsa ai funghi",
+    "fr": "Mélange de mollusques et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, sauce aux champignons",
+    "es": "Mezcla de mariscos y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, salsa de champiñones",
+    "de": "Meeresfrüchtemischung und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, Pilzsauce",
+    "pt": "Mistura de moluscos e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, molho de cogumelos"
+  },
+  "11240": {
+    "it": "Mix di molluschi e verdure escluse carote, broccoli e verdure a foglia verde scuro; senza patate, salsa a base di soia",
+    "fr": "Mélange de mollusques et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, sauce à base de soja",
+    "es": "Mezcla de mariscos y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, salsa a base de soja",
+    "de": "Meeresfrüchtemischung und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, Sojasauce",
+    "pt": "Mistura de moluscos e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, molho à base de soja"
+  },
+  "11241": {
+    "it": "Mix di molluschi e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, salsa ai funghi",
+    "fr": "Mélange de mollusques et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, sauce aux champignons",
+    "es": "Mezcla de mariscos y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, salsa de champiñones",
+    "de": "Meeresfrüchtemischung und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, Pilzsauce",
+    "pt": "Mistura de moluscos e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, molho de cogumelos"
+  },
+  "11242": {
+    "it": "Mix di molluschi e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, salsa a base di soia",
+    "fr": "Mélange de mollusques et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, sauce à base de soja",
+    "es": "Mezcla de mariscos y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, salsa a base de soja",
+    "de": "Meeresfrüchtemischung und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, Sojasauce",
+    "pt": "Mistura de moluscos e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, molho à base de soja"
+  },
+  "11243": {
+    "it": "Molluschi, non ulteriormente specificati",
+    "fr": "Mollusques, non précisés",
+    "es": "Mariscos, no especificados",
+    "de": "Meeresfrüchte, nicht näher bezeichnet",
+    "pt": "Moluscos, não especificados"
+  },
+  "11244": {
+    "it": "Shepherd's pie",
+    "fr": "Hachis parmentier",
+    "es": "Pastel de carne y puré de papa",
+    "de": "Shepherd's Pie",
+    "pt": "Torta de carne com purê de batata"
+  },
+  "11245": {
+    "it": "Sorbetto, tutti i gusti",
+    "fr": "Sorbet, toutes saveurs",
+    "es": "Sorbete, todos los sabores",
+    "de": "Sorbet, alle Geschmacksrichtungen",
+    "pt": "Sorvete de fruta, todos os sabores"
+  },
+  "11246": {
+    "it": "Sorbetto all'arancia",
+    "fr": "Sorbet à l'orange",
+    "es": "Sorbete de naranja",
+    "de": "Orangensorbet",
+    "pt": "Sorvete de laranja"
+  },
+  "11247": {
+    "it": "Shirley Temple",
+    "fr": "Shirley Temple",
+    "es": "Shirley Temple",
+    "de": "Shirley Temple",
+    "pt": "Shirley Temple"
+  },
+  "11248": {
+    "it": "Grasso alimentare per panificazione, olio di soia (idrogenato) e semi di cotone",
+    "fr": "Matière grasse de boulangerie, huile de soja (hydrogénée) et coton",
+    "es": "Grasa para panificación, aceite de soja (hidrogenado) y semilla de algodón",
+    "de": "Backfett, Sojaöl (gehärtet) und Baumwollsamen",
+    "pt": "Gordura para panificação, óleo de soja (hidrogenado) e algodão"
+  },
+  "11249": {
+    "it": "Grasso alimentare per preparati per torte, olio di soia (idrogenato) e semi di cotone (idrogenato)",
+    "fr": "Matière grasse pour préparation à gâteau, huile de soja (hydrogénée) et coton (hydrogéné)",
+    "es": "Grasa para mezcla de pastel, aceite de soja (hidrogenado) y semilla de algodón (hidrogenada)",
+    "de": "Fett für Kuchenmischungen, Sojaöl (gehärtet) und Baumwollsamenöl (gehärtet)",
+    "pt": "Gordura para mistura de bolo, óleo de soja (hidrogenado) e algodão (hidrogenado)"
+  },
+  "11250": {
+    "it": "Grasso alimentare per confetteria, cocco (idrogenato) e/o palmisto (idrogenato)",
+    "fr": "Matière grasse de confiserie, noix de coco (hydrogénée) et/ou palmiste (hydrogéné)",
+    "es": "Grasa para confitería, coco (hidrogenado) y/o palmiste (hidrogenado)",
+    "de": "Süßwarenfett, Kokos (gehärtet) und/oder Palmkern (gehärtet)",
+    "pt": "Gordura para confeitaria, coco (hidrogenado) e/ou palmiste (hidrogenado)"
+  },
+  "11251": {
+    "it": "Grasso per frittura (uso intensivo), sego bovino e semi di cotone",
+    "fr": "Matière grasse de friture (usage intensif), suif de bœuf et coton",
+    "es": "Grasa para freír (uso intensivo), sebo de res y semilla de algodón",
+    "de": "Frittierfett (für hohe Belastung), Rindertalg und Baumwollsamenöl",
+    "pt": "Gordura para fritura (uso intenso), sebo bovino e algodão"
+  },
+  "11252": {
+    "it": "Grasso per frittura (uso intensivo), palma (idrogenata)",
+    "fr": "Matière grasse de friture (usage intensif), palme (hydrogénée)",
+    "es": "Grasa para freír (uso intensivo), palma (hidrogenada)",
+    "de": "Frittierfett (für hohe Belastung), Palmöl (gehärtet)",
+    "pt": "Gordura para fritura (uso intenso), palma (hidrogenada)"
+  },
+  "11253": {
+    "it": "Grasso per frittura (uso intensivo), soia (idrogenata), linoleico (meno dell'1%)",
+    "fr": "Matière grasse de friture (usage intensif), soja (hydrogénée), linoléique (moins de 1 %)",
+    "es": "Grasa para freír (uso intensivo), soja (hidrogenada), linoleico (menos del 1 %)",
+    "de": "Frittierfett (für hohe Belastung), Soja (gehärtet), Linolsäure (unter 1 %)",
+    "pt": "Gordura para fritura (uso intenso), soja (hidrogenada), linoleico (menos de 1%)"
+  },
+  "11254": {
+    "it": "Grasso alimentare domestico, soia (idrogenata) e palma",
+    "fr": "Matière grasse ménagère, soja (hydrogénée) et palme",
+    "es": "Grasa doméstica, soja (hidrogenada) y palma",
+    "de": "Haushaltsfett, Soja (gehärtet) und Palmöl",
+    "pt": "Gordura doméstica, soja (hidrogenada) e palma"
+  },
+  "11255": {
+    "it": "Grasso alimentare industriale, strutto e olio vegetale",
+    "fr": "Matière grasse industrielle, saindoux et huile végétale",
+    "es": "Grasa industrial, manteca de cerdo y aceite vegetal",
+    "de": "Industrielles Fett, Schmalz und Pflanzenöl",
+    "pt": "Gordura industrial, banha e óleo vegetal"
+  },
+  "11256": {
+    "it": "Grasso alimentare industriale, soia (idrogenata) e semi di cotone",
+    "fr": "Matière grasse industrielle, soja (hydrogénée) et coton",
+    "es": "Grasa industrial, soja (hidrogenada) y semilla de algodón",
+    "de": "Industrielles Fett, Soja (gehärtet) und Baumwollsamenöl",
+    "pt": "Gordura industrial, soja (hidrogenada) e algodão"
+  },
+  "11257": {
+    "it": "Grasso alimentare per confetteria, palma frazionata",
+    "fr": "Matière grasse de confiserie, palme fractionnée",
+    "es": "Grasa para confitería, palma fraccionada",
+    "de": "Süßwarenfett, fraktioniertes Palmöl",
+    "pt": "Gordura para confeitaria, palma fracionada"
+  },
+  "11258": {
+    "it": "Grasso alimentare domestico, strutto e olio vegetale",
+    "fr": "Matière grasse ménagère, saindoux et huile végétale",
+    "es": "Grasa doméstica, manteca de cerdo y aceite vegetal",
+    "de": "Haushaltsfett, Schmalz und Pflanzenöl",
+    "pt": "Gordura doméstica, banha e óleo vegetal"
+  },
+  "11259": {
+    "it": "Grasso alimentare domestico, soia (parzialmente idrogenata) e semi di cotone (parzialmente idrogenati)",
+    "fr": "Matière grasse ménagère, soja (partiellement hydrogénée) et coton (partiellement hydrogéné)",
+    "es": "Grasa doméstica, soja (parcialmente hidrogenada) y semilla de algodón (parcialmente hidrogenada)",
+    "de": "Haushaltsfett, Soja (teilweise gehärtet) und Baumwollsamenöl (teilweise gehärtet)",
+    "pt": "Gordura doméstica, soja (parcialmente hidrogenada) e algodão (parcialmente hidrogenado)"
+  },
+  "11260": {
+    "it": "Grasso alimentare industriale, soia (parzialmente idrogenata) e mais, per frittura",
+    "fr": "Matière grasse industrielle, soja (partiellement hydrogénée) et maïs, pour friture",
+    "es": "Grasa industrial, soja (parcialmente hidrogenada) y maíz, para freír",
+    "de": "Industrielles Fett, Soja (teilweise gehärtet) und Mais, zum Frittieren",
+    "pt": "Gordura industrial, soja (parcialmente hidrogenada) e milho, para fritura"
+  },
+  "11261": {
+    "it": "Grasso alimentare industriale, soia (parzialmente idrogenata), per prodotti da forno e confetteria",
+    "fr": "Matière grasse industrielle, soja (partiellement hydrogénée), pour pâtisserie et confiserie",
+    "es": "Grasa industrial, soja (parcialmente hidrogenada), para hornear y confitería",
+    "de": "Industrielles Fett, Soja (teilweise gehärtet), zum Backen und für Süßwaren",
+    "pt": "Gordura industrial, soja (parcialmente hidrogenada), para panificação e confeitaria"
+  },
+  "11262": {
+    "it": "Grasso alimentare industriale, soia (parzialmente idrogenata), liquido versabile per frittura",
+    "fr": "Matière grasse industrielle, soja (partiellement hydrogénée), liquide versable pour friture",
+    "es": "Grasa industrial, soja (parcialmente hidrogenada), líquido vertible para freír",
+    "de": "Industrielles Fett, Soja (teilweise gehärtet), flüssiges Frittierfett zum Ausgießen",
+    "pt": "Gordura industrial, soja (parcialmente hidrogenada), líquido para fritura"
+  },
+  "11263": {
+    "it": "Grasso alimentare multiuso, soia (idrogenata) e palma (idrogenata)",
+    "fr": "Matière grasse polyvalente, soja (hydrogénée) et palme (hydrogénée)",
+    "es": "Grasa multiuso, soja (hidrogenada) y palma (hidrogenada)",
+    "de": "Mehrzweckfett, Soja (gehärtet) und Palmöl (gehärtet)",
+    "pt": "Gordura multiuso, soja (hidrogenada) e palma (hidrogenada)"
+  },
+  "11264": {
+    "it": "Grasso alimentare, origine vegetale o animale non specificata",
+    "fr": "Matière grasse, origine végétale ou animale non précisée",
+    "es": "Grasa, origen vegetal o animal no especificado",
+    "de": "Fett, pflanzlichen oder tierischen Ursprungs nicht angegeben",
+    "pt": "Gordura, origem vegetal ou animal não especificada"
+  },
+  "11265": {
+    "it": "Grasso alimentare speciale per prodotti da forno, soia (idrogenata), palma e semi di cotone",
+    "fr": "Matière grasse spéciale pour pâtisserie, soja (hydrogénée), palme et coton",
+    "es": "Grasa especial para hornear, soja (hidrogenada), palma y semilla de algodón",
+    "de": "Spezialfett zum Backen, Soja (gehärtet), Palmöl und Baumwollsamenöl",
+    "pt": "Gordura especial para panificação, soja (hidrogenada), palma e algodão"
+  },
+  "11266": {
+    "it": "Grasso alimentare speciale per torte e glasse, soia (idrogenata)",
+    "fr": "Matière grasse spéciale pour gâteaux et glaçages, soja (hydrogénée)",
+    "es": "Grasa especial para pasteles y glaseados, soja (hidrogenada)",
+    "de": "Spezialfett für Kuchen und Glasuren, Soja (gehärtet)",
+    "pt": "Gordura especial para bolos e coberturas, soja (hidrogenada)"
+  },
+  "11267": {
+    "it": "Grasso alimentare vegetale domestico, miscela",
+    "fr": "Matière grasse végétale ménagère, mélange",
+    "es": "Grasa vegetal doméstica, mezcla",
+    "de": "Pflanzliches Haushaltsfett, Mischung",
+    "pt": "Gordura vegetal doméstica, mistura"
+  },
+  "11268": {
+    "it": "Gamberi e noodles con salsa al formaggio",
+    "fr": "Crevettes et nouilles avec sauce au fromage",
+    "es": "Camarones y fideos con salsa de queso",
+    "de": "Garnelen und Nudeln mit Käsesauce",
+    "pt": "Camarão e macarrão com molho de queijo"
+  },
+  "11269": {
+    "it": "Gamberi e noodles con salsa alla panna o bianca",
+    "fr": "Crevettes et nouilles avec sauce à la crème ou blanche",
+    "es": "Camarones y fideos con salsa de crema o blanca",
+    "de": "Garnelen und Nudeln mit Sahne- oder weißer Sauce",
+    "pt": "Camarão e macarrão com molho branco ou cremoso"
+  },
+  "11270": {
+    "it": "Gamberi e noodles con sugo",
+    "fr": "Crevettes et nouilles avec sauce brune",
+    "es": "Camarones y fideos con salsa de carne",
+    "de": "Garnelen und Nudeln mit Bratensauce",
+    "pt": "Camarão e macarrão com molho de carne"
+  },
+  "11271": {
+    "it": "Gamberi e noodles con salsa ai funghi",
+    "fr": "Crevettes et nouilles avec sauce aux champignons",
+    "es": "Camarones y fideos con salsa de champiñones",
+    "de": "Garnelen und Nudeln mit Pilzsauce",
+    "pt": "Camarão e macarrão com molho de cogumelos"
+  },
+  "11272": {
+    "it": "Gamberi e noodles con salsa a base di soia",
+    "fr": "Crevettes et nouilles avec sauce à base de soja",
+    "es": "Camarones y fideos con salsa a base de soja",
+    "de": "Garnelen und Nudeln mit Sojasauce",
+    "pt": "Camarão e macarrão com molho à base de soja"
+  },
+  "11273": {
+    "it": "Gamberi e noodles con salsa di pomodoro",
+    "fr": "Crevettes et nouilles avec sauce tomate",
+    "es": "Camarones y fideos con salsa de tomate",
+    "de": "Garnelen und Nudeln mit Tomatensauce",
+    "pt": "Camarão e macarrão com molho de tomate"
+  },
+  "11274": {
+    "it": "Gamberi e noodles, senza salsa",
+    "fr": "Crevettes et nouilles, sans sauce",
+    "es": "Camarones y fideos, sin salsa",
+    "de": "Garnelen und Nudeln, ohne Sauce",
+    "pt": "Camarão e macarrão, sem molho"
+  },
+  "11275": {
+    "it": "Gamberi e verdure escluse carote, broccoli e verdure a foglia verde scuro; senza patate, senza salsa",
+    "fr": "Crevettes et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, sans sauce",
+    "es": "Camarones y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, sin salsa",
+    "de": "Garnelen und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, ohne Sauce",
+    "pt": "Camarão e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, sem molho"
   }
 }
