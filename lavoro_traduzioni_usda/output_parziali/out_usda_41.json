@@ -1048,5 +1048,355 @@
     "es": "Mollejas guisadas, al estilo puertorriqueño",
     "de": "Geschmorte Hühnermägen, puertoricanische Art",
     "pt": "Moelas ensopadas, ao estilo porto-riquenho"
+  },
+  "12070": {
+    "it": "Capra stufata, stile portoricano",
+    "fr": "Chèvre mijotée, à la portoricaine",
+    "es": "Cabra guisada, al estilo puertorriqueño",
+    "de": "Geschmortes Ziegenfleisch, puertoricanische Art",
+    "pt": "Cabra ensopada, ao estilo porto-riquenho"
+  },
+  "12071": {
+    "it": "Piedini di maiale stufati, stile portoricano",
+    "fr": "Pieds de porc mijotés, à la portoricaine",
+    "es": "Manitas de cerdo guisadas, al estilo puertorriqueño",
+    "de": "Geschmorte Schweinefüße, puertoricanische Art",
+    "pt": "Pés de porco ensopados, ao estilo porto-riquenho"
+  },
+  "12072": {
+    "it": "Maiale stufato, stile portoricano",
+    "fr": "Porc mijoté, à la portoricaine",
+    "es": "Cerdo guisado, al estilo puertorriqueño",
+    "de": "Geschmortes Schweinefleisch, puertoricanische Art",
+    "pt": "Porco ensopado, ao estilo porto-riquenho"
+  },
+  "12073": {
+    "it": "Patate stufate",
+    "fr": "Pommes de terre mijotées",
+    "es": "Papas guisadas",
+    "de": "Geschmorte Kartoffeln",
+    "pt": "Batatas ensopadas"
+  },
+  "12074": {
+    "it": "Patate stufate con pomodori",
+    "fr": "Pommes de terre mijotées avec tomates",
+    "es": "Papas guisadas con tomates",
+    "de": "Geschmorte Kartoffeln mit Tomaten",
+    "pt": "Batatas ensopadas com tomates"
+  },
+  "12075": {
+    "it": "Patate stufate, stile portoricano",
+    "fr": "Pommes de terre mijotées, à la portoricaine",
+    "es": "Papas guisadas, al estilo puertorriqueño",
+    "de": "Geschmorte Kartoffeln, puertoricanische Art",
+    "pt": "Batatas ensopadas, ao estilo porto-riquenho"
+  },
+  "12076": {
+    "it": "Coniglio stufato, stile portoricano",
+    "fr": "Lapin mijoté, à la portoricaine",
+    "es": "Conejo guisado, al estilo puertorriqueño",
+    "de": "Geschmortes Kaninchen, puertoricanische Art",
+    "pt": "Coelho ensopado, ao estilo porto-riquenho"
+  },
+  "12077": {
+    "it": "Riso stufato, stile portoricano",
+    "fr": "Riz mijoté, à la portoricaine",
+    "es": "Arroz guisado, al estilo puertorriqueño",
+    "de": "Geschmorter Reis, puertoricanische Art",
+    "pt": "Arroz ensopado, ao estilo porto-riquenho"
+  },
+  "12078": {
+    "it": "Salmone stufato, stile portoricano",
+    "fr": "Saumon mijoté, à la portoricaine",
+    "es": "Salmón guisado, al estilo puertorriqueño",
+    "de": "Geschmorter Lachs, puertoricanische Art",
+    "pt": "Salmão ensopado, ao estilo porto-riquenho"
+  },
+  "12079": {
+    "it": "Manzo macinato condito e stufato, stile messicano",
+    "fr": "Bœuf haché assaisonné et mijoté, à la mexicaine",
+    "es": "Carne de res molida sazonada y guisada, estilo mexicano",
+    "de": "Gewürztes Rinderhack, geschmort, mexikanische Art",
+    "pt": "Carne bovina moída temperada e ensopada, estilo mexicano"
+  },
+  "12080": {
+    "it": "Manzo macinato condito e stufato, stile portoricano",
+    "fr": "Bœuf haché assaisonné et mijoté, à la portoricaine",
+    "es": "Carne de res molida sazonada y guisada, estilo puertorriqueño",
+    "de": "Gewürztes Rinderhack, geschmort, puertoricanische Art",
+    "pt": "Carne bovina moída temperada e ensopada, estilo porto-riquenho"
+  },
+  "12081": {
+    "it": "Trippa stufata con patate, stile portoricano",
+    "fr": "Tripes mijotées avec pommes de terre, à la portoricaine",
+    "es": "Callos guisados con papas, al estilo puertorriqueño",
+    "de": "Geschmorte Kutteln mit Kartoffeln, puertoricanische Art",
+    "pt": "Dobradinha ensopada com batatas, ao estilo porto-riquenho"
+  },
+  "12082": {
+    "it": "Manzo e maiale macinati, conditi e stufati con patate, stile messicano",
+    "fr": "Bœuf et porc hachés, assaisonnés et mijotés avec pommes de terre, à la mexicaine",
+    "es": "Carne de res y cerdo molidas, sazonadas y guisadas con papas, estilo mexicano",
+    "de": "Gewürztes Rinder- und Schweinehack, mit Kartoffeln geschmort, mexikanische Art",
+    "pt": "Carne bovina e porco moídos, temperados e ensopados com batatas, estilo mexicano"
+  },
+  "12083": {
+    "it": "Manzo e maiale macinati, conditi e stufati, stile messicano",
+    "fr": "Bœuf et porc hachés, assaisonnés et mijotés, à la mexicaine",
+    "es": "Carne de res y cerdo molidas, sazonadas y guisadas, estilo mexicano",
+    "de": "Gewürztes Rinder- und Schweinehack, geschmort, mexikanische Art",
+    "pt": "Carne bovina e porco moídos, temperados e ensopados, estilo mexicano"
+  },
+  "12084": {
+    "it": "Manzo macinato condito e stufato con patate, stile messicano",
+    "fr": "Bœuf haché assaisonné et mijoté avec pommes de terre, à la mexicaine",
+    "es": "Carne de res molida sazonada y guisada con papas, estilo mexicano",
+    "de": "Gewürztes Rinderhack, mit Kartoffeln geschmort, mexikanische Art",
+    "pt": "Carne bovina moída temperada e ensopada com batatas, estilo mexicano"
+  },
+  "12085": {
+    "it": "Ortica, sbollentata (popolazioni indigene delle Northern Plains)",
+    "fr": "Ortie, blanchie (peuples autochtones des Northern Plains)",
+    "es": "Ortiga, escaldada (pueblos indígenas de las Northern Plains)",
+    "de": "Brennnesseln, blanchiert (indigene Völker der Northern Plains)",
+    "pt": "Urtiga, branqueada (povos indígenas das Northern Plains)"
+  },
+  "12086": {
+    "it": "Manzo saltato in padella con verdure e salsa di soia",
+    "fr": "Bœuf sauté avec légumes et sauce soja",
+    "es": "Carne de res salteada con verduras y salsa de soja",
+    "de": "Rindfleisch mit Gemüse und Sojasauce, pfannengerührt",
+    "pt": "Carne bovina salteada com vegetais e molho de soja"
+  },
+  "12087": {
+    "it": "Fragole, in scatola",
+    "fr": "Fraises, en conserve",
+    "es": "Fresas, en conserva",
+    "de": "Erdbeeren, aus der Dose",
+    "pt": "Morangos, enlatados"
+  },
+  "12088": {
+    "it": "Fragole, in scatola, in sciroppo denso, solidi e liquidi",
+    "fr": "Fraises, en conserve, au sirop épais, solides et liquides",
+    "es": "Fresas, en conserva, en almíbar espeso, sólidos y líquidos",
+    "de": "Erdbeeren, aus der Dose, in dickem Sirup, feste und flüssige Bestandteile",
+    "pt": "Morangos, enlatados, em calda espessa, sólidos e líquidos"
+  },
+  "12089": {
+    "it": "Fragole, surgelate",
+    "fr": "Fraises, surgelées",
+    "es": "Fresas, congeladas",
+    "de": "Erdbeeren, tiefgekühlt",
+    "pt": "Morangos, congelados"
+  },
+  "12090": {
+    "it": "Fragole, surgelate, zuccherate, a fette",
+    "fr": "Fraises, surgelées, sucrées, en tranches",
+    "es": "Fresas, congeladas, azucaradas, en rodajas",
+    "de": "Erdbeeren, tiefgekühlt, gezuckert, in Scheiben",
+    "pt": "Morangos, congelados, adoçados, fatiados"
+  },
+  "12091": {
+    "it": "Fragole, surgelate, non zuccherate (include alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Fraises, surgelées, non sucrées (comprend des aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Fresas, congeladas, sin azúcar (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Erdbeeren, tiefgekühlt, ungezuckert (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Morangos, congelados, sem açúcar (inclui alimentos do programa de distribuição de alimentos do USDA)"
+  },
+  "12092": {
+    "it": "Fragole, crude",
+    "fr": "Fraises, crues",
+    "es": "Fresas, crudas",
+    "de": "Erdbeeren, roh",
+    "pt": "Morangos, crus"
+  },
+  "12093": {
+    "it": "Bevanda in polvere al gusto fragola, miscela secca, non ricostituita",
+    "fr": "Boisson en poudre à la fraise, préparation sèche, non reconstituée",
+    "es": "Bebida en polvo sabor fresa, mezcla seca, sin reconstituir",
+    "de": "Erdbeergetränkepulver, Trockenmischung, nicht rekonstituiert",
+    "pt": "Bebida em pó sabor morango, mistura seca, não reconstituída"
+  },
+  "12094": {
+    "it": "Sciroppo per bevanda alla fragola",
+    "fr": "Sirop pour boisson à la fraise",
+    "es": "Jarabe para bebida de fresa",
+    "de": "Erdbeergetränkesirup",
+    "pt": "Xarope para bebida de morango"
+  },
+  "12095": {
+    "it": "Succo di fragola, 100%",
+    "fr": "Jus de fraise, 100 %",
+    "es": "Jugo de fresa, 100 %",
+    "de": "Erdbeersaft, 100 %",
+    "pt": "Suco de morango, 100%"
+  },
+  "12096": {
+    "it": "Latte alla fragola, senza grassi (scremato)",
+    "fr": "Lait à la fraise, sans matières grasses (écrémé)",
+    "es": "Leche de fresa, sin grasa (desnatada)",
+    "de": "Erdbeermilch, fettfrei (entrahmt)",
+    "pt": "Leite de morango, sem gordura (desnatado)"
+  },
+  "12097": {
+    "it": "Latte alla fragola, a basso contenuto di grassi (1%)",
+    "fr": "Lait à la fraise, allégé (1 %)",
+    "es": "Leche de fresa, baja en grasa (1 %)",
+    "de": "Erdbeermilch, fettarm (1 %)",
+    "pt": "Leite de morango, com baixo teor de gordura (1%)"
+  },
+  "12098": {
+    "it": "Latte alla fragola, non ulteriormente specificato",
+    "fr": "Lait à la fraise, non précisé",
+    "es": "Leche de fresa, no especificada",
+    "de": "Erdbeermilch, nicht näher bezeichnet",
+    "pt": "Leite de morango, não especificado"
+  },
+  "12099": {
+    "it": "Latte alla fragola, a ridotto contenuto di grassi (2%)",
+    "fr": "Lait à la fraise, à teneur réduite en matières grasses (2 %)",
+    "es": "Leche de fresa, reducida en grasa (2 %)",
+    "de": "Erdbeermilch, fettreduziert (2 %)",
+    "pt": "Leite de morango, com teor reduzido de gordura (2%)"
+  },
+  "12100": {
+    "it": "Latte alla fragola, a ridotto contenuto di zuccheri",
+    "fr": "Lait à la fraise, à teneur réduite en sucres",
+    "es": "Leche de fresa, con azúcar reducido",
+    "de": "Erdbeermilch, zuckerreduziert",
+    "pt": "Leite de morango, com teor reduzido de açúcar"
+  },
+  "12101": {
+    "it": "Latte alla fragola, intero",
+    "fr": "Lait à la fraise, entier",
+    "es": "Leche de fresa, entera",
+    "de": "Erdbeermilch, Vollmilch",
+    "pt": "Leite de morango, integral"
+  },
+  "12102": {
+    "it": "Miscela in polvere per bevanda al gusto fragola",
+    "fr": "Préparation en poudre pour boisson à la fraise",
+    "es": "Mezcla en polvo para bebida sabor fresa",
+    "de": "Getränkepulvermischung mit Erdbeergeschmack",
+    "pt": "Mistura em pó para bebida sabor morango"
+  },
+  "12103": {
+    "it": "Strudel di mele",
+    "fr": "Strudel aux pommes",
+    "es": "Strudel de manzana",
+    "de": "Apfelstrudel",
+    "pt": "Strudel de maçã"
+  },
+  "12104": {
+    "it": "Strudel ai frutti di bosco",
+    "fr": "Strudel aux fruits rouges",
+    "es": "Strudel de frutos del bosque",
+    "de": "Beerenstrudel",
+    "pt": "Strudel de frutas vermelhas"
+  },
+  "12105": {
+    "it": "Strudel al formaggio",
+    "fr": "Strudel au fromage",
+    "es": "Strudel de queso",
+    "de": "Käsestrudel",
+    "pt": "Strudel de queijo"
+  },
+  "12106": {
+    "it": "Strudel alle ciliegie",
+    "fr": "Strudel aux cerises",
+    "es": "Strudel de cereza",
+    "de": "Kirschstrudel",
+    "pt": "Strudel de cereja"
+  },
+  "12107": {
+    "it": "Strudel alle pesche",
+    "fr": "Strudel aux pêches",
+    "es": "Strudel de durazno",
+    "de": "Pfirsichstrudel",
+    "pt": "Strudel de pêssego"
+  },
+  "12108": {
+    "it": "Involtini di cavolo ripieni di manzo e riso",
+    "fr": "Rouleaux de chou farcis au bœuf et au riz",
+    "es": "Rollos de col rellenos de carne de res y arroz",
+    "de": "Kohlrouladen mit Rindfleisch und Reis gefüllt",
+    "pt": "Charutos de repolho recheados com carne bovina e arroz"
+  },
+  "12109": {
+    "it": "Cavolo ripieno di carne e riso, piatto siriano, stile portoricano",
+    "fr": "Chou farci à la viande et au riz, plat syrien, à la portoricaine",
+    "es": "Repollo relleno de carne y arroz, plato sirio, estilo puertorriqueño",
+    "de": "Gefüllter Kohl mit Fleisch und Reis, syrisches Gericht, puertoricanische Art",
+    "pt": "Repolho recheado com carne e arroz, prato sírio, estilo porto-riquenho"
+  },
+  "12110": {
+    "it": "Cavolo ripieno di carne, stile portoricano",
+    "fr": "Chou farci à la viande, à la portoricaine",
+    "es": "Repollo relleno de carne, estilo puertorriqueño",
+    "de": "Gefüllter Kohl mit Fleisch, puertoricanische Art",
+    "pt": "Repolho recheado com carne, estilo porto-riquenho"
+  },
+  "12111": {
+    "it": "Pollo ripieno, coscia o petto, stile portoricano",
+    "fr": "Poulet farci, cuisse ou poitrine, à la portoricaine",
+    "es": "Pollo relleno, muslo o pechuga, estilo puertorriqueño",
+    "de": "Gefülltes Hähnchen, Keule oder Brust, puertoricanische Art",
+    "pt": "Frango recheado, coxa ou peito, estilo porto-riquenho"
+  },
+  "12112": {
+    "it": "Foglie di vite ripiene di manzo e riso",
+    "fr": "Feuilles de vigne farcies au bœuf et au riz",
+    "es": "Hojas de parra rellenas de carne de res y arroz",
+    "de": "Weinblätter mit Rindfleisch und Reis gefüllt",
+    "pt": "Folhas de videira recheadas com carne bovina e arroz"
+  },
+  "12113": {
+    "it": "Foglie di vite ripiene di agnello e riso",
+    "fr": "Feuilles de vigne farcies à l'agneau et au riz",
+    "es": "Hojas de parra rellenas de cordero y arroz",
+    "de": "Weinblätter mit Lammfleisch und Reis gefüllt",
+    "pt": "Folhas de videira recheadas com cordeiro e arroz"
+  },
+  "12114": {
+    "it": "Peperone verde ripieno, stile portoricano",
+    "fr": "Poivron vert farci, à la portoricaine",
+    "es": "Pimiento verde relleno, estilo puertorriqueño",
+    "de": "Gefüllte grüne Paprika, puertoricanische Art",
+    "pt": "Pimentão verde recheado, estilo porto-riquenho"
+  },
+  "12115": {
+    "it": "Peperoncino jalapeño ripieno",
+    "fr": "Piment jalapeño farci",
+    "es": "Chile jalapeño relleno",
+    "de": "Gefüllte Jalapeño",
+    "pt": "Pimenta jalapeño recheada"
+  },
+  "12116": {
+    "it": "Peperone ripieno, con carne",
+    "fr": "Poivron farci, avec viande",
+    "es": "Pimiento relleno, con carne",
+    "de": "Gefüllte Paprika, mit Fleisch",
+    "pt": "Pimentão recheado, com carne"
+  },
+  "12117": {
+    "it": "Peperone ripieno, con riso e carne",
+    "fr": "Poivron farci, avec riz et viande",
+    "es": "Pimiento relleno, con arroz y carne",
+    "de": "Gefüllte Paprika, mit Reis und Fleisch",
+    "pt": "Pimentão recheado, com arroz e carne"
+  },
+  "12118": {
+    "it": "Peperone ripieno, con riso, senza carne",
+    "fr": "Poivron farci, avec riz, sans viande",
+    "es": "Pimiento relleno, con arroz, sin carne",
+    "de": "Gefüllte Paprika, mit Reis, fleischlos",
+    "pt": "Pimentão recheado, com arroz, sem carne"
+  },
+  "12119": {
+    "it": "Conchiglioni ripieni di formaggio e spinaci, senza salsa",
+    "fr": "Grosses pâtes farcies au fromage et aux épinards, sans sauce",
+    "es": "Conchas de pasta rellenas de queso y espinacas, sin salsa",
+    "de": "Gefüllte Nudelschalen mit Käse und Spinat, ohne Sauce",
+    "pt": "Conchas de massa recheadas com queijo e espinafre, sem molho"
   }
 }
