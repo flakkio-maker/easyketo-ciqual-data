@@ -1748,5 +1748,341 @@
     "es": "Arroz integral, con verduras, queso y/o salsa a base de crema, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
     "de": "Vollkornreis, mit Gemüse, Käse und/oder Sahnesauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
     "pt": "Arroz integral, com vegetais, queijo e/ou molho à base de creme, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10680": {
+    "it": "Riso integrale, con verdure, formaggio e/o salsa a base di panna, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec légumes, fromage et/ou sauce à base de crème, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con verduras, queso y/o salsa a base de crema, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Gemüse, Käse und/oder Sahnesauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com vegetais, queijo e/ou molho à base de creme, teor de gordura não especificado"
+  },
+  "10681": {
+    "it": "Riso integrale, con verdure e salsa a base di soia, con grassi aggiunti",
+    "fr": "Riz complet, avec légumes et sauce à base de soja, avec matières grasses ajoutées",
+    "es": "Arroz integral, con verduras y salsa a base de soja, con grasa añadida",
+    "de": "Vollkornreis, mit Gemüse und Sojasauce, mit zugesetztem Fett",
+    "pt": "Arroz integral, com vegetais e molho à base de soja, com gordura adicionada"
+  },
+  "10682": {
+    "it": "Riso integrale, con verdure e salsa a base di soia, senza grassi aggiunti",
+    "fr": "Riz complet, avec légumes et sauce à base de soja, sans matières grasses ajoutées",
+    "es": "Arroz integral, con verduras y salsa a base de soja, sin grasa añadida",
+    "de": "Vollkornreis, mit Gemüse und Sojasauce, ohne zugesetztes Fett",
+    "pt": "Arroz integral, com vegetais e molho à base de soja, sem gordura adicionada"
+  },
+  "10683": {
+    "it": "Riso integrale, con verdure e salsa a base di soia, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec légumes et sauce à base de soja, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con verduras y salsa a base de soja, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Gemüse und Sojasauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com vegetais e molho à base de soja, teor de gordura não especificado"
+  },
+  "10684": {
+    "it": "Riso, cotto con latte di cocco",
+    "fr": "Riz, cuit au lait de coco",
+    "es": "Arroz, cocido con leche de coco",
+    "de": "Reis, mit Kokosmilch gekocht",
+    "pt": "Arroz, cozido com leite de coco"
+  },
+  "10685": {
+    "it": "Riso, cotto, non ulteriormente specificato",
+    "fr": "Riz, cuit, non précisé",
+    "es": "Arroz, cocido, no especificado",
+    "de": "Reis, gekocht, nicht näher bezeichnet",
+    "pt": "Arroz, cozido, não especificado"
+  },
+  "10686": {
+    "it": "Riso, cotto, con latte",
+    "fr": "Riz, cuit, avec du lait",
+    "es": "Arroz, cocido, con leche",
+    "de": "Reis, gekocht, mit Milch",
+    "pt": "Arroz, cozido, com leite"
+  },
+  "10687": {
+    "it": "Riso, fritto, senza carne",
+    "fr": "Riz, frit, sans viande",
+    "es": "Arroz, frito, sin carne",
+    "de": "Reis, gebraten, ohne Fleisch",
+    "pt": "Arroz, frito, sem carne"
+  },
+  "10688": {
+    "it": "Riso, fritto, non ulteriormente specificato",
+    "fr": "Riz, frit, non précisé",
+    "es": "Arroz, frito, no especificado",
+    "de": "Reis, gebraten, nicht näher bezeichnet",
+    "pt": "Arroz, frito, não especificado"
+  },
+  "10689": {
+    "it": "Riso, fritto, con manzo",
+    "fr": "Riz, frit, avec bœuf",
+    "es": "Arroz, frito, con carne de res",
+    "de": "Reis, gebraten, mit Rindfleisch",
+    "pt": "Arroz, frito, com carne bovina"
+  },
+  "10690": {
+    "it": "Riso, fritto, con pollo",
+    "fr": "Riz, frit, avec poulet",
+    "es": "Arroz, frito, con pollo",
+    "de": "Reis, gebraten, mit Hähnchen",
+    "pt": "Arroz, frito, com frango"
+  },
+  "10691": {
+    "it": "Riso, fritto, con maiale",
+    "fr": "Riz, frit, avec porc",
+    "es": "Arroz, frito, con cerdo",
+    "de": "Reis, gebraten, mit Schweinefleisch",
+    "pt": "Arroz, frito, com porco"
+  },
+  "10692": {
+    "it": "Riso, fritto, con gamberi",
+    "fr": "Riz, frit, avec crevettes",
+    "es": "Arroz, frito, con camarones",
+    "de": "Reis, gebraten, mit Garnelen",
+    "pt": "Arroz, frito, com camarão"
+  },
+  "10693": {
+    "it": "Riso rosso, non arricchito, secco, crudo",
+    "fr": "Riz rouge, non enrichi, sec, cru",
+    "es": "Arroz rojo, no enriquecido, seco, crudo",
+    "de": "Roter Reis, nicht angereichert, trocken, roh",
+    "pt": "Arroz vermelho, não enriquecido, seco, cru"
+  },
+  "10694": {
+    "it": "Riso dolce, cotto con miele",
+    "fr": "Riz sucré, cuit avec du miel",
+    "es": "Arroz dulce, cocido con miel",
+    "de": "Süßer Reis, mit Honig gekocht",
+    "pt": "Arroz doce, cozido com mel"
+  },
+  "10695": {
+    "it": "Riso bianco e selvatico, cotto, con grassi aggiunti",
+    "fr": "Riz blanc et riz sauvage, cuits, avec matières grasses ajoutées",
+    "es": "Arroz blanco y salvaje, cocidos, con grasa añadida",
+    "de": "Weißer Reis und Wildreis, gekocht, mit zugesetztem Fett",
+    "pt": "Arroz branco e selvagem, cozidos, com gordura adicionada"
+  },
+  "10696": {
+    "it": "Riso bianco e selvatico, cotto, senza grassi aggiunti",
+    "fr": "Riz blanc et riz sauvage, cuits, sans matières grasses ajoutées",
+    "es": "Arroz blanco y salvaje, cocidos, sin grasa añadida",
+    "de": "Weißer Reis und Wildreis, gekocht, ohne zugesetztes Fett",
+    "pt": "Arroz branco e selvagem, cozidos, sem gordura adicionada"
+  },
+  "10697": {
+    "it": "Riso bianco e selvatico, cotto, contenuto di grassi non specificato",
+    "fr": "Riz blanc et riz sauvage, cuits, teneur en matières grasses non précisée",
+    "es": "Arroz blanco y salvaje, cocidos, contenido de grasa no especificado",
+    "de": "Weißer Reis und Wildreis, gekocht, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco e selvagem, cozidos, teor de gordura não especificado"
+  },
+  "10698": {
+    "it": "Riso bianco, cotto con grassi, stile portoricano",
+    "fr": "Riz blanc, cuit avec matières grasses, à la portoricaine",
+    "es": "Arroz blanco, cocido con grasa, al estilo puertorriqueño",
+    "de": "Weißer Reis, mit Fett gekocht, puertoricanische Art",
+    "pt": "Arroz branco, cozido com gordura, ao estilo porto-riquenho"
+  },
+  "10699": {
+    "it": "Riso bianco, cotto, come ingrediente",
+    "fr": "Riz blanc, cuit, comme ingrédient",
+    "es": "Arroz blanco, cocido, como ingrediente",
+    "de": "Weißer Reis, gekocht, als Zutat",
+    "pt": "Arroz branco, cozido, como ingrediente"
+  },
+  "10700": {
+    "it": "Riso bianco, cotto, con grassi aggiunti, tipo di grasso non specificato",
+    "fr": "Riz blanc, cuit, avec matières grasses ajoutées, type de matière grasse non précisé",
+    "es": "Arroz blanco, cocido, con grasa añadida, tipo de grasa no especificado",
+    "de": "Weißer Reis, gekocht, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Arroz branco, cozido, com gordura adicionada, tipo de gordura não especificado"
+  },
+  "10701": {
+    "it": "Riso bianco, cotto, glutinoso",
+    "fr": "Riz blanc, cuit, gluant",
+    "es": "Arroz blanco, cocido, glutinoso",
+    "de": "Weißer Reis, gekocht, klebrig",
+    "pt": "Arroz branco, cozido, glutinoso"
+  },
+  "10702": {
+    "it": "Riso bianco, cotto, preparato con burro",
+    "fr": "Riz blanc, cuit, préparé avec du beurre",
+    "es": "Arroz blanco, cocido, preparado con mantequilla",
+    "de": "Weißer Reis, gekocht, mit Butter zubereitet",
+    "pt": "Arroz branco, cozido, preparado com manteiga"
+  },
+  "10703": {
+    "it": "Riso bianco, cotto, preparato con margarina",
+    "fr": "Riz blanc, cuit, préparé avec de la margarine",
+    "es": "Arroz blanco, cocido, preparado con margarina",
+    "de": "Weißer Reis, gekocht, mit Margarine zubereitet",
+    "pt": "Arroz branco, cozido, preparado com margarina"
+  },
+  "10704": {
+    "it": "Riso bianco, cotto, preparato con olio",
+    "fr": "Riz blanc, cuit, préparé avec de l'huile",
+    "es": "Arroz blanco, cocido, preparado con aceite",
+    "de": "Weißer Reis, gekocht, mit Öl zubereitet",
+    "pt": "Arroz branco, cozido, preparado com óleo"
+  },
+  "10705": {
+    "it": "Riso bianco, cotto, senza grassi aggiunti",
+    "fr": "Riz blanc, cuit, sans matières grasses ajoutées",
+    "es": "Arroz blanco, cocido, sin grasa añadida",
+    "de": "Weißer Reis, gekocht, ohne zugesetztes Fett",
+    "pt": "Arroz branco, cozido, sem gordura adicionada"
+  },
+  "10706": {
+    "it": "Riso bianco, cotto, contenuto di grassi non specificato",
+    "fr": "Riz blanc, cuit, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, cocido, contenido de grasa no especificado",
+    "de": "Weißer Reis, gekocht, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, cozido, teor de gordura não especificado"
+  },
+  "10707": {
+    "it": "Riso bianco glutinoso, non arricchito, cotto",
+    "fr": "Riz blanc gluant, non enrichi, cuit",
+    "es": "Arroz blanco glutinoso, no enriquecido, cocido",
+    "de": "Weißer Klebreis, nicht angereichert, gekocht",
+    "pt": "Arroz branco glutinoso, não enriquecido, cozido"
+  },
+  "10708": {
+    "it": "Riso bianco glutinoso, non arricchito, non cotto",
+    "fr": "Riz blanc gluant, non enrichi, non cuit",
+    "es": "Arroz blanco glutinoso, no enriquecido, sin cocinar",
+    "de": "Weißer Klebreis, nicht angereichert, ungekocht",
+    "pt": "Arroz branco glutinoso, não enriquecido, não cozido"
+  },
+  "10709": {
+    "it": "Riso bianco a chicco lungo, non arricchito, crudo",
+    "fr": "Riz blanc à grain long, non enrichi, cru",
+    "es": "Arroz blanco de grano largo, no enriquecido, crudo",
+    "de": "Weißer Langkornreis, nicht angereichert, roh",
+    "pt": "Arroz branco de grão longo, não enriquecido, cru"
+  },
+  "10710": {
+    "it": "Riso bianco a chicco lungo, parboiled, arricchito, cotto",
+    "fr": "Riz blanc à grain long, étuvé, enrichi, cuit",
+    "es": "Arroz blanco de grano largo, vaporizado, enriquecido, cocido",
+    "de": "Weißer Langkornreis, parboiled, angereichert, gekocht",
+    "pt": "Arroz branco de grão longo, parboilizado, enriquecido, cozido"
+  },
+  "10711": {
+    "it": "Riso bianco a chicco lungo, parboiled, arricchito, secco",
+    "fr": "Riz blanc à grain long, étuvé, enrichi, sec",
+    "es": "Arroz blanco de grano largo, vaporizado, enriquecido, seco",
+    "de": "Weißer Langkornreis, parboiled, angereichert, trocken",
+    "pt": "Arroz branco de grão longo, parboilizado, enriquecido, seco"
+  },
+  "10712": {
+    "it": "Riso bianco a chicco lungo, parboiled, non arricchito, cotto",
+    "fr": "Riz blanc à grain long, étuvé, non enrichi, cuit",
+    "es": "Arroz blanco de grano largo, vaporizado, no enriquecido, cocido",
+    "de": "Weißer Langkornreis, parboiled, nicht angereichert, gekocht",
+    "pt": "Arroz branco de grão longo, parboilizado, não enriquecido, cozido"
+  },
+  "10713": {
+    "it": "Riso bianco a chicco lungo, parboiled, non arricchito, secco",
+    "fr": "Riz blanc à grain long, étuvé, non enrichi, sec",
+    "es": "Arroz blanco de grano largo, vaporizado, no enriquecido, seco",
+    "de": "Weißer Langkornreis, parboiled, nicht angereichert, trocken",
+    "pt": "Arroz branco de grão longo, parboilizado, não enriquecido, seco"
+  },
+  "10714": {
+    "it": "Riso bianco a chicco lungo, precotto o istantaneo, arricchito, secco",
+    "fr": "Riz blanc à grain long, précuit ou instantané, enrichi, sec",
+    "es": "Arroz blanco de grano largo, precocido o instantáneo, enriquecido, seco",
+    "de": "Weißer Langkornreis, vorgekocht oder Instant, angereichert, trocken",
+    "pt": "Arroz branco de grão longo, pré-cozido ou instantâneo, enriquecido, seco"
+  },
+  "10715": {
+    "it": "Riso bianco a chicco lungo, precotto o istantaneo, arricchito, preparato",
+    "fr": "Riz blanc à grain long, précuit ou instantané, enrichi, préparé",
+    "es": "Arroz blanco de grano largo, precocido o instantáneo, enriquecido, preparado",
+    "de": "Weißer Langkornreis, vorgekocht oder Instant, angereichert, zubereitet",
+    "pt": "Arroz branco de grão longo, pré-cozido ou instantâneo, enriquecido, preparado"
+  },
+  "10716": {
+    "it": "Riso bianco a chicco lungo, normale, cotto, arricchito, con sale",
+    "fr": "Riz blanc à grain long, ordinaire, cuit, enrichi, avec sel",
+    "es": "Arroz blanco de grano largo, regular, cocido, enriquecido, con sal",
+    "de": "Weißer Langkornreis, normal, gekocht, angereichert, mit Salz",
+    "pt": "Arroz branco de grão longo, comum, cozido, enriquecido, com sal"
+  },
+  "10717": {
+    "it": "Riso bianco a chicco lungo, normale, cotto, non arricchito, con sale",
+    "fr": "Riz blanc à grain long, ordinaire, cuit, non enrichi, avec sel",
+    "es": "Arroz blanco de grano largo, regular, cocido, no enriquecido, con sal",
+    "de": "Weißer Langkornreis, normal, gekocht, nicht angereichert, mit Salz",
+    "pt": "Arroz branco de grão longo, comum, cozido, não enriquecido, com sal"
+  },
+  "10718": {
+    "it": "Riso bianco a chicco lungo, normale, arricchito, cotto",
+    "fr": "Riz blanc à grain long, ordinaire, enrichi, cuit",
+    "es": "Arroz blanco de grano largo, regular, enriquecido, cocido",
+    "de": "Weißer Langkornreis, normal, angereichert, gekocht",
+    "pt": "Arroz branco de grão longo, comum, enriquecido, cozido"
+  },
+  "10719": {
+    "it": "Riso bianco a chicco lungo, normale, crudo, arricchito",
+    "fr": "Riz blanc à grain long, ordinaire, cru, enrichi",
+    "es": "Arroz blanco de grano largo, regular, crudo, enriquecido",
+    "de": "Weißer Langkornreis, normal, roh, angereichert",
+    "pt": "Arroz branco de grão longo, comum, cru, enriquecido"
+  },
+  "10720": {
+    "it": "Riso bianco a chicco lungo, normale, crudo, non arricchito",
+    "fr": "Riz blanc à grain long, ordinaire, cru, non enrichi",
+    "es": "Arroz blanco de grano largo, regular, crudo, no enriquecido",
+    "de": "Weißer Langkornreis, normal, roh, nicht angereichert",
+    "pt": "Arroz branco de grão longo, comum, cru, não enriquecido"
+  },
+  "10721": {
+    "it": "Riso bianco a chicco lungo, normale, non arricchito, cotto senza sale",
+    "fr": "Riz blanc à grain long, ordinaire, non enrichi, cuit sans sel",
+    "es": "Arroz blanco de grano largo, regular, no enriquecido, cocido sin sal",
+    "de": "Weißer Langkornreis, normal, nicht angereichert, ohne Salz gekocht",
+    "pt": "Arroz branco de grão longo, comum, não enriquecido, cozido sem sal"
+  },
+  "10722": {
+    "it": "Riso bianco a chicco medio, cotto, non arricchito",
+    "fr": "Riz blanc à grain moyen, cuit, non enrichi",
+    "es": "Arroz blanco de grano medio, cocido, no enriquecido",
+    "de": "Weißer Mittelkornreis, gekocht, nicht angereichert",
+    "pt": "Arroz branco de grão médio, cozido, não enriquecido"
+  },
+  "10723": {
+    "it": "Riso bianco a chicco medio, arricchito, cotto",
+    "fr": "Riz blanc à grain moyen, enrichi, cuit",
+    "es": "Arroz blanco de grano medio, enriquecido, cocido",
+    "de": "Weißer Mittelkornreis, angereichert, gekocht",
+    "pt": "Arroz branco de grão médio, enriquecido, cozido"
+  },
+  "10724": {
+    "it": "Riso bianco a chicco medio, crudo, arricchito",
+    "fr": "Riz blanc à grain moyen, cru, enrichi",
+    "es": "Arroz blanco de grano medio, crudo, enriquecido",
+    "de": "Weißer Mittelkornreis, roh, angereichert",
+    "pt": "Arroz branco de grão médio, cru, enriquecido"
+  },
+  "10725": {
+    "it": "Riso bianco a chicco medio, crudo, non arricchito",
+    "fr": "Riz blanc à grain moyen, cru, non enrichi",
+    "es": "Arroz blanco de grano medio, crudo, no enriquecido",
+    "de": "Weißer Mittelkornreis, roh, nicht angereichert",
+    "pt": "Arroz branco de grão médio, cru, não enriquecido"
+  },
+  "10726": {
+    "it": "Riso bianco, soffiato",
+    "fr": "Riz blanc soufflé",
+    "es": "Arroz blanco inflado",
+    "de": "Weißer Puffreis",
+    "pt": "Arroz branco tufado"
+  },
+  "10727": {
+    "it": "Riso bianco a chicco corto, cotto, non arricchito",
+    "fr": "Riz blanc à grain court, cuit, non enrichi",
+    "es": "Arroz blanco de grano corto, cocido, no enriquecido",
+    "de": "Weißer Rundkornreis, gekocht, nicht angereichert",
+    "pt": "Arroz branco de grão curto, cozido, não enriquecido"
   }
 }
