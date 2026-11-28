@@ -1048,5 +1048,355 @@
     "es": "Harina de centeno, clara",
     "de": "Roggenmehl, hell",
     "pt": "Farinha de centeio, clara"
+  },
+  "10878": {
+    "it": "Farina di segale, media",
+    "fr": "Farine de seigle, moyenne",
+    "es": "Harina de centeno, mediana",
+    "de": "Roggenmehl, mittel",
+    "pt": "Farinha de centeio, média"
+  },
+  "10879": {
+    "it": "Segale, chicco",
+    "fr": "Seigle, grain",
+    "es": "Centeno, grano",
+    "de": "Roggen, Korn",
+    "pt": "Centeio, grão"
+  },
+  "10880": {
+    "it": "Olio di cartamo",
+    "fr": "Huile de carthame",
+    "es": "Aceite de cártamo",
+    "de": "Distelöl",
+    "pt": "Óleo de cártamo"
+  },
+  "10881": {
+    "it": "Sage Valley, biscotti sandwich alla vaniglia senza glutine",
+    "fr": "Sage Valley, biscuits sandwich à la vanille sans gluten",
+    "es": "Sage Valley, galletas tipo sándwich de vainilla sin gluten",
+    "de": "Sage Valley, glutenfreie Vanille-Sandwichkekse",
+    "pt": "Sage Valley, biscoitos tipo sanduíche de baunilha sem glúten"
+  },
+  "10882": {
+    "it": "Condimento per insalata, bacon e pomodoro",
+    "fr": "Sauce à salade, bacon et tomate",
+    "es": "Aderezo para ensalada, tocino y tomate",
+    "de": "Salatdressing, Speck und Tomate",
+    "pt": "Molho para salada, bacon e tomate"
+  },
+  "10883": {
+    "it": "Condimento per insalata, formaggio blu o Roquefort, commerciale, normale",
+    "fr": "Sauce à salade, fromage bleu ou roquefort, commerciale, classique",
+    "es": "Aderezo para ensalada, queso azul o roquefort, comercial, regular",
+    "de": "Salatdressing, Blauschimmel- oder Roquefortkäse, handelsüblich, normal",
+    "pt": "Molho para salada, queijo azul ou roquefort, comercial, tradicional"
+  },
+  "10884": {
+    "it": "Condimento per insalata, formaggio blu o Roquefort, senza grassi",
+    "fr": "Sauce à salade, fromage bleu ou roquefort, sans matières grasses",
+    "es": "Aderezo para ensalada, queso azul o roquefort, sin grasa",
+    "de": "Salatdressing, Blauschimmel- oder Roquefortkäse, fettfrei",
+    "pt": "Molho para salada, queijo azul ou roquefort, sem gordura"
+  },
+  "10885": {
+    "it": "Condimento per insalata, formaggio blu o Roquefort, light",
+    "fr": "Sauce à salade, fromage bleu ou roquefort, allégée",
+    "es": "Aderezo para ensalada, queso azul o roquefort, light",
+    "de": "Salatdressing, Blauschimmel- oder Roquefortkäse, leicht",
+    "pt": "Molho para salada, queijo azul ou roquefort, light"
+  },
+  "10886": {
+    "it": "Condimento per insalata, formaggio blu o Roquefort, ipocalorico",
+    "fr": "Sauce à salade, fromage bleu ou roquefort, hypocalorique",
+    "es": "Aderezo para ensalada, queso azul o roquefort, bajo en calorías",
+    "de": "Salatdressing, Blauschimmel- oder Roquefortkäse, kalorienarm",
+    "pt": "Molho para salada, queijo azul ou roquefort, com baixas calorias"
+  },
+  "10887": {
+    "it": "Condimento per insalata, latticello, light",
+    "fr": "Sauce à salade au babeurre, allégée",
+    "es": "Aderezo para ensalada de suero de leche, light",
+    "de": "Salatdressing mit Buttermilch, leicht",
+    "pt": "Molho para salada de leitelho, light"
+  },
+  "10888": {
+    "it": "Condimento per insalata, Caesar, normale",
+    "fr": "Sauce à salade César, classique",
+    "es": "Aderezo para ensalada César, regular",
+    "de": "Caesar-Salatdressing, normal",
+    "pt": "Molho para salada Caesar, tradicional"
+  },
+  "10889": {
+    "it": "Condimento per insalata, Caesar, senza grassi",
+    "fr": "Sauce à salade César, sans matières grasses",
+    "es": "Aderezo para ensalada César, sin grasa",
+    "de": "Caesar-Salatdressing, fettfrei",
+    "pt": "Molho para salada Caesar, sem gordura"
+  },
+  "10890": {
+    "it": "Condimento per insalata, Caesar, ipocalorico",
+    "fr": "Sauce à salade César, hypocalorique",
+    "es": "Aderezo para ensalada César, bajo en calorías",
+    "de": "Caesar-Salatdressing, kalorienarm",
+    "pt": "Molho para salada Caesar, com baixas calorias"
+  },
+  "10891": {
+    "it": "Condimento per insalata, coleslaw",
+    "fr": "Sauce à salade, coleslaw",
+    "es": "Aderezo para ensalada, coleslaw",
+    "de": "Salatdressing, Krautsalat",
+    "pt": "Molho para salada, coleslaw"
+  },
+  "10892": {
+    "it": "Condimento per insalata, coleslaw, a ridotto contenuto di grassi",
+    "fr": "Sauce à salade, coleslaw, à teneur réduite en matières grasses",
+    "es": "Aderezo para ensalada, coleslaw, reducido en grasa",
+    "de": "Salatdressing, Krautsalat, fettreduziert",
+    "pt": "Molho para salada, coleslaw, com teor reduzido de gordura"
+  },
+  "10893": {
+    "it": "Condimento per insalata, senza grassi, non ulteriormente specificato",
+    "fr": "Sauce à salade, sans matières grasses, non précisée",
+    "es": "Aderezo para ensalada, sin grasa, no especificado",
+    "de": "Salatdressing, fettfrei, nicht näher bezeichnet",
+    "pt": "Molho para salada, sem gordura, não especificado"
+  },
+  "10894": {
+    "it": "Condimento per insalata, salsa francese, commerciale, normale",
+    "fr": "Sauce à salade, sauce française, commerciale, classique",
+    "es": "Aderezo para ensalada, aderezo francés, comercial, regular",
+    "de": "Salatdressing, French Dressing, handelsüblich, normal",
+    "pt": "Molho para salada, molho francês, comercial, tradicional"
+  },
+  "10895": {
+    "it": "Condimento per insalata, salsa francese, commerciale, normale, senza sale",
+    "fr": "Sauce à salade, sauce française, commerciale, classique, sans sel",
+    "es": "Aderezo para ensalada, aderezo francés, comercial, regular, sin sal",
+    "de": "Salatdressing, French Dressing, handelsüblich, normal, ohne Salz",
+    "pt": "Molho para salada, molho francês, comercial, tradicional, sem sal"
+  },
+  "10896": {
+    "it": "Condimento per insalata, salsa francese, senza grassi",
+    "fr": "Sauce à salade, sauce française, sans matières grasses",
+    "es": "Aderezo para ensalada, aderezo francés, sin grasa",
+    "de": "Salatdressing, French Dressing, fettfrei",
+    "pt": "Molho para salada, molho francês, sem gordura"
+  },
+  "10897": {
+    "it": "Condimento per insalata, salsa francese, a ridotto contenuto calorico",
+    "fr": "Sauce à salade, sauce française, à teneur réduite en calories",
+    "es": "Aderezo para ensalada, aderezo francés, reducido en calorías",
+    "de": "Salatdressing, French Dressing, kalorienreduziert",
+    "pt": "Molho para salada, molho francês, com calorias reduzidas"
+  },
+  "10898": {
+    "it": "Condimento per insalata, salsa francese, a ridotto contenuto di grassi",
+    "fr": "Sauce à salade, sauce française, à teneur réduite en matières grasses",
+    "es": "Aderezo para ensalada, aderezo francés, reducido en grasa",
+    "de": "Salatdressing, French Dressing, fettreduziert",
+    "pt": "Molho para salada, molho francês, com teor reduzido de gordura"
+  },
+  "10899": {
+    "it": "Condimento per insalata, salsa francese, a ridotto contenuto di grassi, senza sale",
+    "fr": "Sauce à salade, sauce française, à teneur réduite en matières grasses, sans sel",
+    "es": "Aderezo para ensalada, aderezo francés, reducido en grasa, sin sal",
+    "de": "Salatdressing, French Dressing, fettreduziert, ohne Salz",
+    "pt": "Molho para salada, molho francês, com teor reduzido de gordura, sem sal"
+  },
+  "10900": {
+    "it": "Condimento per insalata, salsa francese, olio di semi di cotone, ricetta casalinga",
+    "fr": "Sauce à salade, sauce française, huile de coton, recette maison",
+    "es": "Aderezo para ensalada, aderezo francés, aceite de algodón, receta casera",
+    "de": "Salatdressing, French Dressing, Baumwollsamenöl, hausgemacht",
+    "pt": "Molho para salada, molho francês, óleo de semente de algodão, receita caseira"
+  },
+  "10901": {
+    "it": "Condimento per insalata, salsa francese, ricetta casalinga",
+    "fr": "Sauce à salade, sauce française, recette maison",
+    "es": "Aderezo para ensalada, aderezo francés, receta casera",
+    "de": "Salatdressing, French Dressing, hausgemacht",
+    "pt": "Molho para salada, molho francês, receita caseira"
+  },
+  "10902": {
+    "it": "Condimento per insalata, Green Goddess, normale",
+    "fr": "Sauce à salade Green Goddess, classique",
+    "es": "Aderezo para ensalada Green Goddess, regular",
+    "de": "Salatdressing Green Goddess, normal",
+    "pt": "Molho para salada Green Goddess, tradicional"
+  },
+  "10903": {
+    "it": "Condimento per insalata, ricetta casalinga, aceto e olio",
+    "fr": "Sauce à salade, recette maison, vinaigre et huile",
+    "es": "Aderezo para ensalada, receta casera, vinagre y aceite",
+    "de": "Salatdressing, hausgemacht, Essig und Öl",
+    "pt": "Molho para salada, receita caseira, vinagre e óleo"
+  },
+  "10904": {
+    "it": "Condimento per insalata, senape e miele, a ridotto contenuto calorico",
+    "fr": "Sauce à salade, moutarde et miel, à teneur réduite en calories",
+    "es": "Aderezo para ensalada, miel y mostaza, reducido en calorías",
+    "de": "Salatdressing, Honig-Senf, kalorienreduziert",
+    "pt": "Molho para salada, mostarda e mel, com calorias reduzidas"
+  },
+  "10905": {
+    "it": "Condimento per insalata, senape e miele, normale",
+    "fr": "Sauce à salade, moutarde et miel, classique",
+    "es": "Aderezo para ensalada, miel y mostaza, regular",
+    "de": "Salatdressing, Honig-Senf, normal",
+    "pt": "Molho para salada, mostarda e mel, tradicional"
+  },
+  "10906": {
+    "it": "Condimento per insalata, italiano, commerciale, a ridotto contenuto di grassi",
+    "fr": "Sauce à salade italienne, commerciale, à teneur réduite en matières grasses",
+    "es": "Aderezo italiano para ensalada, comercial, reducido en grasa",
+    "de": "Italienisches Salatdressing, handelsüblich, fettreduziert",
+    "pt": "Molho italiano para salada, comercial, com teor reduzido de gordura"
+  },
+  "10907": {
+    "it": "Condimento per insalata, italiano, commerciale, normale",
+    "fr": "Sauce à salade italienne, commerciale, classique",
+    "es": "Aderezo italiano para ensalada, comercial, regular",
+    "de": "Italienisches Salatdressing, handelsüblich, normal",
+    "pt": "Molho italiano para salada, comercial, tradicional"
+  },
+  "10908": {
+    "it": "Condimento per insalata, italiano, commerciale, normale, senza sale",
+    "fr": "Sauce à salade italienne, commerciale, classique, sans sel",
+    "es": "Aderezo italiano para ensalada, comercial, regular, sin sal",
+    "de": "Italienisches Salatdressing, handelsüblich, normal, ohne Salz",
+    "pt": "Molho italiano para salada, comercial, tradicional, sem sal"
+  },
+  "10909": {
+    "it": "Condimento per insalata, italiano, senza grassi",
+    "fr": "Sauce à salade italienne, sans matières grasses",
+    "es": "Aderezo italiano para ensalada, sin grasa",
+    "de": "Italienisches Salatdressing, fettfrei",
+    "pt": "Molho italiano para salada, sem gordura"
+  },
+  "10910": {
+    "it": "Condimento per insalata, italiano, a ridotto contenuto calorico",
+    "fr": "Sauce à salade italienne, à teneur réduite en calories",
+    "es": "Aderezo italiano para ensalada, reducido en calorías",
+    "de": "Italienisches Salatdressing, kalorienreduziert",
+    "pt": "Molho italiano para salada, com calorias reduzidas"
+  },
+  "10911": {
+    "it": "Condimento per insalata, italiano, a ridotto contenuto di grassi, senza sale",
+    "fr": "Sauce à salade italienne, à teneur réduite en matières grasses, sans sel",
+    "es": "Aderezo italiano para ensalada, reducido en grasa, sin sal",
+    "de": "Italienisches Salatdressing, fettreduziert, ohne Salz",
+    "pt": "Molho italiano para salada, com teor reduzido de gordura, sem sal"
+  },
+  "10912": {
+    "it": "Condimento per insalata, KRAFT Mayo Fat Free Mayonnaise Dressing",
+    "fr": "Sauce à salade, KRAFT Mayo Fat Free Mayonnaise Dressing",
+    "es": "Aderezo para ensalada, KRAFT Mayo Fat Free Mayonnaise Dressing",
+    "de": "Salatdressing, KRAFT Mayo Fat Free Mayonnaise Dressing",
+    "pt": "Molho para salada, KRAFT Mayo Fat Free Mayonnaise Dressing"
+  },
+  "10913": {
+    "it": "Condimento per insalata, KRAFT Mayo Light Mayonnaise",
+    "fr": "Sauce à salade, KRAFT Mayo Light Mayonnaise",
+    "es": "Aderezo para ensalada, KRAFT Mayo Light Mayonnaise",
+    "de": "Salatdressing, KRAFT Mayo Light Mayonnaise",
+    "pt": "Molho para salada, KRAFT Mayo Light Mayonnaise"
+  },
+  "10914": {
+    "it": "Condimento per insalata, KRAFT MIRACLE WHIP FREE Nonfat Dressing",
+    "fr": "Sauce à salade, KRAFT MIRACLE WHIP FREE Nonfat Dressing",
+    "es": "Aderezo para ensalada, KRAFT MIRACLE WHIP FREE Nonfat Dressing",
+    "de": "Salatdressing, KRAFT MIRACLE WHIP FREE Nonfat Dressing",
+    "pt": "Molho para salada, KRAFT MIRACLE WHIP FREE Nonfat Dressing"
+  },
+  "10915": {
+    "it": "Condimento per insalata, light, non ulteriormente specificato",
+    "fr": "Sauce à salade, allégée, non précisée",
+    "es": "Aderezo para ensalada, light, no especificado",
+    "de": "Salatdressing, leicht, nicht näher bezeichnet",
+    "pt": "Molho para salada, light, não especificado"
+  },
+  "10916": {
+    "it": "Condimento per insalata, tipo maionese, ipocalorico",
+    "fr": "Sauce à salade, type mayonnaise, hypocalorique",
+    "es": "Aderezo para ensalada, tipo mayonesa, bajo en calorías",
+    "de": "Salatdressing, Mayonnaise-Art, kalorienarm",
+    "pt": "Molho para salada, tipo maionese, com baixas calorias"
+  },
+  "10917": {
+    "it": "Condimento per insalata, tipo maionese, normale, con sale",
+    "fr": "Sauce à salade, type mayonnaise, classique, avec sel",
+    "es": "Aderezo para ensalada, tipo mayonesa, regular, con sal",
+    "de": "Salatdressing, Mayonnaise-Art, normal, mit Salz",
+    "pt": "Molho para salada, tipo maionese, tradicional, com sal"
+  },
+  "10918": {
+    "it": "Condimento per insalata, maionese imitazione, panna di latte",
+    "fr": "Sauce à salade, imitation mayonnaise, crème de lait",
+    "es": "Aderezo para ensalada, imitación de mayonesa, crema de leche",
+    "de": "Salatdressing, Mayonnaise-Imitat, Milchcreme",
+    "pt": "Molho para salada, imitação de maionese, creme de leite"
+  },
+  "10919": {
+    "it": "Condimento per insalata, maionese imitazione, soia",
+    "fr": "Sauce à salade, imitation mayonnaise, soja",
+    "es": "Aderezo para ensalada, imitación de mayonesa, soja",
+    "de": "Salatdressing, Mayonnaise-Imitat, Soja",
+    "pt": "Molho para salada, imitação de maionese, soja"
+  },
+  "10920": {
+    "it": "Condimento per insalata, maionese imitazione, soia, senza colesterolo",
+    "fr": "Sauce à salade, imitation mayonnaise, soja, sans cholestérol",
+    "es": "Aderezo para ensalada, imitación de mayonesa, soja, sin colesterol",
+    "de": "Salatdressing, Mayonnaise-Imitat, Soja, cholesterinfrei",
+    "pt": "Molho para salada, imitação de maionese, soja, sem colesterol"
+  },
+  "10921": {
+    "it": "Condimento per insalata, maionese, light",
+    "fr": "Sauce à salade, mayonnaise, allégée",
+    "es": "Aderezo para ensalada, mayonesa, light",
+    "de": "Salatdressing, Mayonnaise, leicht",
+    "pt": "Molho para salada, maionese, light"
+  },
+  "10922": {
+    "it": "Condimento per insalata, maionese light, SMART BALANCE, Omega Plus light",
+    "fr": "Sauce à salade, mayonnaise allégée, SMART BALANCE, Omega Plus light",
+    "es": "Aderezo para ensalada, mayonesa light, SMART BALANCE, Omega Plus light",
+    "de": "Salatdressing, leichte Mayonnaise, SMART BALANCE, Omega Plus light",
+    "pt": "Molho para salada, maionese light, SMART BALANCE, Omega Plus light"
+  },
+  "10923": {
+    "it": "Condimento per insalata, maionese, normale",
+    "fr": "Sauce à salade, mayonnaise, classique",
+    "es": "Aderezo para ensalada, mayonesa, regular",
+    "de": "Salatdressing, Mayonnaise, normal",
+    "pt": "Molho para salada, maionese, tradicional"
+  },
+  "10924": {
+    "it": "Condimento per insalata, maionese, olio di soia e cartamo, con sale",
+    "fr": "Sauce à salade, mayonnaise, huiles de soja et de carthame, avec sel",
+    "es": "Aderezo para ensalada, mayonesa, aceites de soja y cártamo, con sal",
+    "de": "Salatdressing, Mayonnaise, Soja- und Distelöl, mit Salz",
+    "pt": "Molho para salada, maionese, óleos de soja e cártamo, com sal"
+  },
+  "10925": {
+    "it": "Condimento per insalata, maionese, olio di soia, senza sale",
+    "fr": "Sauce à salade, mayonnaise, huile de soja, sans sel",
+    "es": "Aderezo para ensalada, mayonesa, aceite de soja, sin sal",
+    "de": "Salatdressing, Mayonnaise, Sojaöl, ohne Salz",
+    "pt": "Molho para salada, maionese, óleo de soja, sem sal"
+  },
+  "10926": {
+    "it": "Condimento per insalata, tipo maionese, senza grassi",
+    "fr": "Sauce à salade, type mayonnaise, sans matières grasses",
+    "es": "Aderezo para ensalada, tipo mayonesa, sin grasa",
+    "de": "Salatdressing, Mayonnaise-Art, fettfrei",
+    "pt": "Molho para salada, tipo maionese, sem gordura"
+  },
+  "10927": {
+    "it": "Condimento per insalata, tipo maionese, light",
+    "fr": "Sauce à salade, type mayonnaise, allégée",
+    "es": "Aderezo para ensalada, tipo mayonesa, light",
+    "de": "Salatdressing, Mayonnaise-Art, leicht",
+    "pt": "Molho para salada, tipo maionese, light"
   }
 }
