@@ -348,5 +348,355 @@
     "es": "Sopa crema de tomate",
     "de": "Tomatencremesuppe",
     "pt": "Sopa creme de tomate"
+  },
+  "11672": {
+    "it": "Zuppa, crema di verdure",
+    "fr": "Soupe crème de légumes",
+    "es": "Sopa crema de verduras",
+    "de": "Gemüsecremesuppe",
+    "pt": "Sopa creme de vegetais"
+  },
+  "11673": {
+    "it": "Zuppa, crema di verdure, secca, in polvere",
+    "fr": "Soupe crème de légumes, sèche, en poudre",
+    "es": "Sopa crema de verduras, seca, en polvo",
+    "de": "Gemüsecremesuppe, trocken, Pulver",
+    "pt": "Sopa creme de vegetais, seca, em pó"
+  },
+  "11674": {
+    "it": "Zuppa, uovo in fili",
+    "fr": "Soupe aux œufs en filaments",
+    "es": "Sopa de huevo en hebras",
+    "de": "Eierstichsuppe",
+    "pt": "Sopa de ovos em fios"
+  },
+  "11675": {
+    "it": "Zuppa, uovo in fili, ristorante cinese",
+    "fr": "Soupe aux œufs en filaments, restaurant chinois",
+    "es": "Sopa de huevo en hebras, restaurante chino",
+    "de": "Eierstichsuppe, chinesisches Restaurant",
+    "pt": "Sopa de ovos em fios, restaurante chinês"
+  },
+  "11676": {
+    "it": "Zuppa, pesce o gamberi",
+    "fr": "Soupe, poisson ou crevettes",
+    "es": "Sopa, pescado o camarones",
+    "de": "Suppe, Fisch oder Garnelen",
+    "pt": "Sopa, peixe ou camarão"
+  },
+  "11677": {
+    "it": "Zuppa di pesce, fatta in casa (popolazioni native dell'Alaska)",
+    "fr": "Soupe de poisson, faite maison (peuples autochtones d'Alaska)",
+    "es": "Sopa de pescado, casera (pueblos nativos de Alaska)",
+    "de": "Fischsuppe, hausgemacht (indigene Bevölkerung Alaskas)",
+    "pt": "Sopa de peixe, caseira (povos nativos do Alasca)"
+  },
+  "11678": {
+    "it": "Zuppa di cipolle alla francese",
+    "fr": "Soupe à l'oignon française",
+    "es": "Sopa de cebolla francesa",
+    "de": "Französische Zwiebelsuppe",
+    "pt": "Sopa de cebola francesa"
+  },
+  "11679": {
+    "it": "Zuppa di frutta",
+    "fr": "Soupe de fruits",
+    "es": "Sopa de frutas",
+    "de": "Fruchtsuppe",
+    "pt": "Sopa de frutas"
+  },
+  "11680": {
+    "it": "Zuppa, gazpacho",
+    "fr": "Soupe, gaspacho",
+    "es": "Sopa, gazpacho",
+    "de": "Gazpacho",
+    "pt": "Sopa, gaspacho"
+  },
+  "11681": {
+    "it": "Zuppa, HEALTHY CHOICE, pollo e riso, in scatola",
+    "fr": "Soupe, HEALTHY CHOICE, poulet et riz, en conserve",
+    "es": "Sopa, HEALTHY CHOICE, pollo y arroz, en conserva",
+    "de": "Suppe, HEALTHY CHOICE, Hähnchen und Reis, aus der Dose",
+    "pt": "Sopa, HEALTHY CHOICE, frango e arroz, enlatada"
+  },
+  "11682": {
+    "it": "Zuppa, HEALTHY CHOICE, pollo e noodles, in scatola",
+    "fr": "Soupe, HEALTHY CHOICE, poulet et nouilles, en conserve",
+    "es": "Sopa, HEALTHY CHOICE, pollo con fideos, en conserva",
+    "de": "Suppe, HEALTHY CHOICE, Hähnchen und Nudeln, aus der Dose",
+    "pt": "Sopa, HEALTHY CHOICE, frango com macarrão, enlatada"
+  },
+  "11683": {
+    "it": "Zuppa, HEALTHY CHOICE, verdure dell'orto, in scatola",
+    "fr": "Soupe, HEALTHY CHOICE, légumes du jardin, en conserve",
+    "es": "Sopa, HEALTHY CHOICE, verduras de la huerta, en conserva",
+    "de": "Suppe, HEALTHY CHOICE, Gartengemüse, aus der Dose",
+    "pt": "Sopa, HEALTHY CHOICE, vegetais da horta, enlatada"
+  },
+  "11684": {
+    "it": "Zuppa agropiccante",
+    "fr": "Soupe aigre-piquante",
+    "es": "Sopa agridulce picante",
+    "de": "Süß-saure scharfe Suppe",
+    "pt": "Sopa agridoce picante"
+  },
+  "11685": {
+    "it": "Zuppa agropiccante, ristorante cinese",
+    "fr": "Soupe aigre-piquante, restaurant chinois",
+    "es": "Sopa agridulce picante, restaurante chino",
+    "de": "Süß-saure scharfe Suppe, chinesisches Restaurant",
+    "pt": "Sopa agridoce picante, restaurante chinês"
+  },
+  "11686": {
+    "it": "Zuppa nuziale italiana",
+    "fr": "Soupe de mariage italienne",
+    "es": "Sopa de boda italiana",
+    "de": "Italienische Hochzeitssuppe",
+    "pt": "Sopa de casamento italiana"
+  },
+  "11687": {
+    "it": "Zuppa di lenticchie",
+    "fr": "Soupe aux lentilles",
+    "es": "Sopa de lentejas",
+    "de": "Linsensuppe",
+    "pt": "Sopa de lentilhas"
+  },
+  "11688": {
+    "it": "Zuppa di lenticchie con prosciutto, in scatola, pronta da servire",
+    "fr": "Soupe aux lentilles et au jambon, en conserve, prête à servir",
+    "es": "Sopa de lentejas con jamón, en conserva, lista para servir",
+    "de": "Linsensuppe mit Schinken, aus der Dose, servierfertig",
+    "pt": "Sopa de lentilhas com presunto, enlatada, pronta para servir"
+  },
+  "11689": {
+    "it": "Zuppa di lenticchie, in scatola",
+    "fr": "Soupe aux lentilles, en conserve",
+    "es": "Sopa de lentejas, en conserva",
+    "de": "Linsensuppe, aus der Dose",
+    "pt": "Sopa de lentilhas, enlatada"
+  },
+  "11690": {
+    "it": "Zuppa di lenticchie, in scatola, a ridotto contenuto di sodio",
+    "fr": "Soupe aux lentilles, en conserve, à teneur réduite en sodium",
+    "es": "Sopa de lentejas, en conserva, con contenido reducido de sodio",
+    "de": "Linsensuppe, aus der Dose, natriumreduziert",
+    "pt": "Sopa de lentilhas, enlatada, com teor reduzido de sódio"
+  },
+  "11691": {
+    "it": "Zuppa di lenticchie, con carne",
+    "fr": "Soupe aux lentilles, avec viande",
+    "es": "Sopa de lentejas, con carne",
+    "de": "Linsensuppe, mit Fleisch",
+    "pt": "Sopa de lentilhas, com carne"
+  },
+  "11692": {
+    "it": "Zuppa di vongole, stile Manhattan",
+    "fr": "Soupe de palourdes, style Manhattan",
+    "es": "Sopa de almejas, estilo Manhattan",
+    "de": "Manhattan-Clam-Chowder",
+    "pt": "Sopa de mariscos, estilo Manhattan"
+  },
+  "11693": {
+    "it": "Zuppa con polpette di matzo",
+    "fr": "Soupe aux boulettes de matzo",
+    "es": "Sopa con bolas de matzá",
+    "de": "Matzo-Knödelsuppe",
+    "pt": "Sopa com bolinhos de matzá"
+  },
+  "11694": {
+    "it": "Zuppa di polpette",
+    "fr": "Soupe aux boulettes de viande",
+    "es": "Sopa de albóndigas",
+    "de": "Fleischklößchensuppe",
+    "pt": "Sopa de almôndegas"
+  },
+  "11695": {
+    "it": "Zuppa minestrone",
+    "fr": "Soupe minestrone",
+    "es": "Sopa minestrone",
+    "de": "Minestrone",
+    "pt": "Sopa minestrone"
+  },
+  "11696": {
+    "it": "Zuppa minestrone, in scatola, rustica, pronta da servire",
+    "fr": "Soupe minestrone, en conserve, épaisse, prête à servir",
+    "es": "Sopa minestrone, en conserva, espesa, lista para servir",
+    "de": "Minestrone, aus der Dose, stückig, servierfertig",
+    "pt": "Sopa minestrone, enlatada, encorpada, pronta para servir"
+  },
+  "11697": {
+    "it": "Zuppa minestrone, in scatola, concentrata",
+    "fr": "Soupe minestrone, en conserve, concentrée",
+    "es": "Sopa minestrone, en conserva, concentrada",
+    "de": "Minestrone, aus der Dose, konzentriert",
+    "pt": "Sopa minestrone, enlatada, concentrada"
+  },
+  "11698": {
+    "it": "Zuppa minestrone, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe minestrone, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa minestrone, en conserva, preparada con igual volumen de agua",
+    "de": "Minestrone, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa minestrone, enlatada, preparada com igual volume de água"
+  },
+  "11699": {
+    "it": "Zuppa minestrone, in scatola, a ridotto contenuto di sodio, pronta da servire",
+    "fr": "Soupe minestrone, en conserve, à teneur réduite en sodium, prête à servir",
+    "es": "Sopa minestrone, en conserva, con contenido reducido de sodio, lista para servir",
+    "de": "Minestrone, aus der Dose, natriumreduziert, servierfertig",
+    "pt": "Sopa minestrone, enlatada, com teor reduzido de sódio, pronta para servir"
+  },
+  "11700": {
+    "it": "Zuppa, miso o tofu",
+    "fr": "Soupe, miso ou tofu",
+    "es": "Sopa, miso o tofu",
+    "de": "Suppe, Miso oder Tofu",
+    "pt": "Sopa, missô ou tofu"
+  },
+  "11701": {
+    "it": "Zuppa mulligatawny",
+    "fr": "Soupe mulligatawny",
+    "es": "Sopa mulligatawny",
+    "de": "Mulligatawny-Suppe",
+    "pt": "Sopa mulligatawny"
+  },
+  "11702": {
+    "it": "Zuppa di orzo e funghi, in scatola, concentrata",
+    "fr": "Soupe à l'orge et aux champignons, en conserve, concentrée",
+    "es": "Sopa de cebada y champiñones, en conserva, concentrada",
+    "de": "Gersten-Pilz-Suppe, aus der Dose, konzentriert",
+    "pt": "Sopa de cevada e cogumelos, enlatada, concentrada"
+  },
+  "11703": {
+    "it": "Zuppa di orzo e funghi, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe à l'orge et aux champignons, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de cebada y champiñones, en conserva, preparada con igual volumen de agua",
+    "de": "Gersten-Pilz-Suppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de cevada e cogumelos, enlatada, preparada com igual volume de água"
+  },
+  "11704": {
+    "it": "Zuppa di funghi con brodo di manzo, in scatola, concentrata",
+    "fr": "Soupe aux champignons avec bouillon de bœuf, en conserve, concentrée",
+    "es": "Sopa de champiñones con caldo de res, en conserva, concentrada",
+    "de": "Pilzsuppe mit Rinderbrühe, aus der Dose, konzentriert",
+    "pt": "Sopa de cogumelos com caldo de carne bovina, enlatada, concentrada"
+  },
+  "11705": {
+    "it": "Zuppa di funghi con brodo di manzo, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe aux champignons avec bouillon de bœuf, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de champiñones con caldo de res, en conserva, preparada con igual volumen de agua",
+    "de": "Pilzsuppe mit Rinderbrühe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de cogumelos com caldo de carne bovina, enlatada, preparada com igual volume de água"
+  },
+  "11706": {
+    "it": "Zuppa di vongole, stile New England",
+    "fr": "Soupe de palourdes, style Nouvelle-Angleterre",
+    "es": "Sopa de almejas, estilo Nueva Inglaterra",
+    "de": "New-England-Clam-Chowder",
+    "pt": "Sopa de mariscos, estilo Nova Inglaterra"
+  },
+  "11707": {
+    "it": "Zuppa, non ulteriormente specificata",
+    "fr": "Soupe, non précisée",
+    "es": "Sopa, no especificada",
+    "de": "Suppe, nicht näher bezeichnet",
+    "pt": "Sopa, não especificada"
+  },
+  "11708": {
+    "it": "Zuppa di noodles, non ulteriormente specificata",
+    "fr": "Soupe de nouilles, non précisée",
+    "es": "Sopa de fideos, no especificada",
+    "de": "Nudelsuppe, nicht näher bezeichnet",
+    "pt": "Sopa de macarrão, não especificada"
+  },
+  "11709": {
+    "it": "Zuppa di cipolle, in scatola, concentrata",
+    "fr": "Soupe à l'oignon, en conserve, concentrée",
+    "es": "Sopa de cebolla, en conserva, concentrada",
+    "de": "Zwiebelsuppe, aus der Dose, konzentriert",
+    "pt": "Sopa de cebola, enlatada, concentrada"
+  },
+  "11710": {
+    "it": "Zuppa di cipolle, miscela secca",
+    "fr": "Soupe à l'oignon, préparation sèche",
+    "es": "Sopa de cebolla, mezcla seca",
+    "de": "Zwiebelsuppe, Trockenmischung",
+    "pt": "Sopa de cebola, mistura seca"
+  },
+  "11711": {
+    "it": "Zuppa di cipolle, miscela secca, preparata con acqua",
+    "fr": "Soupe à l'oignon, préparation sèche, préparée avec de l'eau",
+    "es": "Sopa de cebolla, mezcla seca, preparada con agua",
+    "de": "Zwiebelsuppe, Trockenmischung, mit Wasser zubereitet",
+    "pt": "Sopa de cebola, mistura seca, preparada com água"
+  },
+  "11712": {
+    "it": "Zuppa di ostriche, in scatola, concentrata",
+    "fr": "Soupe aux huîtres, en conserve, concentrée",
+    "es": "Sopa de ostras, en conserva, concentrada",
+    "de": "Austernsuppe, aus der Dose, konzentriert",
+    "pt": "Sopa de ostras, enlatada, concentrada"
+  },
+  "11713": {
+    "it": "Zuppa di ostriche, in scatola, preparata con pari volume di latte",
+    "fr": "Soupe aux huîtres, en conserve, préparée avec un volume égal de lait",
+    "es": "Sopa de ostras, en conserva, preparada con igual volumen de leche",
+    "de": "Austernsuppe, aus der Dose, mit gleicher Milchmenge zubereitet",
+    "pt": "Sopa de ostras, enlatada, preparada com igual volume de leite"
+  },
+  "11714": {
+    "it": "Zuppa di ostriche, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe aux huîtres, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de ostras, en conserva, preparada con igual volumen de agua",
+    "de": "Austernsuppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de ostras, enlatada, preparada com igual volume de água"
+  },
+  "11715": {
+    "it": "Zuppa di piselli verdi, in scatola, concentrata",
+    "fr": "Soupe aux pois verts, en conserve, concentrée",
+    "es": "Sopa de guisantes verdes, en conserva, concentrada",
+    "de": "Grüne Erbsensuppe, aus der Dose, konzentriert",
+    "pt": "Sopa de ervilhas verdes, enlatada, concentrada"
+  },
+  "11716": {
+    "it": "Zuppa di piselli verdi, in scatola, preparata con pari volume di latte",
+    "fr": "Soupe aux pois verts, en conserve, préparée avec un volume égal de lait",
+    "es": "Sopa de guisantes verdes, en conserva, preparada con igual volumen de leche",
+    "de": "Grüne Erbsensuppe, aus der Dose, mit gleicher Milchmenge zubereitet",
+    "pt": "Sopa de ervilhas verdes, enlatada, preparada com igual volume de leite"
+  },
+  "11717": {
+    "it": "Zuppa di piselli verdi, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe aux pois verts, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de guisantes verdes, en conserva, preparada con igual volumen de agua",
+    "de": "Grüne Erbsensuppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de ervilhas verdes, enlatada, preparada com igual volume de água"
+  },
+  "11718": {
+    "it": "Zuppa di piselli, a basso contenuto di sodio, preparata con pari volume di acqua",
+    "fr": "Soupe aux pois, pauvre en sodium, préparée avec un volume égal d'eau",
+    "es": "Sopa de guisantes, baja en sodio, preparada con igual volumen de agua",
+    "de": "Erbsensuppe, natriumarm, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de ervilhas, com baixo teor de sódio, preparada com igual volume de água"
+  },
+  "11719": {
+    "it": "Zuppa di piselli spezzati con prosciutto, in scatola, rustica, pronta da servire",
+    "fr": "Soupe aux pois cassés et au jambon, en conserve, épaisse, prête à servir",
+    "es": "Sopa de guisantes partidos con jamón, en conserva, espesa, lista para servir",
+    "de": "Erbsensuppe aus Schälerbsen mit Schinken, aus der Dose, stückig, servierfertig",
+    "pt": "Sopa de ervilhas partidas com presunto, enlatada, encorpada, pronta para servir"
+  },
+  "11720": {
+    "it": "Zuppa di piselli spezzati con prosciutto, in scatola, concentrata",
+    "fr": "Soupe aux pois cassés et au jambon, en conserve, concentrée",
+    "es": "Sopa de guisantes partidos con jamón, en conserva, concentrada",
+    "de": "Erbsensuppe aus Schälerbsen mit Schinken, aus der Dose, konzentriert",
+    "pt": "Sopa de ervilhas partidas com presunto, enlatada, concentrada"
+  },
+  "11721": {
+    "it": "Zuppa di piselli spezzati con prosciutto, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe aux pois cassés et au jambon, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de guisantes partidos con jamón, en conserva, preparada con igual volumen de agua",
+    "de": "Erbsensuppe aus Schälerbsen mit Schinken, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de ervilhas partidas com presunto, enlatada, preparada com igual volume de água"
   }
 }
