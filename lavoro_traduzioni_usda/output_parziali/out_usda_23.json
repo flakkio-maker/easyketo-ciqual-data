@@ -174,6 +174,146 @@
     "de": "Fettfreie Bratensoße mit Rindfleisch",
     "pt": "Molho gravy de carne bovina sem gordura"
   },
+  "6581": {
+    "it": "Salsa gravy bruna istantanea, in polvere",
+    "fr": "Sauce brune instantanée, déshydratée",
+    "es": "Salsa gravy marrón instantánea, en polvo",
+    "de": "Instant-Braunsoße, Pulver",
+    "pt": "Molho gravy escuro instantâneo, em pó"
+  },
+  "6582": {
+    "it": "Salsa gravy bruna, in polvere",
+    "fr": "Sauce brune, déshydratée",
+    "es": "Salsa gravy marrón, en polvo",
+    "de": "Braune Bratensoße, Pulver",
+    "pt": "Molho gravy escuro, em pó"
+  },
+  "6583": {
+    "it": "Salsa gravy al pollo CAMPBELL'S",
+    "fr": "Sauce gravy au poulet CAMPBELL'S",
+    "es": "Salsa gravy de pollo CAMPBELL'S",
+    "de": "Hühnerbratensoße CAMPBELL'S",
+    "pt": "Molho gravy de frango CAMPBELL'S"
+  },
+  "6584": {
+    "it": "Salsa gravy al pollo in scatola o in bottiglia, pronta da servire",
+    "fr": "Sauce gravy au poulet en conserve ou en bouteille, prête à servir",
+    "es": "Salsa gravy de pollo en conserva o botella, lista para servir",
+    "de": "Hühnerbratensoße aus der Dose oder Flasche, servierfertig",
+    "pt": "Molho gravy de frango em conserva ou garrafa, pronto para servir"
+  },
+  "6585": {
+    "it": "Salsa gravy al pollo, in polvere",
+    "fr": "Sauce gravy au poulet, déshydratée",
+    "es": "Salsa gravy de pollo, en polvo",
+    "de": "Hühnerbratensoße, Pulver",
+    "pt": "Molho gravy de frango, em pó"
+  },
+  "6586": {
+    "it": "Salsa gravy da usare con le verdure",
+    "fr": "Sauce gravy pour accompagner les légumes",
+    "es": "Salsa gravy para acompañar verduras",
+    "de": "Bratensoße zur Verwendung mit Gemüse",
+    "pt": "Molho gravy para acompanhar legumes"
+  },
+  "6587": {
+    "it": "Salsa gravy al pollo classica HEINZ Home Style",
+    "fr": "Sauce gravy classique au poulet HEINZ Home Style",
+    "es": "Salsa gravy clásica de pollo HEINZ Home Style",
+    "de": "Klassische Hühnerbratensoße HEINZ Home Style",
+    "pt": "Molho gravy clássico de frango HEINZ Home Style"
+  },
+  "6588": {
+    "it": "Salsa gravy saporita al manzo HEINZ Home Style",
+    "fr": "Sauce gravy savoureuse au bœuf HEINZ Home Style",
+    "es": "Salsa gravy sabrosa de carne de res HEINZ Home Style",
+    "de": "Herzhafte Bratensoße mit Rindfleisch HEINZ Home Style",
+    "pt": "Molho gravy saboroso de carne bovina HEINZ Home Style"
+  },
+  "6589": {
+    "it": "Salsa gravy istantanea al manzo, in polvere",
+    "fr": "Sauce gravy instantanée au bœuf, déshydratée",
+    "es": "Salsa gravy instantánea de carne de res, en polvo",
+    "de": "Instant-Bratensoße mit Rindfleisch, Pulver",
+    "pt": "Molho gravy instantâneo de carne bovina, em pó"
+  },
+  "6590": {
+    "it": "Salsa gravy istantanea al tacchino, in polvere",
+    "fr": "Sauce gravy instantanée à la dinde, déshydratée",
+    "es": "Salsa gravy instantánea de pavo, en polvo",
+    "de": "Instant-Bratensoße mit Pute, Pulver",
+    "pt": "Molho gravy instantâneo de peru, em pó"
+  },
+  "6591": {
+    "it": "Salsa gravy preparata con salsa di soia",
+    "fr": "Sauce gravy préparée avec de la sauce soja",
+    "es": "Salsa gravy preparada con salsa de soja",
+    "de": "Bratensoße mit Sojasoße",
+    "pt": "Molho gravy preparado com molho de soja"
+  },
+  "6592": {
+    "it": "Salsa gravy preparata a base di carne o pollame, a basso contenuto di sodio",
+    "fr": "Sauce gravy préparée à base de viande ou de volaille, pauvre en sodium",
+    "es": "Salsa gravy preparada de carne o ave, baja en sodio",
+    "de": "Zubereitete Bratensoße aus Fleisch oder Geflügel, natriumarm",
+    "pt": "Molho gravy preparado à base de carne ou aves, com baixo teor de sódio"
+  },
+  "6593": {
+    "it": "Salsa gravy ai funghi, in scatola",
+    "fr": "Sauce gravy aux champignons, en conserve",
+    "es": "Salsa gravy de champiñones, en conserva",
+    "de": "Pilzbratensoße aus der Dose",
+    "pt": "Molho gravy de cogumelos em conserva"
+  },
+  "6594": {
+    "it": "Salsa gravy ai funghi, in polvere",
+    "fr": "Sauce gravy aux champignons, en poudre",
+    "es": "Salsa gravy de champiñones, en polvo",
+    "de": "Pilzbratensoße, Pulver",
+    "pt": "Molho gravy de cogumelos em pó"
+  },
+  "6595": {
+    "it": "Salsa gravy, tipo non specificato",
+    "fr": "Sauce gravy, type non précisé",
+    "es": "Salsa gravy, tipo no especificado",
+    "de": "Bratensoße, Art nicht angegeben",
+    "pt": "Molho gravy, tipo não especificado"
+  },
+  "6596": {
+    "it": "Miscela secca per salsa gravy alla cipolla",
+    "fr": "Mélange déshydraté pour sauce gravy à l'oignon",
+    "es": "Mezcla seca para salsa gravy de cebolla",
+    "de": "Trockenmischung für Zwiebel-Bratensoße",
+    "pt": "Mistura seca para molho gravy de cebola"
+  },
+  "6597": {
+    "it": "Salsa gravy al maiale, in polvere",
+    "fr": "Sauce gravy au porc, en poudre",
+    "es": "Salsa gravy de cerdo, en polvo",
+    "de": "Bratensoße mit Schweinefleisch, Pulver",
+    "pt": "Molho gravy de porco, em pó"
+  },
+  "6598": {
+    "it": "Salsa gravy al pollame",
+    "fr": "Sauce gravy à la volaille",
+    "es": "Salsa gravy de ave",
+    "de": "Geflügelbratensoße",
+    "pt": "Molho gravy de aves"
+  },
+  "6599": {
+    "it": "Salsa gravy al pollame senza grassi",
+    "fr": "Sauce gravy à la volaille sans matières grasses",
+    "es": "Salsa gravy de ave sin grasa",
+    "de": "Fettfreie Geflügelbratensoße",
+    "pt": "Molho gravy de aves sem gordura"
+  },
+  "6600": {
+    "it": "Salsa gravy al tacchino in scatola, pronta da servire",
+    "fr": "Sauce gravy à la dinde en conserve, prête à servir",
+    "es": "Salsa gravy de pavo en conserva, lista para servir",
+    "de": "Putenbratensoße aus der Dose, servierfertig",
+    "pt": "Molho gravy de peru em conserva, pronto para servir"
+  },
   "6656": {
     "it": "Greyhound",
     "fr": "Greyhound",
