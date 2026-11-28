@@ -1,0 +1,352 @@
+{
+  "10728": {
+    "it": "Riso bianco, a chicco corto, cotto, arricchito",
+    "fr": "Riz blanc, à grain court, cuit, enrichi",
+    "es": "Arroz blanco, de grano corto, cocido, enriquecido",
+    "de": "Weißer Reis, Rundkorn, gekocht, angereichert",
+    "pt": "Arroz branco, de grão curto, cozido, enriquecido"
+  },
+  "10729": {
+    "it": "Riso bianco, a chicco corto, cotto, non cotto, arricchito",
+    "fr": "Riz blanc, à grain court, cuit, non cuit, enrichi",
+    "es": "Arroz blanco, de grano corto, cocido, sin cocinar, enriquecido",
+    "de": "Weißer Reis, Rundkorn, gekocht, ungekocht, angereichert",
+    "pt": "Arroz branco, de grão curto, cozido, não cozido, enriquecido"
+  },
+  "10730": {
+    "it": "Riso bianco, a chicco corto, crudo, arricchito, non arricchito",
+    "fr": "Riz blanc, à grain court, cru, enrichi, non enrichi",
+    "es": "Arroz blanco, de grano corto, crudo, enriquecido, no enriquecido",
+    "de": "Weißer Reis, Rundkorn, roh, angereichert, nicht angereichert",
+    "pt": "Arroz branco, de grão curto, cru, enriquecido, não enriquecido"
+  },
+  "10731": {
+    "it": "Riso bianco, al vapore, ristorante cinese",
+    "fr": "Riz blanc, cuit à la vapeur, restaurant chinois",
+    "es": "Arroz blanco, al vapor, restaurante chino",
+    "de": "Weißer Reis, gedämpft, chinesisches Restaurant",
+    "pt": "Arroz branco, cozido no vapor, restaurante chinês"
+  },
+  "10732": {
+    "it": "Riso bianco, con verdure a foglia verde scuro, grassi aggiunti",
+    "fr": "Riz blanc, avec légumes vert foncé, matières grasses ajoutées",
+    "es": "Arroz blanco, con verduras de hoja verde oscuro, grasa añadida",
+    "de": "Weißer Reis, mit dunkelgrünes Gemüse, zugesetztes Fett",
+    "pt": "Arroz branco, com vegetais verde-escuros, gordura adicionada"
+  },
+  "10733": {
+    "it": "Riso bianco, con verdure a foglia verde scuro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec légumes vert foncé, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con verduras de hoja verde oscuro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit dunkelgrünes Gemüse, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com vegetais verde-escuros, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10734": {
+    "it": "Riso bianco, con verdure a foglia verde scuro, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec légumes vert foncé, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con verduras de hoja verde oscuro, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit dunkelgrünes Gemüse, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com vegetais verde-escuros, teor de gordura não especificado"
+  },
+  "10735": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, grassi aggiunti",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, matières grasses ajoutées",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, grasa añadida",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, zugesetztes Fett",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, gordura adicionada"
+  },
+  "10736": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10737": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, teor de gordura não especificado"
+  },
+  "10738": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, grassi aggiunti",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, matières grasses ajoutées",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, grasa añadida",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, zugesetztes Fett",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, gordura adicionada"
+  },
+  "10739": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10740": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, teor de gordura não especificado"
+  },
+  "10741": {
+    "it": "Riso bianco, con carote, grassi aggiunti",
+    "fr": "Riz blanc, avec carottes, matières grasses ajoutées",
+    "es": "Arroz blanco, con zanahorias, grasa añadida",
+    "de": "Weißer Reis, mit Karotten, zugesetztes Fett",
+    "pt": "Arroz branco, com cenouras, gordura adicionada"
+  },
+  "10742": {
+    "it": "Riso bianco, con carote, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec carottes, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con zanahorias, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Karotten, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com cenouras, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10743": {
+    "it": "Riso bianco, con carote, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec carottes, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con zanahorias, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Karotten, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com cenouras, teor de gordura não especificado"
+  },
+  "10744": {
+    "it": "Riso bianco, con formaggio e/o salsa a base di panna, grassi aggiunti",
+    "fr": "Riz blanc, avec fromage et/ou sauce à base de crème, matières grasses ajoutées",
+    "es": "Arroz blanco, con queso y/o salsa a base de crema, grasa añadida",
+    "de": "Weißer Reis, mit Käse und/oder Sahnesauce, zugesetztes Fett",
+    "pt": "Arroz branco, com queijo e/ou molho à base de creme, gordura adicionada"
+  },
+  "10745": {
+    "it": "Riso bianco, con formaggio e/o salsa a base di panna, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec fromage et/ou sauce à base de crème, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con queso y/o salsa a base de crema, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Käse und/oder Sahnesauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com queijo e/ou molho à base de creme, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10746": {
+    "it": "Riso bianco, con formaggio e/o salsa a base di panna, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec fromage et/ou sauce à base de crème, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con queso y/o salsa a base de crema, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Käse und/oder Sahnesauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com queijo e/ou molho à base de creme, teor de gordura não especificado"
+  },
+  "10747": {
+    "it": "Riso bianco, con mais, grassi aggiunti",
+    "fr": "Riz blanc, avec maïs, matières grasses ajoutées",
+    "es": "Arroz blanco, con maíz, grasa añadida",
+    "de": "Weißer Reis, mit Mais, zugesetztes Fett",
+    "pt": "Arroz branco, com milho, gordura adicionada"
+  },
+  "10748": {
+    "it": "Riso bianco, con mais, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec maïs, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con maíz, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Mais, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com milho, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10749": {
+    "it": "Riso bianco, con mais, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec maïs, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con maíz, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Mais, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com milho, teor de gordura não especificado"
+  },
+  "10750": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, grassi aggiunti",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, matières grasses ajoutées",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, grasa añadida",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, zugesetztes Fett",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, gordura adicionada"
+  },
+  "10751": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10752": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, teor de gordura não especificado"
+  },
+  "10753": {
+    "it": "Riso bianco, con verdure a foglia verde scuro, grassi aggiunti",
+    "fr": "Riz blanc, avec légumes vert foncé, matières grasses ajoutées",
+    "es": "Arroz blanco, con verduras de hoja verde oscuro, grasa añadida",
+    "de": "Weißer Reis, mit dunkelgrünes Gemüse, zugesetztes Fett",
+    "pt": "Arroz branco, com vegetais verde-escuros, gordura adicionada"
+  },
+  "10754": {
+    "it": "Riso bianco, con verdure a foglia verde scuro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec légumes vert foncé, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con verduras de hoja verde oscuro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit dunkelgrünes Gemüse, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com vegetais verde-escuros, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10755": {
+    "it": "Riso bianco, con verdure a foglia verde scuro, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec légumes vert foncé, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con verduras de hoja verde oscuro, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit dunkelgrünes Gemüse, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com vegetais verde-escuros, teor de gordura não especificado"
+  },
+  "10756": {
+    "it": "Riso bianco, con sugo, grassi aggiunti",
+    "fr": "Riz blanc, avec sauce brune, matières grasses ajoutées",
+    "es": "Arroz blanco, con salsa de carne, grasa añadida",
+    "de": "Weißer Reis, mit Bratensauce, zugesetztes Fett",
+    "pt": "Arroz branco, com molho de carne, gordura adicionada"
+  },
+  "10757": {
+    "it": "Riso bianco, con sugo, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec sauce brune, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con salsa de carne, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Bratensauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com molho de carne, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10758": {
+    "it": "Riso bianco, con sugo, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec sauce brune, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con salsa de carne, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Bratensauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com molho de carne, teor de gordura não especificado"
+  },
+  "10759": {
+    "it": "Riso bianco, con lenticchie, grassi aggiunti",
+    "fr": "Riz blanc, avec lentilles, matières grasses ajoutées",
+    "es": "Arroz blanco, con lentejas, grasa añadida",
+    "de": "Weißer Reis, mit Linsen, zugesetztes Fett",
+    "pt": "Arroz branco, com lentilhas, gordura adicionada"
+  },
+  "10760": {
+    "it": "Riso bianco, con lenticchie, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec lentilles, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con lentejas, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Linsen, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com lentilhas, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10761": {
+    "it": "Riso bianco, con lenticchie, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec lentilles, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con lentejas, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Linsen, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com lentilhas, teor de gordura não especificado"
+  },
+  "10762": {
+    "it": "Riso bianco, con altre verdure, grassi aggiunti",
+    "fr": "Riz blanc, avec autres légumes, matières grasses ajoutées",
+    "es": "Arroz blanco, con otras verduras, grasa añadida",
+    "de": "Weißer Reis, mit anderes Gemüse, zugesetztes Fett",
+    "pt": "Arroz branco, com outros vegetais, gordura adicionada"
+  },
+  "10763": {
+    "it": "Riso bianco, con altre verdure, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec autres légumes, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con otras verduras, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit anderes Gemüse, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com outros vegetais, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10764": {
+    "it": "Riso bianco, con altre verdure, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec autres légumes, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con otras verduras, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit anderes Gemüse, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com outros vegetais, teor de gordura não especificado"
+  },
+  "10765": {
+    "it": "Riso bianco, con piselli e carote, grassi aggiunti",
+    "fr": "Riz blanc, avec pois et carottes, matières grasses ajoutées",
+    "es": "Arroz blanco, con guisantes y zanahorias, grasa añadida",
+    "de": "Weißer Reis, mit Erbsen und Karotten, zugesetztes Fett",
+    "pt": "Arroz branco, com ervilhas e cenouras, gordura adicionada"
+  },
+  "10766": {
+    "it": "Riso bianco, con piselli e carote, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec pois et carottes, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con guisantes y zanahorias, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Erbsen und Karotten, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com ervilhas e cenouras, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10767": {
+    "it": "Riso bianco, con piselli e carote, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec pois et carottes, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con guisantes y zanahorias, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Erbsen und Karotten, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com ervilhas e cenouras, teor de gordura não especificado"
+  },
+  "10768": {
+    "it": "Riso bianco, con piselli, grassi aggiunti",
+    "fr": "Riz blanc, avec pois, matières grasses ajoutées",
+    "es": "Arroz blanco, con guisantes, grasa añadida",
+    "de": "Weißer Reis, mit Erbsen, zugesetztes Fett",
+    "pt": "Arroz branco, com ervilhas, gordura adicionada"
+  },
+  "10769": {
+    "it": "Riso bianco, con piselli, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec pois, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con guisantes, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Erbsen, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com ervilhas, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10770": {
+    "it": "Riso bianco, con piselli, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec pois, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con guisantes, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Erbsen, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com ervilhas, teor de gordura não especificado"
+  },
+  "10771": {
+    "it": "Riso bianco, con salsa a base di soia, grassi aggiunti",
+    "fr": "Riz blanc, avec sauce à base de soja, matières grasses ajoutées",
+    "es": "Arroz blanco, con salsa a base de soja, grasa añadida",
+    "de": "Weißer Reis, mit Sojasauce, zugesetztes Fett",
+    "pt": "Arroz branco, com molho à base de soja, gordura adicionada"
+  },
+  "10772": {
+    "it": "Riso bianco, con salsa a base di soia, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec sauce à base de soja, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con salsa a base de soja, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Sojasauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com molho à base de soja, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10773": {
+    "it": "Riso bianco, con salsa a base di soia, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec sauce à base de soja, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con salsa a base de soja, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Sojasauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com molho à base de soja, teor de gordura não especificado"
+  },
+  "10774": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, grassi aggiunti",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, matières grasses ajoutées",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, grasa añadida",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, zugesetztes Fett",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, gordura adicionada"
+  },
+  "10775": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10776": {
+    "it": "Riso bianco, con pomodori e/o salsa a base di pomodoro, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec tomates et/ou sauce à base de tomate, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con tomates y/o salsa a base de tomate, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Tomaten und/oder tomatenbasierte Sauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com tomates e/ou molho à base de tomate, teor de gordura não especificado"
+  },
+  "10777": {
+    "it": "Riso bianco, con verdure e sugo, grassi aggiunti",
+    "fr": "Riz blanc, avec légumes et sauce brune, matières grasses ajoutées",
+    "es": "Arroz blanco, con verduras y salsa de carne, grasa añadida",
+    "de": "Weißer Reis, mit Gemüse und Bratensauce, zugesetztes Fett",
+    "pt": "Arroz branco, com vegetais e molho de carne, gordura adicionada"
+  }
+}
