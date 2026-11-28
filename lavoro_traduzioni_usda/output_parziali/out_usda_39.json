@@ -1048,5 +1048,355 @@
     "es": "Snacks, tortitas de arroz, arroz integral y multicereales, sin sal",
     "de": "Snacks, Reiswaffeln, Vollkornreis und Mehrkorn, ungesalzen",
     "pt": "Snacks, bolachas de arroz, arroz integral e multigrãos, sem sal"
+  },
+  "11474": {
+    "it": "Snack, gallette di riso integrale, semplici, non salate",
+    "fr": "Snacks, galettes de riz complet, nature, non salées",
+    "es": "Snacks, tortitas de arroz integral, simples, sin sal",
+    "de": "Snacks, Vollkorn-Reiswaffeln, natur, ungesalzen",
+    "pt": "Snacks, bolachas de arroz integral, simples, sem sal"
+  },
+  "11475": {
+    "it": "Snack, gallette di riso integrale e segale",
+    "fr": "Snacks, galettes de riz complet et seigle",
+    "es": "Snacks, tortitas de arroz integral y centeno",
+    "de": "Snacks, Vollkorn-Reiswaffeln mit Roggen",
+    "pt": "Snacks, bolachas de arroz integral e centeio"
+  },
+  "11476": {
+    "it": "Snack, gallette di riso integrale e semi di sesamo",
+    "fr": "Snacks, galettes de riz complet et graines de sésame",
+    "es": "Snacks, tortitas de arroz integral y semillas de sésamo",
+    "de": "Snacks, Vollkorn-Reiswaffeln mit Sesamsamen",
+    "pt": "Snacks, bolachas de arroz integral e sementes de gergelim"
+  },
+  "11477": {
+    "it": "Snack, gallette di riso integrale e semi di sesamo, non salate",
+    "fr": "Snacks, galettes de riz complet et graines de sésame, non salées",
+    "es": "Snacks, tortitas de arroz integral y semillas de sésamo, sin sal",
+    "de": "Snacks, Vollkorn-Reiswaffeln mit Sesamsamen, ungesalzen",
+    "pt": "Snacks, bolachas de arroz integral e sementes de gergelim, sem sal"
+  },
+  "11478": {
+    "it": "Snack, cracker di riso integrale, semplici",
+    "fr": "Snacks, crackers de riz complet, nature",
+    "es": "Snacks, galletas saladas de arroz integral, simples",
+    "de": "Snacks, Vollkornreiscracker, natur",
+    "pt": "Snacks, crackers de arroz integral, simples"
+  },
+  "11479": {
+    "it": "Snack, bastoncini al sesamo a base di frumento, salati",
+    "fr": "Snacks, bâtonnets au sésame à base de blé, salés",
+    "es": "Snacks, palitos de sésamo a base de trigo, salados",
+    "de": "Snacks, Sesamsticks auf Weizenbasis, gesalzen",
+    "pt": "Snacks, palitos de gergelim à base de trigo, salgados"
+  },
+  "11480": {
+    "it": "Snack, bastoncini al sesamo a base di frumento, non salati",
+    "fr": "Snacks, bâtonnets au sésame à base de blé, non salés",
+    "es": "Snacks, palitos de sésamo a base de trigo, sin sal",
+    "de": "Snacks, Sesamsticks auf Weizenbasis, ungesalzen",
+    "pt": "Snacks, palitos de gergelim à base de trigo, sem sal"
+  },
+  "11481": {
+    "it": "Snack, cracker di gamberi",
+    "fr": "Snacks, crackers aux crevettes",
+    "es": "Snacks, galletas de camarón",
+    "de": "Snacks, Krabbencracker",
+    "pt": "Snacks, crackers de camarão"
+  },
+  "11482": {
+    "it": "Snack, chips o croccanti di soia, salati",
+    "fr": "Snacks, chips ou croustilles de soja, salées",
+    "es": "Snacks, chips o crujientes de soja, salados",
+    "de": "Snacks, Sojachips oder -knuspergebäck, gesalzen",
+    "pt": "Snacks, chips ou crocantes de soja, salgados"
+  },
+  "11483": {
+    "it": "Snack, SUNKIST, SUNKIST Fruit Roll, fragola, con vitamine A, C ed E",
+    "fr": "Snacks, SUNKIST, SUNKIST Fruit Roll, fraise, avec vitamines A, C et E",
+    "es": "Snacks, SUNKIST, SUNKIST Fruit Roll, fresa, con vitaminas A, C y E",
+    "de": "Snacks, SUNKIST, SUNKIST Fruit Roll, Erdbeere, mit Vitamin A, C und E",
+    "pt": "Snacks, SUNKIST, SUNKIST Fruit Roll, morango, com vitaminas A, C e E"
+  },
+  "11484": {
+    "it": "Snack, chips di patata dolce, non salate",
+    "fr": "Snacks, chips de patate douce, non salées",
+    "es": "Snacks, chips de batata dulce, sin sal",
+    "de": "Snacks, Süßkartoffelchips, ungesalzen",
+    "pt": "Snacks, chips de batata-doce, sem sal"
+  },
+  "11485": {
+    "it": "Snack, chips di taro",
+    "fr": "Snacks, chips de taro",
+    "es": "Snacks, chips de taro",
+    "de": "Snacks, Taro-Chips",
+    "pt": "Snacks, chips de taro"
+  },
+  "11486": {
+    "it": "Snack, chips di tortilla, leggere (cotte al forno con meno olio)",
+    "fr": "Snacks, chips de tortilla, légères (cuites au four avec moins d'huile)",
+    "es": "Snacks, chips de tortilla, ligeras (horneadas con menos aceite)",
+    "de": "Snacks, Tortilla-Chips, leicht (mit weniger Öl gebacken)",
+    "pt": "Snacks, chips de tortilla, leves (assadas com menos óleo)"
+  },
+  "11487": {
+    "it": "Snack, chips di tortilla, a basso contenuto di grassi, con olestra, gusto nacho e formaggio",
+    "fr": "Snacks, chips de tortilla, pauvres en matières grasses, avec olestra, saveur nacho et fromage",
+    "es": "Snacks, chips de tortilla, bajas en grasa, con olestra, sabor nacho y queso",
+    "de": "Snacks, Tortilla-Chips, fettarm, mit Olestra, Nacho-Käse-Geschmack",
+    "pt": "Snacks, chips de tortilla, com baixo teor de gordura, com olestra, sabor nacho e queijo"
+  },
+  "11488": {
+    "it": "Snack, chips di tortilla, a basso contenuto di grassi, non salate",
+    "fr": "Snacks, chips de tortilla, pauvres en matières grasses, non salées",
+    "es": "Snacks, chips de tortilla, bajas en grasa, sin sal",
+    "de": "Snacks, Tortilla-Chips, fettarm, ungesalzen",
+    "pt": "Snacks, chips de tortilla, com baixo teor de gordura, sem sal"
+  },
+  "11489": {
+    "it": "Snack, chips di tortilla, gusto nacho e formaggio",
+    "fr": "Snacks, chips de tortilla, saveur nacho et fromage",
+    "es": "Snacks, chips de tortilla, sabor nacho y queso",
+    "de": "Snacks, Tortilla-Chips, Nacho-Käse-Geschmack",
+    "pt": "Snacks, chips de tortilla, sabor nacho e queijo"
+  },
+  "11490": {
+    "it": "Snack, chips di tortilla, gusto nacho, preparate con farina di masa arricchita",
+    "fr": "Snacks, chips de tortilla, saveur nacho, préparées avec farine de masa enrichie",
+    "es": "Snacks, chips de tortilla, sabor nacho, elaboradas con harina de masa enriquecida",
+    "de": "Snacks, Tortilla-Chips, Nacho-Geschmack, aus angereichertem Masa-Mehl",
+    "pt": "Snacks, chips de tortilla, sabor nacho, feitas com farinha de masa enriquecida"
+  },
+  "11491": {
+    "it": "Snack, chips di tortilla, gusto nacho, a ridotto contenuto di grassi",
+    "fr": "Snacks, chips de tortilla, saveur nacho, à teneur réduite en matières grasses",
+    "es": "Snacks, chips de tortilla, sabor nacho, reducidas en grasa",
+    "de": "Snacks, Tortilla-Chips, Nacho-Geschmack, fettreduziert",
+    "pt": "Snacks, chips de tortilla, sabor nacho, com teor reduzido de gordura"
+  },
+  "11492": {
+    "it": "Snack, chips di tortilla, semplici, mais bianco, salate",
+    "fr": "Snacks, chips de tortilla, nature, maïs blanc, salées",
+    "es": "Snacks, chips de tortilla, simples, maíz blanco, saladas",
+    "de": "Snacks, Tortilla-Chips, natur, weißer Mais, gesalzen",
+    "pt": "Snacks, chips de tortilla, simples, milho branco, salgadas"
+  },
+  "11493": {
+    "it": "Snack, chips di tortilla, gusto ranch",
+    "fr": "Snacks, chips de tortilla, saveur ranch",
+    "es": "Snacks, chips de tortilla, sabor ranch",
+    "de": "Snacks, Tortilla-Chips, Ranch-Geschmack",
+    "pt": "Snacks, chips de tortilla, sabor ranch"
+  },
+  "11494": {
+    "it": "Snack, chips di tortilla, gusto taco",
+    "fr": "Snacks, chips de tortilla, saveur taco",
+    "es": "Snacks, chips de tortilla, sabor taco",
+    "de": "Snacks, Tortilla-Chips, Taco-Geschmack",
+    "pt": "Snacks, chips de tortilla, sabor taco"
+  },
+  "11495": {
+    "it": "Snack, chips di tortilla, non salate, mais bianco",
+    "fr": "Snacks, chips de tortilla, non salées, maïs blanc",
+    "es": "Snacks, chips de tortilla, sin sal, maíz blanco",
+    "de": "Snacks, Tortilla-Chips, ungesalzen, weißer Mais",
+    "pt": "Snacks, chips de tortilla, sem sal, milho branco"
+  },
+  "11496": {
+    "it": "Snack, trail mix, normale",
+    "fr": "Snacks, mélange montagnard, classique",
+    "es": "Snacks, mezcla de frutos secos, regular",
+    "de": "Snacks, Studentenfutter, normal",
+    "pt": "Snacks, mistura de frutas secas, tradicional"
+  },
+  "11497": {
+    "it": "Snack, trail mix, normale, non salata",
+    "fr": "Snacks, mélange montagnard, classique, non salé",
+    "es": "Snacks, mezcla de frutos secos, regular, sin sal",
+    "de": "Snacks, Studentenfutter, normal, ungesalzen",
+    "pt": "Snacks, mistura de frutas secas, tradicional, sem sal"
+  },
+  "11498": {
+    "it": "Snack, trail mix, normale, con gocce di cioccolato, frutta secca e semi salati",
+    "fr": "Snacks, mélange montagnard, classique, avec pépites de chocolat, noix et graines salées",
+    "es": "Snacks, mezcla de frutos secos, regular, con chispas de chocolate, nueces y semillas saladas",
+    "de": "Snacks, Studentenfutter, normal, mit Schokoladenstückchen, gesalzenen Nüssen und Samen",
+    "pt": "Snacks, mistura de frutas secas, tradicional, com gotas de chocolate, nozes e sementes salgadas"
+  },
+  "11499": {
+    "it": "Snack, trail mix, normale, con gocce di cioccolato, frutta secca e semi non salati",
+    "fr": "Snacks, mélange montagnard, classique, avec pépites de chocolat, noix et graines non salées",
+    "es": "Snacks, mezcla de frutos secos, regular, con chispas de chocolate, nueces y semillas sin sal",
+    "de": "Snacks, Studentenfutter, normal, mit Schokoladenstückchen, ungesalzenen Nüssen und Samen",
+    "pt": "Snacks, mistura de frutas secas, tradicional, com gotas de chocolate, nozes e sementes sem sal"
+  },
+  "11500": {
+    "it": "Snack, trail mix, tropicale",
+    "fr": "Snacks, mélange montagnard, tropical",
+    "es": "Snacks, mezcla de frutos secos, tropical",
+    "de": "Snacks, Studentenfutter, tropisch",
+    "pt": "Snacks, mistura de frutas secas, tropical"
+  },
+  "11501": {
+    "it": "Snack, chips di verdure, HAIN CELESTIAL GROUP, TERRA CHIPS",
+    "fr": "Snacks, chips de légumes, HAIN CELESTIAL GROUP, TERRA CHIPS",
+    "es": "Snacks, chips de verduras, HAIN CELESTIAL GROUP, TERRA CHIPS",
+    "de": "Snacks, Gemüsechips, HAIN CELESTIAL GROUP, TERRA CHIPS",
+    "pt": "Snacks, chips de vegetais, HAIN CELESTIAL GROUP, TERRA CHIPS"
+  },
+  "11502": {
+    "it": "Snack, chips di verdure, preparate con verdure dell'orto",
+    "fr": "Snacks, chips de légumes, préparées à partir de légumes du potager",
+    "es": "Snacks, chips de verduras, elaboradas con verduras de la huerta",
+    "de": "Snacks, Gemüsechips, aus Gartengemüse hergestellt",
+    "pt": "Snacks, chips de vegetais, feitas com vegetais da horta"
+  },
+  "11503": {
+    "it": "Snack, chips di manioca (cassava), salate",
+    "fr": "Snacks, chips de manioc (cassava), salées",
+    "es": "Snacks, chips de yuca (cassava), saladas",
+    "de": "Snacks, Maniokchips, gesalzen",
+    "pt": "Snacks, chips de mandioca, salgadas"
+  },
+  "11504": {
+    "it": "Dentice, surgelato, pescato in natura",
+    "fr": "Vivaneau, surgelé, pêché à l'état sauvage",
+    "es": "Pargo, congelado, capturado en estado silvestre",
+    "de": "Schnapper, tiefgekühlt, wild gefangen",
+    "pt": "Pargo, congelado, capturado na natureza"
+  },
+  "11505": {
+    "it": "Granita",
+    "fr": "Granité",
+    "es": "Granizado",
+    "de": "Schnee-Eis",
+    "pt": "Raspadinha"
+  },
+  "11506": {
+    "it": "Granita, senza zuccheri aggiunti",
+    "fr": "Granité, sans sucres ajoutés",
+    "es": "Granizado, sin azúcar añadida",
+    "de": "Schnee-Eis, ohne Zuckerzusatz",
+    "pt": "Raspadinha, sem açúcar adicionado"
+  },
+  "11507": {
+    "it": "Granchio delle nevi, solo zampe, surgelato",
+    "fr": "Crabe des neiges, pattes seulement, surgelé",
+    "es": "Cangrejo de las nieves, solo patas, congelado",
+    "de": "Schneekrabbe, nur Beine, tiefgekühlt",
+    "pt": "Caranguejo-das-neves, apenas patas, congelado"
+  },
+  "11508": {
+    "it": "Taccole, fresche, cotte, con grassi aggiunti",
+    "fr": "Pois mange-tout, frais, cuits, avec matières grasses ajoutées",
+    "es": "Tirabeques, frescos, cocidos, con grasa añadida",
+    "de": "Zuckerschoten, frisch, gekocht, mit zugesetztem Fett",
+    "pt": "Ervilhas-tortas, frescas, cozidas, com gordura adicionada"
+  },
+  "11509": {
+    "it": "Taccole, fresche, cotte, senza grassi aggiunti",
+    "fr": "Pois mange-tout, frais, cuits, sans matières grasses ajoutées",
+    "es": "Tirabeques, frescos, cocidos, sin grasa añadida",
+    "de": "Zuckerschoten, frisch, gekocht, ohne zugesetztes Fett",
+    "pt": "Ervilhas-tortas, frescas, cozidas, sem gordura adicionada"
+  },
+  "11510": {
+    "it": "Taccole, surgelate, cotte, con grassi aggiunti",
+    "fr": "Pois mange-tout, surgelés, cuits, avec matières grasses ajoutées",
+    "es": "Tirabeques, congelados, cocidos, con grasa añadida",
+    "de": "Zuckerschoten, tiefgekühlt, gekocht, mit zugesetztem Fett",
+    "pt": "Ervilhas-tortas, congeladas, cozidas, com gordura adicionada"
+  },
+  "11511": {
+    "it": "Taccole, surgelate, cotte, senza grassi aggiunti",
+    "fr": "Pois mange-tout, surgelés, cuits, sans matières grasses ajoutées",
+    "es": "Tirabeques, congelados, cocidos, sin grasa añadida",
+    "de": "Zuckerschoten, tiefgekühlt, gekocht, ohne zugesetztes Fett",
+    "pt": "Ervilhas-tortas, congeladas, cozidas, sem gordura adicionada"
+  },
+  "11512": {
+    "it": "Taccole, forma non specificata, cotte",
+    "fr": "Pois mange-tout, forme non précisée, cuits",
+    "es": "Tirabeques, forma no especificada, cocidos",
+    "de": "Zuckerschoten, Form nicht angegeben, gekocht",
+    "pt": "Ervilhas-tortas, forma não especificada, cozidas"
+  },
+  "11513": {
+    "it": "Taccole, crude",
+    "fr": "Pois mange-tout, crus",
+    "es": "Tirabeques, crudos",
+    "de": "Zuckerschoten, roh",
+    "pt": "Ervilhas-tortas, cruas"
+  },
+  "11514": {
+    "it": "Bevanda gassata, al cioccolato",
+    "fr": "Boisson gazeuse, au chocolat",
+    "es": "Refresco, sabor chocolate",
+    "de": "Erfrischungsgetränk, Schokoladengeschmack",
+    "pt": "Refrigerante, sabor chocolate"
+  },
+  "11515": {
+    "it": "Bevanda gassata, al cioccolato, dietetica",
+    "fr": "Boisson gazeuse, au chocolat, diététique",
+    "es": "Refresco, sabor chocolate, dietético",
+    "de": "Erfrischungsgetränk, Schokoladengeschmack, Diät",
+    "pt": "Refrigerante, sabor chocolate, diet"
+  },
+  "11516": {
+    "it": "Bevanda gassata, cola",
+    "fr": "Boisson gazeuse, cola",
+    "es": "Refresco, cola",
+    "de": "Erfrischungsgetränk, Cola",
+    "pt": "Refrigerante, cola"
+  },
+  "11517": {
+    "it": "Bevanda gassata, cola, al cioccolato",
+    "fr": "Boisson gazeuse, cola, au chocolat",
+    "es": "Refresco, cola, sabor chocolate",
+    "de": "Erfrischungsgetränk, Cola, Schokoladengeschmack",
+    "pt": "Refrigerante, cola, sabor chocolate"
+  },
+  "11518": {
+    "it": "Bevanda gassata, cola, al cioccolato, dietetica",
+    "fr": "Boisson gazeuse, cola, au chocolat, diététique",
+    "es": "Refresco, cola, sabor chocolate, dietético",
+    "de": "Erfrischungsgetränk, Cola, Schokoladengeschmack, Diät",
+    "pt": "Refrigerante, cola, sabor chocolate, diet"
+  },
+  "11519": {
+    "it": "Bevanda gassata, cola, decaffeinata",
+    "fr": "Boisson gazeuse, cola, décaféinée",
+    "es": "Refresco, cola, descafeinado",
+    "de": "Erfrischungsgetränk, Cola, koffeinfrei",
+    "pt": "Refrigerante, cola, descafeinado"
+  },
+  "11520": {
+    "it": "Bevanda gassata, cola, decaffeinata, dietetica",
+    "fr": "Boisson gazeuse, cola, décaféinée, diététique",
+    "es": "Refresco, cola, descafeinado, dietético",
+    "de": "Erfrischungsgetränk, Cola, koffeinfrei, Diät",
+    "pt": "Refrigerante, cola, descafeinado, diet"
+  },
+  "11521": {
+    "it": "Bevanda gassata, cola, dietetica",
+    "fr": "Boisson gazeuse, cola, diététique",
+    "es": "Refresco, cola, dietético",
+    "de": "Erfrischungsgetränk, Cola, Diät",
+    "pt": "Refrigerante, cola, diet"
+  },
+  "11522": {
+    "it": "Bevanda gassata, cola, aromatizzata alla frutta o alla vaniglia",
+    "fr": "Boisson gazeuse, cola, aromatisée aux fruits ou à la vanille",
+    "es": "Refresco, cola, sabor fruta o vainilla",
+    "de": "Erfrischungsgetränk, Cola, Frucht- oder Vanillegeschmack",
+    "pt": "Refrigerante, cola, sabor frutas ou baunilha"
+  },
+  "11523": {
+    "it": "Bevanda gassata, cola, aromatizzata alla frutta o alla vaniglia, dietetica",
+    "fr": "Boisson gazeuse, cola, aromatisée aux fruits ou à la vanille, diététique",
+    "es": "Refresco, cola, sabor fruta o vainilla, dietético",
+    "de": "Erfrischungsgetränk, Cola, Frucht- oder Vanillegeschmack, Diät",
+    "pt": "Refrigerante, cola, sabor frutas ou baunilha, diet"
   }
 }
