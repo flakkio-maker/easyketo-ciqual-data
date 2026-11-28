@@ -348,5 +348,355 @@
     "es": "Cerdo y verduras, excepto zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, con salsa a base de soja",
     "de": "Schweinefleisch und Gemüse außer Karotten, Brokkoli und dunkelgrünem Blattgemüse; ohne Kartoffeln, mit Sojasauce",
     "pt": "Carne suína e vegetais, exceto cenoura, brócolis e folhas verde-escuras; sem batatas, com molho à base de soja"
+  },
+  "9586": {
+    "it": "Maiale e verdure, esclusi carote, broccoli e verdure a foglia verde scuro; senza patate, senza salsa",
+    "fr": "Porc et légumes à l'exclusion des carottes, du brocoli et des légumes-feuilles vert foncé ; sans pommes de terre, sans sauce",
+    "es": "Cerdo y verduras, excepto zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, sin salsa",
+    "de": "Schweinefleisch und Gemüse außer Karotten, Brokkoli und dunkelgrünem Blattgemüse; ohne Kartoffeln, ohne Sauce",
+    "pt": "Carne suína e vegetais, exceto cenoura, brócolis e folhas verde-escuras; sem batatas, sem molho"
+  },
+  "9587": {
+    "it": "Maiale e verdure, esclusi carote, broccoli e verdure a foglia verde scuro; senza patate, con salsa a base di pomodoro",
+    "fr": "Porc et légumes à l'exclusion des carottes, du brocoli et des légumes-feuilles vert foncé ; sans pommes de terre, sauce à base de tomate",
+    "es": "Cerdo y verduras, excepto zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, con salsa a base de tomate",
+    "de": "Schweinefleisch und Gemüse außer Karotten, Brokkoli und dunkelgrünem Blattgemüse; ohne Kartoffeln, mit Tomatensauce",
+    "pt": "Carne suína e vegetais, exceto cenoura, brócolis e folhas verde-escuras; sem batatas, com molho à base de tomate"
+  },
+  "9588": {
+    "it": "Maiale e verdure, incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, senza salsa",
+    "fr": "Porc et légumes, y compris carottes, brocoli et/ou légumes-feuilles vert foncé ; sans pommes de terre, sans sauce",
+    "es": "Cerdo y verduras, incluidas zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, sin salsa",
+    "de": "Schweinefleisch und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, ohne Sauce",
+    "pt": "Carne suína e vegetais, incluindo cenoura, brócolis e/ou folhas verde-escuras; sem batatas, sem molho"
+  },
+  "9589": {
+    "it": "Maiale e verdure, incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, con salsa a base di soia",
+    "fr": "Porc et légumes, y compris carottes, brocoli et/ou légumes-feuilles vert foncé ; sans pommes de terre, sauce à base de soja",
+    "es": "Cerdo y verduras, incluidas zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, con salsa a base de soja",
+    "de": "Schweinefleisch und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, mit Sojasauce",
+    "pt": "Carne suína e vegetais, incluindo cenoura, brócolis e/ou folhas verde-escuras; sem batatas, com molho à base de soja"
+  },
+  "9590": {
+    "it": "Maiale e verdure, incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, con salsa a base di pomodoro",
+    "fr": "Porc et légumes, y compris carottes, brocoli et/ou légumes-feuilles vert foncé ; sans pommes de terre, sauce à base de tomate",
+    "es": "Cerdo y verduras, incluidas zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, con salsa a base de tomate",
+    "de": "Schweinefleisch und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, mit Tomatensauce",
+    "pt": "Carne suína e vegetais, incluindo cenoura, brócolis e/ou folhas verde-escuras; sem batatas, com molho à base de tomate"
+  },
+  "9591": {
+    "it": "Maiale e verdure, alla hawaiana",
+    "fr": "Porc et légumes, à la hawaïenne",
+    "es": "Cerdo y verduras, estilo hawaiano",
+    "de": "Schweinefleisch und Gemüse, hawaiianische Art",
+    "pt": "Carne suína e vegetais, à moda havaiana"
+  },
+  "9592": {
+    "it": "Maiale e crescione con salsa a base di soia",
+    "fr": "Porc et cresson avec sauce à base de soja",
+    "es": "Cerdo y berros con salsa a base de soja",
+    "de": "Schweinefleisch und Brunnenkresse mit Sojasauce",
+    "pt": "Carne suína e agrião com molho à base de soja"
+  },
+  "9593": {
+    "it": "Pancetta di maiale, non specificato se fresca, affumicata o stagionata, cotta",
+    "fr": "Bacon de porc, sans précision sur son état frais, fumé ou salé, cuit",
+    "es": "Tocino de cerdo, sin especificar si fresco, ahumado o curado, cocido",
+    "de": "Schweinebauchspeck, frisch, geräuchert oder gepökelt nicht angegeben, gegart",
+    "pt": "Bacon suíno, sem especificar se fresco, defumado ou curado, cozido"
+  },
+  "9594": {
+    "it": "Pancetta di maiale, non specificato se fresca, affumicata o stagionata, a ridotto contenuto di sodio, cotta",
+    "fr": "Bacon de porc, sans précision sur son état frais, fumé ou salé, à teneur réduite en sodium, cuit",
+    "es": "Tocino de cerdo, sin especificar si fresco, ahumado o curado, reducido en sodio, cocido",
+    "de": "Schweinebauchspeck, frisch, geräuchert oder gepökelt nicht angegeben, natriumreduziert, gegart",
+    "pt": "Bacon suíno, sem especificar se fresco, defumado ou curado, com teor reduzido de sódio, cozido"
+  },
+  "9595": {
+    "it": "Pancetta di maiale, affumicata o stagionata, cotta",
+    "fr": "Bacon de porc, fumé ou salé, cuit",
+    "es": "Tocino de cerdo, ahumado o curado, cocido",
+    "de": "Schweinebauchspeck, geräuchert oder gepökelt, gegart",
+    "pt": "Bacon suíno, defumado ou curado, cozido"
+  },
+  "9596": {
+    "it": "Pancetta di maiale, affumicata o stagionata, a ridotto contenuto di sodio, cotta",
+    "fr": "Bacon de porc, fumé ou salé, à teneur réduite en sodium, cuit",
+    "es": "Tocino de cerdo, ahumado o curado, reducido en sodio, cocido",
+    "de": "Schweinebauchspeck, geräuchert oder gepökelt, natriumreduziert, gegart",
+    "pt": "Bacon suíno, defumado ou curado, com teor reduzido de sódio, cozido"
+  },
+  "9597": {
+    "it": "Maiale chow mein o chop suey con noodles",
+    "fr": "Chow mein ou chop suey au porc avec nouilles",
+    "es": "Chow mein o chop suey de cerdo con fideos",
+    "de": "Schweinefleisch-Chow-Mein oder Chop Suey mit Nudeln",
+    "pt": "Chow mein ou chop suey de carne suína com macarrão"
+  },
+  "9598": {
+    "it": "Maiale chow mein o chop suey, senza noodles",
+    "fr": "Chow mein ou chop suey au porc, sans nouilles",
+    "es": "Chow mein o chop suey de cerdo, sin fideos",
+    "de": "Schweinefleisch-Chow-Mein oder Chop Suey, ohne Nudeln",
+    "pt": "Chow mein ou chop suey de carne suína, sem macarrão"
+  },
+  "9599": {
+    "it": "Pork egg foo yung",
+    "fr": "Egg foo yung au porc",
+    "es": "Egg foo yung de cerdo",
+    "de": "Egg Foo Yung mit Schweinefleisch",
+    "pt": "Egg foo yung de carne suína"
+  },
+  "9600": {
+    "it": "Hash di maiale",
+    "fr": "Hachis de porc",
+    "es": "Picadillo de cerdo",
+    "de": "Schweinefleisch-Hash",
+    "pt": "Picadinho de carne suína"
+  },
+  "9601": {
+    "it": "Carne secca di maiale",
+    "fr": "Porc séché",
+    "es": "Carne seca de cerdo",
+    "de": "Schweinefleisch-Jerky",
+    "pt": "Carne suína seca"
+  },
+  "9602": {
+    "it": "Lombo di maiale, fresco, costine dorsali, con osso, cotto arrosto, solo parte magra",
+    "fr": "Longe de porc, fraîche, côtes levées dorsales, avec os, cuite rôtie, partie maigre seulement",
+    "es": "Lomo de cerdo, fresco, costillas de la parte dorsal, con hueso, cocido asado, solo parte magra",
+    "de": "Schweinelende, frisch, Rückenspareribs, mit Knochen, gegart und gebraten, nur magerer Anteil",
+    "pt": "Lombo suíno, fresco, costelas do lombo, com osso, assado, apenas parte magra"
+  },
+  "9603": {
+    "it": "Lombo di maiale, fresco, costine dorsali, con osso, crudo, solo parte magra",
+    "fr": "Longe de porc, fraîche, côtes levées dorsales, avec os, crue, partie maigre seulement",
+    "es": "Lomo de cerdo, fresco, costillas de la parte dorsal, con hueso, crudo, solo parte magra",
+    "de": "Schweinelende, frisch, Rückenspareribs, mit Knochen, roh, nur magerer Anteil",
+    "pt": "Lombo suíno, fresco, costelas do lombo, com osso, cru, apenas parte magra"
+  },
+  "9604": {
+    "it": "Maiale o prosciutto con salsa a base di soia",
+    "fr": "Porc ou jambon avec sauce à base de soja",
+    "es": "Cerdo o jamón con salsa a base de soja",
+    "de": "Schweinefleisch oder Schinken mit Sojasauce",
+    "pt": "Carne suína ou presunto com molho à base de soja"
+  },
+  "9605": {
+    "it": "Panino con maiale",
+    "fr": "Sandwich au porc",
+    "es": "Sándwich de cerdo",
+    "de": "Schweinefleisch-Sandwich",
+    "pt": "Sanduíche de carne suína"
+  },
+  "9606": {
+    "it": "Panino con maiale e formaggio",
+    "fr": "Sandwich au porc et au fromage",
+    "es": "Sándwich de cerdo con queso",
+    "de": "Schweinefleisch-Käse-Sandwich",
+    "pt": "Sanduíche de carne suína com queijo"
+  },
+  "9607": {
+    "it": "Salsiccia di maiale",
+    "fr": "Saucisse de porc",
+    "es": "Salchicha de cerdo",
+    "de": "Schweinefleischwurst",
+    "pt": "Linguiça suína"
+  },
+  "9608": {
+    "it": "Salsicce di riso e maiale, da rosolare e servire, cotte",
+    "fr": "Saucisses de riz et de porc, à dorer et servir, cuites",
+    "es": "Salchichas de arroz y cerdo, para dorar y servir, cocidas",
+    "de": "Schweinefleisch-Reiswürstchen, zum Anbraten und Servieren, gegart",
+    "pt": "Linguiças de arroz e carne suína, para dourar e servir, cozidas"
+  },
+  "9609": {
+    "it": "Salsiccia di maiale, in budello o polpetta, cotta in padella",
+    "fr": "Saucisse de porc, en lien ou galette, cuite à la poêle",
+    "es": "Salchicha de cerdo, en eslabón o tortita, cocida a la sartén",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, in der Pfanne gebraten",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, frita na frigideira"
+  },
+  "9610": {
+    "it": "Salsiccia di maiale, in budello o polpetta, completamente cotta, riscaldata al microonde",
+    "fr": "Saucisse de porc, en lien ou galette, entièrement cuite, réchauffée au micro-ondes",
+    "es": "Salchicha de cerdo, en eslabón o tortita, completamente cocida, calentada en microondas",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, vollständig gegart, in der Mikrowelle erhitzt",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, totalmente cozida, aquecida no micro-ondas"
+  },
+  "9611": {
+    "it": "Salsiccia di maiale, in budello o polpetta, completamente cotta, non riscaldata",
+    "fr": "Saucisse de porc, en lien ou galette, entièrement cuite, non réchauffée",
+    "es": "Salchicha de cerdo, en eslabón o tortita, completamente cocida, sin calentar",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, vollständig gegart, nicht erhitzt",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, totalmente cozida, sem aquecer"
+  },
+  "9612": {
+    "it": "Salsiccia di maiale, in budello o polpetta, a ridotto contenuto di grassi, cotta in padella",
+    "fr": "Saucisse de porc, en lien ou galette, à teneur réduite en matières grasses, cuite à la poêle",
+    "es": "Salchicha de cerdo, en eslabón o tortita, reducida en grasa, cocida a la sartén",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, fettarm, in der Pfanne gebraten",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, com baixo teor de gordura, frita na frigideira"
+  },
+  "9613": {
+    "it": "Salsiccia di maiale, in budello o polpetta, a ridotto contenuto di grassi, non preparata",
+    "fr": "Saucisse de porc, en lien ou galette, à teneur réduite en matières grasses, non préparée",
+    "es": "Salchicha de cerdo, en eslabón o tortita, reducida en grasa, sin preparar",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, fettarm, unzubereitet",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, com baixo teor de gordura, não preparada"
+  },
+  "9614": {
+    "it": "Salsiccia di maiale, in budello o polpetta, non preparata",
+    "fr": "Saucisse de porc, en lien ou galette, non préparée",
+    "es": "Salchicha de cerdo, en eslabón o tortita, sin preparar",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, unzubereitet",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, não preparada"
+  },
+  "9615": {
+    "it": "Salsiccia di maiale, a ridotto contenuto di grassi",
+    "fr": "Saucisse de porc, à teneur réduite en matières grasses",
+    "es": "Salchicha de cerdo, reducida en grasa",
+    "de": "Schweinefleischwurst, fettarm",
+    "pt": "Linguiça suína, com baixo teor de gordura"
+  },
+  "9616": {
+    "it": "Salsiccia di maiale, a ridotto contenuto di sodio",
+    "fr": "Saucisse de porc, à teneur réduite en sodium",
+    "es": "Salchicha de cerdo, reducida en sodio",
+    "de": "Schweinefleischwurst, natriumreduziert",
+    "pt": "Linguiça suína, com teor reduzido de sódio"
+  },
+  "9617": {
+    "it": "Salsiccia di maiale, a ridotto contenuto di sodio, cotta",
+    "fr": "Saucisse de porc, à teneur réduite en sodium, cuite",
+    "es": "Salchicha de cerdo, reducida en sodio, cocida",
+    "de": "Schweinefleischwurst, natriumreduziert, gegart",
+    "pt": "Linguiça suína, com teor reduzido de sódio, cozida"
+  },
+  "9618": {
+    "it": "Spiedino di maiale con verdure, escluse le patate",
+    "fr": "Brochette de porc avec légumes, à l'exclusion des pommes de terre",
+    "es": "Brocheta de cerdo con verduras, excepto papas",
+    "de": "Schweinefleischspieß mit Gemüse, ohne Kartoffeln",
+    "pt": "Espetinho de carne suína com vegetais, exceto batatas"
+  },
+  "9619": {
+    "it": "Cotenna di maiale soffiata",
+    "fr": "Couennes de porc soufflées",
+    "es": "Chicharrones de cerdo",
+    "de": "Schweineschwarten",
+    "pt": "Pururuca de pele suína"
+  },
+  "9620": {
+    "it": "Maiale con peperoncino e pomodori",
+    "fr": "Porc au piment et aux tomates",
+    "es": "Cerdo con chile y tomates",
+    "de": "Schweinefleisch mit Chili und Tomaten",
+    "pt": "Carne suína com pimenta e tomates"
+  },
+  "9621": {
+    "it": "Maiale, grasso colato della pancetta, cotto",
+    "fr": "Porc, graisse fondue du bacon, cuite",
+    "es": "Cerdo, grasa de tocino derretida, cocida",
+    "de": "Schwein, ausgelassenes Speckfett, gegart",
+    "pt": "Carne suína, gordura de bacon derretida, cozida"
+  },
+  "9622": {
+    "it": "Maiale, pancetta",
+    "fr": "Porc, poitrine",
+    "es": "Cerdo, panceta",
+    "de": "Schwein, Bauchfleisch",
+    "pt": "Carne suína, barriga"
+  },
+  "9623": {
+    "it": "Maiale, pancetta, con pelle, cruda",
+    "fr": "Porc, poitrine, avec peau, crue",
+    "es": "Cerdo, panceta, con piel, cruda",
+    "de": "Schwein, Bauchfleisch, mit Haut, roh",
+    "pt": "Carne suína, barriga, com pele, crua"
+  },
+  "9624": {
+    "it": "Maiale, ossa",
+    "fr": "Porc, os",
+    "es": "Cerdo, huesos",
+    "de": "Schwein, Knochen",
+    "pt": "Carne suína, ossos"
+  },
+  "9625": {
+    "it": "Maiale, carnitas",
+    "fr": "Porc, carnitas",
+    "es": "Cerdo, carnitas",
+    "de": "Schwein, Carnitas",
+    "pt": "Carne suína, carnitas"
+  },
+  "9626": {
+    "it": "Maiale, braciola, taglio centrale, cruda",
+    "fr": "Porc, côtelette, coupe du centre, crue",
+    "es": "Cerdo, chuleta, corte central, cruda",
+    "de": "Schwein, Kotelett, Mittelstück, roh",
+    "pt": "Carne suína, costeleta, corte central, crua"
+  },
+  "9627": {
+    "it": "Maiale, braciola, impanata, consumata con parte magra e grassa",
+    "fr": "Porc, côtelette, panée, partie maigre et grasse consommées",
+    "es": "Cerdo, chuleta empanizada, se consume parte magra y grasa",
+    "de": "Schwein, Kotelett, paniert, magerer und fetter Anteil verzehrt",
+    "pt": "Carne suína, costeleta empanada, parte magra e gordura consumidas"
+  },
+  "9628": {
+    "it": "Maiale, braciola, impanata, consumata solo la parte magra",
+    "fr": "Porc, côtelette, panée, partie maigre seulement consommée",
+    "es": "Cerdo, chuleta empanizada, se consume solo la parte magra",
+    "de": "Schwein, Kotelett, paniert, nur magerer Anteil verzehrt",
+    "pt": "Carne suína, costeleta empanada, apenas a parte magra consumida"
+  },
+  "9629": {
+    "it": "Maiale, braciola, impanata, non specificato se consumata la parte grassa",
+    "fr": "Porc, côtelette, panée, sans précision sur la consommation de la partie grasse",
+    "es": "Cerdo, chuleta empanizada, sin especificar si se consume la grasa",
+    "de": "Schwein, Kotelett, paniert, Fettverzehr nicht angegeben",
+    "pt": "Carne suína, costeleta empanada, sem especificar se a gordura é consumida"
+  },
+  "9630": {
+    "it": "Maiale, braciola, consumata con parte magra e grassa",
+    "fr": "Porc, côtelette, partie maigre et grasse consommées",
+    "es": "Cerdo, chuleta, se consume parte magra y grasa",
+    "de": "Schwein, Kotelett, magerer und fetter Anteil verzehrt",
+    "pt": "Carne suína, costeleta, parte magra e gordura consumidas"
+  },
+  "9631": {
+    "it": "Maiale, braciola, consumata solo la parte magra",
+    "fr": "Porc, côtelette, partie maigre seulement consommée",
+    "es": "Cerdo, chuleta, se consume solo la parte magra",
+    "de": "Schwein, Kotelett, nur magerer Anteil verzehrt",
+    "pt": "Carne suína, costeleta, apenas a parte magra consumida"
+  },
+  "9632": {
+    "it": "Maiale, braciola, non specificato se consumata la parte grassa",
+    "fr": "Porc, côtelette, sans précision sur la consommation de la partie grasse",
+    "es": "Cerdo, chuleta, sin especificar si se consume la grasa",
+    "de": "Schwein, Kotelett, Fettverzehr nicht angegeben",
+    "pt": "Carne suína, costeleta, sem especificar se a gordura é consumida"
+  },
+  "9633": {
+    "it": "Maiale, braciola, farcita",
+    "fr": "Porc, côtelette, farcie",
+    "es": "Cerdo, chuleta, rellena",
+    "de": "Schwein, Kotelett, gefüllt",
+    "pt": "Carne suína, costeleta, recheada"
+  },
+  "9634": {
+    "it": "Ciccioli di maiale",
+    "fr": "Grattons de porc",
+    "es": "Chicharrones de cerdo",
+    "de": "Grieben",
+    "pt": "Torresmo"
+  },
+  "9635": {
+    "it": "Maiale, pancetta stagionata, cotta al forno",
+    "fr": "Porc, bacon salé, cuit au four",
+    "es": "Cerdo, tocino curado, cocido al horno",
+    "de": "Schwein, gepökelter Speck, im Ofen gebacken",
+    "pt": "Carne suína, bacon curado, assado no forno"
   }
 }
