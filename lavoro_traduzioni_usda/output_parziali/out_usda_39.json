@@ -348,5 +348,355 @@
     "es": "Snack, chips extruidos a base de maíz, sin sal",
     "de": "Snack, extrudierte Maissnacks, ungesalzen",
     "pt": "Snack, chips extrudados à base de milho, sem sal"
+  },
+  "11374": {
+    "it": "Snack, coni estrusi a base di mais, semplici",
+    "fr": "Snacks, cônes extrudés à base de maïs, nature",
+    "es": "Snacks, conos extruidos a base de maíz, simples",
+    "de": "Snacks, extrudierte Maiskegel, natur",
+    "pt": "Snacks, cones extrudados à base de milho, simples"
+  },
+  "11375": {
+    "it": "Snack, estrusi a base di mais, gusto cipolla",
+    "fr": "Snacks, extrudés à base de maïs, saveur oignon",
+    "es": "Snacks, extruidos a base de maíz, sabor cebolla",
+    "de": "Snacks, extrudierte Maissnacks, Zwiebelgeschmack",
+    "pt": "Snacks, extrudados à base de milho, sabor cebola"
+  },
+  "11376": {
+    "it": "Snack, estrusi a base di mais, palline o riccioli, gusto formaggio",
+    "fr": "Snacks, extrudés à base de maïs, soufflés ou torsadés, saveur fromage",
+    "es": "Snacks, extruidos a base de maíz, bolitas o giros, sabor queso",
+    "de": "Snacks, extrudierte Maisflips oder -kringel, Käsegeschmack",
+    "pt": "Snacks, extrudados à base de milho, bolinhas ou torcidos, sabor queijo"
+  },
+  "11377": {
+    "it": "Snack, estrusi a base di mais, palline o riccioli, gusto formaggio, non arricchiti",
+    "fr": "Snacks, extrudés à base de maïs, soufflés ou torsadés, saveur fromage, non enrichis",
+    "es": "Snacks, extruidos a base de maíz, bolitas o giros, sabor queso, no enriquecidos",
+    "de": "Snacks, extrudierte Maisflips oder -kringel, Käsegeschmack, nicht angereichert",
+    "pt": "Snacks, extrudados à base de milho, bolinhas ou torcidos, sabor queijo, não enriquecidos"
+  },
+  "11378": {
+    "it": "Snack, cornnuts, gusto barbecue",
+    "fr": "Snacks, grains de maïs grillés, saveur barbecue",
+    "es": "Snacks, granos de maíz tostados, sabor barbacoa",
+    "de": "Snacks, Cornnuts, Barbecue-Geschmack",
+    "pt": "Snacks, milho torrado crocante, sabor barbecue"
+  },
+  "11379": {
+    "it": "Snack, barretta di riso soffiato, mandorla",
+    "fr": "Snacks, barre de riz soufflé, amande",
+    "es": "Snacks, barra de arroz inflado, almendra",
+    "de": "Snacks, Puffreisriegel, Mandel",
+    "pt": "Snacks, barra de arroz tufado, amêndoa"
+  },
+  "11380": {
+    "it": "Snack, barretta di riso soffiato, gocce di cioccolato",
+    "fr": "Snacks, barre de riz soufflé, pépites de chocolat",
+    "es": "Snacks, barra de arroz inflado, chispas de chocolate",
+    "de": "Snacks, Puffreisriegel, Schokoladenstückchen",
+    "pt": "Snacks, barra de arroz tufado, gotas de chocolate"
+  },
+  "11381": {
+    "it": "Snack, FARLEY CANDY, FARLEY Fruit Snacks, con vitamine A, C ed E",
+    "fr": "Snacks, FARLEY CANDY, FARLEY Fruit Snacks, avec vitamines A, C et E",
+    "es": "Snacks, FARLEY CANDY, FARLEY Fruit Snacks, con vitaminas A, C y E",
+    "de": "Snacks, FARLEY CANDY, FARLEY Fruit Snacks, mit Vitamin A, C und E",
+    "pt": "Snacks, FARLEY CANDY, FARLEY Fruit Snacks, com vitaminas A, C e E"
+  },
+  "11382": {
+    "it": "Snack, FRITOLAY, SUNCHIPS, snack multicereali, gusto Harvest Cheddar",
+    "fr": "Snacks, FRITOLAY, SUNCHIPS, snack mult céréales, saveur Harvest Cheddar",
+    "es": "Snacks, FRITOLAY, SUNCHIPS, snack multicereales, sabor Harvest Cheddar",
+    "de": "Snacks, FRITOLAY, SUNCHIPS, Mehrkornsnack, Harvest-Cheddar-Geschmack",
+    "pt": "Snacks, FRITOLAY, SUNCHIPS, snack multigrãos, sabor Harvest Cheddar"
+  },
+  "11383": {
+    "it": "Snack, FRITOLAY, SUNCHIPS, snack multicereali, gusto originale",
+    "fr": "Snacks, FRITOLAY, SUNCHIPS, snack mult céréales, saveur originale",
+    "es": "Snacks, FRITOLAY, SUNCHIPS, snack multicereales, sabor original",
+    "de": "Snacks, FRITOLAY, SUNCHIPS, Mehrkornsnack, Originalgeschmack",
+    "pt": "Snacks, FRITOLAY, SUNCHIPS, snack multigrãos, sabor original"
+  },
+  "11384": {
+    "it": "Snack, FRITOLAY, SUNCHIPS, multicereali, gusto cipolla francese",
+    "fr": "Snacks, FRITOLAY, SUNCHIPS, mult céréales, saveur oignon à la française",
+    "es": "Snacks, FRITOLAY, SUNCHIPS, multicereales, sabor cebolla francesa",
+    "de": "Snacks, FRITOLAY, SUNCHIPS, Mehrkorn, French-Onion-Geschmack",
+    "pt": "Snacks, FRITOLAY, SUNCHIPS, multigrãos, sabor cebola francesa"
+  },
+  "11385": {
+    "it": "Snack, pezzi di sfoglia di frutta",
+    "fr": "Snacks, morceaux de pâte de fruits",
+    "es": "Snacks, trozos de lámina de fruta",
+    "de": "Snacks, Fruchtlederstücke",
+    "pt": "Snacks, pedaços de couro de fruta"
+  },
+  "11386": {
+    "it": "Snack, pezzi di sfoglia di frutta, con vitamina C",
+    "fr": "Snacks, morceaux de pâte de fruits, avec vitamine C",
+    "es": "Snacks, trozos de lámina de fruta, con vitamina C",
+    "de": "Snacks, Fruchtlederstücke, mit Vitamin C",
+    "pt": "Snacks, pedaços de couro de fruta, com vitamina C"
+  },
+  "11387": {
+    "it": "Snack, rotoli di sfoglia di frutta",
+    "fr": "Snacks, rouleaux de pâte de fruits",
+    "es": "Snacks, rollos de lámina de fruta",
+    "de": "Snacks, Fruchtlederrollen",
+    "pt": "Snacks, rolos de couro de fruta"
+  },
+  "11388": {
+    "it": "Snack, GENERAL MILLS, BETTY CROCKER Fruit Roll Ups, ai frutti di bosco, con vitamina C",
+    "fr": "Snacks, GENERAL MILLS, BETTY CROCKER Fruit Roll Ups, aux fruits rouges, avec vitamine C",
+    "es": "Snacks, GENERAL MILLS, BETTY CROCKER Fruit Roll Ups, sabor frutos del bosque, con vitamina C",
+    "de": "Snacks, GENERAL MILLS, BETTY CROCKER Fruit Roll Ups, Beerengeschmack, mit Vitamin C",
+    "pt": "Snacks, GENERAL MILLS, BETTY CROCKER Fruit Roll Ups, sabor frutas vermelhas, com vitamina C"
+  },
+  "11389": {
+    "it": "Snack, barretta di granola, morbida, a ridotto contenuto di zuccheri, tutti i gusti",
+    "fr": "Snacks, barre de granola, moelleuse, à teneur réduite en sucres, toutes saveurs",
+    "es": "Snacks, barra de granola, blanda, con azúcar reducida, todos los sabores",
+    "de": "Snacks, Müsliriegel, weich, zuckerreduziert, alle Geschmacksrichtungen",
+    "pt": "Snacks, barra de granola, macia, com açúcar reduzido, todos os sabores"
+  },
+  "11390": {
+    "it": "Snack, barretta di granola, ripiena di frutta, senza grassi",
+    "fr": "Snacks, barre de granola, fourrée aux fruits, sans matières grasses",
+    "es": "Snacks, barra de granola, rellena de fruta, sin grasa",
+    "de": "Snacks, Müsliriegel, mit Fruchtfüllung, fettfrei",
+    "pt": "Snacks, barra de granola, recheada com frutas, sem gordura"
+  },
+  "11391": {
+    "it": "Snack, barretta di granola, GENERAL MILLS NATURE VALLEY, SWEET&SALTY NUT, arachidi",
+    "fr": "Snacks, barre de granola, GENERAL MILLS NATURE VALLEY, SWEET&SALTY NUT, arachide",
+    "es": "Snacks, barra de granola, GENERAL MILLS NATURE VALLEY, SWEET&SALTY NUT, cacahuate",
+    "de": "Snacks, Müsliriegel, GENERAL MILLS NATURE VALLEY, SWEET&SALTY NUT, Erdnuss",
+    "pt": "Snacks, barra de granola, GENERAL MILLS NATURE VALLEY, SWEET&SALTY NUT, amendoim"
+  },
+  "11392": {
+    "it": "Snack, barretta di granola, GENERAL MILLS, NATURE VALLEY, CHEWY TRAIL MIX",
+    "fr": "Snacks, barre de granola, GENERAL MILLS, NATURE VALLEY, CHEWY TRAIL MIX",
+    "es": "Snacks, barra de granola, GENERAL MILLS, NATURE VALLEY, CHEWY TRAIL MIX",
+    "de": "Snacks, Müsliriegel, GENERAL MILLS, NATURE VALLEY, CHEWY TRAIL MIX",
+    "pt": "Snacks, barra de granola, GENERAL MILLS, NATURE VALLEY, CHEWY TRAIL MIX"
+  },
+  "11393": {
+    "it": "Snack, barretta di granola, GENERAL MILLS, NATURE VALLEY, con copertura allo yogurt",
+    "fr": "Snacks, barre de granola, GENERAL MILLS, NATURE VALLEY, enrobée de yaourt",
+    "es": "Snacks, barra de granola, GENERAL MILLS, NATURE VALLEY, cubierta de yogur",
+    "de": "Snacks, Müsliriegel, GENERAL MILLS, NATURE VALLEY, mit Joghurtüberzug",
+    "pt": "Snacks, barra de granola, GENERAL MILLS, NATURE VALLEY, coberta com iogurte"
+  },
+  "11394": {
+    "it": "Snack, barretta di granola, KASHI GOLEAN, morbida, gusti assortiti",
+    "fr": "Snacks, barre de granola, KASHI GOLEAN, moelleuse, saveurs assorties",
+    "es": "Snacks, barra de granola, KASHI GOLEAN, blanda, sabores variados",
+    "de": "Snacks, Müsliriegel, KASHI GOLEAN, weich, verschiedene Geschmacksrichtungen",
+    "pt": "Snacks, barra de granola, KASHI GOLEAN, macia, sabores variados"
+  },
+  "11395": {
+    "it": "Snack, barretta di granola, KASHI GOLEAN, croccante, gusti assortiti",
+    "fr": "Snacks, barre de granola, KASHI GOLEAN, croustillante, saveurs assorties",
+    "es": "Snacks, barra de granola, KASHI GOLEAN, crujiente, sabores variados",
+    "de": "Snacks, Müsliriegel, KASHI GOLEAN, knusprig, verschiedene Geschmacksrichtungen",
+    "pt": "Snacks, barra de granola, KASHI GOLEAN, crocante, sabores variados"
+  },
+  "11396": {
+    "it": "Snack, barretta di granola, KASHI TLC Bar, morbida, gusti assortiti",
+    "fr": "Snacks, barre de granola, KASHI TLC Bar, moelleuse, saveurs assorties",
+    "es": "Snacks, barra de granola, KASHI TLC Bar, blanda, sabores variados",
+    "de": "Snacks, Müsliriegel, KASHI TLC Bar, weich, verschiedene Geschmacksrichtungen",
+    "pt": "Snacks, barra de granola, KASHI TLC Bar, macia, sabores variados"
+  },
+  "11397": {
+    "it": "Snack, barretta di granola, KASHI TLC Bar, croccante, gusti assortiti",
+    "fr": "Snacks, barre de granola, KASHI TLC Bar, croustillante, saveurs assorties",
+    "es": "Snacks, barra de granola, KASHI TLC Bar, crujiente, sabores variados",
+    "de": "Snacks, Müsliriegel, KASHI TLC Bar, knusprig, verschiedene Geschmacksrichtungen",
+    "pt": "Snacks, barra de granola, KASHI TLC Bar, crocante, sabores variados"
+  },
+  "11398": {
+    "it": "Snack, barretta di granola, QUAKER, morbida, barretta da 90 calorie",
+    "fr": "Snacks, barre de granola, QUAKER, moelleuse, barre de 90 calories",
+    "es": "Snacks, barra de granola, QUAKER, blanda, barra de 90 calorías",
+    "de": "Snacks, Müsliriegel, QUAKER, weich, 90-Kalorien-Riegel",
+    "pt": "Snacks, barra de granola, QUAKER, macia, barra de 90 calorias"
+  },
+  "11399": {
+    "it": "Snack, barretta di granola, QUAKER, DIPPS, tutti i gusti",
+    "fr": "Snacks, barre de granola, QUAKER, DIPPS, toutes saveurs",
+    "es": "Snacks, barra de granola, QUAKER, DIPPS, todos los sabores",
+    "de": "Snacks, Müsliriegel, QUAKER, DIPPS, alle Geschmacksrichtungen",
+    "pt": "Snacks, barra de granola, QUAKER, DIPPS, todos os sabores"
+  },
+  "11400": {
+    "it": "Snack, barretta di granola con cocco, ricoperta di cioccolato",
+    "fr": "Snacks, barre de granola à la noix de coco, enrobée de chocolat",
+    "es": "Snacks, barra de granola con coco, cubierta de chocolate",
+    "de": "Snacks, Müsliriegel mit Kokosnuss, schokoladenüberzogen",
+    "pt": "Snacks, barra de granola com coco, coberta de chocolate"
+  },
+  "11401": {
+    "it": "Snack, barrette di granola, dure, mandorla",
+    "fr": "Snacks, barres de granola, dures, amande",
+    "es": "Snacks, barras de granola, duras, almendra",
+    "de": "Snacks, Müsliriegel, hart, Mandel",
+    "pt": "Snacks, barras de granola, duras, amêndoa"
+  },
+  "11402": {
+    "it": "Snack, barrette di granola, dure, gocce di cioccolato",
+    "fr": "Snacks, barres de granola, dures, pépites de chocolat",
+    "es": "Snacks, barras de granola, duras, chispas de chocolate",
+    "de": "Snacks, Müsliriegel, hart, Schokoladenstückchen",
+    "pt": "Snacks, barras de granola, duras, gotas de chocolate"
+  },
+  "11403": {
+    "it": "Snack, barrette di granola, dure, burro di arachidi",
+    "fr": "Snacks, barres de granola, dures, beurre d'arachide",
+    "es": "Snacks, barras de granola, duras, mantequilla de cacahuate",
+    "de": "Snacks, Müsliriegel, hart, Erdnussbutter",
+    "pt": "Snacks, barras de granola, duras, pasta de amendoim"
+  },
+  "11404": {
+    "it": "Snack, barrette di granola, dure, semplici",
+    "fr": "Snacks, barres de granola, dures, nature",
+    "es": "Snacks, barras de granola, duras, simples",
+    "de": "Snacks, Müsliriegel, hart, natur",
+    "pt": "Snacks, barras de granola, duras, simples"
+  },
+  "11405": {
+    "it": "Snack, barrette di granola, QUAKER OATMEAL TO GO, tutti i gusti",
+    "fr": "Snacks, barres de granola, QUAKER OATMEAL TO GO, toutes saveurs",
+    "es": "Snacks, barras de granola, QUAKER OATMEAL TO GO, todos los sabores",
+    "de": "Snacks, Müsliriegel, QUAKER OATMEAL TO GO, alle Geschmacksrichtungen",
+    "pt": "Snacks, barras de granola, QUAKER OATMEAL TO GO, todos os sabores"
+  },
+  "11406": {
+    "it": "Snack, barrette di granola, morbide, mandorla, con copertura di glassa",
+    "fr": "Snacks, barres de granola, moelleuses, amande, enrobage de glaçage",
+    "es": "Snacks, barras de granola, blandas, almendra, cobertura de glaseado",
+    "de": "Snacks, Müsliriegel, weich, Mandel, Zuckergussüberzug",
+    "pt": "Snacks, barras de granola, macias, amêndoa, cobertura açucarada"
+  },
+  "11407": {
+    "it": "Snack, barrette di granola, morbide, ricoperte di cioccolato al latte, gocce di cioccolato",
+    "fr": "Snacks, barres de granola, moelleuses, enrobées de chocolat au lait, pépites de chocolat",
+    "es": "Snacks, barras de granola, blandas, cubiertas de chocolate con leche, chispas de chocolate",
+    "de": "Snacks, Müsliriegel, weich, mit Milchschokolade überzogen, Schokoladenstückchen",
+    "pt": "Snacks, barras de granola, macias, cobertas com chocolate ao leite, gotas de chocolate"
+  },
+  "11408": {
+    "it": "Snack, barrette di granola, morbide, ricoperte di cioccolato al latte, burro di arachidi",
+    "fr": "Snacks, barres de granola, moelleuses, enrobées de chocolat au lait, beurre d'arachide",
+    "es": "Snacks, barras de granola, blandas, cubiertas de chocolate con leche, mantequilla de cacahuate",
+    "de": "Snacks, Müsliriegel, weich, mit Milchschokolade überzogen, Erdnussbutter",
+    "pt": "Snacks, barras de granola, macias, cobertas com chocolate ao leite, pasta de amendoim"
+  },
+  "11409": {
+    "it": "Snack, barrette di granola, morbide, non ricoperte, gocce di cioccolato",
+    "fr": "Snacks, barres de granola, moelleuses, non enrobées, pépites de chocolat",
+    "es": "Snacks, barras de granola, blandas, sin cobertura, chispas de chocolate",
+    "de": "Snacks, Müsliriegel, weich, ohne Überzug, Schokoladenstückchen",
+    "pt": "Snacks, barras de granola, macias, sem cobertura, gotas de chocolate"
+  },
+  "11410": {
+    "it": "Snack, barrette di granola, morbide, non ricoperte, gocce di cioccolato, graham e marshmallow",
+    "fr": "Snacks, barres de granola, moelleuses, non enrobées, pépites de chocolat, graham et marshmallow",
+    "es": "Snacks, barras de granola, blandas, sin cobertura, chispas de chocolate, graham y malvavisco",
+    "de": "Snacks, Müsliriegel, weich, ohne Überzug, Schokoladenstückchen, Graham und Marshmallow",
+    "pt": "Snacks, barras de granola, macias, sem cobertura, gotas de chocolate, biscoito graham e marshmallow"
+  },
+  "11411": {
+    "it": "Snack, barrette di granola, morbide, non ricoperte, frutta secca e uvetta",
+    "fr": "Snacks, barres de granola, moelleuses, non enrobées, noix et raisins secs",
+    "es": "Snacks, barras de granola, blandas, sin cobertura, nueces y pasas",
+    "de": "Snacks, Müsliriegel, weich, ohne Überzug, Nüsse und Rosinen",
+    "pt": "Snacks, barras de granola, macias, sem cobertura, nozes e uvas-passas"
+  },
+  "11412": {
+    "it": "Snack, barrette di granola, morbide, non ricoperte, burro di arachidi",
+    "fr": "Snacks, barres de granola, moelleuses, non enrobées, beurre d'arachide",
+    "es": "Snacks, barras de granola, blandas, sin cobertura, mantequilla de cacahuate",
+    "de": "Snacks, Müsliriegel, weich, ohne Überzug, Erdnussbutter",
+    "pt": "Snacks, barras de granola, macias, sem cobertura, pasta de amendoim"
+  },
+  "11413": {
+    "it": "Snack, barrette di granola, morbide, non ricoperte, burro di arachidi e gocce di cioccolato",
+    "fr": "Snacks, barres de granola, moelleuses, non enrobées, beurre d'arachide et pépites de chocolat",
+    "es": "Snacks, barras de granola, blandas, sin cobertura, mantequilla de cacahuate y chispas de chocolate",
+    "de": "Snacks, Müsliriegel, weich, ohne Überzug, Erdnussbutter und Schokoladenstückchen",
+    "pt": "Snacks, barras de granola, macias, sem cobertura, pasta de amendoim e gotas de chocolate"
+  },
+  "11414": {
+    "it": "Snack, barrette di granola, morbide, non ricoperte, semplici",
+    "fr": "Snacks, barres de granola, moelleuses, non enrobées, nature",
+    "es": "Snacks, barras de granola, blandas, sin cobertura, simples",
+    "de": "Snacks, Müsliriegel, weich, ohne Überzug, natur",
+    "pt": "Snacks, barras de granola, macias, sem cobertura, simples"
+  },
+  "11415": {
+    "it": "Snack, barrette di granola, morbide, non ricoperte, uvetta",
+    "fr": "Snacks, barres de granola, moelleuses, non enrobées, raisins secs",
+    "es": "Snacks, barras de granola, blandas, sin cobertura, pasas",
+    "de": "Snacks, Müsliriegel, weich, ohne Überzug, Rosinen",
+    "pt": "Snacks, barras de granola, macias, sem cobertura, uvas-passas"
+  },
+  "11416": {
+    "it": "Snack, bocconcini di granola, gusti assortiti",
+    "fr": "Snacks, bouchées de granola, saveurs assorties",
+    "es": "Snacks, bocados de granola, sabores variados",
+    "de": "Snacks, Müslihappen, verschiedene Geschmacksrichtungen",
+    "pt": "Snacks, pedaços de granola, sabores variados"
+  },
+  "11417": {
+    "it": "Snack, KELLOGG, KELLOGG'S Low Fat Granola Bar, mandorla croccante/zucchero di canna",
+    "fr": "Snacks, KELLOGG, KELLOGG'S Low Fat Granola Bar, amande croquante/sucre brun",
+    "es": "Snacks, KELLOGG, KELLOGG'S Low Fat Granola Bar, almendra crujiente/azúcar moreno",
+    "de": "Snacks, KELLOGG, KELLOGG'S Low Fat Granola Bar, knusprige Mandel/Braunzucker",
+    "pt": "Snacks, KELLOGG, KELLOGG'S Low Fat Granola Bar, amêndoa crocante/açúcar mascavo"
+  },
+  "11418": {
+    "it": "Snack, KELLOGG, KELLOGG'S RICE KRISPIES TREATS, quadrotti",
+    "fr": "Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS, carrés",
+    "es": "Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS, cuadrados",
+    "de": "Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS, Quadrate",
+    "pt": "Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS, quadradinhos"
+  },
+  "11419": {
+    "it": "Snack, KELLOGG, KELLOGG'S NUTRI-GRAIN, barrette ai cereali, frutta",
+    "fr": "Snacks, KELLOGG, KELLOGG'S NUTRI-GRAIN, barres de céréales, fruits",
+    "es": "Snacks, KELLOGG, KELLOGG'S NUTRI-GRAIN, barras de cereales, fruta",
+    "de": "Snacks, KELLOGG, KELLOGG'S NUTRI-GRAIN, Müsliriegel, Frucht",
+    "pt": "Snacks, KELLOGG, KELLOGG'S NUTRI-GRAIN, barras de cereais, frutas"
+  },
+  "11420": {
+    "it": "Snack, KRAFT, CORNNUTS, semplici",
+    "fr": "Snacks, KRAFT, CORNNUTS, nature",
+    "es": "Snacks, KRAFT, CORNNUTS, simples",
+    "de": "Snacks, KRAFT, CORNNUTS, natur",
+    "pt": "Snacks, KRAFT, CORNNUTS, simples"
+  },
+  "11421": {
+    "it": "Snack, M&M MARS, COMBOS Snacks, pretzel al formaggio cheddar",
+    "fr": "Snacks, M&M MARS, COMBOS Snacks, bretzel au cheddar",
+    "es": "Snacks, M&M MARS, COMBOS Snacks, pretzel de queso cheddar",
+    "de": "Snacks, M&M MARS, COMBOS Snacks, Brezel mit Cheddar",
+    "pt": "Snacks, M&M MARS, COMBOS Snacks, pretzel de queijo cheddar"
+  },
+  "11422": {
+    "it": "Snack, M&M MARS, KUDOS Whole Grain Bar, gocce di cioccolato",
+    "fr": "Snacks, M&M MARS, KUDOS Whole Grain Bar, pépites de chocolat",
+    "es": "Snacks, M&M MARS, KUDOS Whole Grain Bar, chispas de chocolate",
+    "de": "Snacks, M&M MARS, KUDOS Whole Grain Bar, Schokoladenstückchen",
+    "pt": "Snacks, M&M MARS, KUDOS Whole Grain Bar, gotas de chocolate"
+  },
+  "11423": {
+    "it": "Snack, M&M MARS, KUDOS Whole Grain Bar, cioccolato al latte M&M's",
+    "fr": "Snacks, M&M MARS, KUDOS Whole Grain Bar, chocolat au lait M&M's",
+    "es": "Snacks, M&M MARS, KUDOS Whole Grain Bar, chocolate con leche M&M's",
+    "de": "Snacks, M&M MARS, KUDOS Whole Grain Bar, M&M's Milchschokolade",
+    "pt": "Snacks, M&M MARS, KUDOS Whole Grain Bar, chocolate ao leite M&M's"
   }
 }
