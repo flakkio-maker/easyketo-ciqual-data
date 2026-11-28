@@ -1048,5 +1048,355 @@
     "es": "Semillas del árbol del pan, secas",
     "de": "Brotfruchtbaumsamen, getrocknet",
     "pt": "Sementes da fruta-pão, secas"
+  },
+  "11176": {
+    "it": "Semi dell'albero del pane, crudi",
+    "fr": "Graines de l'arbre à pain, crues",
+    "es": "Semillas del árbol del pan, crudas",
+    "de": "Brotfruchtbaumsamen, roh",
+    "pt": "Sementes da fruta-pão, cruas"
+  },
+  "11177": {
+    "it": "Semi di chia, essiccati",
+    "fr": "Graines de chia, séchées",
+    "es": "Semillas de chía, secas",
+    "de": "Chiasamen, getrocknet",
+    "pt": "Sementes de chia, secas"
+  },
+  "11178": {
+    "it": "Semi, farina di semi di cotone, a basso contenuto di grassi (senza ghiandole)",
+    "fr": "Graines, farine de graines de coton, pauvre en matières grasses (sans glandes)",
+    "es": "Semillas, harina de semillas de algodón, baja en grasa (sin glándulas)",
+    "de": "Samen, Baumwollsamenmehl, fettarm (drüsenfrei)",
+    "pt": "Sementes, farinha de sementes de algodão, com baixo teor de gordura (sem glândulas)"
+  },
+  "11179": {
+    "it": "Semi, farina di semi di cotone, parzialmente sgrassata (senza ghiandole)",
+    "fr": "Graines, farine de graines de coton, partiellement dégraissée (sans glandes)",
+    "es": "Semillas, harina de semillas de algodón, parcialmente desgrasada (sin glándulas)",
+    "de": "Samen, Baumwollsamenmehl, teilweise entfettet (drüsenfrei)",
+    "pt": "Sementes, farinha de sementes de algodão, parcialmente desengordurada (sem glândulas)"
+  },
+  "11180": {
+    "it": "Semi, gherigli di semi di cotone, tostati (senza ghiandole)",
+    "fr": "Graines, amandes de graines de coton, grillées (sans glandes)",
+    "es": "Semillas, pepitas de semillas de algodón, tostadas (sin glándulas)",
+    "de": "Samen, Baumwollsamenkerne, geröstet (drüsenfrei)",
+    "pt": "Sementes, miolos de sementes de algodão, torrados (sem glândulas)"
+  },
+  "11181": {
+    "it": "Semi, farina di semi di cotone, parzialmente sgrassata (senza ghiandole)",
+    "fr": "Graines, tourteau de graines de coton, partiellement dégraissé (sans glandes)",
+    "es": "Semillas, harina de semillas de algodón, parcialmente desgrasada (sin glándulas)",
+    "de": "Samen, Baumwollsamenmehl, teilweise entfettet (drüsenfrei)",
+    "pt": "Sementes, farelo de sementes de algodão, parcialmente desengordurado (sem glândulas)"
+  },
+  "11182": {
+    "it": "Semi di lino",
+    "fr": "Graines de lin",
+    "es": "Semillas de lino",
+    "de": "Leinsamen",
+    "pt": "Sementes de linhaça"
+  },
+  "11183": {
+    "it": "Semi di canapa, decorticati",
+    "fr": "Graines de chanvre, décortiquées",
+    "es": "Semillas de cáñamo, peladas",
+    "de": "Hanfsamen, geschält",
+    "pt": "Sementes de cânhamo, descascadas"
+  },
+  "11184": {
+    "it": "Semi di loto, essiccati",
+    "fr": "Graines de lotus, séchées",
+    "es": "Semillas de loto, secas",
+    "de": "Lotussamen, getrocknet",
+    "pt": "Sementes de lótus, secas"
+  },
+  "11185": {
+    "it": "Semi di loto, crudi",
+    "fr": "Graines de lotus, crues",
+    "es": "Semillas de loto, crudas",
+    "de": "Lotussamen, roh",
+    "pt": "Sementes de lótus, cruas"
+  },
+  "11186": {
+    "it": "Semi di zucca e di altre cucurbitacee, gherigli, essiccati",
+    "fr": "Graines de citrouille et de courge, amandes, séchées",
+    "es": "Semillas de calabaza y otras cucurbitáceas, pepitas, secas",
+    "de": "Kürbis- und andere Kürbiskerne, Kerne, getrocknet",
+    "pt": "Sementes de abóbora e outras cucurbitáceas, miolos, secos"
+  },
+  "11187": {
+    "it": "Semi di zucca e di altre cucurbitacee, gherigli, tostati, con sale aggiunto",
+    "fr": "Graines de citrouille et de courge, amandes, grillées, avec sel ajouté",
+    "es": "Semillas de calabaza y otras cucurbitáceas, pepitas, tostadas, con sal añadida",
+    "de": "Kürbis- und andere Kürbiskerne, Kerne, geröstet, mit zugesetztem Salz",
+    "pt": "Sementes de abóbora e outras cucurbitáceas, miolos, torrados, com sal adicionado"
+  },
+  "11188": {
+    "it": "Semi di zucca e di altre cucurbitacee, gherigli, tostati, senza sale",
+    "fr": "Graines de citrouille et de courge, amandes, grillées, sans sel",
+    "es": "Semillas de calabaza y otras cucurbitáceas, pepitas, tostadas, sin sal",
+    "de": "Kürbis- und andere Kürbiskerne, Kerne, geröstet, ohne Salz",
+    "pt": "Sementes de abóbora e outras cucurbitáceas, miolos, torrados, sem sal"
+  },
+  "11189": {
+    "it": "Semi di zucca e di altre cucurbitacee, interi, tostati, con sale aggiunto",
+    "fr": "Graines de citrouille et de courge, entières, grillées, avec sel ajouté",
+    "es": "Semillas de calabaza y otras cucurbitáceas, enteras, tostadas, con sal añadida",
+    "de": "Kürbis- und andere Kürbiskerne, ganz, geröstet, mit zugesetztem Salz",
+    "pt": "Sementes de abóbora e outras cucurbitáceas, inteiras, torradas, com sal adicionado"
+  },
+  "11190": {
+    "it": "Semi di zucca e di altre cucurbitacee, interi, tostati, senza sale",
+    "fr": "Graines de citrouille et de courge, entières, grillées, sans sel",
+    "es": "Semillas de calabaza y otras cucurbitáceas, enteras, tostadas, sin sal",
+    "de": "Kürbis- und andere Kürbiskerne, ganz, geröstet, ohne Salz",
+    "pt": "Sementes de abóbora e outras cucurbitáceas, inteiras, torradas, sem sal"
+  },
+  "11191": {
+    "it": "Semi di zucca (pepitas), crudi",
+    "fr": "Graines de citrouille (pepitas), crues",
+    "es": "Semillas de calabaza (pepitas), crudas",
+    "de": "Kürbiskerne (Pepitas), roh",
+    "pt": "Sementes de abóbora (pepitas), cruas"
+  },
+  "11192": {
+    "it": "Semi di cartamo, gherigli, essiccati",
+    "fr": "Graines de carthame, amandes, séchées",
+    "es": "Semillas de cártamo, pepitas, secas",
+    "de": "Färberdistelsamen, Kerne, getrocknet",
+    "pt": "Sementes de cártamo, miolos, secos"
+  },
+  "11193": {
+    "it": "Semi di cartamo, farina, parzialmente sgrassata",
+    "fr": "Graines de carthame, farine, partiellement dégraissée",
+    "es": "Semillas de cártamo, harina, parcialmente desgrasada",
+    "de": "Färberdistelsamen, Mehl, teilweise entfettet",
+    "pt": "Sementes de cártamo, farinha, parcialmente desengordurada"
+  },
+  "11194": {
+    "it": "Semi, burro di sesamo, pasta",
+    "fr": "Graines, beurre de sésame, pâte",
+    "es": "Semillas, mantequilla de sésamo, pasta",
+    "de": "Samen, Sesambutter, Paste",
+    "pt": "Sementes, manteiga de gergelim, pasta"
+  },
+  "11195": {
+    "it": "Semi, burro di sesamo, tahina, da gherigli crudi macinati a pietra",
+    "fr": "Graines, beurre de sésame, tahini, à partir de graines crues moulues à la pierre",
+    "es": "Semillas, mantequilla de sésamo, tahini, de semillas crudas molidas a la piedra",
+    "de": "Samen, Sesambutter, Tahini, aus rohen, steingemahlenen Kernen",
+    "pt": "Sementes, manteiga de gergelim, tahine, de sementes cruas moídas em pedra"
+  },
+  "11196": {
+    "it": "Semi, burro di sesamo, tahina, da gherigli tostati e torrefatti (tipo più comune)",
+    "fr": "Graines, beurre de sésame, tahini, à partir de graines grillées et torréfiées (type le plus courant)",
+    "es": "Semillas, mantequilla de sésamo, tahini, de semillas tostadas (tipo más común)",
+    "de": "Samen, Sesambutter, Tahini, aus gerösteten und getoasteten Kernen (häufigster Typ)",
+    "pt": "Sementes, manteiga de gergelim, tahine, de sementes torradas (tipo mais comum)"
+  },
+  "11197": {
+    "it": "Semi, burro di sesamo, tahina, da gherigli non tostati (rivestimento del seme non rimosso chimicamente)",
+    "fr": "Graines, beurre de sésame, tahini, à partir de graines non grillées (tégument non retiré chimiquement)",
+    "es": "Semillas, mantequilla de sésamo, tahini, de semillas sin tostar (cubierta de la semilla no eliminada químicamente)",
+    "de": "Samen, Sesambutter, Tahini, aus ungerösteten Kernen (Samenschale nicht chemisch entfernt)",
+    "pt": "Sementes, manteiga de gergelim, tahine, de sementes não torradas (tegumento não removido quimicamente)"
+  },
+  "11198": {
+    "it": "Semi, burro di sesamo, tahina, tipo di gheriglio non specificato",
+    "fr": "Graines, beurre de sésame, tahini, type de graines non précisé",
+    "es": "Semillas, mantequilla de sésamo, tahini, tipo de semilla no especificado",
+    "de": "Samen, Sesambutter, Tahini, Kernart nicht angegeben",
+    "pt": "Sementes, manteiga de gergelim, tahine, tipo de semente não especificado"
+  },
+  "11199": {
+    "it": "Semi, farina di sesamo, ad alto contenuto di grassi",
+    "fr": "Graines, farine de sésame, riche en matières grasses",
+    "es": "Semillas, harina de sésamo, alta en grasa",
+    "de": "Samen, Sesammehl, fettreich",
+    "pt": "Sementes, farinha de gergelim, com alto teor de gordura"
+  },
+  "11200": {
+    "it": "Semi, farina di sesamo, a basso contenuto di grassi",
+    "fr": "Graines, farine de sésame, pauvre en matières grasses",
+    "es": "Semillas, harina de sésamo, baja en grasa",
+    "de": "Samen, Sesammehl, fettarm",
+    "pt": "Sementes, farinha de gergelim, com baixo teor de gordura"
+  },
+  "11201": {
+    "it": "Semi, farina di sesamo, parzialmente sgrassata",
+    "fr": "Graines, farine de sésame, partiellement dégraissée",
+    "es": "Semillas, harina de sésamo, parcialmente desgrasada",
+    "de": "Samen, Sesammehl, teilweise entfettet",
+    "pt": "Sementes, farinha de gergelim, parcialmente desengordurada"
+  },
+  "11202": {
+    "it": "Semi, farina di sesamo, parzialmente sgrassata",
+    "fr": "Graines, tourteau de sésame, partiellement dégraissé",
+    "es": "Semillas, harina de sésamo, parcialmente desgrasada",
+    "de": "Samen, Sesammehl, teilweise entfettet",
+    "pt": "Sementes, farelo de gergelim, parcialmente desengordurado"
+  },
+  "11203": {
+    "it": "Semi, gherigli di sesamo, essiccati (decorticati)",
+    "fr": "Graines, graines de sésame, séchées (décortiquées)",
+    "es": "Semillas, semillas de sésamo, secas (descascarilladas)",
+    "de": "Samen, Sesamkerne, getrocknet (geschält)",
+    "pt": "Sementes, grãos de gergelim, secos (descascados)"
+  },
+  "11204": {
+    "it": "Semi, gherigli di sesamo, tostati, con sale aggiunto (decorticati)",
+    "fr": "Graines, graines de sésame, grillées, avec sel ajouté (décortiquées)",
+    "es": "Semillas, semillas de sésamo, tostadas, con sal añadida (descascarilladas)",
+    "de": "Samen, Sesamkerne, geröstet, mit zugesetztem Salz (geschält)",
+    "pt": "Sementes, grãos de gergelim, torrados, com sal adicionado (descascados)"
+  },
+  "11205": {
+    "it": "Semi, gherigli di sesamo, tostati, senza sale aggiunto (decorticati)",
+    "fr": "Graines, graines de sésame, grillées, sans sel ajouté (décortiquées)",
+    "es": "Semillas, semillas de sésamo, tostadas, sin sal añadida (descascarilladas)",
+    "de": "Samen, Sesamkerne, geröstet, ohne zugesetztes Salz (geschält)",
+    "pt": "Sementes, grãos de gergelim, torrados, sem sal adicionado (descascados)"
+  },
+  "11206": {
+    "it": "Semi di sesamo, interi, essiccati",
+    "fr": "Graines de sésame, entières, séchées",
+    "es": "Semillas de sésamo, enteras, secas",
+    "de": "Sesamsamen, ganz, getrocknet",
+    "pt": "Sementes de gergelim, inteiras, secas"
+  },
+  "11207": {
+    "it": "Semi di sesamo, interi, tostati e torrefatti",
+    "fr": "Graines de sésame, entières, grillées et torréfiées",
+    "es": "Semillas de sésamo, enteras, tostadas",
+    "de": "Sesamsamen, ganz, geröstet und getoastet",
+    "pt": "Sementes de gergelim, inteiras, torradas"
+  },
+  "11208": {
+    "it": "Semi di sisymbrium, interi, essiccati",
+    "fr": "Graines de sisymbre, entières, séchées",
+    "es": "Semillas de sisimbrio, enteras, secas",
+    "de": "Sisymbriumsamen, ganz, getrocknet",
+    "pt": "Sementes de sisymbrium, inteiras, secas"
+  },
+  "11209": {
+    "it": "Semi, burro di semi di girasole, con sale aggiunto (include alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Graines, beurre de graines de tournesol, avec sel ajouté (comprend des aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Semillas, mantequilla de semillas de girasol, con sal añadida (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Samen, Sonnenblumenkernbutter, mit zugesetztem Salz (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Sementes, manteiga de sementes de girassol, com sal adicionado (inclui alimentos do programa de distribuição de alimentos do USDA)"
+  },
+  "11210": {
+    "it": "Semi, burro di semi di girasole, senza sale",
+    "fr": "Graines, beurre de graines de tournesol, sans sel",
+    "es": "Semillas, mantequilla de semillas de girasol, sin sal",
+    "de": "Samen, Sonnenblumenkernbutter, ohne Salz",
+    "pt": "Sementes, manteiga de sementes de girassol, sem sal"
+  },
+  "11211": {
+    "it": "Semi, farina di semi di girasole, parzialmente sgrassata",
+    "fr": "Graines, farine de graines de tournesol, partiellement dégraissée",
+    "es": "Semillas, harina de semillas de girasol, parcialmente desgrasada",
+    "de": "Samen, Sonnenblumenkernmehl, teilweise entfettet",
+    "pt": "Sementes, farinha de sementes de girassol, parcialmente desengordurada"
+  },
+  "11212": {
+    "it": "Semi, gherigli di semi di girasole sgusciati, tostati a secco, con sale aggiunto",
+    "fr": "Graines, graines de tournesol décortiquées, grillées à sec, avec sel ajouté",
+    "es": "Semillas, pepitas de girasol sin cáscara, tostadas en seco, con sal añadida",
+    "de": "Samen, geschälte Sonnenblumenkerne, trocken geröstet, mit zugesetztem Salz",
+    "pt": "Sementes, miolos de girassol sem casca, torrados a seco, com sal adicionado"
+  },
+  "11213": {
+    "it": "Semi, gherigli di semi di girasole, essiccati",
+    "fr": "Graines, graines de tournesol, séchées",
+    "es": "Semillas, pepitas de girasol, secas",
+    "de": "Samen, Sonnenblumenkerne, getrocknet",
+    "pt": "Sementes, miolos de girassol, secos"
+  },
+  "11214": {
+    "it": "Semi, gherigli di semi di girasole, tostati a secco, con sale aggiunto",
+    "fr": "Graines, graines de tournesol, grillées à sec, avec sel ajouté",
+    "es": "Semillas, pepitas de girasol, tostadas en seco, con sal añadida",
+    "de": "Samen, Sonnenblumenkerne, trocken geröstet, mit zugesetztem Salz",
+    "pt": "Sementes, miolos de girassol, torrados a seco, com sal adicionado"
+  },
+  "11215": {
+    "it": "Semi, gherigli di semi di girasole, tostati a secco, senza sale",
+    "fr": "Graines, graines de tournesol, grillées à sec, sans sel",
+    "es": "Semillas, pepitas de girasol, tostadas en seco, sin sal",
+    "de": "Samen, Sonnenblumenkerne, trocken geröstet, ohne Salz",
+    "pt": "Sementes, miolos de girassol, torrados a seco, sem sal"
+  },
+  "11216": {
+    "it": "Semi, gherigli di semi di girasole, tostati in olio, con sale aggiunto",
+    "fr": "Graines, graines de tournesol, grillées à l'huile, avec sel ajouté",
+    "es": "Semillas, pepitas de girasol, tostadas en aceite, con sal añadida",
+    "de": "Samen, Sonnenblumenkerne, in Öl geröstet, mit zugesetztem Salz",
+    "pt": "Sementes, miolos de girassol, torrados em óleo, com sal adicionado"
+  },
+  "11217": {
+    "it": "Semi, gherigli di semi di girasole, tostati in olio, senza sale",
+    "fr": "Graines, graines de tournesol, grillées à l'huile, sans sel",
+    "es": "Semillas, pepitas de girasol, tostadas en aceite, sin sal",
+    "de": "Samen, Sonnenblumenkerne, in Öl geröstet, ohne Salz",
+    "pt": "Sementes, miolos de girassol, torrados em óleo, sem sal"
+  },
+  "11218": {
+    "it": "Semi, gherigli di semi di girasole, tostati, con sale aggiunto",
+    "fr": "Graines, graines de tournesol, grillées, avec sel ajouté",
+    "es": "Semillas, pepitas de girasol, tostadas, con sal añadida",
+    "de": "Samen, Sonnenblumenkerne, geröstet, mit zugesetztem Salz",
+    "pt": "Sementes, miolos de girassol, torrados, com sal adicionado"
+  },
+  "11219": {
+    "it": "Semi, gherigli di semi di girasole, tostati, senza sale",
+    "fr": "Graines, graines de tournesol, grillées, sans sel",
+    "es": "Semillas, pepitas de girasol, tostadas, sin sal",
+    "de": "Samen, Sonnenblumenkerne, geröstet, ohne Salz",
+    "pt": "Sementes, miolos de girassol, torrados, sem sal"
+  },
+  "11220": {
+    "it": "Semi di girasole, gheriglio, crudo",
+    "fr": "Graines de tournesol, amande, crue",
+    "es": "Semillas de girasol, pepita, cruda",
+    "de": "Sonnenblumensamen, Kern, roh",
+    "pt": "Sementes de girassol, miolo, cru"
+  },
+  "11221": {
+    "it": "Semi di anguria, gherigli, essiccati",
+    "fr": "Graines de pastèque, amandes, séchées",
+    "es": "Semillas de sandía, pepitas, secas",
+    "de": "Wassermelonensamen, Kerne, getrocknet",
+    "pt": "Sementes de melancia, miolos, secos"
+  },
+  "11222": {
+    "it": "Semolino, arricchito",
+    "fr": "Semoule, enrichie",
+    "es": "Sémola, enriquecida",
+    "de": "Grieß, angereichert",
+    "pt": "Sêmola, enriquecida"
+  },
+  "11223": {
+    "it": "Semolino, non arricchito",
+    "fr": "Semoule, non enrichie",
+    "es": "Sémola, no enriquecida",
+    "de": "Grieß, nicht angereichert",
+    "pt": "Sêmola, não enriquecida"
+  },
+  "11224": {
+    "it": "Burro di sesamo, cremoso",
+    "fr": "Beurre de sésame, crémeux",
+    "es": "Mantequilla de sésamo, cremosa",
+    "de": "Sesambutter, cremig",
+    "pt": "Manteiga de gergelim, cremosa"
+  },
+  "11225": {
+    "it": "Pollo al sesamo",
+    "fr": "Poulet au sésame",
+    "es": "Pollo con sésamo",
+    "de": "Sesamhähnchen",
+    "pt": "Frango com gergelim"
   }
 }
