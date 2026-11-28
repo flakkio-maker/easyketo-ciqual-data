@@ -698,5 +698,355 @@
     "es": "Ensalada de taco o tostada con carne",
     "de": "Taco- oder Tostada-Salat mit Fleisch",
     "pt": "Salada de taco ou tostada com carne"
+  },
+  "12318": {
+    "it": "Insalata di taco o tostada con carne e panna acida",
+    "fr": "Salade de taco ou tostada à la viande et à la crème aigre",
+    "es": "Ensalada de taco o tostada con carne y crema agria",
+    "de": "Taco- oder Tostada-Salat mit Fleisch und saurer Sahne",
+    "pt": "Salada de taco ou tostada com carne e creme azedo"
+  },
+  "12319": {
+    "it": "Insalata di taco o tostada, senza carne",
+    "fr": "Salade de taco ou tostada, sans viande",
+    "es": "Ensalada de taco o tostada, sin carne",
+    "de": "Taco- oder Tostada-Salat, fleischlos",
+    "pt": "Salada de taco ou tostada, sem carne"
+  },
+  "12320": {
+    "it": "Insalata di taco o tostada, senza carne, con panna acida",
+    "fr": "Salade de taco ou tostada, sans viande, avec crème aigre",
+    "es": "Ensalada de taco o tostada, sin carne, con crema agria",
+    "de": "Taco- oder Tostada-Salat, fleischlos, mit saurer Sahne",
+    "pt": "Salada de taco ou tostada, sem carne, com creme azedo"
+  },
+  "12321": {
+    "it": "Salsa per taco",
+    "fr": "Sauce taco",
+    "es": "Salsa para tacos",
+    "de": "Taco-Sauce",
+    "pt": "Molho para taco"
+  },
+  "12322": {
+    "it": "Guscio per taco, di mais",
+    "fr": "Coque de taco, au maïs",
+    "es": "Tortilla para taco, de maíz",
+    "de": "Taco-Schale, aus Mais",
+    "pt": "Casquinha para taco, de milho"
+  },
+  "12323": {
+    "it": "Guscio per taco, di farina",
+    "fr": "Coque de taco, à la farine",
+    "es": "Tortilla para taco, de harina",
+    "de": "Taco-Schale, aus Weizenmehl",
+    "pt": "Casquinha para taco, de farinha"
+  },
+  "12324": {
+    "it": "Gusci per taco, al forno",
+    "fr": "Coques de taco, cuites au four",
+    "es": "Tortillas para taco, horneadas",
+    "de": "Taco-Schalen, gebacken",
+    "pt": "Casquinhas para taco, assadas no forno"
+  },
+  "12325": {
+    "it": "Gusci per taco, al forno, senza sale aggiunto",
+    "fr": "Coques de taco, cuites au four, sans sel ajouté",
+    "es": "Tortillas para taco, horneadas, sin sal añadida",
+    "de": "Taco-Schalen, gebacken, ohne zugesetztes Salz",
+    "pt": "Casquinhas para taco, assadas no forno, sem sal adicionado"
+  },
+  "12326": {
+    "it": "Taco, solo formaggio",
+    "fr": "Taco, fromage uniquement",
+    "es": "Taco, solo queso",
+    "de": "Taco, nur Käse",
+    "pt": "Taco, apenas queijo"
+  },
+  "12327": {
+    "it": "Taco, tortilla di mais, manzo, formaggio",
+    "fr": "Taco, tortilla de maïs, bœuf, fromage",
+    "es": "Taco, tortilla de maíz, carne de res, queso",
+    "de": "Taco, Maistortilla, Rindfleisch, Käse",
+    "pt": "Taco, tortilla de milho, carne bovina, queijo"
+  },
+  "12328": {
+    "it": "Taco, tortilla di mais, manzo, con fagioli, formaggio",
+    "fr": "Taco, tortilla de maïs, bœuf, avec haricots, fromage",
+    "es": "Taco, tortilla de maíz, carne de res, con frijoles, queso",
+    "de": "Taco, Maistortilla, Rindfleisch, mit Bohnen, Käse",
+    "pt": "Taco, tortilla de milho, carne bovina, com feijão, queijo"
+  },
+  "12329": {
+    "it": "Taco, tortilla di mais, pollo, formaggio",
+    "fr": "Taco, tortilla de maïs, poulet, fromage",
+    "es": "Taco, tortilla de maíz, pollo, queso",
+    "de": "Taco, Maistortilla, Hähnchen, Käse",
+    "pt": "Taco, tortilla de milho, frango, queijo"
+  },
+  "12330": {
+    "it": "Taco, tortilla di mais, pollo, con fagioli, formaggio",
+    "fr": "Taco, tortilla de maïs, poulet, avec haricots, fromage",
+    "es": "Taco, tortilla de maíz, pollo, con frijoles, queso",
+    "de": "Taco, Maistortilla, Hähnchen, mit Bohnen, Käse",
+    "pt": "Taco, tortilla de milho, frango, com feijão, queijo"
+  },
+  "12331": {
+    "it": "Taco, tortilla di mais, maiale, formaggio",
+    "fr": "Taco, tortilla de maïs, porc, fromage",
+    "es": "Taco, tortilla de maíz, cerdo, queso",
+    "de": "Taco, Maistortilla, Schweinefleisch, Käse",
+    "pt": "Taco, tortilla de milho, porco, queijo"
+  },
+  "12332": {
+    "it": "Taco, tortilla di mais, maiale, con fagioli, formaggio",
+    "fr": "Taco, tortilla de maïs, porc, avec haricots, fromage",
+    "es": "Taco, tortilla de maíz, cerdo, con frijoles, queso",
+    "de": "Taco, Maistortilla, Schweinefleisch, mit Bohnen, Käse",
+    "pt": "Taco, tortilla de milho, porco, com feijão, queijo"
+  },
+  "12333": {
+    "it": "Taco, tortilla di mais, con fagioli, formaggio",
+    "fr": "Taco, tortilla de maïs, avec haricots, fromage",
+    "es": "Taco, tortilla de maíz, con frijoles, queso",
+    "de": "Taco, Maistortilla, mit Bohnen, Käse",
+    "pt": "Taco, tortilla de milho, com feijão, queijo"
+  },
+  "12334": {
+    "it": "Taco, pesce",
+    "fr": "Taco au poisson",
+    "es": "Taco de pescado",
+    "de": "Fisch-Taco",
+    "pt": "Taco de peixe"
+  },
+  "12335": {
+    "it": "Taco, tortilla di farina, manzo, formaggio",
+    "fr": "Taco, tortilla de farine, bœuf, fromage",
+    "es": "Taco, tortilla de harina, carne de res, queso",
+    "de": "Taco, Weizentortilla, Rindfleisch, Käse",
+    "pt": "Taco, tortilla de farinha, carne bovina, queijo"
+  },
+  "12336": {
+    "it": "Taco, tortilla di farina, manzo, con fagioli, formaggio",
+    "fr": "Taco, tortilla de farine, bœuf, avec haricots, fromage",
+    "es": "Taco, tortilla de harina, carne de res, con frijoles, queso",
+    "de": "Taco, Weizentortilla, Rindfleisch, mit Bohnen, Käse",
+    "pt": "Taco, tortilla de farinha, carne bovina, com feijão, queijo"
+  },
+  "12337": {
+    "it": "Taco, tortilla di farina, pollo, formaggio",
+    "fr": "Taco, tortilla de farine, poulet, fromage",
+    "es": "Taco, tortilla de harina, pollo, queso",
+    "de": "Taco, Weizentortilla, Hähnchen, Käse",
+    "pt": "Taco, tortilla de farinha, frango, queijo"
+  },
+  "12338": {
+    "it": "Taco, tortilla di farina, pollo, con fagioli, formaggio",
+    "fr": "Taco, tortilla de farine, poulet, avec haricots, fromage",
+    "es": "Taco, tortilla de harina, pollo, con frijoles, queso",
+    "de": "Taco, Weizentortilla, Hähnchen, mit Bohnen, Käse",
+    "pt": "Taco, tortilla de farinha, frango, com feijão, queijo"
+  },
+  "12339": {
+    "it": "Taco, tortilla di farina, maiale, formaggio",
+    "fr": "Taco, tortilla de farine, porc, fromage",
+    "es": "Taco, tortilla de harina, cerdo, queso",
+    "de": "Taco, Weizentortilla, Schweinefleisch, Käse",
+    "pt": "Taco, tortilla de farinha, porco, queijo"
+  },
+  "12340": {
+    "it": "Taco, tortilla di farina, maiale, con fagioli, formaggio",
+    "fr": "Taco, tortilla de farine, porc, avec haricots, fromage",
+    "es": "Taco, tortilla de harina, cerdo, con frijoles, queso",
+    "de": "Taco, Weizentortilla, Schweinefleisch, mit Bohnen, Käse",
+    "pt": "Taco, tortilla de farinha, porco, com feijão, queijo"
+  },
+  "12341": {
+    "it": "Taco, tortilla di farina, con fagioli, formaggio",
+    "fr": "Taco, tortilla de farine, avec haricots, fromage",
+    "es": "Taco, tortilla de harina, con frijoles, queso",
+    "de": "Taco, Weizentortilla, mit Bohnen, Käse",
+    "pt": "Taco, tortilla de farinha, com feijão, queijo"
+  },
+  "12342": {
+    "it": "Taco, carne, senza formaggio",
+    "fr": "Taco, viande, sans fromage",
+    "es": "Taco, carne, sin queso",
+    "de": "Taco, Fleisch, ohne Käse",
+    "pt": "Taco, carne, sem queijo"
+  },
+  "12343": {
+    "it": "Taco, carne, con fagioli, senza formaggio",
+    "fr": "Taco, viande, avec haricots, sans fromage",
+    "es": "Taco, carne, con frijoles, sin queso",
+    "de": "Taco, Fleisch, mit Bohnen, ohne Käse",
+    "pt": "Taco, carne, com feijão, sem queijo"
+  },
+  "12344": {
+    "it": "Taco, non ulteriormente specificato",
+    "fr": "Taco, non précisé",
+    "es": "Taco, no especificado",
+    "de": "Taco, nicht näher bezeichnet",
+    "pt": "Taco, não especificado"
+  },
+  "12345": {
+    "it": "Taco, con fagioli, senza formaggio",
+    "fr": "Taco, avec haricots, sans fromage",
+    "es": "Taco, con frijoles, sin queso",
+    "de": "Taco, mit Bohnen, ohne Käse",
+    "pt": "Taco, com feijão, sem queijo"
+  },
+  "12346": {
+    "it": "Tahina",
+    "fr": "Tahini",
+    "es": "Tahini",
+    "de": "Tahini",
+    "pt": "Tahine"
+  },
+  "12347": {
+    "it": "Sformato di tamale con carne",
+    "fr": "Gratin de tamale à la viande",
+    "es": "Cazuela de tamal con carne",
+    "de": "Tamale-Auflauf mit Fleisch",
+    "pt": "Assado de tamale com carne"
+  },
+  "12348": {
+    "it": "Tamale, manzo",
+    "fr": "Tamale, bœuf",
+    "es": "Tamal, carne de res",
+    "de": "Tamale, Rindfleisch",
+    "pt": "Tamale, carne bovina"
+  },
+  "12349": {
+    "it": "Tamale, pollo",
+    "fr": "Tamale, poulet",
+    "es": "Tamal, pollo",
+    "de": "Tamale, Hähnchen",
+    "pt": "Tamale, frango"
+  },
+  "12350": {
+    "it": "Tamale, non ulteriormente specificato",
+    "fr": "Tamale, non précisé",
+    "es": "Tamal, no especificado",
+    "de": "Tamale, nicht näher bezeichnet",
+    "pt": "Tamale, não especificado"
+  },
+  "12351": {
+    "it": "Tamale, senza carne",
+    "fr": "Tamale, sans viande",
+    "es": "Tamal, sin carne",
+    "de": "Tamale, fleischlos",
+    "pt": "Tamale, sem carne"
+  },
+  "12352": {
+    "it": "Tamale, maiale",
+    "fr": "Tamale, porc",
+    "es": "Tamal, cerdo",
+    "de": "Tamale, Schweinefleisch",
+    "pt": "Tamale, porco"
+  },
+  "12353": {
+    "it": "Tamale dolce",
+    "fr": "Tamale sucré",
+    "es": "Tamal dulce",
+    "de": "Süßes Tamale",
+    "pt": "Tamale doce"
+  },
+  "12354": {
+    "it": "Tamales (Navajo)",
+    "fr": "Tamales (Navajo)",
+    "es": "Tamales (Navajo)",
+    "de": "Tamales (Navajo)",
+    "pt": "Tamales (Navajo)"
+  },
+  "12355": {
+    "it": "Tamales, masa e ripieno di maiale (Hopi)",
+    "fr": "Tamales, pâte de maïs et farce au porc (Hopi)",
+    "es": "Tamales, masa y relleno de cerdo (Hopi)",
+    "de": "Tamales, Masa und Schweinefleischfüllung (Hopi)",
+    "pt": "Tamales, massa de milho e recheio de porco (Hopi)"
+  },
+  "12356": {
+    "it": "Tamarindo",
+    "fr": "Tamarin",
+    "es": "Tamarindo",
+    "de": "Tamarinde",
+    "pt": "Tamarindo"
+  },
+  "12357": {
+    "it": "Bevanda al tamarindo",
+    "fr": "Boisson au tamarin",
+    "es": "Bebida de tamarindo",
+    "de": "Tamarindengetränk",
+    "pt": "Bebida de tamarindo"
+  },
+  "12358": {
+    "it": "Nettare di tamarindo, in scatola",
+    "fr": "Nectar de tamarin, en conserve",
+    "es": "Néctar de tamarindo, en conserva",
+    "de": "Tamarindennektar, aus der Dose",
+    "pt": "Néctar de tamarindo, enlatado"
+  },
+  "12359": {
+    "it": "Tamarindi, crudi",
+    "fr": "Tamarins, crus",
+    "es": "Tamarindos, crudos",
+    "de": "Tamarinden, roh",
+    "pt": "Tamarindos, crus"
+  },
+  "12360": {
+    "it": "Succo di mandarino, 100%",
+    "fr": "Jus de mandarine, 100 %",
+    "es": "Jugo de mandarina, 100 %",
+    "de": "Mandarinensaft, 100 %",
+    "pt": "Suco de tangerina, 100%"
+  },
+  "12361": {
+    "it": "Succo di mandarino, crudo",
+    "fr": "Jus de mandarine, cru",
+    "es": "Jugo de mandarina, crudo",
+    "de": "Mandarinensaft, frisch",
+    "pt": "Suco de tangerina, cru"
+  },
+  "12362": {
+    "it": "Mandarino, crudo",
+    "fr": "Mandarine, crue",
+    "es": "Mandarina, cruda",
+    "de": "Mandarine, roh",
+    "pt": "Tangerina, crua"
+  },
+  "12363": {
+    "it": "Mandarini (arance mandarino), in scatola, in succo",
+    "fr": "Mandarines, en conserve, au jus",
+    "es": "Mandarinas, en conserva, en su jugo",
+    "de": "Mandarinen, aus der Dose, im eigenen Saft",
+    "pt": "Tangerinas, enlatadas, em suco"
+  },
+  "12364": {
+    "it": "Mandarini (arance mandarino), in scatola, in succo, sgocciolati",
+    "fr": "Mandarines, en conserve, au jus, égouttées",
+    "es": "Mandarinas, en conserva, en su jugo, escurridas",
+    "de": "Mandarinen, aus der Dose, im eigenen Saft, abgetropft",
+    "pt": "Tangerinas, enlatadas, em suco, escorridas"
+  },
+  "12365": {
+    "it": "Mandarini (arance mandarino), in scatola, in sciroppo leggero",
+    "fr": "Mandarines, en conserve, au sirop léger",
+    "es": "Mandarinas, en conserva, en almíbar ligero",
+    "de": "Mandarinen, aus der Dose, in leichtem Sirup",
+    "pt": "Tangerinas, enlatadas, em calda leve"
+  },
+  "12366": {
+    "it": "Mandarini (arance mandarino), crudi",
+    "fr": "Mandarines, crues",
+    "es": "Mandarinas, crudas",
+    "de": "Mandarinen, roh",
+    "pt": "Tangerinas, cruas"
+  },
+  "12367": {
+    "it": "Tapioca, perle, secca",
+    "fr": "Tapioca, perles, sèche",
+    "es": "Tapioca, perlas, seca",
+    "de": "Tapioka, Perlen, trocken",
+    "pt": "Tapioca, pérolas, seca"
   }
 }
