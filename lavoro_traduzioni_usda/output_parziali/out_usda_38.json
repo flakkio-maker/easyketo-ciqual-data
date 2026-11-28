@@ -1,0 +1,352 @@
+{
+  "11026": {
+    "it": "Salsa pesto, CLASSICO, pesto al basilico, pronta da servire",
+    "fr": "Sauce pesto, CLASSICO, pesto au basilic, prête à servir",
+    "es": "Salsa pesto, CLASSICO, pesto de albahaca, lista para servir",
+    "de": "Pestosauce, CLASSICO, Basilikumpesto, servierfertig",
+    "pt": "Molho pesto, CLASSICO, pesto de manjericão, pronto para servir"
+  },
+  "11027": {
+    "it": "Salsa pesto, MEZZETTA, NAPA VALLEY BISTRO, pesto al basilico, pronta da servire",
+    "fr": "Sauce pesto, MEZZETTA, NAPA VALLEY BISTRO, pesto au basilic, prête à servir",
+    "es": "Salsa pesto, MEZZETTA, NAPA VALLEY BISTRO, pesto de albahaca, lista para servir",
+    "de": "Pestosauce, MEZZETTA, NAPA VALLEY BISTRO, Basilikumpesto, servierfertig",
+    "pt": "Molho pesto, MEZZETTA, NAPA VALLEY BISTRO, pesto de manjericão, pronto para servir"
+  },
+  "11028": {
+    "it": "Salsa pesto, pronta da servire, refrigerata",
+    "fr": "Sauce pesto, prête à servir, réfrigérée",
+    "es": "Salsa pesto, lista para servir, refrigerada",
+    "de": "Pestosauce, servierfertig, gekühlt",
+    "pt": "Molho pesto, pronto para servir, refrigerado"
+  },
+  "11029": {
+    "it": "Salsa pesto, pronta da servire, conservabile a temperatura ambiente",
+    "fr": "Sauce pesto, prête à servir, stable à température ambiante",
+    "es": "Salsa pesto, lista para servir, estable a temperatura ambiente",
+    "de": "Pestosauce, servierfertig, ungekühlt haltbar",
+    "pt": "Molho pesto, pronto para servir, estável em temperatura ambiente"
+  },
+  "11030": {
+    "it": "Salsa per pizza, in scatola, pronta da servire",
+    "fr": "Sauce pour pizza, en conserve, prête à servir",
+    "es": "Salsa para pizza, en conserva, lista para servir",
+    "de": "Pizzasauce, aus der Dose, servierfertig",
+    "pt": "Molho para pizza, enlatado, pronto para servir"
+  },
+  "11031": {
+    "it": "Salsa di prugne, pronta da servire",
+    "fr": "Sauce aux prunes, prête à servir",
+    "es": "Salsa de ciruela, lista para servir",
+    "de": "Pflaumensauce, servierfertig",
+    "pt": "Molho de ameixa, pronto para servir"
+  },
+  "11032": {
+    "it": "Salsa pronta da servire, al pepe o piccante",
+    "fr": "Sauce prête à servir, au poivre ou piquante",
+    "es": "Salsa lista para servir, de pimienta o picante",
+    "de": "Sauce, servierfertig, Pfeffer- oder scharf",
+    "pt": "Molho pronto para servir, de pimenta ou picante"
+  },
+  "11033": {
+    "it": "Salsa pronta da servire, al peperoncino, TABASCO",
+    "fr": "Sauce prête à servir, au piment, TABASCO",
+    "es": "Salsa lista para servir, de chile, TABASCO",
+    "de": "Sauce, servierfertig, Chili, TABASCO",
+    "pt": "Molho pronto para servir, de pimenta chili, TABASCO"
+  },
+  "11034": {
+    "it": "Salsa, salsa, pronta da servire",
+    "fr": "Sauce, salsa, prête à servir",
+    "es": "Salsa, salsa, lista para servir",
+    "de": "Sauce, Salsa, servierfertig",
+    "pt": "Molho, salsa, pronto para servir"
+  },
+  "11035": {
+    "it": "Salsa, salsa verde, pronta da servire",
+    "fr": "Sauce, salsa verde, prête à servir",
+    "es": "Salsa, salsa verde, lista para servir",
+    "de": "Sauce, Salsa verde, servierfertig",
+    "pt": "Molho, salsa verde, pronto para servir"
+  },
+  "11036": {
+    "it": "Salsa, sofrito, preparata secondo ricetta",
+    "fr": "Sauce, sofrito, préparée selon une recette",
+    "es": "Salsa, sofrito, preparada según receta",
+    "de": "Sauce, Sofrito, nach Rezept zubereitet",
+    "pt": "Molho, sofrito, preparado conforme receita"
+  },
+  "11037": {
+    "it": "Salsa per bistecca, a base di pomodoro",
+    "fr": "Sauce pour steak, à base de tomate",
+    "es": "Salsa para bistec, a base de tomate",
+    "de": "Steaksauce, auf Tomatenbasis",
+    "pt": "Molho para bife, à base de tomate"
+  },
+  "11038": {
+    "it": "Salsa agrodolce, preparata secondo ricetta",
+    "fr": "Sauce aigre-douce, préparée selon une recette",
+    "es": "Salsa agridulce, preparada según receta",
+    "de": "Süß-saure Sauce, nach Rezept zubereitet",
+    "pt": "Molho agridoce, preparado conforme receita"
+  },
+  "11039": {
+    "it": "Salsa agrodolce, pronta da servire",
+    "fr": "Sauce aigre-douce, prête à servir",
+    "es": "Salsa agridulce, lista para servir",
+    "de": "Süß-saure Sauce, servierfertig",
+    "pt": "Molho agridoce, pronto para servir"
+  },
+  "11040": {
+    "it": "Salsa tartara, pronta da servire",
+    "fr": "Sauce tartare, prête à servir",
+    "es": "Salsa tártara, lista para servir",
+    "de": "Remoulade, servierfertig",
+    "pt": "Molho tártaro, pronto para servir"
+  },
+  "11041": {
+    "it": "Salsa teriyaki, pronta da servire",
+    "fr": "Sauce teriyaki, prête à servir",
+    "es": "Salsa teriyaki, lista para servir",
+    "de": "Teriyakisauce, servierfertig",
+    "pt": "Molho teriyaki, pronto para servir"
+  },
+  "11042": {
+    "it": "Salsa teriyaki, pronta da servire, a ridotto contenuto di sodio",
+    "fr": "Sauce teriyaki, prête à servir, à teneur réduite en sodium",
+    "es": "Salsa teriyaki, lista para servir, con contenido reducido de sodio",
+    "de": "Teriyakisauce, servierfertig, natriumreduziert",
+    "pt": "Molho teriyaki, pronto para servir, com teor reduzido de sódio"
+  },
+  "11043": {
+    "it": "Salsa chili al pomodoro, in bottiglia, con sale",
+    "fr": "Sauce chili à la tomate, en bouteille, avec sel",
+    "es": "Salsa de chile con tomate, embotellada, con sal",
+    "de": "Tomaten-Chilisauce, in Flaschen, mit Salz",
+    "pt": "Molho de tomate com pimenta chili, engarrafado, com sal"
+  },
+  "11044": {
+    "it": "Salsa bianca, fluida, preparata secondo ricetta, con burro",
+    "fr": "Sauce blanche, fluide, préparée selon une recette, avec beurre",
+    "es": "Salsa blanca, ligera, preparada según receta, con mantequilla",
+    "de": "Weiße Sauce, dünnflüssig, nach Rezept zubereitet, mit Butter",
+    "pt": "Molho branco, fino, preparado conforme receita, com manteiga"
+  },
+  "11045": {
+    "it": "Salsa Worcestershire",
+    "fr": "Sauce Worcestershire",
+    "es": "Salsa Worcestershire",
+    "de": "Worcestershiresauce",
+    "pt": "Molho Worcestershire"
+  },
+  "11046": {
+    "it": "Crauti",
+    "fr": "Choucroute",
+    "es": "Chucrut",
+    "de": "Sauerkraut",
+    "pt": "Chucrute"
+  },
+  "11047": {
+    "it": "Crauti, in scatola, solidi e liquidi",
+    "fr": "Choucroute, en conserve, solides et liquides",
+    "es": "Chucrut, en conserva, sólidos y líquidos",
+    "de": "Sauerkraut, aus der Dose, feste und flüssige Bestandteile",
+    "pt": "Chucrute, enlatado, sólidos e líquidos"
+  },
+  "11048": {
+    "it": "Salsiccia e noodles con salsa alla panna o bianca",
+    "fr": "Saucisse et nouilles avec sauce à la crème ou blanche",
+    "es": "Salchicha y fideos con salsa de crema o blanca",
+    "de": "Wurst und Nudeln mit Sahne- oder weißer Sauce",
+    "pt": "Linguiça e macarrão com molho branco ou cremoso"
+  },
+  "11049": {
+    "it": "Salsiccia e peperoni, senza salsa",
+    "fr": "Saucisse et poivrons, sans sauce",
+    "es": "Salchicha y pimientos, sin salsa",
+    "de": "Wurst und Paprika, ohne Sauce",
+    "pt": "Linguiça e pimentões, sem molho"
+  },
+  "11050": {
+    "it": "Salsiccia e riso con salsa al formaggio",
+    "fr": "Saucisse et riz avec sauce au fromage",
+    "es": "Salchicha y arroz con salsa de queso",
+    "de": "Wurst und Reis mit Käsesauce",
+    "pt": "Linguiça e arroz com molho de queijo"
+  },
+  "11051": {
+    "it": "Salsiccia e riso con salsa ai funghi",
+    "fr": "Saucisse et riz avec sauce aux champignons",
+    "es": "Salchicha y arroz con salsa de champiñones",
+    "de": "Wurst und Reis mit Pilzsauce",
+    "pt": "Linguiça e arroz com molho de cogumelos"
+  },
+  "11052": {
+    "it": "Salsiccia e riso con salsa a base di pomodoro",
+    "fr": "Saucisse et riz avec sauce à base de tomate",
+    "es": "Salchicha y arroz con salsa a base de tomate",
+    "de": "Wurst und Reis mit Tomatensauce",
+    "pt": "Linguiça e arroz com molho à base de tomate"
+  },
+  "11053": {
+    "it": "Salsiccia e verdure, incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, salsa a base di pomodoro",
+    "fr": "Saucisse et légumes, y compris carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, sauce à base de tomate",
+    "es": "Salchicha y verduras, incluidas zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, salsa a base de tomate",
+    "de": "Wurst und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, Tomatensauce",
+    "pt": "Linguiça e vegetais, incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, molho à base de tomate"
+  },
+  "11054": {
+    "it": "Salsiccia e verdure, escluse carote, broccoli e verdure a foglia verde scuro; senza patate, salsa a base di pomodoro",
+    "fr": "Saucisse et légumes, à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, sauce à base de tomate",
+    "es": "Salchicha y verduras, excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, salsa a base de tomate",
+    "de": "Wurst und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, Tomatensauce",
+    "pt": "Linguiça e vegetais, excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, molho à base de tomate"
+  },
+  "11055": {
+    "it": "Panino con salsiccia e biscuit",
+    "fr": "Sandwich à la saucisse et biscuit",
+    "es": "Sándwich de salchicha con biscuit",
+    "de": "Wurst-Biscuit-Sandwich",
+    "pt": "Sanduíche de linguiça com biscuit"
+  },
+  "11056": {
+    "it": "Panino con salsiccia e biscuit, con formaggio",
+    "fr": "Sandwich à la saucisse et biscuit, avec fromage",
+    "es": "Sándwich de salchicha con biscuit, con queso",
+    "de": "Wurst-Biscuit-Sandwich, mit Käse",
+    "pt": "Sanduíche de linguiça com biscuit, com queijo"
+  },
+  "11057": {
+    "it": "Panino con salsiccia e muffin inglese",
+    "fr": "Sandwich à la saucisse et muffin anglais",
+    "es": "Sándwich de salchicha con muffin inglés",
+    "de": "Wurst-Sandwich mit English Muffin",
+    "pt": "Sanduíche de linguiça com muffin inglês"
+  },
+  "11058": {
+    "it": "Sugo alla salsiccia",
+    "fr": "Sauce à la saucisse",
+    "es": "Salsa de salchicha",
+    "de": "Wurstsauce",
+    "pt": "Molho de linguiça"
+  },
+  "11059": {
+    "it": "Panino con salsiccia e pancake",
+    "fr": "Sandwich à la saucisse et pancake",
+    "es": "Sándwich de salchicha con tortita",
+    "de": "Wurst-Pfannkuchen-Sandwich",
+    "pt": "Sanduíche de linguiça com panqueca"
+  },
+  "11060": {
+    "it": "Salsiccia con salsa a base di pomodoro",
+    "fr": "Saucisse avec sauce à base de tomate",
+    "es": "Salchicha con salsa a base de tomate",
+    "de": "Wurst mit Tomatensauce",
+    "pt": "Linguiça com molho à base de tomate"
+  },
+  "11061": {
+    "it": "Salsiccia di manzo, stagionata, cotta, affumicata",
+    "fr": "Saucisse de bœuf, salée, cuite, fumée",
+    "es": "Salchicha de res, curada, cocida, ahumada",
+    "de": "Rinderwurst, gepökelt, gegart, geräuchert",
+    "pt": "Linguiça de carne bovina, curada, cozida, defumada"
+  },
+  "11062": {
+    "it": "Salsiccia di manzo, fresca, cotta",
+    "fr": "Saucisse de bœuf, fraîche, cuite",
+    "es": "Salchicha de res, fresca, cocida",
+    "de": "Rinderwurst, frisch, gegart",
+    "pt": "Linguiça de carne bovina, fresca, cozida"
+  },
+  "11063": {
+    "it": "Salsiccia Berliner, maiale e manzo",
+    "fr": "Saucisse Berliner, porc et bœuf",
+    "es": "Salchicha Berliner, cerdo y res",
+    "de": "Berliner Wurst, Schwein und Rind",
+    "pt": "Linguiça Berliner, porco e carne bovina"
+  },
+  "11064": {
+    "it": "Salsiccia da colazione di manzo, precotta, non preparata",
+    "fr": "Saucisse de petit-déjeuner au bœuf, précuite, non préparée",
+    "es": "Salchicha de desayuno de res, precocida, sin preparar",
+    "de": "Frühstückswurst aus Rindfleisch, vorgegart, unzubereitet",
+    "pt": "Linguiça de café da manhã de carne bovina, pré-cozida, não preparada"
+  },
+  "11065": {
+    "it": "Salsiccia di pollo o tacchino, stile italiano, a ridotto contenuto di sodio",
+    "fr": "Saucisse de poulet ou de dinde, à l'italienne, à teneur réduite en sodium",
+    "es": "Salchicha de pollo o pavo, estilo italiano, con contenido reducido de sodio",
+    "de": "Hähnchen- oder Putenwurst, italienische Art, natriumreduziert",
+    "pt": "Linguiça de frango ou peru, estilo italiano, com teor reduzido de sódio"
+  },
+  "11066": {
+    "it": "Salsiccia di pollo, manzo e maiale, senza budello, affumicata",
+    "fr": "Saucisse de poulet, de bœuf et de porc, sans boyau, fumée",
+    "es": "Salchicha de pollo, res y cerdo, sin tripa, ahumada",
+    "de": "Wurst aus Hähnchen, Rind und Schwein, ohne Darm, geräuchert",
+    "pt": "Linguiça de frango, carne bovina e porco, sem tripa, defumada"
+  },
+  "11067": {
+    "it": "Biscuit da colazione con salsiccia, uovo e formaggio",
+    "fr": "Biscuit du petit-déjeuner avec saucisse, œuf et fromage",
+    "es": "Biscuit de desayuno con salchicha, huevo y queso",
+    "de": "Frühstücks-Biscuit mit Wurst, Ei und Käse",
+    "pt": "Biscuit de café da manhã com linguiça, ovo e queijo"
+  },
+  "11068": {
+    "it": "Salsiccia italiana di maiale, delicata, cotta, fritta in padella",
+    "fr": "Saucisse italienne de porc, douce, cuite, poêlée",
+    "es": "Salchicha italiana de cerdo, suave, cocida, frita en sartén",
+    "de": "Italienische Schweinswurst, mild, gegart, in der Pfanne gebraten",
+    "pt": "Linguiça italiana de porco, suave, cozida, frita na frigideira"
+  },
+  "11069": {
+    "it": "Salsiccia italiana di maiale, delicata, cruda",
+    "fr": "Saucisse italienne de porc, douce, crue",
+    "es": "Salchicha italiana de cerdo, suave, cruda",
+    "de": "Italienische Schweinswurst, mild, roh",
+    "pt": "Linguiça italiana de porco, suave, crua"
+  },
+  "11070": {
+    "it": "Salsiccia italiana, dolce, in budello",
+    "fr": "Saucisse italienne, douce, en liens",
+    "es": "Salchicha italiana, dulce, en eslabones",
+    "de": "Italienische Wurst, süß, als Würstchen",
+    "pt": "Linguiça italiana, doce, em gomos"
+  },
+  "11071": {
+    "it": "Salsiccia italiana di tacchino, affumicata",
+    "fr": "Saucisse italienne de dinde, fumée",
+    "es": "Salchicha italiana de pavo, ahumada",
+    "de": "Italienische Putenwurst, geräuchert",
+    "pt": "Linguiça italiana de peru, defumada"
+  },
+  "11072": {
+    "it": "Salsiccia senza carne",
+    "fr": "Saucisse sans viande",
+    "es": "Salchicha sin carne",
+    "de": "Fleischlose Wurst",
+    "pt": "Linguiça sem carne"
+  },
+  "11073": {
+    "it": "Salsiccia New England, maiale e manzo",
+    "fr": "Saucisse de marque New England, porc et bœuf",
+    "es": "Salchicha de marca New England, cerdo y res",
+    "de": "Wurst der Marke New England, Schwein und Rind",
+    "pt": "Linguiça da marca New England, porco e carne bovina"
+  },
+  "11074": {
+    "it": "Salsiccia, non ulteriormente specificata",
+    "fr": "Saucisse, non précisée",
+    "es": "Salchicha, no especificada",
+    "de": "Wurst, nicht näher bezeichnet",
+    "pt": "Linguiça, não especificada"
+  },
+  "11075": {
+    "it": "Salsiccia, noodles e verdure escluse carote, broccoli e verdure a foglia verde scuro; salsa a base di pomodoro",
+    "fr": "Saucisse, nouilles et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sauce à base de tomate",
+    "es": "Salchicha, fideos y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; salsa a base de tomate",
+    "de": "Wurst, Nudeln und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; Tomatensauce",
+    "pt": "Linguiça, macarrão e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; molho à base de tomate"
+  }
+}
