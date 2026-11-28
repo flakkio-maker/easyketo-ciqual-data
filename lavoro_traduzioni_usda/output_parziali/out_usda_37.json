@@ -1398,5 +1398,355 @@
     "es": "Aderezo para ensalada, tipo mayonesa, light",
     "de": "Salatdressing, Mayonnaise-Art, leicht",
     "pt": "Molho para salada, tipo maionese, light"
+  },
+  "10928": {
+    "it": "Condimento per insalata, non ulteriormente specificato, per insalate",
+    "fr": "Sauce à salade, non précisée, pour salades",
+    "es": "Aderezo para ensalada, no especificado, para ensaladas",
+    "de": "Salatdressing, nicht näher bezeichnet, für Salate",
+    "pt": "Molho para salada, não especificado, para saladas"
+  },
+  "10929": {
+    "it": "Condimento per insalata, non ulteriormente specificato, per panini",
+    "fr": "Sauce à salade, non précisée, pour sandwichs",
+    "es": "Aderezo para ensalada, no especificado, para sándwiches",
+    "de": "Salatdressing, nicht näher bezeichnet, für Sandwiches",
+    "pt": "Molho para salada, não especificado, para sanduíches"
+  },
+  "10930": {
+    "it": "Condimento per insalata, al pepe in grani, commerciale, normale",
+    "fr": "Sauce à salade au poivre en grains, commerciale, classique",
+    "es": "Aderezo para ensalada de pimienta en grano, comercial, regular",
+    "de": "Salatdressing mit Pfefferkörnern, handelsüblich, normal",
+    "pt": "Molho para salada com pimenta em grãos, comercial, tradicional"
+  },
+  "10931": {
+    "it": "Condimento per insalata, ai semi di papavero, cremoso",
+    "fr": "Sauce à salade aux graines de pavot, crémeuse",
+    "es": "Aderezo para ensalada de semillas de amapola, cremoso",
+    "de": "Salatdressing mit Mohnsamen, cremig",
+    "pt": "Molho para salada com sementes de papoula, cremoso"
+  },
+  "10932": {
+    "it": "Condimento per insalata, ranch, senza grassi",
+    "fr": "Sauce à salade ranch, sans matières grasses",
+    "es": "Aderezo para ensalada ranch, sin grasa",
+    "de": "Ranch-Salatdressing, fettfrei",
+    "pt": "Molho para salada ranch, sem gordura"
+  },
+  "10933": {
+    "it": "Condimento per insalata, ranch, a ridotto contenuto di grassi",
+    "fr": "Sauce à salade ranch, à teneur réduite en matières grasses",
+    "es": "Aderezo para ensalada ranch, reducido en grasa",
+    "de": "Ranch-Salatdressing, fettreduziert",
+    "pt": "Molho para salada ranch, com teor reduzido de gordura"
+  },
+  "10934": {
+    "it": "Condimento per insalata, ranch, normale",
+    "fr": "Sauce à salade ranch, classique",
+    "es": "Aderezo para ensalada ranch, regular",
+    "de": "Ranch-Salatdressing, normal",
+    "pt": "Molho para salada ranch, tradicional"
+  },
+  "10935": {
+    "it": "Condimento per insalata, salsa russa",
+    "fr": "Sauce à salade russe",
+    "es": "Aderezo para ensalada ruso",
+    "de": "Russisches Salatdressing",
+    "pt": "Molho para salada russo"
+  },
+  "10936": {
+    "it": "Condimento per insalata, salsa russa, ipocalorica",
+    "fr": "Sauce à salade russe, hypocalorique",
+    "es": "Aderezo para ensalada ruso, bajo en calorías",
+    "de": "Russisches Salatdressing, kalorienarm",
+    "pt": "Molho para salada russo, com baixas calorias"
+  },
+  "10937": {
+    "it": "Condimento per insalata, ai semi di sesamo, normale",
+    "fr": "Sauce à salade aux graines de sésame, classique",
+    "es": "Aderezo para ensalada de semillas de sésamo, regular",
+    "de": "Salatdressing mit Sesamsamen, normal",
+    "pt": "Molho para salada com sementes de gergelim, tradicional"
+  },
+  "10938": {
+    "it": "Condimento per insalata spray, gusti assortiti",
+    "fr": "Sauce à salade en vaporisateur, saveurs assorties",
+    "es": "Aderezo para ensalada en aerosol, sabores variados",
+    "de": "Salatsauce zum Sprühen, verschiedene Geschmacksrichtungen",
+    "pt": "Molho para salada em spray, sabores variados"
+  },
+  "10939": {
+    "it": "Condimento per insalata, agrodolce",
+    "fr": "Sauce à salade, aigre-douce",
+    "es": "Aderezo para ensalada, agridulce",
+    "de": "Salatdressing, süß-sauer",
+    "pt": "Molho para salada, agridoce"
+  },
+  "10940": {
+    "it": "Condimento per insalata, salsa Thousand Island, senza grassi",
+    "fr": "Sauce à salade Thousand Island, sans matières grasses",
+    "es": "Aderezo para ensalada Thousand Island, sin grasa",
+    "de": "Thousand-Island-Salatdressing, fettfrei",
+    "pt": "Molho para salada Thousand Island, sem gordura"
+  },
+  "10941": {
+    "it": "Condimento per insalata, salsa Thousand Island, a ridotto contenuto di grassi",
+    "fr": "Sauce à salade Thousand Island, à teneur réduite en matières grasses",
+    "es": "Aderezo para ensalada Thousand Island, reducido en grasa",
+    "de": "Thousand-Island-Salatdressing, fettreduziert",
+    "pt": "Molho para salada Thousand Island, com teor reduzido de gordura"
+  },
+  "10942": {
+    "it": "Condimento per insalata, Thousand Island, commerciale, normale",
+    "fr": "Sauce à salade Thousand Island, commerciale, classique",
+    "es": "Aderezo para ensalada Thousand Island, comercial, regular",
+    "de": "Thousand-Island-Salatdressing, handelsüblich, normal",
+    "pt": "Molho para salada Thousand Island, comercial, tradicional"
+  },
+  "10943": {
+    "it": "Panino con salame su pane integrale",
+    "fr": "Sandwich au salami sur pain de blé",
+    "es": "Sándwich de salami en pan de trigo",
+    "de": "Salami-Sandwich auf Weizenbrot",
+    "pt": "Sanduíche de salame no pão de trigo"
+  },
+  "10944": {
+    "it": "Panino con salame su pane integrale, con formaggio",
+    "fr": "Sandwich au salami sur pain de blé, avec fromage",
+    "es": "Sándwich de salami en pan de trigo, con queso",
+    "de": "Salami-Sandwich auf Weizenbrot, mit Käse",
+    "pt": "Sanduíche de salame no pão de trigo, com queijo"
+  },
+  "10945": {
+    "it": "Panino con salame su pane bianco",
+    "fr": "Sandwich au salami sur pain blanc",
+    "es": "Sándwich de salami en pan blanco",
+    "de": "Salami-Sandwich auf Weißbrot",
+    "pt": "Sanduíche de salame no pão branco"
+  },
+  "10946": {
+    "it": "Panino con salame su pane bianco, con formaggio",
+    "fr": "Sandwich au salami sur pain blanc, avec fromage",
+    "es": "Sándwich de salami en pan blanco, con queso",
+    "de": "Salami-Sandwich auf Weißbrot, mit Käse",
+    "pt": "Sanduíche de salame no pão branco, com queijo"
+  },
+  "10947": {
+    "it": "Salame cotto, di manzo",
+    "fr": "Salami cuit, au bœuf",
+    "es": "Salami cocido, de res",
+    "de": "Gekochte Salami, Rind",
+    "pt": "Salame cozido, de carne bovina"
+  },
+  "10948": {
+    "it": "Salame cotto, di manzo e maiale",
+    "fr": "Salami cuit, au bœuf et au porc",
+    "es": "Salami cocido, de res y cerdo",
+    "de": "Gekochte Salami, Rind und Schwein",
+    "pt": "Salame cozido, de carne bovina e porco"
+  },
+  "10949": {
+    "it": "Salame cotto, di tacchino",
+    "fr": "Salami cuit, à la dinde",
+    "es": "Salami cocido, de pavo",
+    "de": "Gekochte Salami, Pute",
+    "pt": "Salame cozido, de peru"
+  },
+  "10950": {
+    "it": "Salame secco o duro, di maiale",
+    "fr": "Salami sec ou dur, de porc",
+    "es": "Salami seco o duro, de cerdo",
+    "de": "Trockene oder harte Salami, Schwein",
+    "pt": "Salame seco ou duro, de porco"
+  },
+  "10951": {
+    "it": "Salame secco o duro, di maiale e manzo",
+    "fr": "Salami sec ou dur, de porc et de bœuf",
+    "es": "Salami seco o duro, de cerdo y res",
+    "de": "Trockene oder harte Salami, Schwein und Rind",
+    "pt": "Salame seco ou duro, de porco e carne bovina"
+  },
+  "10952": {
+    "it": "Salame duro, a fette",
+    "fr": "Salami dur, en tranches",
+    "es": "Salami duro, en lonchas",
+    "de": "Harte Salami, in Scheiben",
+    "pt": "Salame duro, fatiado"
+  },
+  "10953": {
+    "it": "Salame italiano, di maiale",
+    "fr": "Salami italien, de porc",
+    "es": "Salami italiano, de cerdo",
+    "de": "Italienische Salami, Schwein",
+    "pt": "Salame italiano, de porco"
+  },
+  "10954": {
+    "it": "Salame italiano, di maiale e manzo, secco, a fette, con il 50% di sodio in meno",
+    "fr": "Salami italien, de porc et de bœuf, sec, en tranches, 50 % de sodium en moins",
+    "es": "Salami italiano, de cerdo y res, seco, en lonchas, con 50 % menos de sodio",
+    "de": "Italienische Salami, Schwein und Rind, trocken, in Scheiben, 50 % weniger Natrium",
+    "pt": "Salame italiano, de porco e carne bovina, seco, fatiado, com 50% menos sódio"
+  },
+  "10955": {
+    "it": "Salame, di qualsiasi tipo di carne, a ridotto contenuto di grassi",
+    "fr": "Salami, de tout type de viande, à teneur réduite en matières grasses",
+    "es": "Salami, de cualquier tipo de carne, reducido en grasa",
+    "de": "Salami, aus beliebiger Fleischsorte, fettreduziert",
+    "pt": "Salame, de qualquer tipo de carne, com teor reduzido de gordura"
+  },
+  "10956": {
+    "it": "Salame, di qualsiasi tipo di carne, a ridotto contenuto di sodio",
+    "fr": "Salami, de tout type de viande, à teneur réduite en sodium",
+    "es": "Salami, de cualquier tipo de carne, con contenido reducido de sodio",
+    "de": "Salami, aus beliebiger Fleischsorte, natriumreduziert",
+    "pt": "Salame, de qualquer tipo de carne, com teor reduzido de sódio"
+  },
+  "10957": {
+    "it": "Salame, non ulteriormente specificato",
+    "fr": "Salami, non précisé",
+    "es": "Salami, no especificado",
+    "de": "Salami, nicht näher bezeichnet",
+    "pt": "Salame, não especificado"
+  },
+  "10958": {
+    "it": "Salame, maiale e manzo, a ridotto contenuto di sodio",
+    "fr": "Salami, porc et bœuf, à teneur réduite en sodium",
+    "es": "Salami, cerdo y res, con contenido reducido de sodio",
+    "de": "Salami, Schwein und Rind, natriumreduziert",
+    "pt": "Salame, porco e carne bovina, com teor reduzido de sódio"
+  },
+  "10959": {
+    "it": "Pasto con bistecca Salisbury, non ulteriormente specificato, surgelato",
+    "fr": "Repas avec steak Salisbury, non précisé, surgelé",
+    "es": "Comida con bistec Salisbury, no especificada, congelada",
+    "de": "Salisbury-Steak-Mahlzeit, nicht näher bezeichnet, tiefgekühlt",
+    "pt": "Refeição com bife Salisbury, não especificada, congelada"
+  },
+  "10960": {
+    "it": "Bistecca Salisbury con sugo",
+    "fr": "Steak Salisbury avec sauce brune",
+    "es": "Bistec Salisbury con salsa de carne",
+    "de": "Salisbury-Steak mit Bratensauce",
+    "pt": "Bife Salisbury com molho de carne"
+  },
+  "10961": {
+    "it": "Bistecca Salisbury con sugo, surgelata",
+    "fr": "Steak Salisbury avec sauce brune, surgelé",
+    "es": "Bistec Salisbury con salsa de carne, congelado",
+    "de": "Salisbury-Steak mit Bratensauce, tiefgekühlt",
+    "pt": "Bife Salisbury com molho de carne, congelado"
+  },
+  "10962": {
+    "it": "Bistecca Salisbury con sugo, maccheroni al formaggio, pasto surgelato",
+    "fr": "Steak Salisbury avec sauce brune, macaronis au fromage, repas surgelé",
+    "es": "Bistec Salisbury con salsa de carne, macarrones con queso, comida congelada",
+    "de": "Salisbury-Steak mit Bratensauce, Makkaroni mit Käse, Tiefkühlgericht",
+    "pt": "Bife Salisbury com molho de carne, macarrão com queijo, refeição congelada"
+  },
+  "10963": {
+    "it": "Bistecca Salisbury con sugo, patate, verdura, pasto surgelato",
+    "fr": "Steak Salisbury avec sauce brune, pommes de terre, légumes, repas surgelé",
+    "es": "Bistec Salisbury con salsa de carne, papas, verduras, comida congelada",
+    "de": "Salisbury-Steak mit Bratensauce, Kartoffeln und Gemüse, Tiefkühlgericht",
+    "pt": "Bife Salisbury com molho de carne, batatas e vegetais, refeição congelada"
+  },
+  "10964": {
+    "it": "Bistecca Salisbury con sugo, purè di patate, verdura e dessert, pasto surgelato",
+    "fr": "Steak Salisbury avec sauce brune, purée de pommes de terre, légumes et dessert, repas surgelé",
+    "es": "Bistec Salisbury con salsa de carne, puré de papas, verduras y postre, comida congelada",
+    "de": "Salisbury-Steak mit Bratensauce, Kartoffelpüree, Gemüse und Dessert, Tiefkühlgericht",
+    "pt": "Bife Salisbury com molho de carne, purê de batatas, vegetais e sobremesa, refeição congelada"
+  },
+  "10965": {
+    "it": "Panino con tortino di salmone",
+    "fr": "Sandwich au gâteau de saumon",
+    "es": "Sándwich de pastel de salmón",
+    "de": "Sandwich mit Lachsküchlein",
+    "pt": "Sanduíche com bolinho de salmão"
+  },
+  "10966": {
+    "it": "Bocconcini di salmone, impanati, surgelati, riscaldati",
+    "fr": "Bouchées de saumon, panées, surgelées, réchauffées",
+    "es": "Bocaditos de salmón, empanizados, congelados, calentados",
+    "de": "Lachshappen, paniert, tiefgekühlt, erhitzt",
+    "pt": "Pedaços de salmão, empanados, congelados, aquecidos"
+  },
+  "10967": {
+    "it": "Bocconcini di salmone, cotti come venduti, non riscaldati",
+    "fr": "Bouchées de saumon, cuisinées telles que vendues, non réchauffées",
+    "es": "Bocaditos de salmón, cocinados tal como se venden, sin recalentar",
+    "de": "Lachshappen, wie verkauft zubereitet, nicht erneut erhitzt",
+    "pt": "Pedaços de salmão, preparados como vendidos, não aquecidos novamente"
+  },
+  "10968": {
+    "it": "Insalata di salmone",
+    "fr": "Salade de saumon",
+    "es": "Ensalada de salmón",
+    "de": "Lachssalat",
+    "pt": "Salada de salmão"
+  },
+  "10969": {
+    "it": "Salmone rosso (sockeye), filetti con pelle, affumicato (popolazioni native dell'Alaska)",
+    "fr": "Saumon rouge (sockeye), filets avec peau, fumé (peuples autochtones d'Alaska)",
+    "es": "Salmón rojo (sockeye), filetes con piel, ahumado (pueblos nativos de Alaska)",
+    "de": "Rotlachs (Sockeye), Filets mit Haut, geräuchert (indigene Bevölkerung Alaskas)",
+    "pt": "Salmão-vermelho (sockeye), filés com pele, defumado (povos nativos do Alasca)"
+  },
+  "10970": {
+    "it": "Salmone sockeye, in scatola, solidi sgocciolati, senza pelle né lische",
+    "fr": "Saumon sockeye, en conserve, parties solides égouttées, sans peau ni arêtes",
+    "es": "Salmón sockeye, en conserva, sólidos escurridos, sin piel ni espinas",
+    "de": "Sockeye-Lachs, aus der Dose, feste Bestandteile abgetropft, ohne Haut und Gräten",
+    "pt": "Salmão sockeye, enlatado, sólidos escorridos, sem pele nem espinhas"
+  },
+  "10971": {
+    "it": "Salmone sockeye, in scatola, contenuto totale della lattina",
+    "fr": "Saumon sockeye, en conserve, contenu total de la boîte",
+    "es": "Salmón sockeye, en conserva, contenido total de la lata",
+    "de": "Sockeye-Lachs, aus der Dose, gesamter Doseninhalt",
+    "pt": "Salmão sockeye, enlatado, conteúdo total da lata"
+  },
+  "10972": {
+    "it": "Bacche di salmonberry, crude (popolazioni native dell'Alaska)",
+    "fr": "Baies de salmonberry, crues (peuples autochtones d'Alaska)",
+    "es": "Bayas de salmonberry, crudas (pueblos nativos de Alaska)",
+    "de": "Salmonberries, roh (indigene Bevölkerung Alaskas)",
+    "pt": "Frutas salmonberry, cruas (povos nativos do Alasca)"
+  },
+  "10973": {
+    "it": "Salsa verde o salsa, verde",
+    "fr": "Salsa verde ou salsa verte",
+    "es": "Salsa verde",
+    "de": "Salsa verde",
+    "pt": "Salsa verde"
+  },
+  "10974": {
+    "it": "Salsa, non ulteriormente specificata",
+    "fr": "Salsa, non précisée",
+    "es": "Salsa, no especificada",
+    "de": "Salsa, nicht näher bezeichnet",
+    "pt": "Salsa, não especificada"
+  },
+  "10975": {
+    "it": "Salsa, pico de gallo",
+    "fr": "Salsa, pico de gallo",
+    "es": "Salsa, pico de gallo",
+    "de": "Salsa, Pico de Gallo",
+    "pt": "Salsa, pico de gallo"
+  },
+  "10976": {
+    "it": "Salsa rossa",
+    "fr": "Salsa rouge",
+    "es": "Salsa roja",
+    "de": "Rote Salsa",
+    "pt": "Salsa vermelha"
+  },
+  "10977": {
+    "it": "Salsa rossa, fatta in casa",
+    "fr": "Salsa rouge, maison",
+    "es": "Salsa roja, casera",
+    "de": "Rote Salsa, hausgemacht",
+    "pt": "Salsa vermelha, caseira"
   }
 }
