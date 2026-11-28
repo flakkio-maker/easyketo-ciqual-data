@@ -1048,5 +1048,355 @@
     "es": "Sopa de verduras y res, en conserva, preparada con igual volumen de agua",
     "de": "Gemüse-Rindfleisch-Suppe, aus der Dose, mit gleicher Wassermenge zubereitet",
     "pt": "Sopa de vegetais e carne bovina, enlatada, preparada com igual volume de água"
+  },
+  "11772": {
+    "it": "Zuppa di verdure e manzo, al microonde, pronta da servire, marca singola",
+    "fr": "Soupe aux légumes et au bœuf, micro-ondable, prête à servir, marque unique",
+    "es": "Sopa de verduras y res, para microondas, lista para servir, marca única",
+    "de": "Gemüse-Rindfleisch-Suppe, mikrowellengeeignet, servierfertig, Einzelmarke",
+    "pt": "Sopa de vegetais e carne bovina, para micro-ondas, pronta para servir, marca única"
+  },
+  "11773": {
+    "it": "Brodo vegetale, pronto da servire",
+    "fr": "Bouillon de légumes, prêt à servir",
+    "es": "Caldo de verduras, listo para servir",
+    "de": "Gemüsebrühe, servierfertig",
+    "pt": "Caldo de vegetais, pronto para servir"
+  },
+  "11774": {
+    "it": "Zuppa di pollo e verdure, in scatola, preparata con acqua, a basso contenuto di sodio",
+    "fr": "Soupe au poulet et aux légumes, en conserve, préparée avec de l'eau, pauvre en sodium",
+    "es": "Sopa de pollo y verduras, en conserva, preparada con agua, baja en sodio",
+    "de": "Hühner-Gemüsesuppe, aus der Dose, mit Wasser zubereitet, natriumarm",
+    "pt": "Sopa de frango e vegetais, enlatada, preparada com água, com baixo teor de sódio"
+  },
+  "11775": {
+    "it": "Zuppa di verdure, concentrata, a basso contenuto di sodio, preparata con pari volume di acqua",
+    "fr": "Soupe aux légumes, concentrée, pauvre en sodium, préparée avec un volume égal d'eau",
+    "es": "Sopa de verduras, concentrada, baja en sodio, preparada con igual volumen de agua",
+    "de": "Gemüsesuppe, konzentriert, natriumarm, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de vegetais, concentrada, com baixo teor de sódio, preparada com igual volume de água"
+  },
+  "11776": {
+    "it": "Zuppa di verdure con brodo di manzo, in scatola, concentrata",
+    "fr": "Soupe aux légumes avec bouillon de bœuf, en conserve, concentrée",
+    "es": "Sopa de verduras con caldo de res, en conserva, concentrada",
+    "de": "Gemüsesuppe mit Rinderbrühe, aus der Dose, konzentriert",
+    "pt": "Sopa de vegetais com caldo de carne bovina, enlatada, concentrada"
+  },
+  "11777": {
+    "it": "Zuppa di verdure con brodo di manzo, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe aux légumes avec bouillon de bœuf, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de verduras con caldo de res, en conserva, preparada con igual volumen de agua",
+    "de": "Gemüsesuppe mit Rinderbrühe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de vegetais com caldo de carne bovina, enlatada, preparada com igual volume de água"
+  },
+  "11778": {
+    "it": "Zuppa di verdure, in scatola",
+    "fr": "Soupe aux légumes, en conserve",
+    "es": "Sopa de verduras, en conserva",
+    "de": "Gemüsesuppe, aus der Dose",
+    "pt": "Sopa de vegetais, enlatada"
+  },
+  "11779": {
+    "it": "Zuppa di verdure, in scatola, a basso contenuto di sodio, concentrata",
+    "fr": "Soupe aux légumes, en conserve, pauvre en sodium, concentrée",
+    "es": "Sopa de verduras, en conserva, baja en sodio, concentrada",
+    "de": "Gemüsesuppe, aus der Dose, natriumarm, konzentriert",
+    "pt": "Sopa de vegetais, enlatada, com baixo teor de sódio, concentrada"
+  },
+  "11780": {
+    "it": "Zuppa di verdure, in scatola, a ridotto contenuto di sodio",
+    "fr": "Soupe aux légumes, en conserve, à teneur réduite en sodium",
+    "es": "Sopa de verduras, en conserva, con contenido reducido de sodio",
+    "de": "Gemüsesuppe, aus der Dose, natriumreduziert",
+    "pt": "Sopa de vegetais, enlatada, com teor reduzido de sódio"
+  },
+  "11781": {
+    "it": "Zuppa di verdure, con carne",
+    "fr": "Soupe aux légumes, avec viande",
+    "es": "Sopa de verduras, con carne",
+    "de": "Gemüsesuppe, mit Fleisch",
+    "pt": "Sopa de vegetais, com carne"
+  },
+  "11782": {
+    "it": "Zuppa vegetariana di verdure, in scatola, concentrata",
+    "fr": "Soupe végétarienne aux légumes, en conserve, concentrée",
+    "es": "Sopa vegetariana de verduras, en conserva, concentrada",
+    "de": "Vegetarische Gemüsesuppe, aus der Dose, konzentriert",
+    "pt": "Sopa vegetariana de vegetais, enlatada, concentrada"
+  },
+  "11783": {
+    "it": "Zuppa vegetariana di verdure, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe végétarienne aux légumes, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa vegetariana de verduras, en conserva, preparada con igual volumen de agua",
+    "de": "Vegetarische Gemüsesuppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa vegetariana de vegetais, enlatada, preparada com igual volume de água"
+  },
+  "11784": {
+    "it": "Zuppa wonton",
+    "fr": "Soupe wonton",
+    "es": "Sopa wonton",
+    "de": "Wonton-Suppe",
+    "pt": "Sopa wonton"
+  },
+  "11785": {
+    "it": "Zuppa wonton, ristorante cinese",
+    "fr": "Soupe wonton, restaurant chinois",
+    "es": "Sopa wonton, restaurante chino",
+    "de": "Wonton-Suppe, chinesisches Restaurant",
+    "pt": "Sopa wonton, restaurante chinês"
+  },
+  "11786": {
+    "it": "Riso brodoso con pollo e patate, stile portoricano",
+    "fr": "Riz en soupe avec poulet et pommes de terre, à la portoricaine",
+    "es": "Arroz caldoso con pollo y papas, al estilo puertorriqueño",
+    "de": "Suppiger Reis mit Hähnchen und Kartoffeln, puertoricanische Art",
+    "pt": "Arroz caldoso com frango e batatas, ao estilo porto-riquenho"
+  },
+  "11787": {
+    "it": "Riso brodoso con pollo, stile portoricano",
+    "fr": "Riz en soupe avec poulet, à la portoricaine",
+    "es": "Arroz caldoso con pollo, al estilo puertorriqueño",
+    "de": "Suppiger Reis mit Hähnchen, puertoricanische Art",
+    "pt": "Arroz caldoso com frango, ao estilo porto-riquenho"
+  },
+  "11788": {
+    "it": "Panna acida, senza grassi",
+    "fr": "Crème aigre, sans matières grasses",
+    "es": "Crema agria, sin grasa",
+    "de": "Saure Sahne, fettfrei",
+    "pt": "Creme azedo, sem gordura"
+  },
+  "11789": {
+    "it": "Panna acida, imitazione",
+    "fr": "Crème aigre, imitation",
+    "es": "Crema agria, imitación",
+    "de": "Saure Sahne, Imitat",
+    "pt": "Creme azedo, imitação"
+  },
+  "11790": {
+    "it": "Panna acida, imitazione, fermentata",
+    "fr": "Crème aigre, imitation, fermentée",
+    "es": "Crema agria, imitación, cultivada",
+    "de": "Saure Sahne, Imitat, fermentiert",
+    "pt": "Creme azedo, imitação, fermentado"
+  },
+  "11791": {
+    "it": "Panna acida, light",
+    "fr": "Crème aigre, allégée",
+    "es": "Crema agria, light",
+    "de": "Saure Sahne, leicht",
+    "pt": "Creme azedo, light"
+  },
+  "11792": {
+    "it": "Panna acida, a ridotto contenuto di grassi",
+    "fr": "Crème aigre, à teneur réduite en matières grasses",
+    "es": "Crema agria, reducida en grasa",
+    "de": "Saure Sahne, fettreduziert",
+    "pt": "Creme azedo, com teor reduzido de gordura"
+  },
+  "11793": {
+    "it": "Panna acida, normale",
+    "fr": "Crème aigre, classique",
+    "es": "Crema agria, regular",
+    "de": "Saure Sahne, normal",
+    "pt": "Creme azedo, tradicional"
+  },
+  "11794": {
+    "it": "Condimento acidulo, senza grasso del latte, fermentato, tipo panna ripiena",
+    "fr": "Sauce aigre, sans matière grasse laitière, fermentée, type crème fourrée",
+    "es": "Aderezo ácido, sin grasa láctea, cultivado, tipo crema rellena",
+    "de": "Säuerliches Dressing, ohne Milchfett, fermentiert, gefüllter Sahnetyp",
+    "pt": "Molho azedo, sem gordura láctea, fermentado, tipo creme recheado"
+  },
+  "11795": {
+    "it": "Acetosa, foglie giovani (popolazioni native dell'Alaska)",
+    "fr": "Oseille, jeunes feuilles (peuples autochtones d'Alaska)",
+    "es": "Acedera, hojas jóvenes (pueblos nativos de Alaska)",
+    "de": "Sauerampfer, junge Blätter (indigene Bevölkerung Alaskas)",
+    "pt": "Azedinha, folhas jovens (povos nativos do Alasca)"
+  },
+  "11796": {
+    "it": "Nettare di guanabana",
+    "fr": "Nectar de corossol",
+    "es": "Néctar de guanábana",
+    "de": "Stachelannonen-Nektar",
+    "pt": "Néctar de graviola"
+  },
+  "11797": {
+    "it": "Guanabana, cruda",
+    "fr": "Corossol, cru",
+    "es": "Guanábana, cruda",
+    "de": "Stachelannone, roh",
+    "pt": "Graviola, crua"
+  },
+  "11798": {
+    "it": "Salsa a base di soia, per verdure",
+    "fr": "Sauce à base de soja, pour légumes",
+    "es": "Salsa a base de soja, para verduras",
+    "de": "Sojasauce, für Gemüse",
+    "pt": "Molho à base de soja, para vegetais"
+  },
+  "11799": {
+    "it": "Chips di soia",
+    "fr": "Chips de soja",
+    "es": "Chips de soja",
+    "de": "Sojachips",
+    "pt": "Chips de soja"
+  },
+  "11800": {
+    "it": "Farina di soia, sgrassata",
+    "fr": "Farine de soja, dégraissée",
+    "es": "Harina de soja, desgrasada",
+    "de": "Sojamehl, entfettet",
+    "pt": "Farinha de soja, desengordurada"
+  },
+  "11801": {
+    "it": "Farina di soia, intera, cruda",
+    "fr": "Farine de soja, entière, crue",
+    "es": "Harina de soja, entera, cruda",
+    "de": "Sojamehl, vollfett, roh",
+    "pt": "Farinha de soja, integral, crua"
+  },
+  "11802": {
+    "it": "Farina di soia, intera, tostata",
+    "fr": "Farine de soja, entière, grillée",
+    "es": "Harina de soja, entera, tostada",
+    "de": "Sojamehl, vollfett, geröstet",
+    "pt": "Farinha de soja, integral, torrada"
+  },
+  "11803": {
+    "it": "Farina di soia, a basso contenuto di grassi",
+    "fr": "Farine de soja, pauvre en matières grasses",
+    "es": "Harina de soja, baja en grasa",
+    "de": "Sojamehl, fettarm",
+    "pt": "Farinha de soja, com baixo teor de gordura"
+  },
+  "11804": {
+    "it": "Farina di soia, sgrassata, cruda",
+    "fr": "Farine de soja, dégraissée, crue",
+    "es": "Harina de soja, desgrasada, cruda",
+    "de": "Sojamehl, entfettet, roh",
+    "pt": "Farinha de soja, desengordurada, crua"
+  },
+  "11805": {
+    "it": "Latte di soia, al cioccolato",
+    "fr": "Lait de soja, au chocolat",
+    "es": "Leche de soja, de chocolate",
+    "de": "Sojamilch, Schokolade",
+    "pt": "Leite de soja, com chocolate"
+  },
+  "11806": {
+    "it": "Latte di soia, zuccherato",
+    "fr": "Lait de soja, sucré",
+    "es": "Leche de soja, azucarada",
+    "de": "Sojamilch, gesüßt",
+    "pt": "Leite de soja, adoçado"
+  },
+  "11807": {
+    "it": "Latte di soia, zuccherato, naturale, refrigerato",
+    "fr": "Lait de soja, sucré, nature, réfrigéré",
+    "es": "Leche de soja, azucarada, natural, refrigerada",
+    "de": "Sojamilch, gesüßt, natur, gekühlt",
+    "pt": "Leite de soja, adoçado, natural, refrigerado"
+  },
+  "11808": {
+    "it": "Latte di soia, non zuccherato",
+    "fr": "Lait de soja, non sucré",
+    "es": "Leche de soja, sin azúcar",
+    "de": "Sojamilch, ungesüßt",
+    "pt": "Leite de soja, sem açúcar"
+  },
+  "11809": {
+    "it": "Latte di soia, non zuccherato, naturale, conservabile a temperatura ambiente",
+    "fr": "Lait de soja, non sucré, nature, stable à température ambiante",
+    "es": "Leche de soja, sin azúcar, natural, estable a temperatura ambiente",
+    "de": "Sojamilch, ungesüßt, natur, ungekühlt haltbar",
+    "pt": "Leite de soja, sem açúcar, natural, estável em temperatura ambiente"
+  },
+  "11810": {
+    "it": "Burro di soia",
+    "fr": "Beurre de soja",
+    "es": "Mantequilla de soja",
+    "de": "Sojabutter",
+    "pt": "Manteiga de soja"
+  },
+  "11811": {
+    "it": "Soia tostata",
+    "fr": "Fèves de soja grillées",
+    "es": "Habas de soja tostadas",
+    "de": "Sojabohnen, geröstet",
+    "pt": "Soja torrada"
+  },
+  "11812": {
+    "it": "Concentrato proteico di soia, prodotto mediante lavaggio acido",
+    "fr": "Concentré de protéines de soja, produit par lavage acide",
+    "es": "Concentrado de proteína de soja, producido mediante lavado ácido",
+    "de": "Sojaproteinkonzentrat, durch Säurewäsche hergestellt",
+    "pt": "Concentrado proteico de soja, produzido por lavagem ácida"
+  },
+  "11813": {
+    "it": "Concentrato proteico di soia, prodotto mediante estrazione con alcol",
+    "fr": "Concentré de protéines de soja, produit par extraction à l'alcool",
+    "es": "Concentrado de proteína de soja, producido mediante extracción con alcohol",
+    "de": "Sojaproteinkonzentrat, durch Alkoholextraktion hergestellt",
+    "pt": "Concentrado proteico de soja, produzido por extração com álcool"
+  },
+  "11814": {
+    "it": "Isolato proteico di soia",
+    "fr": "Isolat de protéines de soja",
+    "es": "Aislado de proteína de soja",
+    "de": "Sojaproteinisolat",
+    "pt": "Isolado proteico de soja"
+  },
+  "11815": {
+    "it": "Isolato proteico di soia, tipo potassio",
+    "fr": "Isolat de protéines de soja, type potassium",
+    "es": "Aislado de proteína de soja, tipo potasio",
+    "de": "Sojaproteinisolat, Kaliumtyp",
+    "pt": "Isolado proteico de soja, tipo potássio"
+  },
+  "11816": {
+    "it": "Salsa di soia",
+    "fr": "Sauce soja",
+    "es": "Salsa de soja",
+    "de": "Sojasauce",
+    "pt": "Molho de soja"
+  },
+  "11817": {
+    "it": "Salsa di soia preparata con proteine vegetali idrolizzate",
+    "fr": "Sauce soja préparée à partir de protéines végétales hydrolysées",
+    "es": "Salsa de soja elaborada con proteína vegetal hidrolizada",
+    "de": "Sojasauce aus hydrolysiertem Pflanzenprotein",
+    "pt": "Molho de soja feito com proteína vegetal hidrolisada"
+  },
+  "11818": {
+    "it": "Salsa di soia preparata con soia (tamari)",
+    "fr": "Sauce soja préparée à partir de soja (tamari)",
+    "es": "Salsa de soja elaborada con soja (tamari)",
+    "de": "Sojasauce aus Soja (Tamari)",
+    "pt": "Molho de soja feito de soja (tamari)"
+  },
+  "11819": {
+    "it": "Salsa di soia preparata con soia e frumento (shoyu)",
+    "fr": "Sauce soja préparée à partir de soja et de blé (shoyu)",
+    "es": "Salsa de soja elaborada con soja y trigo (shoyu)",
+    "de": "Sojasauce aus Soja und Weizen (Shoyu)",
+    "pt": "Molho de soja feito de soja e trigo (shoyu)"
+  },
+  "11820": {
+    "it": "Salsa di soia preparata con soia e frumento (shoyu), a basso contenuto di sodio",
+    "fr": "Sauce soja préparée à partir de soja et de blé (shoyu), pauvre en sodium",
+    "es": "Salsa de soja elaborada con soja y trigo (shoyu), baja en sodio",
+    "de": "Sojasauce aus Soja und Weizen (Shoyu), natriumarm",
+    "pt": "Molho de soja feito de soja e trigo (shoyu), com baixo teor de sódio"
+  },
+  "11821": {
+    "it": "Salsa di soia, a ridotto contenuto di sodio",
+    "fr": "Sauce soja, à teneur réduite en sodium",
+    "es": "Salsa de soja, con contenido reducido de sodio",
+    "de": "Sojasauce, natriumreduziert",
+    "pt": "Molho de soja, com teor reduzido de sódio"
   }
 }
