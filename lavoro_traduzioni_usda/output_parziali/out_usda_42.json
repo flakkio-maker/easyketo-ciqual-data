@@ -1048,5 +1048,355 @@
     "es": "Tapioca, perlas, seca",
     "de": "Tapioka, Perlen, trocken",
     "pt": "Tapioca, pérolas, seca"
+  },
+  "12368": {
+    "it": "Taquito, manzo o maiale",
+    "fr": "Taquito, bœuf ou porc",
+    "es": "Taquito, carne de res o cerdo",
+    "de": "Taquito, Rind oder Schwein",
+    "pt": "Taquito, carne bovina ou porco"
+  },
+  "12369": {
+    "it": "Taquito, solo formaggio",
+    "fr": "Taquito, fromage uniquement",
+    "es": "Taquito, solo queso",
+    "de": "Taquito, nur Käse",
+    "pt": "Taquito, apenas queijo"
+  },
+  "12370": {
+    "it": "Taquito, pollo",
+    "fr": "Taquito, poulet",
+    "es": "Taquito, pollo",
+    "de": "Taquito, Hähnchen",
+    "pt": "Taquito, frango"
+  },
+  "12371": {
+    "it": "Taquito, uovo",
+    "fr": "Taquito, œuf",
+    "es": "Taquito, huevo",
+    "de": "Taquito, Ei",
+    "pt": "Taquito, ovo"
+  },
+  "12372": {
+    "it": "Taquitos, surgelati, manzo e formaggio, riscaldati al forno",
+    "fr": "Taquitos, surgelés, bœuf et fromage, réchauffés au four",
+    "es": "Taquitos, congelados, carne de res y queso, calentados al horno",
+    "de": "Taquitos, tiefgekühlt, Rindfleisch und Käse, im Ofen erhitzt",
+    "pt": "Taquitos, congelados, carne bovina e queijo, aquecidos no forno"
+  },
+  "12373": {
+    "it": "Taquitos, surgelati, pollo e formaggio, riscaldati al forno",
+    "fr": "Taquitos, surgelés, poulet et fromage, réchauffés au four",
+    "es": "Taquitos, congelados, pollo y queso, calentados al horno",
+    "de": "Taquitos, tiefgekühlt, Hähnchen und Käse, im Ofen erhitzt",
+    "pt": "Taquitos, congelados, frango e queijo, aquecidos no forno"
+  },
+  "12374": {
+    "it": "Chips di taro",
+    "fr": "Chips de taro",
+    "es": "Chips de taro",
+    "de": "Taro-Chips",
+    "pt": "Chips de taro"
+  },
+  "12375": {
+    "it": "Foglie di taro, cotte",
+    "fr": "Feuilles de taro, cuites",
+    "es": "Hojas de taro, cocidas",
+    "de": "Taroblätter, gekocht",
+    "pt": "Folhas de taro, cozidas"
+  },
+  "12376": {
+    "it": "Foglie di taro, cotte, al vapore, senza sale",
+    "fr": "Feuilles de taro, cuites à la vapeur, sans sel",
+    "es": "Hojas de taro, cocidas al vapor, sin sal",
+    "de": "Taroblätter, gedämpft, ohne Salz",
+    "pt": "Folhas de taro, cozidas no vapor, sem sal"
+  },
+  "12377": {
+    "it": "Foglie di taro, crude",
+    "fr": "Feuilles de taro, crues",
+    "es": "Hojas de taro, crudas",
+    "de": "Taroblätter, roh",
+    "pt": "Folhas de taro, cruas"
+  },
+  "12378": {
+    "it": "Germogli di taro, cotti, senza sale",
+    "fr": "Pousses de taro, cuites, sans sel",
+    "es": "Brotes de taro, cocidos, sin sal",
+    "de": "Tarosprossen, gekocht, ohne Salz",
+    "pt": "Brotos de taro, cozidos, sem sal"
+  },
+  "12379": {
+    "it": "Germogli di taro, crudi",
+    "fr": "Pousses de taro, crus",
+    "es": "Brotes de taro, crudos",
+    "de": "Tarosprossen, roh",
+    "pt": "Brotos de taro, crus"
+  },
+  "12380": {
+    "it": "Taro, cotto",
+    "fr": "Taro, cuit",
+    "es": "Taro, cocido",
+    "de": "Taro, gekocht",
+    "pt": "Taro, cozido"
+  },
+  "12381": {
+    "it": "Taro, cotto, con sale",
+    "fr": "Taro, cuit, avec sel",
+    "es": "Taro, cocido, con sal",
+    "de": "Taro, gekocht, mit Salz",
+    "pt": "Taro, cozido, com sal"
+  },
+  "12382": {
+    "it": "Taro, cotto, senza sale",
+    "fr": "Taro, cuit, sans sel",
+    "es": "Taro, cocido, sin sal",
+    "de": "Taro, gekocht, ohne Salz",
+    "pt": "Taro, cozido, sem sal"
+  },
+  "12383": {
+    "it": "Taro, foglie, cotte, al vapore, con sale",
+    "fr": "Taro, feuilles, cuites à la vapeur, avec sel",
+    "es": "Taro, hojas, cocidas al vapor, con sal",
+    "de": "Taro, Blätter, gedämpft, mit Salz",
+    "pt": "Taro, folhas, cozidas no vapor, com sal"
+  },
+  "12384": {
+    "it": "Taro, crudo",
+    "fr": "Taro, cru",
+    "es": "Taro, crudo",
+    "de": "Taro, roh",
+    "pt": "Taro, cru"
+  },
+  "12385": {
+    "it": "Taro, germogli, cotti, con sale",
+    "fr": "Taro, pousses, cuites, avec sel",
+    "es": "Taro, brotes, cocidos, con sal",
+    "de": "Taro, Sprossen, gekocht, mit Salz",
+    "pt": "Taro, brotos, cozidos, com sal"
+  },
+  "12386": {
+    "it": "Taro tahitiano, cotto, con sale",
+    "fr": "Taro de Tahiti, cuit, avec sel",
+    "es": "Taro tahitiano, cocido, con sal",
+    "de": "Tahitianischer Taro, gekocht, mit Salz",
+    "pt": "Taro taitiano, cozido, com sal"
+  },
+  "12387": {
+    "it": "Taro tahitiano, cotto, senza sale",
+    "fr": "Taro de Tahiti, cuit, sans sel",
+    "es": "Taro tahitiano, cocido, sin sal",
+    "de": "Tahitianischer Taro, gekocht, ohne Salz",
+    "pt": "Taro taitiano, cozido, sem sal"
+  },
+  "12388": {
+    "it": "Taro tahitiano, crudo",
+    "fr": "Taro de Tahiti, cru",
+    "es": "Taro tahitiano, crudo",
+    "de": "Tahitianischer Taro, roh",
+    "pt": "Taro taitiano, cru"
+  },
+  "12389": {
+    "it": "Crostata, tutti i tipi",
+    "fr": "Tarte, tous types",
+    "es": "Tarta, todos los tipos",
+    "de": "Torte, alle Arten",
+    "pt": "Torta, todos os tipos"
+  },
+  "12390": {
+    "it": "Crostata per colazione, a basso contenuto di grassi",
+    "fr": "Tarte pour le petit-déjeuner, pauvre en matières grasses",
+    "es": "Tarta para desayuno, baja en grasa",
+    "de": "Frühstückstorte, fettarm",
+    "pt": "Torta para café da manhã, com baixo teor de gordura"
+  },
+  "12391": {
+    "it": "Salsa tartara",
+    "fr": "Sauce tartare",
+    "es": "Salsa tártara",
+    "de": "Remoulade",
+    "pt": "Molho tártaro"
+  },
+  "12392": {
+    "it": "Tè bubble",
+    "fr": "Thé aux perles",
+    "es": "Té de burbujas",
+    "de": "Bubble Tea",
+    "pt": "Chá de bolhas"
+  },
+  "12393": {
+    "it": "Tè allo zenzero",
+    "fr": "Thé au gingembre",
+    "es": "Té de jengibre",
+    "de": "Ingwertee",
+    "pt": "Chá de gengibre"
+  },
+  "12394": {
+    "it": "Tè alle erbe, infuso, Hohoysi (Hopi)",
+    "fr": "Tisane, infusée, Hohoysi (Hopi)",
+    "es": "Té de hierbas, infusion, Hohoysi (Hopi)",
+    "de": "Kräutertee, aufgebrüht, Hohoysi (Hopi)",
+    "pt": "Chá de ervas, infusão, Hohoysi (Hopi)"
+  },
+  "12395": {
+    "it": "Tè caldo alla camomilla",
+    "fr": "Thé chaud à la camomille",
+    "es": "Té caliente de manzanilla",
+    "de": "Heißer Kamillentee",
+    "pt": "Chá quente de camomila"
+  },
+  "12396": {
+    "it": "Tè caldo alle erbe",
+    "fr": "Tisane chaude",
+    "es": "Té caliente de hierbas",
+    "de": "Heißer Kräutertee",
+    "pt": "Chá quente de ervas"
+  },
+  "12397": {
+    "it": "Tè caldo all'ibisco",
+    "fr": "Thé chaud à l'hibiscus",
+    "es": "Té caliente de hibisco",
+    "de": "Heißer Hibiskustee",
+    "pt": "Chá quente de hibisco"
+  },
+  "12398": {
+    "it": "Tè caldo, foglie, nero",
+    "fr": "Thé chaud, feuilles, noir",
+    "es": "Té caliente, hojas, negro",
+    "de": "Heißer Tee, Blatttee, schwarz",
+    "pt": "Chá quente, folhas, preto"
+  },
+  "12399": {
+    "it": "Tè caldo, foglie, nero, decaffeinato",
+    "fr": "Thé chaud, feuilles, noir, décaféiné",
+    "es": "Té caliente, hojas, negro, descafeinado",
+    "de": "Heißer Tee, Blatttee, schwarz, entkoffeiniert",
+    "pt": "Chá quente, folhas, preto, descafeinado"
+  },
+  "12400": {
+    "it": "Tè caldo, foglie, verde",
+    "fr": "Thé chaud, feuilles, vert",
+    "es": "Té caliente, hojas, verde",
+    "de": "Heißer Tee, Blatttee, grün",
+    "pt": "Chá quente, folhas, verde"
+  },
+  "12401": {
+    "it": "Tè caldo, foglie, verde, decaffeinato",
+    "fr": "Thé chaud, feuilles, vert, décaféiné",
+    "es": "Té caliente, hojas, verde, descafeinado",
+    "de": "Heißer Tee, Blatttee, grün, entkoffeiniert",
+    "pt": "Chá quente, folhas, verde, descafeinado"
+  },
+  "12402": {
+    "it": "Tè caldo, foglie, oolong",
+    "fr": "Thé chaud, feuilles, oolong",
+    "es": "Té caliente, hojas, oolong",
+    "de": "Heißer Tee, Blatttee, Oolong",
+    "pt": "Chá quente, folhas, oolong"
+  },
+  "12403": {
+    "it": "Tè caldo con latte",
+    "fr": "Thé chaud au lait",
+    "es": "Té caliente con leche",
+    "de": "Heißer Tee mit Milch",
+    "pt": "Chá quente com leite"
+  },
+  "12404": {
+    "it": "Tè freddo, in bottiglia, nero",
+    "fr": "Thé glacé, en bouteille, noir",
+    "es": "Té helado, embotellado, negro",
+    "de": "Eistee, in Flaschen, schwarz",
+    "pt": "Chá gelado, engarrafado, preto"
+  },
+  "12405": {
+    "it": "Tè freddo, in bottiglia, nero, decaffeinato",
+    "fr": "Thé glacé, en bouteille, noir, décaféiné",
+    "es": "Té helado, embotellado, negro, descafeinado",
+    "de": "Eistee, in Flaschen, schwarz, entkoffeiniert",
+    "pt": "Chá gelado, engarrafado, preto, descafeinado"
+  },
+  "12406": {
+    "it": "Tè freddo, in bottiglia, nero, decaffeinato, dietetico",
+    "fr": "Thé glacé, en bouteille, noir, décaféiné, diététique",
+    "es": "Té helado, embotellado, negro, descafeinado, dietético",
+    "de": "Eistee, in Flaschen, schwarz, entkoffeiniert, Diät",
+    "pt": "Chá gelado, engarrafado, preto, descafeinado, diet"
+  },
+  "12407": {
+    "it": "Tè freddo, in bottiglia, nero, decaffeinato, non zuccherato",
+    "fr": "Thé glacé, en bouteille, noir, décaféiné, non sucré",
+    "es": "Té helado, embotellado, negro, descafeinado, sin azúcar",
+    "de": "Eistee, in Flaschen, schwarz, entkoffeiniert, ungesüßt",
+    "pt": "Chá gelado, engarrafado, preto, descafeinado, sem açúcar"
+  },
+  "12408": {
+    "it": "Tè freddo, in bottiglia, nero, dietetico",
+    "fr": "Thé glacé, en bouteille, noir, diététique",
+    "es": "Té helado, embotellado, negro, dietético",
+    "de": "Eistee, in Flaschen, schwarz, Diät",
+    "pt": "Chá gelado, engarrafado, preto, diet"
+  },
+  "12409": {
+    "it": "Tè freddo, in bottiglia, nero, non zuccherato",
+    "fr": "Thé glacé, en bouteille, noir, non sucré",
+    "es": "Té helado, embotellado, negro, sin azúcar",
+    "de": "Eistee, in Flaschen, schwarz, ungesüßt",
+    "pt": "Chá gelado, engarrafado, preto, sem açúcar"
+  },
+  "12410": {
+    "it": "Tè freddo, in bottiglia, verde",
+    "fr": "Thé glacé, en bouteille, vert",
+    "es": "Té helado, embotellado, verde",
+    "de": "Eistee, in Flaschen, grün",
+    "pt": "Chá gelado, engarrafado, verde"
+  },
+  "12411": {
+    "it": "Tè freddo, in bottiglia, verde, dietetico",
+    "fr": "Thé glacé, en bouteille, vert, diététique",
+    "es": "Té helado, embotellado, verde, dietético",
+    "de": "Eistee, in Flaschen, grün, Diät",
+    "pt": "Chá gelado, engarrafado, verde, diet"
+  },
+  "12412": {
+    "it": "Tè freddo, in bottiglia, verde, non zuccherato",
+    "fr": "Thé glacé, en bouteille, vert, non sucré",
+    "es": "Té helado, embotellado, verde, sin azúcar",
+    "de": "Eistee, in Flaschen, grün, ungesüßt",
+    "pt": "Chá gelado, engarrafado, verde, sem açúcar"
+  },
+  "12413": {
+    "it": "Tè freddo, infuso, nero, decaffeinato, pre-zuccherato con dolcificante ipocalorico",
+    "fr": "Thé glacé, infusé, noir, décaféiné, pré-sucré avec édulcorant hypocalorique",
+    "es": "Té helado, infusionado, negro, descafeinado, preendulzado con edulcorante bajo en calorías",
+    "de": "Eistee, aufgebrüht, schwarz, entkoffeiniert, mit kalorienarmem Süßungsmittel vorgesüßt",
+    "pt": "Chá gelado, preparado por infusão, preto, descafeinado, pré-adoçado com adoçante de baixa caloria"
+  },
+  "12414": {
+    "it": "Tè freddo, infuso, nero, decaffeinato, pre-zuccherato con zucchero",
+    "fr": "Thé glacé, infusé, noir, décaféiné, pré-sucré avec sucre",
+    "es": "Té helado, infusionado, negro, descafeinado, preendulzado con azúcar",
+    "de": "Eistee, aufgebrüht, schwarz, entkoffeiniert, mit Zucker vorgesüßt",
+    "pt": "Chá gelado, preparado por infusão, preto, descafeinado, pré-adoçado com açúcar"
+  },
+  "12415": {
+    "it": "Tè freddo, infuso, nero, decaffeinato, non zuccherato",
+    "fr": "Thé glacé, infusé, noir, décaféiné, non sucré",
+    "es": "Té helado, infusionado, negro, descafeinado, sin azúcar",
+    "de": "Eistee, aufgebrüht, schwarz, entkoffeiniert, ungesüßt",
+    "pt": "Chá gelado, preparado por infusão, preto, descafeinado, sem açúcar"
+  },
+  "12416": {
+    "it": "Tè freddo, infuso, nero, pre-zuccherato con dolcificante ipocalorico",
+    "fr": "Thé glacé, infusé, noir, pré-sucré avec édulcorant hypocalorique",
+    "es": "Té helado, infusionado, negro, preendulzado con edulcorante bajo en calorías",
+    "de": "Eistee, aufgebrüht, schwarz, mit kalorienarmem Süßungsmittel vorgesüßt",
+    "pt": "Chá gelado, preparado por infusão, preto, pré-adoçado com adoçante de baixa caloria"
+  },
+  "12417": {
+    "it": "Tè freddo, infuso, nero, pre-zuccherato con zucchero",
+    "fr": "Thé glacé, infusé, noir, pré-sucré avec sucre",
+    "es": "Té helado, infusionado, negro, preendulzado con azúcar",
+    "de": "Eistee, aufgebrüht, schwarz, mit Zucker vorgesüßt",
+    "pt": "Chá gelado, preparado por infusão, preto, pré-adoçado com açúcar"
   }
 }
