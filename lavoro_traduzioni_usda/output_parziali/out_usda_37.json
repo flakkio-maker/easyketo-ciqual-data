@@ -1748,5 +1748,341 @@
     "es": "Salsa roja, casera",
     "de": "Rote Salsa, hausgemacht",
     "pt": "Salsa vermelha, caseira"
+  },
+  "10978": {
+    "it": "Scorzonera (salsify), cruda",
+    "fr": "Salsifis (salsifis noir), cru",
+    "es": "Salsifí, crudo",
+    "de": "Schwarzwurzel, roh",
+    "pt": "Salsífia, crua"
+  },
+  "10979": {
+    "it": "Scorzonera (salsify), cotta",
+    "fr": "Salsifis, cuit",
+    "es": "Salsifí, cocido",
+    "de": "Schwarzwurzel, gekocht",
+    "pt": "Salsífia, cozida"
+  },
+  "10980": {
+    "it": "Scorzonera (salsify), cotta, bollita, sgocciolata, con sale",
+    "fr": "Salsifis, cuit, bouilli, égoutté, avec sel",
+    "es": "Salsifí, cocido, hervido, escurrido, con sal",
+    "de": "Schwarzwurzel, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Salsífia, cozida, fervida, escorrida, com sal"
+  },
+  "10981": {
+    "it": "Scorzonera (salsify), cotta, bollita, sgocciolata, senza sale",
+    "fr": "Salsifis, cuit, bouilli, égoutté, sans sel",
+    "es": "Salsifí, cocido, hervido, escurrido, sin sal",
+    "de": "Schwarzwurzel, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Salsífia, cozida, fervida, escorrida, sem sal"
+  },
+  "10982": {
+    "it": "Sale da tavola",
+    "fr": "Sel de table",
+    "es": "Sal de mesa",
+    "de": "Tafelsalz",
+    "pt": "Sal de mesa"
+  },
+  "10983": {
+    "it": "Sambar, stufato di verdure",
+    "fr": "Sambar, ragoût de légumes",
+    "es": "Sambar, guiso de verduras",
+    "de": "Sambar, Gemüseeintopf",
+    "pt": "Sambar, ensopado de vegetais"
+  },
+  "10984": {
+    "it": "Samosa",
+    "fr": "Samosa",
+    "es": "Samosa",
+    "de": "Samosa",
+    "pt": "Samosa"
+  },
+  "10985": {
+    "it": "Crema spalmabile per sandwich",
+    "fr": "Tartinade pour sandwich",
+    "es": "Pasta para untar para sándwich",
+    "de": "Sandwich-Aufstrich",
+    "pt": "Pasta para sanduíche"
+  },
+  "10986": {
+    "it": "Crema spalmabile per sandwich, senza carne",
+    "fr": "Tartinade pour sandwich, sans viande",
+    "es": "Pasta para untar para sándwich, sin carne",
+    "de": "Sandwich-Aufstrich, fleischlos",
+    "pt": "Pasta para sanduíche, sem carne"
+  },
+  "10987": {
+    "it": "Crema spalmabile per sandwich, maiale e manzo",
+    "fr": "Tartinade pour sandwich, porc et bœuf",
+    "es": "Pasta para untar para sándwich, cerdo y res",
+    "de": "Sandwich-Aufstrich, Schwein und Rind",
+    "pt": "Pasta para sanduíche, porco e carne bovina"
+  },
+  "10988": {
+    "it": "Crema spalmabile per sandwich, con cetriolini tritati, normale, oli non specificati",
+    "fr": "Tartinade pour sandwich, avec cornichons hachés, classique, huiles non précisées",
+    "es": "Pasta para untar para sándwich, con pepinillos picados, regular, aceites no especificados",
+    "de": "Sandwich-Aufstrich, mit gehackten Gewürzgurken, normal, Öle nicht angegeben",
+    "pt": "Pasta para sanduíche, com picles picados, tradicional, óleos não especificados"
+  },
+  "10989": {
+    "it": "Wrap per sandwich, non ulteriormente specificato",
+    "fr": "Wrap pour sandwich, non précisé",
+    "es": "Wrap para sándwich, no especificado",
+    "de": "Sandwich-Wrap, nicht näher bezeichnet",
+    "pt": "Wrap para sanduíche, não especificado"
+  },
+  "10990": {
+    "it": "Sandwich, non ulteriormente specificato",
+    "fr": "Sandwich, non précisé",
+    "es": "Sándwich, no especificado",
+    "de": "Sandwich, nicht näher bezeichnet",
+    "pt": "Sanduíche, não especificado"
+  },
+  "10991": {
+    "it": "Sangria rossa",
+    "fr": "Sangria rouge",
+    "es": "Sangría roja",
+    "de": "Rote Sangria",
+    "pt": "Sangria tinta"
+  },
+  "10992": {
+    "it": "Sangria bianca",
+    "fr": "Sangria blanche",
+    "es": "Sangría blanca",
+    "de": "Weiße Sangria",
+    "pt": "Sangria branca"
+  },
+  "10993": {
+    "it": "Sapodilla, cruda",
+    "fr": "Sapodille, crue",
+    "es": "Chicozapote, crudo",
+    "de": "Sapodilla, roh",
+    "pt": "Sapoti, cru"
+  },
+  "10994": {
+    "it": "Sapote mamey, crudo",
+    "fr": "Sapote mamey, cru",
+    "es": "Mamey, crudo",
+    "de": "Mamey-Sapote, roh",
+    "pt": "Sapoti-mamey, cru"
+  },
+  "10995": {
+    "it": "Panino con sardine",
+    "fr": "Sandwich aux sardines",
+    "es": "Sándwich de sardinas",
+    "de": "Sardinen-Sandwich",
+    "pt": "Sanduíche de sardinha"
+  },
+  "10996": {
+    "it": "Salsa come ingrediente negli hamburger",
+    "fr": "Sauce comme ingrédient dans les hamburgers",
+    "es": "Salsa como ingrediente en hamburguesas",
+    "de": "Sauce als Zutat in Hamburgern",
+    "pt": "Molho como ingrediente em hambúrgueres"
+  },
+  "10997": {
+    "it": "Salsa Alfredo, miscela secca",
+    "fr": "Sauce Alfredo, préparation sèche",
+    "es": "Salsa Alfredo, mezcla seca",
+    "de": "Alfredo-Sauce, Trockenmischung",
+    "pt": "Molho Alfredo, mistura seca"
+  },
+  "10998": {
+    "it": "Salsa barbecue",
+    "fr": "Sauce barbecue",
+    "es": "Salsa barbacoa",
+    "de": "Barbecue-Sauce",
+    "pt": "Molho barbecue"
+  },
+  "10999": {
+    "it": "Salsa barbecue, BULL'S-EYE, originale",
+    "fr": "Sauce barbecue, BULL'S-EYE, originale",
+    "es": "Salsa barbacoa, BULL'S-EYE, original",
+    "de": "Barbecue-Sauce, BULL'S-EYE, Original",
+    "pt": "Molho barbecue, BULL'S-EYE, original"
+  },
+  "11000": {
+    "it": "Salsa barbecue, KC MASTERPIECE, originale",
+    "fr": "Sauce barbecue, KC MASTERPIECE, originale",
+    "es": "Salsa barbacoa, KC MASTERPIECE, original",
+    "de": "Barbecue-Sauce, KC MASTERPIECE, Original",
+    "pt": "Molho barbecue, KC MASTERPIECE, original"
+  },
+  "11001": {
+    "it": "Salsa barbecue, KRAFT, originale",
+    "fr": "Sauce barbecue, KRAFT, originale",
+    "es": "Salsa barbacoa, KRAFT, original",
+    "de": "Barbecue-Sauce, KRAFT, Original",
+    "pt": "Molho barbecue, KRAFT, original"
+  },
+  "11002": {
+    "it": "Salsa barbecue, OPEN PIT, originale",
+    "fr": "Sauce barbecue, OPEN PIT, originale",
+    "es": "Salsa barbacoa, OPEN PIT, original",
+    "de": "Barbecue-Sauce, OPEN PIT, Original",
+    "pt": "Molho barbecue, OPEN PIT, original"
+  },
+  "11003": {
+    "it": "Salsa barbecue, SWEET BABY RAY'S, originale",
+    "fr": "Sauce barbecue, SWEET BABY RAY'S, originale",
+    "es": "Salsa barbacoa, SWEET BABY RAY'S, original",
+    "de": "Barbecue-Sauce, SWEET BABY RAY'S, Original",
+    "pt": "Molho barbecue, SWEET BABY RAY'S, original"
+  },
+  "11004": {
+    "it": "Salsa al formaggio, miscela secca",
+    "fr": "Sauce au fromage, préparation sèche",
+    "es": "Salsa de queso, mezcla seca",
+    "de": "Käsesauce, Trockenmischung",
+    "pt": "Molho de queijo, mistura seca"
+  },
+  "11005": {
+    "it": "Salsa al formaggio, pronta da servire",
+    "fr": "Sauce au fromage, prête à servir",
+    "es": "Salsa de queso, lista para servir",
+    "de": "Käsesauce, servierfertig",
+    "pt": "Molho de queijo, pronto para servir"
+  },
+  "11006": {
+    "it": "Salsa di peperoncini piccanti verdi immaturi, in scatola",
+    "fr": "Sauce de piments forts verts immatures, en conserve",
+    "es": "Salsa de chiles picantes verdes inmaduros, en conserva",
+    "de": "Sauce aus scharfen, unreifen grünen Chilischoten, aus der Dose",
+    "pt": "Molho de pimentas chili verdes picantes imaturas, enlatado"
+  },
+  "11007": {
+    "it": "Salsa cocktail, pronta da servire",
+    "fr": "Sauce cocktail, prête à servir",
+    "es": "Salsa cóctel, lista para servir",
+    "de": "Cocktailsauce, servierfertig",
+    "pt": "Molho cocktail, pronto para servir"
+  },
+  "11008": {
+    "it": "Salsa d'anatra, pronta da servire",
+    "fr": "Sauce à l'orange pour canard, prête à servir",
+    "es": "Salsa para pato, lista para servir",
+    "de": "Entensauce, servierfertig",
+    "pt": "Molho para pato, pronto para servir"
+  },
+  "11009": {
+    "it": "Salsa enchilada rossa, delicata, pronta da servire",
+    "fr": "Sauce enchilada rouge, douce, prête à servir",
+    "es": "Salsa roja para enchiladas, suave, lista para servir",
+    "de": "Rote Enchilada-Sauce, mild, servierfertig",
+    "pt": "Molho vermelho para enchilada, suave, pronto para servir"
+  },
+  "11010": {
+    "it": "Salsa di pesce, pronta da servire",
+    "fr": "Sauce de poisson, prête à servir",
+    "es": "Salsa de pescado, lista para servir",
+    "de": "Fischsauce, servierfertig",
+    "pt": "Molho de peixe, pronto para servir"
+  },
+  "11011": {
+    "it": "Salsa hoisin, pronta da servire",
+    "fr": "Sauce hoisin, prête à servir",
+    "es": "Salsa hoisin, lista para servir",
+    "de": "Hoisinsauce, servierfertig",
+    "pt": "Molho hoisin, pronto para servir"
+  },
+  "11012": {
+    "it": "Salsa bianca, fatta in casa, media",
+    "fr": "Sauce blanche, maison, moyenne",
+    "es": "Salsa blanca, casera, de consistencia media",
+    "de": "Weiße Sauce, hausgemacht, mittel",
+    "pt": "Molho branco, caseiro, consistência média"
+  },
+  "11013": {
+    "it": "Salsa bianca, fatta in casa, densa",
+    "fr": "Sauce blanche, maison, épaisse",
+    "es": "Salsa blanca, casera, espesa",
+    "de": "Weiße Sauce, hausgemacht, dick",
+    "pt": "Molho branco, caseiro, espesso"
+  },
+  "11014": {
+    "it": "Salsa al rafano",
+    "fr": "Sauce au raifort",
+    "es": "Salsa de rábano picante",
+    "de": "Meerrettichsauce",
+    "pt": "Molho de raiz-forte"
+  },
+  "11015": {
+    "it": "Salsa piccante al peperoncino, sriracha",
+    "fr": "Sauce pimentée sriracha",
+    "es": "Salsa picante de chile, sriracha",
+    "de": "Scharfe Chilisauce, Sriracha",
+    "pt": "Molho de pimenta, sriracha"
+  },
+  "11016": {
+    "it": "Salsa piccante al peperoncino, sriracha, CHA! BY TEXAS PETE",
+    "fr": "Sauce pimentée sriracha, CHA! BY TEXAS PETE",
+    "es": "Salsa picante de chile, sriracha, CHA! BY TEXAS PETE",
+    "de": "Scharfe Chilisauce, Sriracha, CHA! BY TEXAS PETE",
+    "pt": "Molho de pimenta, sriracha, CHA! BY TEXAS PETE"
+  },
+  "11017": {
+    "it": "Salsa piccante al peperoncino, sriracha, TUONG OT SRIRACHA",
+    "fr": "Sauce pimentée sriracha, TUONG OT SRIRACHA",
+    "es": "Salsa picante de chile, sriracha, TUONG OT SRIRACHA",
+    "de": "Scharfe Chilisauce, Sriracha, TUONG OT SRIRACHA",
+    "pt": "Molho de pimenta, sriracha, TUONG OT SRIRACHA"
+  },
+  "11018": {
+    "it": "Salsa, non ulteriormente specificata",
+    "fr": "Sauce, non précisée",
+    "es": "Salsa, no especificada",
+    "de": "Sauce, nicht näher bezeichnet",
+    "pt": "Molho, não especificado"
+  },
+  "11019": {
+    "it": "Salsa di ostriche, pronta da servire",
+    "fr": "Sauce aux huîtres, prête à servir",
+    "es": "Salsa de ostras, lista para servir",
+    "de": "Austernsauce, servierfertig",
+    "pt": "Molho de ostras, pronto para servir"
+  },
+  "11020": {
+    "it": "Salsa per pasta, spaghetti/marinara, pronta da servire",
+    "fr": "Sauce pour pâtes, spaghetti/marinara, prête à servir",
+    "es": "Salsa para pasta, espagueti/marinara, lista para servir",
+    "de": "Pastasauce, Spaghetti/Marinara, servierfertig",
+    "pt": "Molho para massa, espaguete/marinara, pronto para servir"
+  },
+  "11021": {
+    "it": "Salsa per pasta, spaghetti/marinara, pronta da servire, a basso contenuto di sodio",
+    "fr": "Sauce pour pâtes, spaghetti/marinara, prête à servir, à faible teneur en sodium",
+    "es": "Salsa para pasta, espagueti/marinara, lista para servir, baja en sodio",
+    "de": "Pastasauce, Spaghetti/Marinara, servierfertig, natriumarm",
+    "pt": "Molho para massa, espaguete/marinara, pronto para servir, com baixo teor de sódio"
+  },
+  "11022": {
+    "it": "Salsa di arachidi, preparata con cocco, acqua, zucchero e arachidi",
+    "fr": "Sauce aux arachides, préparée avec noix de coco, eau, sucre et arachides",
+    "es": "Salsa de cacahuate, preparada con coco, agua, azúcar y cacahuates",
+    "de": "Erdnusssauce, aus Kokosnuss, Wasser, Zucker und Erdnüssen",
+    "pt": "Molho de amendoim, feito com coco, água, açúcar e amendoins"
+  },
+  "11023": {
+    "it": "Salsa di arachidi, preparata con burro di arachidi, acqua e salsa di soia",
+    "fr": "Sauce aux arachides, préparée avec beurre d'arachide, eau et sauce soja",
+    "es": "Salsa de cacahuate, preparada con mantequilla de cacahuate, agua y salsa de soja",
+    "de": "Erdnusssauce, aus Erdnussbutter, Wasser und Sojasauce",
+    "pt": "Molho de amendoim, feito com pasta de amendoim, água e molho de soja"
+  },
+  "11024": {
+    "it": "Salsa di peperoncini piccanti rossi maturi, in scatola",
+    "fr": "Sauce de piments forts rouges mûrs, en conserve",
+    "es": "Salsa de chiles picantes rojos maduros, en conserva",
+    "de": "Sauce aus scharfen, reifen roten Chilischoten, aus der Dose",
+    "pt": "Molho de pimentas chili vermelhas picantes maduras, enlatado"
+  },
+  "11025": {
+    "it": "Salsa pesto, BUITONI, al basilico, pronta da servire, refrigerata",
+    "fr": "Sauce pesto, BUITONI, au basilic, prête à servir, réfrigérée",
+    "es": "Salsa pesto, BUITONI, con albahaca, lista para servir, refrigerada",
+    "de": "Pestosauce, BUITONI, mit Basilikum, servierfertig, gekühlt",
+    "pt": "Molho pesto, BUITONI, com manjericão, pronto para servir, refrigerado"
   }
 }
