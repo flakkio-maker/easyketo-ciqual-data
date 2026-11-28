@@ -1048,5 +1048,355 @@
     "es": "Sándwich de pavo en pan de trigo",
     "de": "Putensandwich auf Weizenbrot",
     "pt": "Sanduíche de peru no pão de trigo"
+  },
+  "12666": {
+    "it": "Sandwich di tacchino su pane integrale, con formaggio",
+    "fr": "Sandwich à la dinde sur pain de blé, avec fromage",
+    "es": "Sándwich de pavo en pan de trigo, con queso",
+    "de": "Putensandwich auf Weizenbrot, mit Käse",
+    "pt": "Sanduíche de peru no pão de trigo, com queijo"
+  },
+  "12667": {
+    "it": "Sandwich di tacchino su pane bianco",
+    "fr": "Sandwich à la dinde sur pain blanc",
+    "es": "Sándwich de pavo en pan blanco",
+    "de": "Putensandwich auf Weißbrot",
+    "pt": "Sanduíche de peru no pão branco"
+  },
+  "12668": {
+    "it": "Sandwich di tacchino su pane bianco, con formaggio",
+    "fr": "Sandwich à la dinde sur pain blanc, avec fromage",
+    "es": "Sándwich de pavo en pan blanco, con queso",
+    "de": "Putensandwich auf Weißbrot, mit Käse",
+    "pt": "Sanduíche de peru no pão branco, com queijo"
+  },
+  "12669": {
+    "it": "Sandwich o sub di tacchino, ristorante",
+    "fr": "Sandwich ou sous-marin à la dinde, restaurant",
+    "es": "Sándwich o bocadillo de pavo, restaurante",
+    "de": "Putensandwich oder Sub, Restaurant",
+    "pt": "Sanduíche ou sub de peru, restaurante"
+  },
+  "12670": {
+    "it": "Sandwich o sub di tacchino, con formaggio, ristorante",
+    "fr": "Sandwich ou sous-marin à la dinde, avec fromage, restaurant",
+    "es": "Sándwich o bocadillo de pavo, con queso, restaurante",
+    "de": "Putensandwich oder Sub, mit Käse, Restaurant",
+    "pt": "Sanduíche ou sub de peru, com queijo, restaurante"
+  },
+  "12671": {
+    "it": "Wrap di tacchino",
+    "fr": "Wrap à la dinde",
+    "es": "Wrap de pavo",
+    "de": "Puten-Wrap",
+    "pt": "Wrap de peru"
+  },
+  "12672": {
+    "it": "Bastoncini di tacchino, impanati, in pastella, fritti",
+    "fr": "Bâtonnets de dinde, panés, en pâte à frire, frits",
+    "es": "Palitos de pavo, empanizados, rebozados, fritos",
+    "de": "Putensticks, paniert, im Teigmantel, frittiert",
+    "pt": "Palitos de peru, empanados, em massa, fritos"
+  },
+  "12673": {
+    "it": "Coscia di tacchino, pre-irrorata, carne e pelle, cotta, arrosto",
+    "fr": "Cuisse de dinde, pré-arrosée, viande et peau, cuite, rôtie",
+    "es": "Muslo de pavo, preinyectado, carne y piel, cocido, asado",
+    "de": "Putenkeule, vorgewürzt/injiziert, Fleisch und Haut, gegart, gebraten",
+    "pt": "Coxa de peru, pré-injetada, carne e pele, cozida, assada"
+  },
+  "12674": {
+    "it": "Tacchino con sugo",
+    "fr": "Dinde avec sauce brune",
+    "es": "Pavo con salsa de carne",
+    "de": "Pute mit Bratensauce",
+    "pt": "Peru com molho de carne"
+  },
+  "12675": {
+    "it": "Tacchino con sugo, ripieno, patate, verdure, pasto surgelato",
+    "fr": "Dinde avec sauce brune, farce, pommes de terre, légumes, repas surgelé",
+    "es": "Pavo con salsa de carne, relleno, papas, verduras, comida congelada",
+    "de": "Pute mit Bratensauce, Füllung, Kartoffeln und Gemüse, Tiefkühlgericht",
+    "pt": "Peru com molho de carne, recheio, batatas e vegetais, refeição congelada"
+  },
+  "12676": {
+    "it": "Tacchino con verdure e ripieno, pasto dietetico surgelato",
+    "fr": "Dinde avec légumes et farce, repas diététique surgelé",
+    "es": "Pavo con verduras y relleno, comida dietética congelada",
+    "de": "Pute mit Gemüse und Füllung, tiefgekühlte Diätmahlzeit",
+    "pt": "Peru com vegetais e recheio, refeição diet congelada"
+  },
+  "12677": {
+    "it": "Tacchino, tutte le classi, dorso, carne e pelle, cotto, arrosto",
+    "fr": "Dinde, toutes catégories, dos, viande et peau, cuit, rôti",
+    "es": "Pavo, todas las clases, espalda, carne y piel, cocido, asado",
+    "de": "Pute, alle Klassen, Rücken, Fleisch und Haut, gegart, gebraten",
+    "pt": "Peru, todas as classes, dorso, carne e pele, cozido, assado"
+  },
+  "12678": {
+    "it": "Tacchino, tutte le classi, petto, carne e pelle, cotto, arrosto",
+    "fr": "Dinde, toutes catégories, poitrine, viande et peau, cuite, rôtie",
+    "es": "Pavo, todas las clases, pechuga, carne y piel, cocida, asada",
+    "de": "Pute, alle Klassen, Brust, Fleisch und Haut, gegart, gebraten",
+    "pt": "Peru, todas as classes, peito, carne e pele, cozido, assado"
+  },
+  "12679": {
+    "it": "Tacchino, tutte le classi, petto, carne e pelle, crudo",
+    "fr": "Dinde, toutes catégories, poitrine, viande et peau, crue",
+    "es": "Pavo, todas las clases, pechuga, carne y piel, cruda",
+    "de": "Pute, alle Klassen, Brust, Fleisch und Haut, roh",
+    "pt": "Peru, todas as classes, peito, carne e pele, cru"
+  },
+  "12680": {
+    "it": "Tacchino, tutte le classi, ventriglio, cotto, stufato",
+    "fr": "Dinde, toutes catégories, gésier, cuit, mijoté",
+    "es": "Pavo, todas las clases, molleja, cocida, guisada",
+    "de": "Pute, alle Klassen, Muskelmagen, gegart, geschmort",
+    "pt": "Peru, todas as classes, moela, cozida, ensopada"
+  },
+  "12681": {
+    "it": "Tacchino, tutte le classi, cuore, cotto, stufato",
+    "fr": "Dinde, toutes catégories, cœur, cuit, mijoté",
+    "es": "Pavo, todas las clases, corazón, cocido, guisado",
+    "de": "Pute, alle Klassen, Herz, gegart, geschmort",
+    "pt": "Peru, todas as classes, coração, cozido, ensopado"
+  },
+  "12682": {
+    "it": "Tacchino, tutte le classi, cuore, crudo",
+    "fr": "Dinde, toutes catégories, cœur, cru",
+    "es": "Pavo, todas las clases, corazón, crudo",
+    "de": "Pute, alle Klassen, Herz, roh",
+    "pt": "Peru, todas as classes, coração, cru"
+  },
+  "12683": {
+    "it": "Tacchino, tutte le classi, coscia, carne e pelle, cotta, arrosto",
+    "fr": "Dinde, toutes catégories, cuisse, viande et peau, cuite, rôtie",
+    "es": "Pavo, todas las clases, muslo, carne y piel, cocido, asado",
+    "de": "Pute, alle Klassen, Keule, Fleisch und Haut, gegart, gebraten",
+    "pt": "Peru, todas as classes, coxa, carne e pele, cozida, assada"
+  },
+  "12684": {
+    "it": "Tacchino, tutte le classi, coscia, carne e pelle, cruda",
+    "fr": "Dinde, toutes catégories, cuisse, viande et peau, crue",
+    "es": "Pavo, todas las clases, muslo, carne y piel, crudo",
+    "de": "Pute, alle Klassen, Keule, Fleisch und Haut, roh",
+    "pt": "Peru, todas as classes, coxa, carne e pele, crua"
+  },
+  "12685": {
+    "it": "Tacchino, tutte le classi, carne chiara, cotta, arrosto",
+    "fr": "Dinde, toutes catégories, viande blanche, cuite, rôtie",
+    "es": "Pavo, todas las clases, carne clara, cocida, asada",
+    "de": "Pute, alle Klassen, helles Fleisch, gegart, gebraten",
+    "pt": "Peru, todas as classes, carne clara, cozida, assada"
+  },
+  "12686": {
+    "it": "Tacchino, tutte le classi, fegato, cotto, stufato",
+    "fr": "Dinde, toutes catégories, foie, cuit, mijoté",
+    "es": "Pavo, todas las clases, hígado, cocido, guisado",
+    "de": "Pute, alle Klassen, Leber, gegart, geschmort",
+    "pt": "Peru, todas as classes, fígado, cozido, ensopado"
+  },
+  "12687": {
+    "it": "Tacchino, tutte le classi, fegato, crudo",
+    "fr": "Dinde, toutes catégories, foie, cru",
+    "es": "Pavo, todas las clases, hígado, crudo",
+    "de": "Pute, alle Klassen, Leber, roh",
+    "pt": "Peru, todas as classes, fígado, cru"
+  },
+  "12688": {
+    "it": "Tacchino, tutte le classi, ala, carne e pelle, cotta, arrosto",
+    "fr": "Dinde, toutes catégories, aile, viande et peau, cuite, rôtie",
+    "es": "Pavo, todas las clases, ala, carne y piel, cocida, asada",
+    "de": "Pute, alle Klassen, Flügel, Fleisch und Haut, gegart, gebraten",
+    "pt": "Peru, todas as classes, asa, carne e pele, cozida, assada"
+  },
+  "12689": {
+    "it": "Tacchino, tutte le classi, ala, carne e pelle, cruda",
+    "fr": "Dinde, toutes catégories, aile, viande et peau, crue",
+    "es": "Pavo, todas las clases, ala, carne y piel, cruda",
+    "de": "Pute, alle Klassen, Flügel, Fleisch und Haut, roh",
+    "pt": "Peru, todas as classes, asa, carne e pele, crua"
+  },
+  "12690": {
+    "it": "Tacchino, dorso",
+    "fr": "Dinde, dos",
+    "es": "Pavo, espalda",
+    "de": "Pute, Rücken",
+    "pt": "Peru, dorso"
+  },
+  "12691": {
+    "it": "Tacchino, dorso da volatile intero, carne e pelle, con soluzione aggiunta, crudo",
+    "fr": "Dinde, dos de volaille entière, viande et peau, avec solution ajoutée, cru",
+    "es": "Pavo, espalda de ave entera, carne y piel, con solución añadida, crudo",
+    "de": "Pute, Rücken vom ganzen Tier, Fleisch und Haut, mit zugesetzter Lösung, roh",
+    "pt": "Peru, dorso de ave inteira, carne e pele, com solução adicionada, cru"
+  },
+  "12692": {
+    "it": "Tacchino, dorso da volatile intero, carne e pelle, con soluzione aggiunta, arrosto",
+    "fr": "Dinde, dos de volaille entière, viande et peau, avec solution ajoutée, rôti",
+    "es": "Pavo, espalda de ave entera, carne y piel, con solución añadida, asado",
+    "de": "Pute, Rücken vom ganzen Tier, Fleisch und Haut, mit zugesetzter Lösung, gebraten",
+    "pt": "Peru, dorso de ave inteira, carne e pele, com solução adicionada, assado"
+  },
+  "12693": {
+    "it": "Tacchino, dorso da volatile intero, solo carne, con soluzione aggiunta, crudo",
+    "fr": "Dinde, dos de volaille entière, viande seule, avec solution ajoutée, cru",
+    "es": "Pavo, espalda de ave entera, solo carne, con solución añadida, crudo",
+    "de": "Pute, Rücken vom ganzen Tier, nur Fleisch, mit zugesetzter Lösung, roh",
+    "pt": "Peru, dorso de ave inteira, apenas carne, com solução adicionada, cru"
+  },
+  "12694": {
+    "it": "Tacchino, dorso da volatile intero, solo carne, con soluzione aggiunta, arrosto",
+    "fr": "Dinde, dos de volaille entière, viande seule, avec solution ajoutée, rôti",
+    "es": "Pavo, espalda de ave entera, solo carne, con solución añadida, asado",
+    "de": "Pute, Rücken vom ganzen Tier, nur Fleisch, mit zugesetzter Lösung, gebraten",
+    "pt": "Peru, dorso de ave inteira, apenas carne, com solução adicionada, assado"
+  },
+  "12695": {
+    "it": "Tacchino, petto da volatile intero, solo carne, con soluzione aggiunta, crudo",
+    "fr": "Dinde, poitrine de volaille entière, viande seule, avec solution ajoutée, crue",
+    "es": "Pavo, pechuga de ave entera, solo carne, con solución añadida, cruda",
+    "de": "Pute, Brust vom ganzen Tier, nur Fleisch, mit zugesetzter Lösung, roh",
+    "pt": "Peru, peito de ave inteira, apenas carne, com solução adicionada, cru"
+  },
+  "12696": {
+    "it": "Tacchino, petto da volatile intero, solo carne, con soluzione aggiunta, arrosto",
+    "fr": "Dinde, poitrine de volaille entière, viande seule, avec solution ajoutée, rôtie",
+    "es": "Pavo, pechuga de ave entera, solo carne, con solución añadida, asada",
+    "de": "Pute, Brust vom ganzen Tier, nur Fleisch, mit zugesetzter Lösung, gebraten",
+    "pt": "Peru, peito de ave inteira, apenas carne, com solução adicionada, assado"
+  },
+  "12697": {
+    "it": "Petto di tacchino affumicato, gusto limone e pepe, 97% senza grassi",
+    "fr": "Poitrine de dinde fumée, saveur citron et poivre, 97 % sans matières grasses",
+    "es": "Pechuga de pavo ahumada, sabor limón y pimienta, 97 % libre de grasa",
+    "de": "Geräucherte Putenbrust, Zitronen-Pfeffer-Geschmack, 97 % fettfrei",
+    "pt": "Peito de peru defumado, sabor limão e pimenta, 97% sem gordura"
+  },
+  "12698": {
+    "it": "Tacchino, in scatola",
+    "fr": "Dinde, en conserve",
+    "es": "Pavo, en conserva",
+    "de": "Pute, aus der Dose",
+    "pt": "Peru, enlatado"
+  },
+  "12699": {
+    "it": "Tacchino, in scatola, solo carne, con brodo",
+    "fr": "Dinde, en conserve, viande seule, avec bouillon",
+    "es": "Pavo, en conserva, solo carne, con caldo",
+    "de": "Pute, aus der Dose, nur Fleisch, mit Brühe",
+    "pt": "Peru, enlatado, apenas carne, com caldo"
+  },
+  "12700": {
+    "it": "Tacchino, carne scura da volatile intero, carne e pelle, con soluzione aggiunta, cotto, arrosto",
+    "fr": "Dinde, viande brune de volaille entière, viande et peau, avec solution ajoutée, cuite, rôtie",
+    "es": "Pavo, carne oscura de ave entera, carne y piel, con solución añadida, cocido, asado",
+    "de": "Pute, dunkles Fleisch vom ganzen Tier, Fleisch und Haut, mit zugesetzter Lösung, gegart, gebraten",
+    "pt": "Peru, carne escura de ave inteira, carne e pele, com solução adicionada, cozido, assado"
+  },
+  "12701": {
+    "it": "Tacchino, carne scura da volatile intero, carne e pelle, con soluzione aggiunta, crudo",
+    "fr": "Dinde, viande brune de volaille entière, viande et peau, avec solution ajoutée, crue",
+    "es": "Pavo, carne oscura de ave entera, carne y piel, con solución añadida, crudo",
+    "de": "Pute, dunkles Fleisch vom ganzen Tier, Fleisch und Haut, mit zugesetzter Lösung, roh",
+    "pt": "Peru, carne escura de ave inteira, carne e pele, com solução adicionada, cru"
+  },
+  "12702": {
+    "it": "Tacchino, carne scura da volatile intero, solo carne, con soluzione aggiunta, crudo",
+    "fr": "Dinde, viande brune de volaille entière, viande seule, avec solution ajoutée, crue",
+    "es": "Pavo, carne oscura de ave entera, solo carne, con solución añadida, crudo",
+    "de": "Pute, dunkles Fleisch vom ganzen Tier, nur Fleisch, mit zugesetzter Lösung, roh",
+    "pt": "Peru, carne escura de ave inteira, apenas carne, com solução adicionada, cru"
+  },
+  "12703": {
+    "it": "Tacchino, carne scura, carne e pelle, cruda",
+    "fr": "Dinde, viande brune, viande et peau, crue",
+    "es": "Pavo, carne oscura, carne y piel, cruda",
+    "de": "Pute, dunkles Fleisch, Fleisch und Haut, roh",
+    "pt": "Peru, carne escura, carne e pele, crua"
+  },
+  "12704": {
+    "it": "Tacchino, carne scura, solo carne, con soluzione aggiunta, cotto, arrosto",
+    "fr": "Dinde, viande brune, viande seule, avec solution ajoutée, cuite, rôtie",
+    "es": "Pavo, carne oscura, solo carne, con solución añadida, cocido, asado",
+    "de": "Pute, dunkles Fleisch, nur Fleisch, mit zugesetzter Lösung, gegart, gebraten",
+    "pt": "Peru, carne escura, apenas carne, com solução adicionada, cozido, assado"
+  },
+  "12705": {
+    "it": "Tacchino, carne scura, arrosto, pelle consumata",
+    "fr": "Dinde, viande brune, rôtie, peau consommée",
+    "es": "Pavo, carne oscura, asado, con piel consumida",
+    "de": "Pute, dunkles Fleisch, gebraten, Haut mitgegessen",
+    "pt": "Peru, carne escura, assada, pele consumida"
+  },
+  "12706": {
+    "it": "Tacchino, carne scura, arrosto, pelle non consumata",
+    "fr": "Dinde, viande brune, rôtie, peau non consommée",
+    "es": "Pavo, carne oscura, asado, sin consumir la piel",
+    "de": "Pute, dunkles Fleisch, gebraten, Haut nicht mitgegessen",
+    "pt": "Peru, carne escura, assada, pele não consumida"
+  },
+  "12707": {
+    "it": "Tacchino a dadini, carne chiara e scura, condito",
+    "fr": "Dinde en dés, viande blanche et brune, assaisonnée",
+    "es": "Pavo en cubos, carne clara y oscura, sazonado",
+    "de": "Pute, gewürfelt, helles und dunkles Fleisch, gewürzt",
+    "pt": "Peru em cubos, carne clara e escura, temperado"
+  },
+  "12708": {
+    "it": "Tacchino, fuso, cotto, pelle consumata",
+    "fr": "Dinde, pilon, cuit, peau consommée",
+    "es": "Pavo, muslo, cocido, con piel consumida",
+    "de": "Pute, Unterkeule, gegart, Haut mitgegessen",
+    "pt": "Peru, coxa, cozida, pele consumida"
+  },
+  "12709": {
+    "it": "Tacchino, fuso, cotto, pelle non consumata",
+    "fr": "Dinde, pilon, cuit, peau non consommée",
+    "es": "Pavo, muslo, cocido, sin consumir la piel",
+    "de": "Pute, Unterkeule, gegart, Haut nicht mitgegessen",
+    "pt": "Peru, coxa, cozida, pele não consumida"
+  },
+  "12710": {
+    "it": "Tacchino, fuso da volatile intero, solo carne, crudo",
+    "fr": "Dinde, pilon de volaille entière, viande seule, cru",
+    "es": "Pavo, muslo de ave entera, solo carne, crudo",
+    "de": "Pute, Unterkeule vom ganzen Tier, nur Fleisch, roh",
+    "pt": "Peru, coxa de ave inteira, apenas carne, cru"
+  },
+  "12711": {
+    "it": "Tacchino, fuso da volatile intero, solo carne, arrosto",
+    "fr": "Dinde, pilon de volaille entière, viande seule, rôti",
+    "es": "Pavo, muslo de ave entera, solo carne, asado",
+    "de": "Pute, Unterkeule vom ganzen Tier, nur Fleisch, gebraten",
+    "pt": "Peru, coxa de ave inteira, apenas carne, assado"
+  },
+  "12712": {
+    "it": "Tacchino, fuso da volatile intero, solo carne, con soluzione aggiunta, crudo",
+    "fr": "Dinde, pilon de volaille entière, viande seule, avec solution ajoutée, cru",
+    "es": "Pavo, muslo de ave entera, solo carne, con solución añadida, crudo",
+    "de": "Pute, Unterkeule vom ganzen Tier, nur Fleisch, mit zugesetzter Lösung, roh",
+    "pt": "Peru, coxa de ave inteira, apenas carne, com solução adicionada, cru"
+  },
+  "12713": {
+    "it": "Tacchino, fuso da volatile intero, solo carne, con soluzione aggiunta, arrosto",
+    "fr": "Dinde, pilon de volaille entière, viande seule, avec solution ajoutée, rôti",
+    "es": "Pavo, muslo de ave entera, solo carne, con solución añadida, asado",
+    "de": "Pute, Unterkeule vom ganzen Tier, nur Fleisch, mit zugesetzter Lösung, gebraten",
+    "pt": "Peru, coxa de ave inteira, apenas carne, com solução adicionada, assado"
+  },
+  "12714": {
+    "it": "Tacchino, fuso, arrosto, pelle consumata",
+    "fr": "Dinde, pilon, rôti, peau consommée",
+    "es": "Pavo, muslo, asado, con piel consumida",
+    "de": "Pute, Unterkeule, gebraten, Haut mitgegessen",
+    "pt": "Peru, coxa, assada, pele consumida"
+  },
+  "12715": {
+    "it": "Tacchino, fuso, arrosto, pelle non consumata",
+    "fr": "Dinde, pilon, rôti, peau non consommée",
+    "es": "Pavo, muslo, asado, sin consumir la piel",
+    "de": "Pute, Unterkeule, gebraten, Haut nicht mitgegessen",
+    "pt": "Peru, coxa, assada, pele não consumida"
   }
 }
