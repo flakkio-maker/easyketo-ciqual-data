@@ -15,10 +15,10 @@
   },
   "9538": {
     "it": "Popcorn, al microonde, al caramello salato",
-    "fr": "Pop-corn, au micro-ondes, façon kettle",
-    "es": "Palomitas de maíz, para microondas, estilo kettle",
-    "de": "Mikrowellenpopcorn, süß-salzig",
-    "pt": "Pipoca de micro-ondas, estilo kettle"
+    "fr": "Pop-corn au caramel salé",
+    "es": "Palomitas de maíz con caramelo salado",
+    "de": "Popcorn mit Salzkaramell",
+    "pt": "Pipoca com caramelo salgado"
   },
   "9539": {
     "it": "Popcorn, al microonde, a basso contenuto di grassi e sodio",
@@ -120,10 +120,10 @@
   },
   "9553": {
     "it": "Popcorn, pronto da mangiare, al caramello salato",
-    "fr": "Pop-corn prêt à consommer, façon kettle",
-    "es": "Palomitas de maíz listas para consumir, estilo kettle",
-    "de": "Verzehrfertiges Popcorn, süß-salzig",
-    "pt": "Pipoca pronta para consumo, estilo kettle"
+    "fr": "Pop-corn au caramel salé",
+    "es": "Palomitas de maíz con caramelo salado",
+    "de": "Popcorn mit Salzkaramell",
+    "pt": "Pipoca com caramelo salgado"
   },
   "9554": {
     "it": "Popcorn, pronto da mangiare, a basso contenuto di sodio",
@@ -161,11 +161,11 @@
     "pt": "Pipoca com xarope de açúcar/caramelo, sem gordura"
   },
   "9559": {
-    "it": "POPEYES, biscotto salato",
-    "fr": "POPEYES, biscuit",
-    "es": "POPEYES, biscuit",
-    "de": "POPEYES, Keks",
-    "pt": "POPEYES, biscoito"
+    "it": "Biscotto americano tipo biscuit",
+    "fr": "Biscuit américain",
+    "es": "Panecillo americano tipo biscuit",
+    "de": "Amerikanisches Biscuitbrötchen",
+    "pt": "Biscoito americano tipo biscuit"
   },
   "9560": {
     "it": "POPEYES, insalata di cavolo",
@@ -749,305 +749,305 @@
     "pt": "Pés de porco curados, em conserva"
   },
   "9643": {
-    "it": "ham -- water added, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, arrosto",
-    "fr": "prosciutto, con acqua aggiunta, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, rôti",
-    "es": "jambon, avec eau ajoutée, parte de la pierna, con hueso, parte magra y grasa separables, calentado, asado",
-    "de": "jamón, con agua añadida, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
-    "pt": "Schinken, mit Wasserzusatz, parte da perna, com osso, parte magra e gordura separáveis, aquecido, assado"
+    "it": "prosciutto, con acqua aggiunta, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón, con agua añadida, parte de la pierna, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, parte da perna, com osso, parte magra e gordura separáveis, aquecido, assado"
   },
   "9644": {
-    "it": "ham -- water added, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, parte de la pierna, con hueso, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón, con agua añadida, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, parte da perna, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, parte della coscia, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, partie de la cuisse, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón, con agua añadida, parte de la pierna, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto, com água adicionada, parte da perna, com osso, parte magra e gordura separáveis, não aquecido"
   },
   "9645": {
-    "it": "ham -- water added, parte della coscia, con osso, solo parte magra, riscaldato, arrosto",
-    "fr": "prosciutto, con acqua aggiunta, partie de la cuisse, avec os, partie maigre seulement, réchauffé, rôti",
-    "es": "jambon, avec eau ajoutée, parte de la pierna, con hueso, solo parte magra, calentado, asado",
-    "de": "jamón, con agua añadida, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
-    "pt": "Schinken, mit Wasserzusatz, parte da perna, com osso, apenas parte magra, aquecido, assado"
+    "it": "prosciutto, con acqua aggiunta, parte della coscia, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, partie de la cuisse, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón, con agua añadida, parte de la pierna, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, parte da perna, com osso, apenas parte magra, aquecido, assado"
   },
   "9646": {
-    "it": "ham -- water added, parte della coscia, con osso, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, partie de la cuisse, avec os, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, parte de la pierna, con hueso, solo parte magra, calentado, a la plancha",
-    "de": "jamón, con agua añadida, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, parte da perna, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, parte della coscia, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, partie de la cuisse, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón, con agua añadida, parte de la pierna, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Keulenstück, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto, com água adicionada, parte da perna, com osso, apenas parte magra, não aquecido"
   },
   "9647": {
-    "it": "ham -- water added, stinco, con osso, parte magra e grassa separabili, riscaldato, arrosto",
-    "fr": "prosciutto, con acqua aggiunta, jarret, avec os, parties maigre et grasse séparables, réchauffé, rôti",
-    "es": "jambon, avec eau ajoutée, codillo, con hueso, parte magra y grasa separables, calentado, asado",
-    "de": "jamón, con agua añadida, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
-    "pt": "Schinken, mit Wasserzusatz, pernil, com osso, parte magra e gordura separáveis, aquecido, assado"
+    "it": "prosciutto, con acqua aggiunta, stinco, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, jarret, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón, con agua añadida, codillo, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, pernil, com osso, parte magra e gordura separáveis, aquecido, assado"
   },
   "9648": {
-    "it": "ham -- water added, stinco, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, jarret, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, codillo, con hueso, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón, con agua añadida, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, pernil, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, stinco, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, jarret, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón, con agua añadida, codillo, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto, com água adicionada, pernil, com osso, parte magra e gordura separáveis, não aquecido"
   },
   "9649": {
-    "it": "ham -- water added, stinco, con osso, solo parte magra, riscaldato, arrosto",
-    "fr": "prosciutto, con acqua aggiunta, jarret, avec os, partie maigre seulement, réchauffé, rôti",
-    "es": "jambon, avec eau ajoutée, codillo, con hueso, solo parte magra, calentado, asado",
-    "de": "jamón, con agua añadida, Haxe, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
-    "pt": "Schinken, mit Wasserzusatz, pernil, com osso, apenas parte magra, aquecido, assado"
+    "it": "prosciutto, con acqua aggiunta, stinco, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, jarret, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón, con agua añadida, codillo, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, Haxe, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, pernil, com osso, apenas parte magra, aquecido, assado"
   },
   "9650": {
-    "it": "ham -- water added, stinco, con osso, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, jarret, avec os, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, codillo, con hueso, solo parte magra, calentado, a la plancha",
-    "de": "jamón, con agua añadida, Haxe, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, pernil, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, stinco, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, jarret, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón, con agua añadida, codillo, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Haxe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto, com água adicionada, pernil, com osso, apenas parte magra, não aquecido"
   },
   "9651": {
-    "it": "ham -- water added, fetta, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, tranche, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, loncha, con hueso, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón, con agua añadida, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, fatia, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, fetta, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
+    "fr": "jambon, avec eau ajoutée, tranche, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
+    "es": "jamón, con agua añadida, loncha, con hueso, parte magra y grasa separables, calentado, a la plancha",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto, com água adicionada, fatia, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
   },
   "9652": {
-    "it": "ham -- water added, fetta, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, tranche, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, loncha, con hueso, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón, con agua añadida, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, fatia, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, fetta, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, tranche, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón, con agua añadida, loncha, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto, com água adicionada, fatia, com osso, parte magra e gordura separáveis, não aquecido"
   },
   "9653": {
-    "it": "ham -- water added, fetta, con osso, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, tranche, avec os, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, loncha, con hueso, solo parte magra, calentado, a la plancha",
-    "de": "jamón, con agua añadida, Scheibe, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, fatia, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, fetta, con osso, solo parte magra, riscaldato, cotto in padella",
+    "fr": "jambon, avec eau ajoutée, tranche, avec os, partie maigre seulement, réchauffé, poêlé",
+    "es": "jamón, con agua añadida, loncha, con hueso, solo parte magra, calentado, a la plancha",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto, com água adicionada, fatia, com osso, apenas parte magra, aquecido, grelhado na frigideira"
   },
   "9654": {
-    "it": "ham -- water added, fetta, con osso, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, tranche, avec os, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, loncha, con hueso, solo parte magra, calentado, a la plancha",
-    "de": "jamón, con agua añadida, Scheibe, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, fatia, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, fetta, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, tranche, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón, con agua añadida, loncha, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto, com água adicionada, fatia, com osso, apenas parte magra, não aquecido"
   },
   "9655": {
-    "it": "ham -- water added, fetta, disossato, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, tranche, désossé, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, loncha, deshuesado, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón, con agua añadida, Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, fatia, sem osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, fetta, disossato, parte magra e grassa separabili, riscaldato, cotto in padella",
+    "fr": "jambon, avec eau ajoutée, tranche, désossé, parties maigre et grasse séparables, réchauffé, poêlé",
+    "es": "jamón, con agua añadida, loncha, deshuesado, parte magra y grasa separables, calentado, a la plancha",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto, com água adicionada, fatia, sem osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
   },
   "9656": {
-    "it": "ham -- water added, fetta, disossato, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, tranche, désossé, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, loncha, deshuesado, solo parte magra, calentado, a la plancha",
-    "de": "jamón, con agua añadida, Scheibe, ohne Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, fatia, sem osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, fetta, disossato, solo parte magra, riscaldato, cotto in padella",
+    "fr": "jambon, avec eau ajoutée, tranche, désossé, partie maigre seulement, réchauffé, poêlé",
+    "es": "jamón, con agua añadida, loncha, deshuesado, solo parte magra, calentado, a la plancha",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, ohne Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto, com água adicionada, fatia, sem osso, apenas parte magra, aquecido, grelhado na frigideira"
   },
   "9657": {
-    "it": "ham -- water added, intero, disossato, parte magra e grassa separabili, riscaldato, arrosto",
-    "fr": "prosciutto, con acqua aggiunta, entier, désossé, parties maigre et grasse séparables, réchauffé, rôti",
-    "es": "jambon, avec eau ajoutée, entero, deshuesado, parte magra y grasa separables, calentado, asado",
-    "de": "jamón, con agua añadida, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
-    "pt": "Schinken, mit Wasserzusatz, inteiro, sem osso, parte magra e gordura separáveis, aquecido, assado"
+    "it": "prosciutto, con acqua aggiunta, intero, disossato, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, entier, désossé, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón, con agua añadida, entero, deshuesado, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, inteiro, sem osso, parte magra e gordura separáveis, aquecido, assado"
   },
   "9658": {
-    "it": "ham -- water added, intero, disossato, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, entier, désossé, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, entero, deshuesado, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón, con agua añadida, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, inteiro, sem osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, intero, disossato, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, entier, désossé, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón, con agua añadida, entero, deshuesado, parte magra y grasa separables, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto, com água adicionada, inteiro, sem osso, parte magra e gordura separáveis, não aquecido"
   },
   "9659": {
-    "it": "ham -- water added, intero, disossato, solo parte magra, riscaldato, arrosto",
-    "fr": "prosciutto, con acqua aggiunta, entier, désossé, partie maigre seulement, réchauffé, rôti",
-    "es": "jambon, avec eau ajoutée, entero, deshuesado, solo parte magra, calentado, asado",
-    "de": "jamón, con agua añadida, ganz, ohne Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
-    "pt": "Schinken, mit Wasserzusatz, inteiro, sem osso, apenas parte magra, aquecido, assado"
+    "it": "prosciutto, con acqua aggiunta, intero, disossato, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, entier, désossé, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón, con agua añadida, entero, deshuesado, solo parte magra, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, ganz, ohne Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, inteiro, sem osso, apenas parte magra, aquecido, assado"
   },
   "9660": {
-    "it": "ham -- water added, intero, disossato, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto, con acqua aggiunta, entier, désossé, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon, avec eau ajoutée, entero, deshuesado, solo parte magra, calentado, a la plancha",
-    "de": "jamón, con agua añadida, ganz, ohne Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken, mit Wasserzusatz, inteiro, sem osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto, con acqua aggiunta, intero, disossato, solo parte magra, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, entier, désossé, partie maigre seulement, non réchauffé",
+    "es": "jamón, con agua añadida, entero, deshuesado, solo parte magra, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, ganz, ohne Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto, com água adicionada, inteiro, sem osso, apenas parte magra, não aquecido"
   },
   "9661": {
-    "it": "ham and water product, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, arrosto",
-    "fr": "prosciutto e prodotto con acqua, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, rôti",
-    "es": "jambon et produit avec eau, parte de la pierna, con hueso, parte magra y grasa separables, calentado, asado",
-    "de": "jamón y producto con agua, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
-    "pt": "Schinken und Wasserprodukt, parte da perna, com osso, parte magra e gordura separáveis, aquecido, assado"
+    "it": "prosciutto e prodotto con acqua, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón y producto con agua, parte de la pierna, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken und Wasserprodukt, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, parte da perna, com osso, parte magra e gordura separáveis, aquecido, assado"
   },
   "9662": {
-    "it": "ham and water product, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, parte de la pierna, con hueso, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón y producto con agua, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, parte da perna, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, parte della coscia, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon et produit avec eau, partie de la cuisse, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón y producto con agua, parte de la pierna, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken und Wasserprodukt, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto e produto com água, parte da perna, com osso, parte magra e gordura separáveis, não aquecido"
   },
   "9663": {
-    "it": "ham and water product, parte della coscia, con osso, solo parte magra, riscaldato, arrosto",
-    "fr": "prosciutto e prodotto con acqua, partie de la cuisse, avec os, partie maigre seulement, réchauffé, rôti",
-    "es": "jambon et produit avec eau, parte de la pierna, con hueso, solo parte magra, calentado, asado",
-    "de": "jamón y producto con agua, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
-    "pt": "Schinken und Wasserprodukt, parte da perna, com osso, apenas parte magra, aquecido, assado"
+    "it": "prosciutto e prodotto con acqua, parte della coscia, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, partie de la cuisse, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón y producto con agua, parte de la pierna, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken und Wasserprodukt, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, parte da perna, com osso, apenas parte magra, aquecido, assado"
   },
   "9664": {
-    "it": "ham and water product, parte della coscia, con osso, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, partie de la cuisse, avec os, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, parte de la pierna, con hueso, solo parte magra, calentado, a la plancha",
-    "de": "jamón y producto con agua, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, parte da perna, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, parte della coscia, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon et produit avec eau, partie de la cuisse, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón y producto con agua, parte de la pierna, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken und Wasserprodukt, Keulenstück, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto e produto com água, parte da perna, com osso, apenas parte magra, não aquecido"
   },
   "9665": {
-    "it": "ham and water product, stinco, con osso, parte magra e grassa separabili, riscaldato, arrosto",
-    "fr": "prosciutto e prodotto con acqua, jarret, avec os, parties maigre et grasse séparables, réchauffé, rôti",
-    "es": "jambon et produit avec eau, codillo, con hueso, parte magra y grasa separables, calentado, asado",
-    "de": "jamón y producto con agua, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
-    "pt": "Schinken und Wasserprodukt, pernil, com osso, parte magra e gordura separáveis, aquecido, assado"
+    "it": "prosciutto e prodotto con acqua, stinco, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, jarret, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón y producto con agua, codillo, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken und Wasserprodukt, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, pernil, com osso, parte magra e gordura separáveis, aquecido, assado"
   },
   "9666": {
-    "it": "ham and water product, stinco, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, jarret, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, codillo, con hueso, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón y producto con agua, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, pernil, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, stinco, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon et produit avec eau, jarret, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón y producto con agua, codillo, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken und Wasserprodukt, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto e produto com água, pernil, com osso, parte magra e gordura separáveis, não aquecido"
   },
   "9667": {
-    "it": "ham and water product, stinco, con osso, solo parte magra, riscaldato, arrosto",
-    "fr": "prosciutto e prodotto con acqua, jarret, avec os, partie maigre seulement, réchauffé, rôti",
-    "es": "jambon et produit avec eau, codillo, con hueso, solo parte magra, calentado, asado",
-    "de": "jamón y producto con agua, Haxe, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
-    "pt": "Schinken und Wasserprodukt, pernil, com osso, apenas parte magra, aquecido, assado"
+    "it": "prosciutto e prodotto con acqua, stinco, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, jarret, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón y producto con agua, codillo, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken und Wasserprodukt, Haxe, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, pernil, com osso, apenas parte magra, aquecido, assado"
   },
   "9668": {
-    "it": "ham and water product, stinco, con osso, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, jarret, avec os, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, codillo, con hueso, solo parte magra, calentado, a la plancha",
-    "de": "jamón y producto con agua, Haxe, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, pernil, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, stinco, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon et produit avec eau, jarret, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón y producto con agua, codillo, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken und Wasserprodukt, Haxe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto e produto com água, pernil, com osso, apenas parte magra, não aquecido"
   },
   "9669": {
-    "it": "ham and water product, fetta, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, tranche, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, loncha, con hueso, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón y producto con agua, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, fatia, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, fetta, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
+    "fr": "jambon et produit avec eau, tranche, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
+    "es": "jamón y producto con agua, loncha, con hueso, parte magra y grasa separables, calentado, a la plancha",
+    "de": "Schinken und Wasserprodukt, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto e produto com água, fatia, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
   },
   "9670": {
-    "it": "ham and water product, fetta, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, tranche, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, loncha, con hueso, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón y producto con agua, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, fatia, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, fetta, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon et produit avec eau, tranche, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón y producto con agua, loncha, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken und Wasserprodukt, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto e produto com água, fatia, com osso, parte magra e gordura separáveis, não aquecido"
   },
   "9671": {
-    "it": "ham and water product, fetta, con osso, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, tranche, avec os, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, loncha, con hueso, solo parte magra, calentado, a la plancha",
-    "de": "jamón y producto con agua, Scheibe, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, fatia, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, fetta, con osso, solo parte magra, riscaldato, cotto in padella",
+    "fr": "jambon et produit avec eau, tranche, avec os, partie maigre seulement, réchauffé, poêlé",
+    "es": "jamón y producto con agua, loncha, con hueso, solo parte magra, calentado, a la plancha",
+    "de": "Schinken und Wasserprodukt, Scheibe, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto e produto com água, fatia, com osso, apenas parte magra, aquecido, grelhado na frigideira"
   },
   "9672": {
-    "it": "ham and water product, fetta, con osso, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, tranche, avec os, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, loncha, con hueso, solo parte magra, calentado, a la plancha",
-    "de": "jamón y producto con agua, Scheibe, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, fatia, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, fetta, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon et produit avec eau, tranche, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón y producto con agua, loncha, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken und Wasserprodukt, Scheibe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto e produto com água, fatia, com osso, apenas parte magra, não aquecido"
   },
   "9673": {
-    "it": "ham and water product, fetta, disossato, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, tranche, désossé, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, loncha, deshuesado, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón y producto con agua, Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, fatia, sem osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, fetta, disossato, parte magra e grassa separabili, riscaldato, cotto in padella",
+    "fr": "jambon et produit avec eau, tranche, désossé, parties maigre et grasse séparables, réchauffé, poêlé",
+    "es": "jamón y producto con agua, loncha, deshuesado, parte magra y grasa separables, calentado, a la plancha",
+    "de": "Schinken und Wasserprodukt, Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto e produto com água, fatia, sem osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
   },
   "9674": {
-    "it": "ham and water product, fetta, disossato, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, tranche, désossé, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, loncha, deshuesado, solo parte magra, calentado, a la plancha",
-    "de": "jamón y producto con agua, Scheibe, ohne Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, fatia, sem osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, fetta, disossato, solo parte magra, riscaldato, cotto in padella",
+    "fr": "jambon et produit avec eau, tranche, désossé, partie maigre seulement, réchauffé, poêlé",
+    "es": "jamón y producto con agua, loncha, deshuesado, solo parte magra, calentado, a la plancha",
+    "de": "Schinken und Wasserprodukt, Scheibe, ohne Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto e produto com água, fatia, sem osso, apenas parte magra, aquecido, grelhado na frigideira"
   },
   "9675": {
-    "it": "ham and water product, intero, disossato, parte magra e grassa separabili, riscaldato, arrosto",
-    "fr": "prosciutto e prodotto con acqua, entier, désossé, parties maigre et grasse séparables, réchauffé, rôti",
-    "es": "jambon et produit avec eau, entero, deshuesado, parte magra y grasa separables, calentado, asado",
-    "de": "jamón y producto con agua, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
-    "pt": "Schinken und Wasserprodukt, inteiro, sem osso, parte magra e gordura separáveis, aquecido, assado"
+    "it": "prosciutto e prodotto con acqua, intero, disossato, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, entier, désossé, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón y producto con agua, entero, deshuesado, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken und Wasserprodukt, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, inteiro, sem osso, parte magra e gordura separáveis, aquecido, assado"
   },
   "9676": {
-    "it": "ham and water product, intero, disossato, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, entier, désossé, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, entero, deshuesado, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón y producto con agua, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, inteiro, sem osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, intero, disossato, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon et produit avec eau, entier, désossé, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón y producto con agua, entero, deshuesado, parte magra y grasa separables, sin calentar",
+    "de": "Schinken und Wasserprodukt, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto e produto com água, inteiro, sem osso, parte magra e gordura separáveis, não aquecido"
   },
   "9677": {
-    "it": "ham and water product, intero, disossato, solo parte magra, riscaldato, arrosto",
-    "fr": "prosciutto e prodotto con acqua, entier, désossé, partie maigre seulement, réchauffé, rôti",
-    "es": "jambon et produit avec eau, entero, deshuesado, solo parte magra, calentado, asado",
-    "de": "jamón y producto con agua, ganz, ohne Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
-    "pt": "Schinken und Wasserprodukt, inteiro, sem osso, apenas parte magra, aquecido, assado"
+    "it": "prosciutto e prodotto con acqua, intero, disossato, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, entier, désossé, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón y producto con agua, entero, deshuesado, solo parte magra, calentado, asado",
+    "de": "Schinken und Wasserprodukt, ganz, ohne Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, inteiro, sem osso, apenas parte magra, aquecido, assado"
   },
   "9678": {
-    "it": "ham and water product, intero, disossato, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto e prodotto con acqua, entier, désossé, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon et produit avec eau, entero, deshuesado, solo parte magra, calentado, a la plancha",
-    "de": "jamón y producto con agua, ganz, ohne Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken und Wasserprodukt, inteiro, sem osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto e prodotto con acqua, intero, disossato, solo parte magra, non riscaldato",
+    "fr": "jambon et produit avec eau, entier, désossé, partie maigre seulement, non réchauffé",
+    "es": "jamón y producto con agua, entero, deshuesado, solo parte magra, sin calentar",
+    "de": "Schinken und Wasserprodukt, ganz, ohne Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto e produto com água, inteiro, sem osso, apenas parte magra, não aquecido"
   },
   "9679": {
-    "it": "ham with natural juices, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, arrosto",
-    "fr": "prosciutto con succhi naturali, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, rôti",
-    "es": "jambon avec jus naturels, parte de la pierna, con hueso, parte magra y grasa separables, calentado, asado",
-    "de": "jamón con jugos naturales, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
-    "pt": "Schinken mit natürlichen Säften, parte da perna, com osso, parte magra e gordura separáveis, aquecido, assado"
+    "it": "prosciutto con succhi naturali, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon avec jus naturels, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón con jugos naturales, parte de la pierna, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken mit natürlichen Säften, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, parte da perna, com osso, parte magra e gordura separáveis, aquecido, assado"
   },
   "9680": {
-    "it": "ham with natural juices, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto con succhi naturali, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon avec jus naturels, parte de la pierna, con hueso, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón con jugos naturales, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken mit natürlichen Säften, parte da perna, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto con succhi naturali, parte della coscia, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon avec jus naturels, partie de la cuisse, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón con jugos naturales, parte de la pierna, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto com sucos naturais, parte da perna, com osso, parte magra e gordura separáveis, não aquecido"
   },
   "9681": {
-    "it": "ham with natural juices, parte della coscia, con osso, solo parte magra, riscaldato, arrosto",
-    "fr": "prosciutto con succhi naturali, partie de la cuisse, avec os, partie maigre seulement, réchauffé, rôti",
-    "es": "jambon avec jus naturels, parte de la pierna, con hueso, solo parte magra, calentado, asado",
-    "de": "jamón con jugos naturales, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
-    "pt": "Schinken mit natürlichen Säften, parte da perna, com osso, apenas parte magra, aquecido, assado"
+    "it": "prosciutto con succhi naturali, parte della coscia, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon avec jus naturels, partie de la cuisse, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón con jugos naturales, parte de la pierna, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken mit natürlichen Säften, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, parte da perna, com osso, apenas parte magra, aquecido, assado"
   },
   "9682": {
-    "it": "ham with natural juices, parte della coscia, con osso, solo parte magra, riscaldato, cotto in padella",
-    "fr": "prosciutto con succhi naturali, partie de la cuisse, avec os, partie maigre seulement, réchauffé, poêlé",
-    "es": "jambon avec jus naturels, parte de la pierna, con hueso, solo parte magra, calentado, a la plancha",
-    "de": "jamón con jugos naturales, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken mit natürlichen Säften, parte da perna, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+    "it": "prosciutto con succhi naturali, parte della coscia, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon avec jus naturels, partie de la cuisse, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón con jugos naturales, parte de la pierna, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Keulenstück, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto com sucos naturais, parte da perna, com osso, apenas parte magra, não aquecido"
   },
   "9683": {
-    "it": "ham with natural juices, stinco, con osso, parte magra e grassa separabili, riscaldato, arrosto",
-    "fr": "prosciutto con succhi naturali, jarret, avec os, parties maigre et grasse séparables, réchauffé, rôti",
-    "es": "jambon avec jus naturels, codillo, con hueso, parte magra y grasa separables, calentado, asado",
-    "de": "jamón con jugos naturales, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
-    "pt": "Schinken mit natürlichen Säften, pernil, com osso, parte magra e gordura separáveis, aquecido, assado"
+    "it": "prosciutto con succhi naturali, stinco, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon avec jus naturels, jarret, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón con jugos naturales, codillo, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken mit natürlichen Säften, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, pernil, com osso, parte magra e gordura separáveis, aquecido, assado"
   },
   "9684": {
-    "it": "ham with natural juices, stinco, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
-    "fr": "prosciutto con succhi naturali, jarret, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
-    "es": "jambon avec jus naturels, codillo, con hueso, parte magra y grasa separables, calentado, a la plancha",
-    "de": "jamón con jugos naturales, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
-    "pt": "Schinken mit natürlichen Säften, pernil, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+    "it": "prosciutto con succhi naturali, stinco, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon avec jus naturels, jarret, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón con jugos naturales, codillo, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto com sucos naturais, pernil, com osso, parte magra e gordura separáveis, não aquecido"
   },
   "9685": {
-    "it": "ham with natural juices, stinco, con osso, solo parte magra, riscaldato, arrosto",
-    "fr": "prosciutto con succhi naturali, jarret, avec os, partie maigre seulement, réchauffé, rôti",
-    "es": "jambon avec jus naturels, codillo, con hueso, solo parte magra, calentado, asado",
-    "de": "jamón con jugos naturales, Haxe, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
-    "pt": "Schinken mit natürlichen Säften, pernil, com osso, apenas parte magra, aquecido, assado"
+    "it": "prosciutto con succhi naturali, stinco, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon avec jus naturels, jarret, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón con jugos naturales, codillo, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken mit natürlichen Säften, Haxe, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, pernil, com osso, apenas parte magra, aquecido, assado"
   },
   "9686": {
     "it": "prosciutto con succhi naturali, stinco, con osso, solo parte magra, non riscaldato",
