@@ -454,6 +454,251 @@
     "de": "Frische grüne Bohnen, gegart, ohne zugesetztes Fett",
     "pt": "Feijão-verde fresco, cozido, sem gordura adicionada"
   },
+  "6621": {
+    "it": "Fagiolini surgelati, cotti con burro o margarina",
+    "fr": "Haricots verts surgelés, cuits avec du beurre ou de la margarine",
+    "es": "Judías verdes congeladas, cocidas con mantequilla o margarina",
+    "de": "Tiefgekühlte grüne Bohnen, mit Butter oder Margarine gegart",
+    "pt": "Feijão-verde congelado, cozido com manteiga ou margarina"
+  },
+  "6622": {
+    "it": "Fagiolini surgelati, cotti con olio",
+    "fr": "Haricots verts surgelés, cuits avec de l'huile",
+    "es": "Judías verdes congeladas, cocidas con aceite",
+    "de": "Tiefgekühlte grüne Bohnen, mit Öl gegart",
+    "pt": "Feijão-verde congelado, cozido com óleo"
+  },
+  "6623": {
+    "it": "Fagiolini surgelati, cotti, con grassi aggiunti, tipo non specificato",
+    "fr": "Haricots verts surgelés, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Judías verdes congeladas, cocidas, con grasa añadida, tipo no especificado",
+    "de": "Tiefgekühlte grüne Bohnen, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Feijão-verde congelado, cozido, com gordura adicionada, tipo não especificado"
+  },
+  "6624": {
+    "it": "Fagiolini surgelati, cotti, senza grassi aggiunti",
+    "fr": "Haricots verts surgelés, cuits, sans matières grasses ajoutées",
+    "es": "Judías verdes congeladas, cocidas, sin grasa añadida",
+    "de": "Tiefgekühlte grüne Bohnen, gegart, ohne zugesetztes Fett",
+    "pt": "Feijão-verde congelado, cozido, sem gordura adicionada"
+  },
+  "6625": {
+    "it": "Fagiolini cotti, forma non specificata",
+    "fr": "Haricots verts cuits, forme non précisée",
+    "es": "Judías verdes cocidas, forma no especificada",
+    "de": "Grüne Bohnen, gegart, Form nicht angegeben",
+    "pt": "Feijão-verde cozido, forma não especificada"
+  },
+  "6626": {
+    "it": "Fagiolini sottaceto",
+    "fr": "Haricots verts marinés au vinaigre",
+    "es": "Judías verdes en vinagre",
+    "de": "Grüne Bohnen, eingelegt",
+    "pt": "Feijão-verde em conserva de vinagre"
+  },
+  "6627": {
+    "it": "Fagiolini crudi",
+    "fr": "Haricots verts crus",
+    "es": "Judías verdes crudas",
+    "de": "Grüne Bohnen, roh",
+    "pt": "Feijão-verde cru"
+  },
+  "6628": {
+    "it": "Piselli in scatola, cotti con burro o margarina",
+    "fr": "Petits pois en conserve, cuits avec du beurre ou de la margarine",
+    "es": "Guisantes en conserva, cocidos con mantequilla o margarina",
+    "de": "Erbsen aus der Dose, mit Butter oder Margarine gegart",
+    "pt": "Ervilhas em conserva, cozidas com manteiga ou margarina"
+  },
+  "6629": {
+    "it": "Piselli in scatola, cotti con olio",
+    "fr": "Petits pois en conserve, cuits avec de l'huile",
+    "es": "Guisantes en conserva, cocidos con aceite",
+    "de": "Erbsen aus der Dose, mit Öl gegart",
+    "pt": "Ervilhas em conserva, cozidas com óleo"
+  },
+  "6630": {
+    "it": "Piselli in scatola, cotti, con grassi aggiunti, tipo non specificato",
+    "fr": "Petits pois en conserve, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Guisantes en conserva, cocidos, con grasa añadida, tipo no especificado",
+    "de": "Erbsen aus der Dose, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Ervilhas em conserva, cozidas, com gordura adicionada, tipo não especificado"
+  },
+  "6631": {
+    "it": "Piselli in scatola, cotti, senza grassi aggiunti",
+    "fr": "Petits pois en conserve, cuits, sans matières grasses ajoutées",
+    "es": "Guisantes en conserva, cocidos, sin grasa añadida",
+    "de": "Erbsen aus der Dose, gegart, ohne zugesetztes Fett",
+    "pt": "Ervilhas em conserva, cozidas, sem gordura adicionada"
+  },
+  "6632": {
+    "it": "Piselli in scatola a ridotto contenuto di sodio, cotti con burro o margarina",
+    "fr": "Petits pois en conserve à teneur réduite en sodium, cuits avec du beurre ou de la margarine",
+    "es": "Guisantes en conserva con sodio reducido, cocidos con mantequilla o margarina",
+    "de": "Natriumreduzierte Erbsen aus der Dose, mit Butter oder Margarine gegart",
+    "pt": "Ervilhas em conserva com teor reduzido de sódio, cozidas com manteiga ou margarina"
+  },
+  "6633": {
+    "it": "Piselli in scatola a ridotto contenuto di sodio, cotti con olio",
+    "fr": "Petits pois en conserve à teneur réduite en sodium, cuits avec de l'huile",
+    "es": "Guisantes en conserva con sodio reducido, cocidos con aceite",
+    "de": "Natriumreduzierte Erbsen aus der Dose, mit Öl gegart",
+    "pt": "Ervilhas em conserva com teor reduzido de sódio, cozidas com óleo"
+  },
+  "6634": {
+    "it": "Piselli in scatola a ridotto contenuto di sodio, cotti, con grassi aggiunti, tipo non specificato",
+    "fr": "Petits pois en conserve à teneur réduite en sodium, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Guisantes en conserva con sodio reducido, cocidos, con grasa añadida, tipo no especificado",
+    "de": "Natriumreduzierte Erbsen aus der Dose, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Ervilhas em conserva com teor reduzido de sódio, cozidas, com gordura adicionada, tipo não especificado"
+  },
+  "6635": {
+    "it": "Piselli in scatola a ridotto contenuto di sodio, cotti, senza grassi aggiunti",
+    "fr": "Petits pois en conserve à teneur réduite en sodium, cuits, sans matières grasses ajoutées",
+    "es": "Guisantes en conserva con sodio reducido, cocidos, sin grasa añadida",
+    "de": "Natriumreduzierte Erbsen aus der Dose, gegart, ohne zugesetztes Fett",
+    "pt": "Ervilhas em conserva com teor reduzido de sódio, cozidas, sem gordura adicionada"
+  },
+  "6636": {
+    "it": "Piselli cotti, da ristorante",
+    "fr": "Petits pois cuits, provenant d'un restaurant",
+    "es": "Guisantes cocidos, de restaurante",
+    "de": "Erbsen, gegart, aus dem Restaurant",
+    "pt": "Ervilhas cozidas, de restaurante"
+  },
+  "6637": {
+    "it": "Piselli freschi, cotti con burro o margarina",
+    "fr": "Petits pois frais, cuits avec du beurre ou de la margarine",
+    "es": "Guisantes frescos, cocidos con mantequilla o margarina",
+    "de": "Frische Erbsen, mit Butter oder Margarine gegart",
+    "pt": "Ervilhas frescas, cozidas com manteiga ou margarina"
+  },
+  "6638": {
+    "it": "Piselli freschi, cotti con olio",
+    "fr": "Petits pois frais, cuits avec de l'huile",
+    "es": "Guisantes frescos, cocidos con aceite",
+    "de": "Frische Erbsen, mit Öl gegart",
+    "pt": "Ervilhas frescas, cozidas com óleo"
+  },
+  "6639": {
+    "it": "Piselli freschi, cotti, con grassi aggiunti, tipo non specificato",
+    "fr": "Petits pois frais, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Guisantes frescos, cocidos, con grasa añadida, tipo no especificado",
+    "de": "Frische Erbsen, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Ervilhas frescas, cozidas, com gordura adicionada, tipo não especificado"
+  },
+  "6640": {
+    "it": "Piselli freschi, cotti, senza grassi aggiunti",
+    "fr": "Petits pois frais, cuits, sans matières grasses ajoutées",
+    "es": "Guisantes frescos, cocidos, sin grasa añadida",
+    "de": "Frische Erbsen, gegart, ohne zugesetztes Fett",
+    "pt": "Ervilhas frescas, cozidas, sem gordura adicionada"
+  },
+  "6641": {
+    "it": "Piselli surgelati, cotti con burro o margarina",
+    "fr": "Petits pois surgelés, cuits avec du beurre ou de la margarine",
+    "es": "Guisantes congelados, cocidos con mantequilla o margarina",
+    "de": "Tiefgekühlte Erbsen, mit Butter oder Margarine gegart",
+    "pt": "Ervilhas congeladas, cozidas com manteiga ou margarina"
+  },
+  "6642": {
+    "it": "Piselli surgelati, cotti con olio",
+    "fr": "Petits pois surgelés, cuits avec de l'huile",
+    "es": "Guisantes congelados, cocidos con aceite",
+    "de": "Tiefgekühlte Erbsen, mit Öl gegart",
+    "pt": "Ervilhas congeladas, cozidas com óleo"
+  },
+  "6643": {
+    "it": "Piselli surgelati, cotti, con grassi aggiunti, tipo non specificato",
+    "fr": "Petits pois surgelés, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Guisantes congelados, cocidos, con grasa añadida, tipo no especificado",
+    "de": "Tiefgekühlte Erbsen, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Ervilhas congeladas, cozidas, com gordura adicionada, tipo não especificado"
+  },
+  "6644": {
+    "it": "Piselli surgelati, cotti, senza grassi aggiunti",
+    "fr": "Petits pois surgelés, cuits, sans matières grasses ajoutées",
+    "es": "Guisantes congelados, cocidos, sin grasa añadida",
+    "de": "Tiefgekühlte Erbsen, gegart, ohne zugesetztes Fett",
+    "pt": "Ervilhas congeladas, cozidas, sem gordura adicionada"
+  },
+  "6645": {
+    "it": "Piselli cotti, forma non specificata",
+    "fr": "Petits pois cuits, forme non précisée",
+    "es": "Guisantes cocidos, forma no especificada",
+    "de": "Erbsen, gegart, Form nicht angegeben",
+    "pt": "Ervilhas cozidas, forma não especificada"
+  },
+  "6646": {
+    "it": "Piselli crudi",
+    "fr": "Petits pois crus",
+    "es": "Guisantes crudos",
+    "de": "Erbsen, roh",
+    "pt": "Ervilhas cruas"
+  },
+  "6647": {
+    "it": "Peperone verde cotto, come ingrediente",
+    "fr": "Poivron vert cuit, comme ingrédient",
+    "es": "Pimiento verde cocido, como ingrediente",
+    "de": "Grüne Paprika, gegart, als Zutat",
+    "pt": "Pimentão verde cozido, como ingrediente"
+  },
+  "6648": {
+    "it": "Platano verde con cotiche, stile portoricano",
+    "fr": "Banane plantain verte avec couennes de porc, à la portoricaine",
+    "es": "Plátano verde con chicharrones, al estilo puertorriqueño",
+    "de": "Grüne Kochbanane mit Grieben, puerto-ricanische Art",
+    "pt": "Banana-da-terra verde com torresmo, ao estilo porto-riquenho"
+  },
+  "6649": {
+    "it": "Verdure a foglia con prosciutto o maiale",
+    "fr": "Légumes verts à feuilles avec jambon ou porc",
+    "es": "Verduras de hoja con jamón o cerdo",
+    "de": "Blattgemüse mit Schinken oder Schweinefleisch",
+    "pt": "Verduras de folhas com presunto ou carne de porco"
+  },
+  "6650": {
+    "it": "Verdure a foglia in scatola, cotte",
+    "fr": "Légumes verts à feuilles en conserve, cuits",
+    "es": "Verduras de hoja en conserva, cocidas",
+    "de": "Blattgemüse aus der Dose, gegart",
+    "pt": "Verduras de folhas em conserva, cozidas"
+  },
+  "6651": {
+    "it": "Verdure a foglia fresche, cotte, con grassi aggiunti",
+    "fr": "Légumes verts à feuilles frais, cuits, avec matières grasses ajoutées",
+    "es": "Verduras de hoja frescas, cocidas, con grasa añadida",
+    "de": "Frisches Blattgemüse, gegart, mit zugesetztem Fett",
+    "pt": "Verduras de folhas frescas, cozidas, com gordura adicionada"
+  },
+  "6652": {
+    "it": "Verdure a foglia fresche, cotte, senza grassi aggiunti",
+    "fr": "Légumes verts à feuilles frais, cuits, sans matières grasses ajoutées",
+    "es": "Verduras de hoja frescas, cocidas, sin grasa añadida",
+    "de": "Frisches Blattgemüse, gegart, ohne zugesetztes Fett",
+    "pt": "Verduras de folhas frescas, cozidas, sem gordura adicionada"
+  },
+  "6653": {
+    "it": "Verdure a foglia surgelate, cotte, con grassi aggiunti",
+    "fr": "Légumes verts à feuilles surgelés, cuits, avec matières grasses ajoutées",
+    "es": "Verduras de hoja congeladas, cocidas, con grasa añadida",
+    "de": "Tiefgekühltes Blattgemüse, gegart, mit zugesetztem Fett",
+    "pt": "Verduras de folhas congeladas, cozidas, com gordura adicionada"
+  },
+  "6654": {
+    "it": "Verdure a foglia surgelate, cotte, senza grassi aggiunti",
+    "fr": "Légumes verts à feuilles surgelés, cuits, sans matières grasses ajoutées",
+    "es": "Verduras de hoja congeladas, cocidas, sin grasa añadida",
+    "de": "Tiefgekühltes Blattgemüse, gegart, ohne zugesetztes Fett",
+    "pt": "Verduras de folhas congeladas, cozidas, sem gordura adicionada"
+  },
+  "6655": {
+    "it": "Verdure a foglia cotte, forma non specificata",
+    "fr": "Légumes verts à feuilles cuits, forme non précisée",
+    "es": "Verduras de hoja cocidas, forma no especificada",
+    "de": "Blattgemüse, gegart, Form nicht angegeben",
+    "pt": "Verduras de folhas cozidas, forma não especificada"
+  },
   "6656": {
     "it": "Greyhound",
     "fr": "Greyhound",
