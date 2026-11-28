@@ -726,5 +726,355 @@
     "es": "Frutos secos, pulpa de coco, cruda",
     "de": "Nüsse, Kokosfleisch, roh",
     "pt": "Frutas oleaginosas, polpa de coco, crua"
+  },
+  "8448": {
+    "it": "Frutta a guscio, latte di cocco, in scatola (liquido estratto dalla polpa grattugiata e dall'acqua)",
+    "fr": "Fruits à coque, lait de coco, en conserve (liquide extrait de la pulpe râpée et de l'eau)",
+    "es": "Frutos secos, leche de coco, en conserva (líquido extraído de la pulpa rallada y agua)",
+    "de": "Nüsse, Kokosmilch, aus der Dose (Flüssigkeit aus geraspeltem Fruchtfleisch und Wasser)",
+    "pt": "Frutas oleaginosas, leite de coco, enlatado (líquido extraído da polpa ralada e água)"
+  },
+  "8449": {
+    "it": "Frutta a guscio, latte di cocco, surgelato (liquido estratto dalla polpa grattugiata e dall'acqua)",
+    "fr": "Fruits à coque, lait de coco, surgelé (liquide extrait de la pulpe râpée et de l'eau)",
+    "es": "Frutos secos, leche de coco, congelada (líquido extraído de la pulpa rallada y agua)",
+    "de": "Nüsse, Kokosmilch, tiefgekühlt (Flüssigkeit aus geraspeltem Fruchtfleisch und Wasser)",
+    "pt": "Frutas oleaginosas, leite de coco, congelado (líquido extraído da polpa ralada e água)"
+  },
+  "8450": {
+    "it": "Frutta a guscio, latte di cocco, crudo (liquido estratto dalla polpa grattugiata e dall'acqua)",
+    "fr": "Fruits à coque, lait de coco, cru (liquide extrait de la pulpe râpée et de l'eau)",
+    "es": "Frutos secos, leche de coco, cruda (líquido extraído de la pulpa rallada y agua)",
+    "de": "Nüsse, Kokosmilch, roh (Flüssigkeit aus geraspeltem Fruchtfleisch und Wasser)",
+    "pt": "Frutas oleaginosas, leite de coco, cru (líquido extraído da polpa ralada e água)"
+  },
+  "8451": {
+    "it": "Frutta a guscio, acqua di cocco (liquido contenuto nelle noci di cocco)",
+    "fr": "Fruits à coque, eau de coco (liquide contenu dans les noix de coco)",
+    "es": "Frutos secos, agua de coco (líquido de los cocos)",
+    "de": "Nüsse, Kokoswasser (Flüssigkeit aus Kokosnüssen)",
+    "pt": "Frutas oleaginosas, água de coco (líquido dos cocos)"
+  },
+  "8452": {
+    "it": "Frutta a guscio, prodotto formulato a base di frumento, tutti i gusti tranne macadamia, senza sale",
+    "fr": "Fruits à coque, produit formulé à base de blé, toutes saveurs sauf macadamia, sans sel",
+    "es": "Frutos secos, producto formulado a base de trigo, todos los sabores excepto macadamia, sin sal",
+    "de": "Nüsse, Weizenprodukt, formuliert, alle Geschmacksrichtungen außer Macadamia, ohne Salz",
+    "pt": "Frutas oleaginosas, produto formulado à base de trigo, todos os sabores exceto macadâmia, sem sal"
+  },
+  "8453": {
+    "it": "Frutta a guscio, prodotto formulato a base di frumento, non aromatizzato, con sale aggiunto",
+    "fr": "Fruits à coque, produit formulé à base de blé, non aromatisé, avec sel ajouté",
+    "es": "Frutos secos, producto formulado a base de trigo, sin sabor, con sal añadida",
+    "de": "Nüsse, Weizenprodukt, formuliert, ohne Geschmack, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, produto formulado à base de trigo, sem sabor, com adição de sal"
+  },
+  "8454": {
+    "it": "Frutta a guscio, semi di ginkgo, in scatola",
+    "fr": "Fruits à coque, graines de ginkgo, en conserve",
+    "es": "Frutos secos, semillas de ginkgo, en conserva",
+    "de": "Nüsse, Ginkgonüsse, aus der Dose",
+    "pt": "Frutas oleaginosas, sementes de ginkgo, enlatadas"
+  },
+  "8455": {
+    "it": "Frutta a guscio, semi di ginkgo, secchi",
+    "fr": "Fruits à coque, graines de ginkgo, séchées",
+    "es": "Frutos secos, semillas de ginkgo, secas",
+    "de": "Nüsse, Ginkgonüsse, getrocknet",
+    "pt": "Frutas oleaginosas, sementes de ginkgo, secas"
+  },
+  "8456": {
+    "it": "Frutta a guscio, semi di ginkgo, crudi",
+    "fr": "Fruits à coque, graines de ginkgo, crues",
+    "es": "Frutos secos, semillas de ginkgo, crudas",
+    "de": "Nüsse, Ginkgonüsse, roh",
+    "pt": "Frutas oleaginosas, sementes de ginkgo, cruas"
+  },
+  "8457": {
+    "it": "Frutta a guscio, nocciole",
+    "fr": "Fruits à coque, noisettes",
+    "es": "Frutos secos, avellanas",
+    "de": "Nüsse, Haselnüsse",
+    "pt": "Frutas oleaginosas, avelãs"
+  },
+  "8458": {
+    "it": "Frutta a guscio, nocciole, sbollentate e pelate",
+    "fr": "Fruits à coque, noisettes, blanchies et pelées",
+    "es": "Frutos secos, avellanas, escaldadas y peladas",
+    "de": "Nüsse, Haselnüsse, blanchiert und geschält",
+    "pt": "Frutas oleaginosas, avelãs, escaldadas e sem pele"
+  },
+  "8459": {
+    "it": "Frutta a guscio, nocciole, tostate a secco, senza sale aggiunto",
+    "fr": "Fruits à coque, noisettes, grillées à sec, sans sel ajouté",
+    "es": "Frutos secos, avellanas, tostadas en seco, sin sal añadida",
+    "de": "Nüsse, Haselnüsse, trocken geröstet, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, avelãs, torradas a seco, sem adição de sal"
+  },
+  "8460": {
+    "it": "Frutta a guscio, nocciole, crude",
+    "fr": "Fruits à coque, noisettes, crues",
+    "es": "Frutos secos, avellanas, crudas",
+    "de": "Nüsse, Haselnüsse, roh",
+    "pt": "Frutas oleaginosas, avelãs, cruas"
+  },
+  "8461": {
+    "it": "Frutta a guscio, noci hickory, secche",
+    "fr": "Fruits à coque, noix de caryer, séchées",
+    "es": "Frutos secos, nueces de nogal americano, secas",
+    "de": "Nüsse, Hickorynüsse, getrocknet",
+    "pt": "Frutas oleaginosas, nozes-hickory, secas"
+  },
+  "8462": {
+    "it": "Frutta a guscio, noci di macadamia, tostate a secco, con sale aggiunto",
+    "fr": "Fruits à coque, noix de macadamia, grillées à sec, avec sel ajouté",
+    "es": "Frutos secos, nueces de macadamia, tostadas en seco, con sal añadida",
+    "de": "Nüsse, Macadamianüsse, trocken geröstet, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, macadâmias, torradas a seco, com adição de sal"
+  },
+  "8463": {
+    "it": "Frutta a guscio, noci di macadamia, tostate a secco, senza sale aggiunto",
+    "fr": "Fruits à coque, noix de macadamia, grillées à sec, sans sel ajouté",
+    "es": "Frutos secos, nueces de macadamia, tostadas en seco, sin sal añadida",
+    "de": "Nüsse, Macadamianüsse, trocken geröstet, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, macadâmias, torradas a seco, sem adição de sal"
+  },
+  "8464": {
+    "it": "Frutta a guscio, noci di macadamia, crude",
+    "fr": "Fruits à coque, noix de macadamia, crues",
+    "es": "Frutos secos, nueces de macadamia, crudas",
+    "de": "Nüsse, Macadamianüsse, roh",
+    "pt": "Frutas oleaginosas, macadâmias, cruas"
+  },
+  "8465": {
+    "it": "Frutta a guscio, frutta a guscio mista, tostata a secco, con arachidi, salata, CHOSEN ROASTER",
+    "fr": "Fruits à coque, mélange de fruits à coque, grillé à sec, avec cacahuètes, salé, CHOSEN ROASTER",
+    "es": "Frutos secos, mezcla de frutos secos, tostada en seco, con cacahuetes, salada, CHOSEN ROASTER",
+    "de": "Nüsse, Nussmischung, trocken geröstet, mit Erdnüssen, gesalzen, CHOSEN ROASTER",
+    "pt": "Frutas oleaginosas, mix de castanhas, torrado a seco, com amendoins, salgado, CHOSEN ROASTER"
+  },
+  "8466": {
+    "it": "Frutta a guscio, frutta a guscio mista, tostata a secco, con arachidi, salata, miscela al pistacchio PLANTERS",
+    "fr": "Fruits à coque, mélange de fruits à coque, grillé à sec, avec cacahuètes, salé, mélange aux pistaches PLANTERS",
+    "es": "Frutos secos, mezcla de frutos secos, tostada en seco, con cacahuetes, salada, mezcla de pistachos PLANTERS",
+    "de": "Nüsse, Nussmischung, trocken geröstet, mit Erdnüssen, gesalzen, PLANTERS-Pistazienmischung",
+    "pt": "Frutas oleaginosas, mix de castanhas, torrado a seco, com amendoins, salgado, mix de pistache PLANTERS"
+  },
+  "8467": {
+    "it": "Frutta a guscio, frutta a guscio mista, tostata a secco, con arachidi, con sale aggiunto",
+    "fr": "Fruits à coque, mélange de fruits à coque, grillé à sec, avec cacahuètes, avec sel ajouté",
+    "es": "Frutos secos, mezcla de frutos secos, tostada en seco, con cacahuetes, con sal añadida",
+    "de": "Nüsse, Nussmischung, trocken geröstet, mit Erdnüssen, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, mix de castanhas, torrado a seco, com amendoins, com adição de sal"
+  },
+  "8468": {
+    "it": "Frutta a guscio, frutta a guscio mista, tostata a secco, con arachidi, senza sale aggiunto",
+    "fr": "Fruits à coque, mélange de fruits à coque, grillé à sec, avec cacahuètes, sans sel ajouté",
+    "es": "Frutos secos, mezcla de frutos secos, tostada en seco, con cacahuetes, sin sal añadida",
+    "de": "Nüsse, Nussmischung, trocken geröstet, mit Erdnüssen, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, mix de castanhas, torrado a seco, com amendoins, sem adição de sal"
+  },
+  "8469": {
+    "it": "Frutta a guscio, frutta a guscio mista, tostata in olio, con arachidi, leggermente salata",
+    "fr": "Fruits à coque, mélange de fruits à coque, grillé à l'huile, avec cacahuètes, légèrement salé",
+    "es": "Frutos secos, mezcla de frutos secos, tostada en aceite, con cacahuetes, ligeramente salada",
+    "de": "Nüsse, Nussmischung, in Öl geröstet, mit Erdnüssen, leicht gesalzen",
+    "pt": "Frutas oleaginosas, mix de castanhas, torrado em óleo, com amendoins, levemente salgado"
+  },
+  "8470": {
+    "it": "Frutta a guscio, frutta a guscio mista, tostata in olio, con arachidi, con sale aggiunto",
+    "fr": "Fruits à coque, mélange de fruits à coque, grillé à l'huile, avec cacahuètes, avec sel ajouté",
+    "es": "Frutos secos, mezcla de frutos secos, tostada en aceite, con cacahuetes, con sal añadida",
+    "de": "Nüsse, Nussmischung, in Öl geröstet, mit Erdnüssen, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, mix de castanhas, torrado em óleo, com amendoins, com adição de sal"
+  },
+  "8471": {
+    "it": "Frutta a guscio, frutta a guscio mista, tostata in olio, con arachidi, senza sale aggiunto",
+    "fr": "Fruits à coque, mélange de fruits à coque, grillé à l'huile, avec cacahuètes, sans sel ajouté",
+    "es": "Frutos secos, mezcla de frutos secos, tostada en aceite, con cacahuetes, sin sal añadida",
+    "de": "Nüsse, Nussmischung, in Öl geröstet, mit Erdnüssen, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, mix de castanhas, torrado em óleo, com amendoins, sem adição de sal"
+  },
+  "8472": {
+    "it": "Frutta a guscio, frutta a guscio mista, tostata in olio, senza arachidi, leggermente salata",
+    "fr": "Fruits à coque, mélange de fruits à coque, grillé à l'huile, sans cacahuètes, légèrement salé",
+    "es": "Frutos secos, mezcla de frutos secos, tostada en aceite, sin cacahuetes, ligeramente salada",
+    "de": "Nüsse, Nussmischung, in Öl geröstet, ohne Erdnüsse, leicht gesalzen",
+    "pt": "Frutas oleaginosas, mix de castanhas, torrado em óleo, sem amendoins, levemente salgado"
+  },
+  "8473": {
+    "it": "Frutta a guscio, frutta a guscio mista, tostata in olio, senza arachidi, con sale aggiunto",
+    "fr": "Fruits à coque, mélange de fruits à coque, grillé à l'huile, sans cacahuètes, avec sel ajouté",
+    "es": "Frutos secos, mezcla de frutos secos, tostada en aceite, sin cacahuetes, con sal añadida",
+    "de": "Nüsse, Nussmischung, in Öl geröstet, ohne Erdnüsse, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, mix de castanhas, torrado em óleo, sem amendoins, com adição de sal"
+  },
+  "8474": {
+    "it": "Frutta a guscio, frutta a guscio mista, tostata in olio, senza arachidi, senza sale aggiunto",
+    "fr": "Fruits à coque, mélange de fruits à coque, grillé à l'huile, sans cacahuètes, sans sel ajouté",
+    "es": "Frutos secos, mezcla de frutos secos, tostada en aceite, sin cacahuetes, sin sal añadida",
+    "de": "Nüsse, Nussmischung, in Öl geröstet, ohne Erdnüsse, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, mix de castanhas, torrado em óleo, sem amendoins, sem adição de sal"
+  },
+  "8475": {
+    "it": "Frutta a guscio, tipo non specificato",
+    "fr": "Fruits à coque, type non précisé",
+    "es": "Frutos secos, tipo no especificado",
+    "de": "Nüsse, Art nicht angegeben",
+    "pt": "Frutas oleaginosas, tipo não especificado"
+  },
+  "8476": {
+    "it": "Frutta a guscio, noci pecan",
+    "fr": "Fruits à coque, noix de pécan",
+    "es": "Frutos secos, nueces pecanas",
+    "de": "Nüsse, Pekannüsse",
+    "pt": "Frutas oleaginosas, nozes-pecã"
+  },
+  "8477": {
+    "it": "Frutta a guscio, noci pecan, tostate a secco, con sale aggiunto",
+    "fr": "Fruits à coque, noix de pécan, grillées à sec, avec sel ajouté",
+    "es": "Frutos secos, nueces pecanas, tostadas en seco, con sal añadida",
+    "de": "Nüsse, Pekannüsse, trocken geröstet, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, nozes-pecã, torradas a seco, com adição de sal"
+  },
+  "8478": {
+    "it": "Frutta a guscio, noci pecan, tostate a secco, senza sale aggiunto",
+    "fr": "Fruits à coque, noix de pécan, grillées à sec, sans sel ajouté",
+    "es": "Frutos secos, nueces pecanas, tostadas en seco, sin sal añadida",
+    "de": "Nüsse, Pekannüsse, trocken geröstet, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, nozes-pecã, torradas a seco, sem adição de sal"
+  },
+  "8479": {
+    "it": "Frutta a guscio, noci pecan, metà, crude",
+    "fr": "Fruits à coque, noix de pécan, moitiés, crues",
+    "es": "Frutos secos, nueces pecanas, mitades, crudas",
+    "de": "Nüsse, Pekannüsse, Hälften, roh",
+    "pt": "Frutas oleaginosas, nozes-pecã, metades, cruas"
+  },
+  "8480": {
+    "it": "Frutta a guscio, noci pecan, tostate in olio, con sale aggiunto",
+    "fr": "Fruits à coque, noix de pécan, grillées à l'huile, avec sel ajouté",
+    "es": "Frutos secos, nueces pecanas, tostadas en aceite, con sal añadida",
+    "de": "Nüsse, Pekannüsse, in Öl geröstet, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, nozes-pecã, torradas em óleo, com adição de sal"
+  },
+  "8481": {
+    "it": "Frutta a guscio, noci pecan, tostate in olio, senza sale aggiunto",
+    "fr": "Fruits à coque, noix de pécan, grillées à l'huile, sans sel ajouté",
+    "es": "Frutos secos, nueces pecanas, tostadas en aceite, sin sal añadida",
+    "de": "Nüsse, Pekannüsse, in Öl geröstet, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, nozes-pecã, torradas em óleo, sem adição de sal"
+  },
+  "8482": {
+    "it": "Frutta a guscio, noci pili, secche",
+    "fr": "Fruits à coque, noix pili, séchées",
+    "es": "Frutos secos, nueces pili, secas",
+    "de": "Nüsse, Pili-Nüsse, getrocknet",
+    "pt": "Frutas oleaginosas, nozes-pili, secas"
+  },
+  "8483": {
+    "it": "Frutta a guscio, pinoli, secchi",
+    "fr": "Fruits à coque, pignons de pin, séchés",
+    "es": "Frutos secos, piñones, secos",
+    "de": "Nüsse, Pinienkerne, getrocknet",
+    "pt": "Frutas oleaginosas, pinhões, secos"
+  },
+  "8484": {
+    "it": "Frutta a guscio, pinoli del pino pinyon, secchi",
+    "fr": "Fruits à coque, pignons de pin pinyon, séchés",
+    "es": "Frutos secos, piñones de pino piñonero, secos",
+    "de": "Nüsse, Pinyon-Kiefernsamen, getrocknet",
+    "pt": "Frutas oleaginosas, pinhões de pinheiro-pinhão, secos"
+  },
+  "8485": {
+    "it": "Frutta a guscio, pinoli, crudi",
+    "fr": "Fruits à coque, pignons de pin, crus",
+    "es": "Frutos secos, piñones, crudos",
+    "de": "Nüsse, Pinienkerne, roh",
+    "pt": "Frutas oleaginosas, pinhões, crus"
+  },
+  "8486": {
+    "it": "Frutta a guscio, pistacchi, tostati a secco, con sale aggiunto",
+    "fr": "Fruits à coque, pistaches, grillées à sec, avec sel ajouté",
+    "es": "Frutos secos, pistachos, tostados en seco, con sal añadida",
+    "de": "Nüsse, Pistazien, trocken geröstet, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, pistaches, torradas a seco, com adição de sal"
+  },
+  "8487": {
+    "it": "Frutta a guscio, pistacchi, tostati a secco, senza sale aggiunto",
+    "fr": "Fruits à coque, pistaches, grillées à sec, sans sel ajouté",
+    "es": "Frutos secos, pistachos, tostados en seco, sin sal añadida",
+    "de": "Nüsse, Pistazien, trocken geröstet, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, pistaches, torradas a seco, sem adição de sal"
+  },
+  "8488": {
+    "it": "Frutta a guscio, pistacchi, crudi",
+    "fr": "Fruits à coque, pistaches, crues",
+    "es": "Frutos secos, pistachos, crudos",
+    "de": "Nüsse, Pistazien, roh",
+    "pt": "Frutas oleaginosas, pistaches, cruas"
+  },
+  "8489": {
+    "it": "Frutta a guscio, noci nere, secche",
+    "fr": "Fruits à coque, noix noires, séchées",
+    "es": "Frutos secos, nueces negras, secas",
+    "de": "Nüsse, Schwarze Walnüsse, getrocknet",
+    "pt": "Frutas oleaginosas, nozes-pretas, secas"
+  },
+  "8490": {
+    "it": "Frutta a guscio, noci, tostate a secco, con sale aggiunto",
+    "fr": "Fruits à coque, noix, grillées à sec, avec sel ajouté",
+    "es": "Frutos secos, nueces, tostadas en seco, con sal añadida",
+    "de": "Nüsse, Walnüsse, trocken geröstet, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, nozes, torradas a seco, com adição de sal"
+  },
+  "8491": {
+    "it": "Frutta a guscio, noci inglesi",
+    "fr": "Fruits à coque, noix anglaises",
+    "es": "Frutos secos, nueces inglesas",
+    "de": "Nüsse, Englische Walnüsse",
+    "pt": "Frutas oleaginosas, nozes-inglesas"
+  },
+  "8492": {
+    "it": "Frutta a guscio, noci inglesi, metà, crude",
+    "fr": "Fruits à coque, noix anglaises, moitiés, crues",
+    "es": "Frutos secos, nueces inglesas, mitades, crudas",
+    "de": "Nüsse, Englische Walnüsse, Hälften, roh",
+    "pt": "Frutas oleaginosas, nozes-inglesas, metades, cruas"
+  },
+  "8493": {
+    "it": "Frutta a guscio, noci glassate",
+    "fr": "Fruits à coque, noix glacées",
+    "es": "Frutos secos, nueces glaseadas",
+    "de": "Nüsse, glasierte Walnüsse",
+    "pt": "Frutas oleaginosas, nozes glaceadas"
+  },
+  "8494": {
+    "it": "Cereali di crusca d'avena, cotti",
+    "fr": "Céréales au son d'avoine, cuites",
+    "es": "Cereales de salvado de avena, cocidos",
+    "de": "Haferkleie-Getreide, gekocht",
+    "pt": "Cereal de farelo de aveia, cozido"
+  },
+  "8495": {
+    "it": "Crusca d'avena, cotta",
+    "fr": "Son d'avoine, cuit",
+    "es": "Salvado de avena, cocido",
+    "de": "Haferkleie, gekocht",
+    "pt": "Farelo de aveia, cozido"
+  },
+  "8496": {
+    "it": "Crusca d'avena, cruda",
+    "fr": "Son d'avoine, cru",
+    "es": "Salvado de avena, crudo",
+    "de": "Haferkleie, roh",
+    "pt": "Farelo de aveia, cru"
+  },
+  "8497": {
+    "it": "Farina d'avena, parzialmente privata della crusca",
+    "fr": "Farine d'avoine, partiellement désonnée",
+    "es": "Harina de avena, parcialmente descascarillada",
+    "de": "Hafermehl, teilweise entkleiet",
+    "pt": "Farinha de aveia, parcialmente sem farelo"
   }
 }
