@@ -1,0 +1,2088 @@
+{
+  "11026": {
+    "it": "Salsa pesto, CLASSICO, pesto al basilico, pronta da servire",
+    "fr": "Sauce pesto, CLASSICO, pesto au basilic, prête à servir",
+    "es": "Salsa pesto, CLASSICO, pesto de albahaca, lista para servir",
+    "de": "Pestosauce, CLASSICO, Basilikumpesto, servierfertig",
+    "pt": "Molho pesto, CLASSICO, pesto de manjericão, pronto para servir"
+  },
+  "11027": {
+    "it": "Salsa pesto, MEZZETTA, NAPA VALLEY BISTRO, pesto al basilico, pronta da servire",
+    "fr": "Sauce pesto, MEZZETTA, NAPA VALLEY BISTRO, pesto au basilic, prête à servir",
+    "es": "Salsa pesto, MEZZETTA, NAPA VALLEY BISTRO, pesto de albahaca, lista para servir",
+    "de": "Pestosauce, MEZZETTA, NAPA VALLEY BISTRO, Basilikumpesto, servierfertig",
+    "pt": "Molho pesto, MEZZETTA, NAPA VALLEY BISTRO, pesto de manjericão, pronto para servir"
+  },
+  "11028": {
+    "it": "Salsa pesto, pronta da servire, refrigerata",
+    "fr": "Sauce pesto, prête à servir, réfrigérée",
+    "es": "Salsa pesto, lista para servir, refrigerada",
+    "de": "Pestosauce, servierfertig, gekühlt",
+    "pt": "Molho pesto, pronto para servir, refrigerado"
+  },
+  "11029": {
+    "it": "Salsa pesto, pronta da servire, conservabile a temperatura ambiente",
+    "fr": "Sauce pesto, prête à servir, stable à température ambiante",
+    "es": "Salsa pesto, lista para servir, estable a temperatura ambiente",
+    "de": "Pestosauce, servierfertig, ungekühlt haltbar",
+    "pt": "Molho pesto, pronto para servir, estável em temperatura ambiente"
+  },
+  "11030": {
+    "it": "Salsa per pizza, in scatola, pronta da servire",
+    "fr": "Sauce pour pizza, en conserve, prête à servir",
+    "es": "Salsa para pizza, en conserva, lista para servir",
+    "de": "Pizzasauce, aus der Dose, servierfertig",
+    "pt": "Molho para pizza, enlatado, pronto para servir"
+  },
+  "11031": {
+    "it": "Salsa di prugne, pronta da servire",
+    "fr": "Sauce aux prunes, prête à servir",
+    "es": "Salsa de ciruela, lista para servir",
+    "de": "Pflaumensauce, servierfertig",
+    "pt": "Molho de ameixa, pronto para servir"
+  },
+  "11032": {
+    "it": "Salsa pronta da servire, al pepe o piccante",
+    "fr": "Sauce prête à servir, au poivre ou piquante",
+    "es": "Salsa lista para servir, de pimienta o picante",
+    "de": "Sauce, servierfertig, Pfeffer- oder scharf",
+    "pt": "Molho pronto para servir, de pimenta ou picante"
+  },
+  "11033": {
+    "it": "Salsa pronta da servire, al peperoncino, TABASCO",
+    "fr": "Sauce prête à servir, au piment, TABASCO",
+    "es": "Salsa lista para servir, de chile, TABASCO",
+    "de": "Sauce, servierfertig, Chili, TABASCO",
+    "pt": "Molho pronto para servir, de pimenta chili, TABASCO"
+  },
+  "11034": {
+    "it": "Salsa, salsa, pronta da servire",
+    "fr": "Sauce, salsa, prête à servir",
+    "es": "Salsa, salsa, lista para servir",
+    "de": "Sauce, Salsa, servierfertig",
+    "pt": "Molho, salsa, pronto para servir"
+  },
+  "11035": {
+    "it": "Salsa, salsa verde, pronta da servire",
+    "fr": "Sauce, salsa verde, prête à servir",
+    "es": "Salsa, salsa verde, lista para servir",
+    "de": "Sauce, Salsa verde, servierfertig",
+    "pt": "Molho, salsa verde, pronto para servir"
+  },
+  "11036": {
+    "it": "Salsa, sofrito, preparata secondo ricetta",
+    "fr": "Sauce, sofrito, préparée selon une recette",
+    "es": "Salsa, sofrito, preparada según receta",
+    "de": "Sauce, Sofrito, nach Rezept zubereitet",
+    "pt": "Molho, sofrito, preparado conforme receita"
+  },
+  "11037": {
+    "it": "Salsa per bistecca, a base di pomodoro",
+    "fr": "Sauce pour steak, à base de tomate",
+    "es": "Salsa para bistec, a base de tomate",
+    "de": "Steaksauce, auf Tomatenbasis",
+    "pt": "Molho para bife, à base de tomate"
+  },
+  "11038": {
+    "it": "Salsa agrodolce, preparata secondo ricetta",
+    "fr": "Sauce aigre-douce, préparée selon une recette",
+    "es": "Salsa agridulce, preparada según receta",
+    "de": "Süß-saure Sauce, nach Rezept zubereitet",
+    "pt": "Molho agridoce, preparado conforme receita"
+  },
+  "11039": {
+    "it": "Salsa agrodolce, pronta da servire",
+    "fr": "Sauce aigre-douce, prête à servir",
+    "es": "Salsa agridulce, lista para servir",
+    "de": "Süß-saure Sauce, servierfertig",
+    "pt": "Molho agridoce, pronto para servir"
+  },
+  "11040": {
+    "it": "Salsa tartara, pronta da servire",
+    "fr": "Sauce tartare, prête à servir",
+    "es": "Salsa tártara, lista para servir",
+    "de": "Remoulade, servierfertig",
+    "pt": "Molho tártaro, pronto para servir"
+  },
+  "11041": {
+    "it": "Salsa teriyaki, pronta da servire",
+    "fr": "Sauce teriyaki, prête à servir",
+    "es": "Salsa teriyaki, lista para servir",
+    "de": "Teriyakisauce, servierfertig",
+    "pt": "Molho teriyaki, pronto para servir"
+  },
+  "11042": {
+    "it": "Salsa teriyaki, pronta da servire, a ridotto contenuto di sodio",
+    "fr": "Sauce teriyaki, prête à servir, à teneur réduite en sodium",
+    "es": "Salsa teriyaki, lista para servir, con contenido reducido de sodio",
+    "de": "Teriyakisauce, servierfertig, natriumreduziert",
+    "pt": "Molho teriyaki, pronto para servir, com teor reduzido de sódio"
+  },
+  "11043": {
+    "it": "Salsa chili al pomodoro, in bottiglia, con sale",
+    "fr": "Sauce chili à la tomate, en bouteille, avec sel",
+    "es": "Salsa de chile con tomate, embotellada, con sal",
+    "de": "Tomaten-Chilisauce, in Flaschen, mit Salz",
+    "pt": "Molho de tomate com pimenta chili, engarrafado, com sal"
+  },
+  "11044": {
+    "it": "Salsa bianca, fluida, preparata secondo ricetta, con burro",
+    "fr": "Sauce blanche, fluide, préparée selon une recette, avec beurre",
+    "es": "Salsa blanca, ligera, preparada según receta, con mantequilla",
+    "de": "Weiße Sauce, dünnflüssig, nach Rezept zubereitet, mit Butter",
+    "pt": "Molho branco, fino, preparado conforme receita, com manteiga"
+  },
+  "11045": {
+    "it": "Salsa Worcestershire",
+    "fr": "Sauce Worcestershire",
+    "es": "Salsa Worcestershire",
+    "de": "Worcestershiresauce",
+    "pt": "Molho Worcestershire"
+  },
+  "11046": {
+    "it": "Crauti",
+    "fr": "Choucroute",
+    "es": "Chucrut",
+    "de": "Sauerkraut",
+    "pt": "Chucrute"
+  },
+  "11047": {
+    "it": "Crauti, in scatola, solidi e liquidi",
+    "fr": "Choucroute, en conserve, solides et liquides",
+    "es": "Chucrut, en conserva, sólidos y líquidos",
+    "de": "Sauerkraut, aus der Dose, feste und flüssige Bestandteile",
+    "pt": "Chucrute, enlatado, sólidos e líquidos"
+  },
+  "11048": {
+    "it": "Salsiccia e noodles con salsa alla panna o bianca",
+    "fr": "Saucisse et nouilles avec sauce à la crème ou blanche",
+    "es": "Salchicha y fideos con salsa de crema o blanca",
+    "de": "Wurst und Nudeln mit Sahne- oder weißer Sauce",
+    "pt": "Linguiça e macarrão com molho branco ou cremoso"
+  },
+  "11049": {
+    "it": "Salsiccia e peperoni, senza salsa",
+    "fr": "Saucisse et poivrons, sans sauce",
+    "es": "Salchicha y pimientos, sin salsa",
+    "de": "Wurst und Paprika, ohne Sauce",
+    "pt": "Linguiça e pimentões, sem molho"
+  },
+  "11050": {
+    "it": "Salsiccia e riso con salsa al formaggio",
+    "fr": "Saucisse et riz avec sauce au fromage",
+    "es": "Salchicha y arroz con salsa de queso",
+    "de": "Wurst und Reis mit Käsesauce",
+    "pt": "Linguiça e arroz com molho de queijo"
+  },
+  "11051": {
+    "it": "Salsiccia e riso con salsa ai funghi",
+    "fr": "Saucisse et riz avec sauce aux champignons",
+    "es": "Salchicha y arroz con salsa de champiñones",
+    "de": "Wurst und Reis mit Pilzsauce",
+    "pt": "Linguiça e arroz com molho de cogumelos"
+  },
+  "11052": {
+    "it": "Salsiccia e riso con salsa a base di pomodoro",
+    "fr": "Saucisse et riz avec sauce à base de tomate",
+    "es": "Salchicha y arroz con salsa a base de tomate",
+    "de": "Wurst und Reis mit Tomatensauce",
+    "pt": "Linguiça e arroz com molho à base de tomate"
+  },
+  "11053": {
+    "it": "Salsiccia e verdure, incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, salsa a base di pomodoro",
+    "fr": "Saucisse et légumes, y compris carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, sauce à base de tomate",
+    "es": "Salchicha y verduras, incluidas zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, salsa a base de tomate",
+    "de": "Wurst und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, Tomatensauce",
+    "pt": "Linguiça e vegetais, incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, molho à base de tomate"
+  },
+  "11054": {
+    "it": "Salsiccia e verdure, escluse carote, broccoli e verdure a foglia verde scuro; senza patate, salsa a base di pomodoro",
+    "fr": "Saucisse et légumes, à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, sauce à base de tomate",
+    "es": "Salchicha y verduras, excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, salsa a base de tomate",
+    "de": "Wurst und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, Tomatensauce",
+    "pt": "Linguiça e vegetais, excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, molho à base de tomate"
+  },
+  "11055": {
+    "it": "Panino con salsiccia e biscuit",
+    "fr": "Sandwich à la saucisse et biscuit",
+    "es": "Sándwich de salchicha con biscuit",
+    "de": "Wurst-Biscuit-Sandwich",
+    "pt": "Sanduíche de linguiça com biscuit"
+  },
+  "11056": {
+    "it": "Panino con salsiccia e biscuit, con formaggio",
+    "fr": "Sandwich à la saucisse et biscuit, avec fromage",
+    "es": "Sándwich de salchicha con biscuit, con queso",
+    "de": "Wurst-Biscuit-Sandwich, mit Käse",
+    "pt": "Sanduíche de linguiça com biscuit, com queijo"
+  },
+  "11057": {
+    "it": "Panino con salsiccia e muffin inglese",
+    "fr": "Sandwich à la saucisse et muffin anglais",
+    "es": "Sándwich de salchicha con muffin inglés",
+    "de": "Wurst-Sandwich mit English Muffin",
+    "pt": "Sanduíche de linguiça com muffin inglês"
+  },
+  "11058": {
+    "it": "Sugo alla salsiccia",
+    "fr": "Sauce à la saucisse",
+    "es": "Salsa de salchicha",
+    "de": "Wurstsauce",
+    "pt": "Molho de linguiça"
+  },
+  "11059": {
+    "it": "Panino con salsiccia e pancake",
+    "fr": "Sandwich à la saucisse et pancake",
+    "es": "Sándwich de salchicha con tortita",
+    "de": "Wurst-Pfannkuchen-Sandwich",
+    "pt": "Sanduíche de linguiça com panqueca"
+  },
+  "11060": {
+    "it": "Salsiccia con salsa a base di pomodoro",
+    "fr": "Saucisse avec sauce à base de tomate",
+    "es": "Salchicha con salsa a base de tomate",
+    "de": "Wurst mit Tomatensauce",
+    "pt": "Linguiça com molho à base de tomate"
+  },
+  "11061": {
+    "it": "Salsiccia di manzo, stagionata, cotta, affumicata",
+    "fr": "Saucisse de bœuf, salée, cuite, fumée",
+    "es": "Salchicha de res, curada, cocida, ahumada",
+    "de": "Rinderwurst, gepökelt, gegart, geräuchert",
+    "pt": "Linguiça de carne bovina, curada, cozida, defumada"
+  },
+  "11062": {
+    "it": "Salsiccia di manzo, fresca, cotta",
+    "fr": "Saucisse de bœuf, fraîche, cuite",
+    "es": "Salchicha de res, fresca, cocida",
+    "de": "Rinderwurst, frisch, gegart",
+    "pt": "Linguiça de carne bovina, fresca, cozida"
+  },
+  "11063": {
+    "it": "Salsiccia Berliner, maiale e manzo",
+    "fr": "Saucisse Berliner, porc et bœuf",
+    "es": "Salchicha Berliner, cerdo y res",
+    "de": "Berliner Wurst, Schwein und Rind",
+    "pt": "Linguiça Berliner, porco e carne bovina"
+  },
+  "11064": {
+    "it": "Salsiccia da colazione di manzo, precotta, non preparata",
+    "fr": "Saucisse de petit-déjeuner au bœuf, précuite, non préparée",
+    "es": "Salchicha de desayuno de res, precocida, sin preparar",
+    "de": "Frühstückswurst aus Rindfleisch, vorgegart, unzubereitet",
+    "pt": "Linguiça de café da manhã de carne bovina, pré-cozida, não preparada"
+  },
+  "11065": {
+    "it": "Salsiccia di pollo o tacchino, stile italiano, a ridotto contenuto di sodio",
+    "fr": "Saucisse de poulet ou de dinde, à l'italienne, à teneur réduite en sodium",
+    "es": "Salchicha de pollo o pavo, estilo italiano, con contenido reducido de sodio",
+    "de": "Hähnchen- oder Putenwurst, italienische Art, natriumreduziert",
+    "pt": "Linguiça de frango ou peru, estilo italiano, com teor reduzido de sódio"
+  },
+  "11066": {
+    "it": "Salsiccia di pollo, manzo e maiale, senza budello, affumicata",
+    "fr": "Saucisse de poulet, de bœuf et de porc, sans boyau, fumée",
+    "es": "Salchicha de pollo, res y cerdo, sin tripa, ahumada",
+    "de": "Wurst aus Hähnchen, Rind und Schwein, ohne Darm, geräuchert",
+    "pt": "Linguiça de frango, carne bovina e porco, sem tripa, defumada"
+  },
+  "11067": {
+    "it": "Biscuit da colazione con salsiccia, uovo e formaggio",
+    "fr": "Biscuit du petit-déjeuner avec saucisse, œuf et fromage",
+    "es": "Biscuit de desayuno con salchicha, huevo y queso",
+    "de": "Frühstücks-Biscuit mit Wurst, Ei und Käse",
+    "pt": "Biscuit de café da manhã com linguiça, ovo e queijo"
+  },
+  "11068": {
+    "it": "Salsiccia italiana di maiale, delicata, cotta, fritta in padella",
+    "fr": "Saucisse italienne de porc, douce, cuite, poêlée",
+    "es": "Salchicha italiana de cerdo, suave, cocida, frita en sartén",
+    "de": "Italienische Schweinswurst, mild, gegart, in der Pfanne gebraten",
+    "pt": "Linguiça italiana de porco, suave, cozida, frita na frigideira"
+  },
+  "11069": {
+    "it": "Salsiccia italiana di maiale, delicata, cruda",
+    "fr": "Saucisse italienne de porc, douce, crue",
+    "es": "Salchicha italiana de cerdo, suave, cruda",
+    "de": "Italienische Schweinswurst, mild, roh",
+    "pt": "Linguiça italiana de porco, suave, crua"
+  },
+  "11070": {
+    "it": "Salsiccia italiana, dolce, in budello",
+    "fr": "Saucisse italienne, douce, en liens",
+    "es": "Salchicha italiana, dulce, en eslabones",
+    "de": "Italienische Wurst, süß, als Würstchen",
+    "pt": "Linguiça italiana, doce, em gomos"
+  },
+  "11071": {
+    "it": "Salsiccia italiana di tacchino, affumicata",
+    "fr": "Saucisse italienne de dinde, fumée",
+    "es": "Salchicha italiana de pavo, ahumada",
+    "de": "Italienische Putenwurst, geräuchert",
+    "pt": "Linguiça italiana de peru, defumada"
+  },
+  "11072": {
+    "it": "Salsiccia senza carne",
+    "fr": "Saucisse sans viande",
+    "es": "Salchicha sin carne",
+    "de": "Fleischlose Wurst",
+    "pt": "Linguiça sem carne"
+  },
+  "11073": {
+    "it": "Salsiccia New England, maiale e manzo",
+    "fr": "Saucisse de marque New England, porc et bœuf",
+    "es": "Salchicha de marca New England, cerdo y res",
+    "de": "Wurst der Marke New England, Schwein und Rind",
+    "pt": "Linguiça da marca New England, porco e carne bovina"
+  },
+  "11074": {
+    "it": "Salsiccia, non ulteriormente specificata",
+    "fr": "Saucisse, non précisée",
+    "es": "Salchicha, no especificada",
+    "de": "Wurst, nicht näher bezeichnet",
+    "pt": "Linguiça, não especificada"
+  },
+  "11075": {
+    "it": "Salsiccia, noodles e verdure escluse carote, broccoli e verdure a foglia verde scuro; salsa a base di pomodoro",
+    "fr": "Saucisse, nouilles et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sauce à base de tomate",
+    "es": "Salchicha, fideos y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; salsa a base de tomate",
+    "de": "Wurst, Nudeln und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; Tomatensauce",
+    "pt": "Linguiça, macarrão e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; molho à base de tomate"
+  },
+  "11076": {
+    "it": "Salsiccia, noodles e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; salsa a base di pomodoro",
+    "fr": "Saucisse, nouilles et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sauce à base de tomate",
+    "es": "Salchicha, fideos y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; salsa a base de tomate",
+    "de": "Wurst, Nudeln und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; Tomatensauce",
+    "pt": "Linguiça, macarrão e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; molho à base de tomate"
+  },
+  "11077": {
+    "it": "Salsiccia polacca, manzo e pollo, piccante",
+    "fr": "Saucisse polonaise, bœuf et poulet, piquante",
+    "es": "Salchicha polaca, res y pollo, picante",
+    "de": "Polnische Wurst, Rind und Hähnchen, scharf",
+    "pt": "Linguiça polonesa, carne bovina e frango, picante"
+  },
+  "11078": {
+    "it": "Salsiccia polacca, maiale e manzo, affumicata",
+    "fr": "Saucisse polonaise, porc et bœuf, fumée",
+    "es": "Salchicha polaca, cerdo y res, ahumada",
+    "de": "Polnische Wurst, Schwein und Rind, geräuchert",
+    "pt": "Linguiça polonesa, porco e carne bovina, defumada"
+  },
+  "11079": {
+    "it": "Salsiccia di maiale e manzo, fresca, cotta",
+    "fr": "Saucisse de porc et de bœuf, fraîche, cuite",
+    "es": "Salchicha de cerdo y res, fresca, cocida",
+    "de": "Wurst aus Schwein und Rind, frisch, gegart",
+    "pt": "Linguiça de porco e carne bovina, fresca, cozida"
+  },
+  "11080": {
+    "it": "Salsiccia di maiale e manzo, con formaggio cheddar, affumicata",
+    "fr": "Saucisse de porc et de bœuf, avec cheddar, fumée",
+    "es": "Salchicha de cerdo y res, con queso cheddar, ahumada",
+    "de": "Wurst aus Schwein und Rind, mit Cheddar, geräuchert",
+    "pt": "Linguiça de porco e carne bovina, com queijo cheddar, defumada"
+  },
+  "11081": {
+    "it": "Salsiccia di maiale e tacchino, precotta",
+    "fr": "Saucisse de porc et de dinde, précuite",
+    "es": "Salchicha de cerdo y pavo, precocida",
+    "de": "Wurst aus Schwein und Pute, vorgegart",
+    "pt": "Linguiça de porco e peru, pré-cozida"
+  },
+  "11082": {
+    "it": "Salsiccia di maiale, chorizo, in budello o macinata, cotta, fritta in padella",
+    "fr": "Saucisse de porc, chorizo, en boyau ou hachée, cuite, poêlée",
+    "es": "Salchicha de cerdo, chorizo, en eslabón o molida, cocida, frita en sartén",
+    "de": "Schweinswurst, Chorizo, als Würstchen oder Hack, gegart, in der Pfanne gebraten",
+    "pt": "Linguiça de porco, chorizo, em gomo ou moída, cozida, frita na frigideira"
+  },
+  "11083": {
+    "it": "Salsiccia di maiale, chorizo, in budello o macinata, cruda",
+    "fr": "Saucisse de porc, chorizo, en boyau ou hachée, crue",
+    "es": "Salchicha de cerdo, chorizo, en eslabón o molida, cruda",
+    "de": "Schweinswurst, Chorizo, als Würstchen oder Hack, roh",
+    "pt": "Linguiça de porco, chorizo, em gomo ou moída, crua"
+  },
+  "11084": {
+    "it": "Salsiccia di tacchino, maiale e manzo, a ridotto contenuto di sodio",
+    "fr": "Saucisse de dinde, de porc et de bœuf, à teneur réduite en sodium",
+    "es": "Salchicha de pavo, cerdo y res, con contenido reducido de sodio",
+    "de": "Wurst aus Pute, Schwein und Rind, natriumreduziert",
+    "pt": "Linguiça de peru, porco e carne bovina, com teor reduzido de sódio"
+  },
+  "11085": {
+    "it": "Salsiccia, patate e verdure escluse carote, broccoli e verdure a foglia verde scuro; sugo",
+    "fr": "Saucisse, pommes de terre et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sauce brune",
+    "es": "Salchicha, papas y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; salsa de carne",
+    "de": "Wurst, Kartoffeln und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; Bratensauce",
+    "pt": "Linguiça, batatas e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; molho de carne"
+  },
+  "11086": {
+    "it": "Salsiccia, patate e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; sugo",
+    "fr": "Saucisse, pommes de terre et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sauce brune",
+    "es": "Salchicha, papas y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; salsa de carne",
+    "de": "Wurst, Kartoffeln und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; Bratensauce",
+    "pt": "Linguiça, batatas e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; molho de carne"
+  },
+  "11087": {
+    "it": "Salsiccia affumicata in budello, di maiale",
+    "fr": "Saucisse fumée en boyau, de porc",
+    "es": "Salchicha ahumada en eslabón, de cerdo",
+    "de": "Geräucherte Schweinswurst im Darm",
+    "pt": "Linguiça defumada em gomo, de porco"
+  },
+  "11088": {
+    "it": "Salsiccia affumicata in budello, di maiale e manzo",
+    "fr": "Saucisse fumée en boyau, de porc et de bœuf",
+    "es": "Salchicha ahumada en eslabón, de cerdo y res",
+    "de": "Geräucherte Wurst im Darm, Schwein und Rind",
+    "pt": "Linguiça defumada em gomo, de porco e carne bovina"
+  },
+  "11089": {
+    "it": "Salsiccia affumicata in budello, di maiale e manzo (con latte scremato in polvere senza grassi aggiunto)",
+    "fr": "Saucisse fumée en boyau, de porc et de bœuf (avec ajout de lait écrémé en poudre sans matières grasses)",
+    "es": "Salchicha ahumada en eslabón, de cerdo y res (con leche descremada en polvo sin grasa añadida)",
+    "de": "Geräucherte Wurst im Darm, Schwein und Rind (mit Zusatz von fettfreiem Magermilchpulver)",
+    "pt": "Linguiça defumada em gomo, de porco e carne bovina (com adição de leite em pó desnatado sem gordura)"
+  },
+  "11090": {
+    "it": "Salsiccia estiva, maiale e manzo, bastoncini, con formaggio cheddar",
+    "fr": "Saucisse d'été, porc et bœuf, bâtonnets, avec cheddar",
+    "es": "Salchicha de verano, cerdo y res, en palitos, con queso cheddar",
+    "de": "Sommerwurst, Schwein und Rind, Sticks, mit Cheddar",
+    "pt": "Linguiça de verão, porco e carne bovina, em palitos, com queijo cheddar"
+  },
+  "11091": {
+    "it": "Salsiccia di tacchino e maiale, fresca, sfusa, polpetta o in budello, cotta",
+    "fr": "Saucisse de dinde et de porc, fraîche, en vrac, galette ou en boyau, cuite",
+    "es": "Salchicha de pavo y cerdo, fresca, a granel, en tortita o eslabón, cocida",
+    "de": "Puten- und Schweinswurst, frisch, lose, als Patty oder Würstchen, gegart",
+    "pt": "Linguiça de peru e porco, fresca, a granel, em hambúrguer ou gomo, cozida"
+  },
+  "11092": {
+    "it": "Salsiccia di tacchino, da colazione, in budello, delicata, cruda",
+    "fr": "Saucisse de dinde pour le petit-déjeuner, en boyau, douce, crue",
+    "es": "Salchicha de pavo para desayuno, en eslabón, suave, cruda",
+    "de": "Puten-Frühstückswurst, als Würstchen, mild, roh",
+    "pt": "Linguiça de peru para café da manhã, em gomo, suave, crua"
+  },
+  "11093": {
+    "it": "Salsiccia di tacchino, fresca, cotta",
+    "fr": "Saucisse de dinde, fraîche, cuite",
+    "es": "Salchicha de pavo, fresca, cocida",
+    "de": "Putenwurst, frisch, gegart",
+    "pt": "Linguiça de peru, fresca, cozida"
+  },
+  "11094": {
+    "it": "Salsiccia di tacchino, fresca, cruda",
+    "fr": "Saucisse de dinde, fraîche, crue",
+    "es": "Salchicha de pavo, fresca, cruda",
+    "de": "Putenwurst, frisch, roh",
+    "pt": "Linguiça de peru, fresca, crua"
+  },
+  "11095": {
+    "it": "Salsiccia di tacchino, piccante, affumicata",
+    "fr": "Saucisse de dinde, piquante, fumée",
+    "es": "Salchicha de pavo, picante, ahumada",
+    "de": "Putenwurst, scharf, geräuchert",
+    "pt": "Linguiça de peru, picante, defumada"
+  },
+  "11096": {
+    "it": "Salsiccia di tacchino, maiale e manzo, a basso contenuto di grassi, affumicata",
+    "fr": "Saucisse de dinde, de porc et de bœuf, pauvre en matières grasses, fumée",
+    "es": "Salchicha de pavo, cerdo y res, baja en grasa, ahumada",
+    "de": "Wurst aus Pute, Schwein und Rind, fettarm, geräuchert",
+    "pt": "Linguiça de peru, porco e carne bovina, com baixo teor de gordura, defumada"
+  },
+  "11097": {
+    "it": "Salsiccia di tacchino, a ridotto contenuto di grassi, brown-and-serve, cotta",
+    "fr": "Saucisse de dinde, à teneur réduite en matières grasses, brown-and-serve, cuite",
+    "es": "Salchicha de pavo, reducida en grasa, brown-and-serve, cocida",
+    "de": "Putenwurst, fettreduziert, Brown-and-Serve, gegart",
+    "pt": "Linguiça de peru, com teor reduzido de gordura, brown-and-serve, cozida"
+  },
+  "11098": {
+    "it": "Salsiccia Vienna, in scatola, pollo, manzo e maiale",
+    "fr": "Saucisse de Vienne, en conserve, poulet, bœuf et porc",
+    "es": "Salchicha tipo Viena, en conserva, pollo, res y cerdo",
+    "de": "Wiener Würstchen, aus der Dose, Hähnchen, Rind und Schwein",
+    "pt": "Salsicha tipo Viena, enlatada, frango, carne bovina e porco"
+  },
+  "11099": {
+    "it": "Capesante, al forno o alla griglia",
+    "fr": "Pétoncles, cuits au four ou grillés",
+    "es": "Vieiras, al horno o a la parrilla",
+    "de": "Jakobsmuscheln, gebacken oder gegrillt",
+    "pt": "Vieiras, assadas no forno ou grelhadas"
+  },
+  "11100": {
+    "it": "Capesante di baia, patagoniche, surgelate, pescate in natura",
+    "fr": "Pétoncles de baie, de Patagonie, surgelés, pêchés à l'état sauvage",
+    "es": "Vieiras de bahía, patagónicas, congeladas, capturadas en estado silvestre",
+    "de": "Patagonische Bay-Jakobsmuscheln, tiefgekühlt, wild gefangen",
+    "pt": "Vieiras-da-baía patagônicas, congeladas, capturadas na natureza"
+  },
+  "11101": {
+    "it": "Capesante, fritte",
+    "fr": "Pétoncles, frits",
+    "es": "Vieiras, fritas",
+    "de": "Jakobsmuscheln, frittiert",
+    "pt": "Vieiras, fritas"
+  },
+  "11102": {
+    "it": "Capesante, alla griglia",
+    "fr": "Pétoncles, grillés",
+    "es": "Vieiras, a la parrilla",
+    "de": "Jakobsmuscheln, gegrillt",
+    "pt": "Vieiras, grelhadas"
+  },
+  "11103": {
+    "it": "Capesante di mare, surgelate, pescate in natura",
+    "fr": "Pétoncles de mer, surgelés, pêchés à l'état sauvage",
+    "es": "Vieiras de mar, congeladas, capturadas en estado silvestre",
+    "de": "Meeres-Jakobsmuscheln, tiefgekühlt, wild gefangen",
+    "pt": "Vieiras-do-mar, congeladas, capturadas na natureza"
+  },
+  "11104": {
+    "it": "Capesante, al vapore o bollite",
+    "fr": "Pétoncles, cuits à la vapeur ou bouillis",
+    "es": "Vieiras, al vapor o hervidas",
+    "de": "Jakobsmuscheln, gedämpft oder gekocht",
+    "pt": "Vieiras, cozidas no vapor ou fervidas"
+  },
+  "11105": {
+    "it": "Schar, Gluten-Free, panini bianchi classici",
+    "fr": "Schar, Gluten-Free, petits pains blancs classiques",
+    "es": "Schar, Gluten-Free, panecillos blancos clásicos",
+    "de": "Schar, Gluten-Free, klassische helle Brötchen",
+    "pt": "Schar, Gluten-Free, pãezinhos brancos clássicos"
+  },
+  "11106": {
+    "it": "Schar, Gluten-Free, Wheat-Free, pane bianco classico",
+    "fr": "Schar, Gluten-Free, Wheat-Free, pain blanc classique",
+    "es": "Schar, Gluten-Free, Wheat-Free, pan blanco clásico",
+    "de": "Schar, Gluten-Free, Wheat-Free, klassisches Weißbrot",
+    "pt": "Schar, Gluten-Free, Wheat-Free, pão branco clássico"
+  },
+  "11107": {
+    "it": "SCHIFF, TIGER'S MILK BAR",
+    "fr": "SCHIFF, TIGER'S MILK BAR",
+    "es": "SCHIFF, TIGER'S MILK BAR",
+    "de": "SCHIFF, TIGER'S MILK BAR",
+    "pt": "SCHIFF, TIGER'S MILK BAR"
+  },
+  "11108": {
+    "it": "Mensa scolastica, nuggets di pollo, impanati con cereali integrali",
+    "fr": "Cantine scolaire, nuggets de poulet, panés aux céréales complètes",
+    "es": "Comedor escolar, nuggets de pollo, empanizados con cereales integrales",
+    "de": "Schulverpflegung, Hähnchen-Nuggets, mit Vollkorn paniert",
+    "pt": "Merenda escolar, nuggets de frango, empanados com grãos integrais"
+  },
+  "11109": {
+    "it": "Mensa scolastica, burger di pollo, impanato con cereali integrali",
+    "fr": "Cantine scolaire, galette de poulet, panée aux céréales complètes",
+    "es": "Comedor escolar, hamburguesa de pollo, empanizada con cereales integrales",
+    "de": "Schulverpflegung, Hähnchen-Patty, mit Vollkorn paniert",
+    "pt": "Merenda escolar, hambúrguer de frango, empanado com grãos integrais"
+  },
+  "11110": {
+    "it": "Mensa scolastica, pizza, BIG DADDY'S LS 16\", bordo arrotolato, 51% cereali integrali, al formaggio, surgelata",
+    "fr": "Cantine scolaire, pizza, BIG DADDY'S LS 16\", bord roulé, 51 % céréales complètes, au fromage, surgelée",
+    "es": "Comedor escolar, pizza, BIG DADDY'S LS 16\", borde enrollado, 51 % cereales integrales, de queso, congelada",
+    "de": "Schulverpflegung, Pizza, BIG DADDY'S LS 16\", gerollter Rand, 51 % Vollkorn, Käse, tiefgekühlt",
+    "pt": "Merenda escolar, pizza, BIG DADDY'S LS 16\", borda enrolada, 51% grãos integrais, queijo, congelada"
+  },
+  "11111": {
+    "it": "Mensa scolastica, pizza, BIG DADDY'S LS 16\", bordo arrotolato, 51% cereali integrali, al tacchino pepperoni, surgelata",
+    "fr": "Cantine scolaire, pizza, BIG DADDY'S LS 16\", bord roulé, 51 % céréales complètes, au pepperoni de dinde, surgelée",
+    "es": "Comedor escolar, pizza, BIG DADDY'S LS 16\", borde enrollado, 51 % cereales integrales, pepperoni de pavo, congelada",
+    "de": "Schulverpflegung, Pizza, BIG DADDY'S LS 16\", gerollter Rand, 51 % Vollkorn, Puten-Pepperoni, tiefgekühlt",
+    "pt": "Merenda escolar, pizza, BIG DADDY'S LS 16\", borda enrolada, 51% grãos integrais, pepperoni de peru, congelada"
+  },
+  "11112": {
+    "it": "Mensa scolastica, pizza, farcitura al formaggio, crosta spessa, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture au fromage, pâte épaisse, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de queso, masa gruesa, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Käsebelag, dicker Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de queijo, massa grossa, integral, congelada, cozida"
+  },
+  "11113": {
+    "it": "Mensa scolastica, pizza, farcitura al formaggio, crosta sottile, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture au fromage, pâte fine, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de queso, masa fina, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Käsebelag, dünner Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de queijo, massa fina, integral, congelada, cozida"
+  },
+  "11114": {
+    "it": "Mensa scolastica, pizza, farcitura al pepperoni, crosta spessa, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture au pepperoni, pâte épaisse, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de pepperoni, masa gruesa, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Pepperoni-Belag, dicker Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de pepperoni, massa grossa, integral, congelada, cozida"
+  },
+  "11115": {
+    "it": "Mensa scolastica, pizza, farcitura al pepperoni, crosta sottile, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture au pepperoni, pâte fine, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de pepperoni, masa fina, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Pepperoni-Belag, dünner Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de pepperoni, massa fina, integral, congelada, cozida"
+  },
+  "11116": {
+    "it": "Mensa scolastica, pizza, farcitura alla salsiccia, crosta spessa, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture à la saucisse, pâte épaisse, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de salchicha, masa gruesa, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Wurstbelag, dicker Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de linguiça, massa grossa, integral, congelada, cozida"
+  },
+  "11117": {
+    "it": "Mensa scolastica, pizza, farcitura alla salsiccia, crosta sottile, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture à la saucisse, pâte fine, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de salchicha, masa fina, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Wurstbelag, dünner Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de linguiça, massa fina, integral, congelada, cozida"
+  },
+  "11118": {
+    "it": "Mensa scolastica, pizza, TONY'S Breakfast Pizza Sausage, surgelata",
+    "fr": "Cantine scolaire, pizza, TONY'S Breakfast Pizza Sausage, surgelée",
+    "es": "Comedor escolar, pizza, TONY'S Breakfast Pizza Sausage, congelada",
+    "de": "Schulverpflegung, Pizza, TONY'S Breakfast Pizza Sausage, tiefgekühlt",
+    "pt": "Merenda escolar, pizza, TONY'S Breakfast Pizza Sausage, congelada"
+  },
+  "11119": {
+    "it": "Mensa scolastica, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, surgelata",
+    "fr": "Cantine scolaire, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, surgelée",
+    "es": "Comedor escolar, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, congelada",
+    "de": "Schulverpflegung, Pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, tiefgekühlt",
+    "pt": "Merenda escolar, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, congelada"
+  },
+  "11120": {
+    "it": "Mensa scolastica, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese, surgelata",
+    "fr": "Cantine scolaire, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese, surgelée",
+    "es": "Comedor escolar, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese, congelada",
+    "de": "Schulverpflegung, Pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese, tiefgekühlt",
+    "pt": "Merenda escolar, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese, congelada"
+  },
+  "11121": {
+    "it": "Scone",
+    "fr": "Scone",
+    "es": "Scone",
+    "de": "Scone",
+    "pt": "Scone"
+  },
+  "11122": {
+    "it": "Scone, con frutta",
+    "fr": "Scone, aux fruits",
+    "es": "Scone, con fruta",
+    "de": "Scone, mit Früchten",
+    "pt": "Scone, com frutas"
+  },
+  "11123": {
+    "it": "Scotch whisky",
+    "fr": "Scotch",
+    "es": "Scotch",
+    "de": "Scotch Whisky",
+    "pt": "Uísque escocês"
+  },
+  "11124": {
+    "it": "Scrapple, cotto",
+    "fr": "Scrapple, cuit",
+    "es": "Scrapple, cocido",
+    "de": "Scrapple, gegart",
+    "pt": "Scrapple, cozido"
+  },
+  "11125": {
+    "it": "Scrapple, di maiale",
+    "fr": "Scrapple, au porc",
+    "es": "Scrapple, de cerdo",
+    "de": "Scrapple, Schwein",
+    "pt": "Scrapple, de porco"
+  },
+  "11126": {
+    "it": "Screwdriver",
+    "fr": "Screwdriver",
+    "es": "Screwdriver",
+    "de": "Screwdriver",
+    "pt": "Screwdriver"
+  },
+  "11127": {
+    "it": "Spigola cilena, surgelata, pescata in natura",
+    "fr": "Bar chilien, surgelé, pêché à l'état sauvage",
+    "es": "Lubina chilena, congelada, capturada en estado silvestre",
+    "de": "Chilenischer Wolfsbarsch, tiefgekühlt, wild gefangen",
+    "pt": "Robalo-chileno, congelado, capturado na natureza"
+  },
+  "11128": {
+    "it": "Cetriolo di mare, yane (popolazioni native dell'Alaska)",
+    "fr": "Concombre de mer, yane (peuples autochtones d'Alaska)",
+    "es": "Pepino de mar, yane (pueblos nativos de Alaska)",
+    "de": "Seegurke, Yane (indigene Bevölkerung Alaskas)",
+    "pt": "Pepino-do-mar, yane (povos nativos do Alasca)"
+  },
+  "11129": {
+    "it": "Leone marino di Steller, grasso (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, graisse (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, grasa (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Fett (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, gordura (povos nativos do Alasca)"
+  },
+  "11130": {
+    "it": "Leone marino di Steller, cuore (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, cœur (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, corazón (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Herz (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, coração (povos nativos do Alasca)"
+  },
+  "11131": {
+    "it": "Leone marino di Steller, rene (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, rein (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, riñón (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Niere (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, rim (povos nativos do Alasca)"
+  },
+  "11132": {
+    "it": "Leone marino di Steller, fegato (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, foie (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, hígado (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Leber (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, fígado (povos nativos do Alasca)"
+  },
+  "11133": {
+    "it": "Leone marino di Steller, carne (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, viande (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, carne (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Fleisch (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, carne (povos nativos do Alasca)"
+  },
+  "11134": {
+    "it": "Leone marino di Steller, carne con grasso (popolazioni native dell'Alaska)",
+    "fr": "Otarie de Steller, viande avec graisse (peuples autochtones d'Alaska)",
+    "es": "León marino de Steller, carne con grasa (pueblos nativos de Alaska)",
+    "de": "Stellerscher Seelöwe, Fleisch mit Fett (indigene Bevölkerung Alaskas)",
+    "pt": "Leão-marinho-de-Steller, carne com gordura (povos nativos do Alasca)"
+  },
+  "11135": {
+    "it": "Seabreeze",
+    "fr": "Seabreeze",
+    "es": "Seabreeze",
+    "de": "Seabreeze",
+    "pt": "Seabreeze"
+  },
+  "11136": {
+    "it": "Salsa per intingere ai frutti di mare",
+    "fr": "Sauce à tremper aux fruits de mer",
+    "es": "Dip de mariscos",
+    "de": "Meeresfrüchte-Dip",
+    "pt": "Molho para petiscar de frutos do mar"
+  },
+  "11137": {
+    "it": "Insalata mista di mare con frutti di mare, lattuga, uova, pomodoro e/o carote, altre verdure, senza condimento",
+    "fr": "Salade composée de fruits de mer avec fruits de mer, laitue, œufs, tomate et/ou carottes, autres légumes, sans sauce",
+    "es": "Ensalada de mariscos con mariscos, lechuga, huevos, tomate y/o zanahorias, otras verduras, sin aderezo",
+    "de": "Meeresfrüchte-Gartensalat mit Meeresfrüchten, Salat, Eiern, Tomaten und/oder Karotten, anderem Gemüse, ohne Dressing",
+    "pt": "Salada de frutos do mar com frutos do mar, alface, ovos, tomate e/ou cenouras, outros vegetais, sem molho"
+  },
+  "11138": {
+    "it": "Insalata mista di mare con frutti di mare, lattuga, uova, verdure escluse pomodoro e carote, senza condimento",
+    "fr": "Salade composée de fruits de mer avec fruits de mer, laitue, œufs, légumes à l'exclusion des tomates et carottes, sans sauce",
+    "es": "Ensalada de mariscos con mariscos, lechuga, huevos, verduras excepto tomate y zanahoria, sin aderezo",
+    "de": "Meeresfrüchte-Gartensalat mit Meeresfrüchten, Salat, Eiern, Gemüse ohne Tomaten und Karotten, ohne Dressing",
+    "pt": "Salada de frutos do mar com frutos do mar, alface, ovos, vegetais excluindo tomate e cenoura, sem molho"
+  },
+  "11139": {
+    "it": "Insalata mista di mare con frutti di mare, lattuga, pomodoro e/o carote, altre verdure, senza condimento",
+    "fr": "Salade composée de fruits de mer avec fruits de mer, laitue, tomate et/ou carottes, autres légumes, sans sauce",
+    "es": "Ensalada de mariscos con mariscos, lechuga, tomate y/o zanahorias, otras verduras, sin aderezo",
+    "de": "Meeresfrüchte-Gartensalat mit Meeresfrüchten, Salat, Tomaten und/oder Karotten, anderem Gemüse, ohne Dressing",
+    "pt": "Salada de frutos do mar com frutos do mar, alface, tomate e/ou cenouras, outros vegetais, sem molho"
+  },
+  "11140": {
+    "it": "Insalata mista di mare con frutti di mare, lattuga, verdure escluse pomodoro e carote, senza condimento",
+    "fr": "Salade composée de fruits de mer avec fruits de mer, laitue, légumes à l'exclusion des tomates et carottes, sans sauce",
+    "es": "Ensalada de mariscos con mariscos, lechuga, verduras excepto tomate y zanahoria, sin aderezo",
+    "de": "Meeresfrüchte-Gartensalat mit Meeresfrüchten, Salat, Gemüse ohne Tomaten und Karotten, ohne Dressing",
+    "pt": "Salada de frutos do mar com frutos do mar, alface, vegetais excluindo tomate e cenoura, sem molho"
+  },
+  "11141": {
+    "it": "Paella ai frutti di mare, stile portoricano",
+    "fr": "Paella aux fruits de mer, à la portoricaine",
+    "es": "Paella de mariscos, al estilo puertorriqueño",
+    "de": "Meeresfrüchte-Paella, puertoricanische Art",
+    "pt": "Paella de frutos do mar, ao estilo porto-riquenho"
+  },
+  "11142": {
+    "it": "Insalata di frutti di mare",
+    "fr": "Salade de fruits de mer",
+    "es": "Ensalada de mariscos",
+    "de": "Meeresfrüchtesalat",
+    "pt": "Salada de frutos do mar"
+  },
+  "11143": {
+    "it": "Panino con insalata di frutti di mare",
+    "fr": "Sandwich à la salade de fruits de mer",
+    "es": "Sándwich de ensalada de mariscos",
+    "de": "Sandwich mit Meeresfrüchtesalat",
+    "pt": "Sanduíche de salada de frutos do mar"
+  },
+  "11144": {
+    "it": "Salsa ai frutti di mare",
+    "fr": "Sauce aux fruits de mer",
+    "es": "Salsa de mariscos",
+    "de": "Meeresfrüchtesauce",
+    "pt": "Molho de frutos do mar"
+  },
+  "11145": {
+    "it": "Soufflé ai frutti di mare",
+    "fr": "Soufflé aux fruits de mer",
+    "es": "Soufflé de mariscos",
+    "de": "Meeresfrüchte-Soufflé",
+    "pt": "Suflê de frutos do mar"
+  },
+  "11146": {
+    "it": "Frutti di mare alla Thermidor",
+    "fr": "Fruits de mer à la thermidor",
+    "es": "Mariscos a la Thermidor",
+    "de": "Meeresfrüchte Thermidor",
+    "pt": "Frutos do mar à Thermidor"
+  },
+  "11147": {
+    "it": "Foca barbata (Oogruk), carne, essiccata (popolazioni native dell'Alaska)",
+    "fr": "Phoque barbu (Oogruk), viande, séchée (peuples autochtones d'Alaska)",
+    "es": "Foca barbuda (Oogruk), carne, seca (pueblos nativos de Alaska)",
+    "de": "Bartrobbe (Oogruk), Fleisch, getrocknet (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-barbuda (Oogruk), carne, seca (povos nativos do Alasca)"
+  },
+  "11148": {
+    "it": "Foca barbata (Oogruk), carne, essiccata, in olio (popolazioni native dell'Alaska)",
+    "fr": "Phoque barbu (Oogruk), viande, séchée, dans l'huile (peuples autochtones d'Alaska)",
+    "es": "Foca barbuda (Oogruk), carne, seca, en aceite (pueblos nativos de Alaska)",
+    "de": "Bartrobbe (Oogruk), Fleisch, getrocknet, in Öl (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-barbuda (Oogruk), carne, seca, em óleo (povos nativos do Alasca)"
+  },
+  "11149": {
+    "it": "Foca barbata (Oogruk), carne, parte inferiore, cruda (popolazioni native dell'Alaska)",
+    "fr": "Phoque barbu (Oogruk), viande, partie inférieure, crue (peuples autochtones d'Alaska)",
+    "es": "Foca barbuda (Oogruk), carne, cuadrante inferior, cruda (pueblos nativos de Alaska)",
+    "de": "Bartrobbe (Oogruk), Fleisch, unterer Quadrant, roh (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-barbuda (Oogruk), carne, quadrante inferior, crua (povos nativos do Alasca)"
+  },
+  "11150": {
+    "it": "Foca barbata (Oogruk), carne, parzialmente essiccata (popolazioni native dell'Alaska)",
+    "fr": "Phoque barbu (Oogruk), viande, partiellement séchée (peuples autochtones d'Alaska)",
+    "es": "Foca barbuda (Oogruk), carne, parcialmente seca (pueblos nativos de Alaska)",
+    "de": "Bartrobbe (Oogruk), Fleisch, teilweise getrocknet (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-barbuda (Oogruk), carne, parcialmente seca (povos nativos do Alasca)"
+  },
+  "11151": {
+    "it": "Foca barbata (Oogruk), carne, cruda (popolazioni native dell'Alaska)",
+    "fr": "Phoque barbu (Oogruk), viande, crue (peuples autochtones d'Alaska)",
+    "es": "Foca barbuda (Oogruk), carne, cruda (pueblos nativos de Alaska)",
+    "de": "Bartrobbe (Oogruk), Fleisch, roh (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-barbuda (Oogruk), carne, crua (povos nativos do Alasca)"
+  },
+  "11152": {
+    "it": "Foca dagli anelli, fegato (popolazioni native dell'Alaska)",
+    "fr": "Phoque annelé, foie (peuples autochtones d'Alaska)",
+    "es": "Foca anillada, hígado (pueblos nativos de Alaska)",
+    "de": "Ringelrobbe, Leber (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-anelada, fígado (povos nativos do Alasca)"
+  },
+  "11153": {
+    "it": "Foca dagli anelli, carne (popolazioni native dell'Alaska)",
+    "fr": "Phoque annelé, viande (peuples autochtones d'Alaska)",
+    "es": "Foca anillada, carne (pueblos nativos de Alaska)",
+    "de": "Ringelrobbe, Fleisch (indigene Bevölkerung Alaskas)",
+    "pt": "Foca-anelada, carne (povos nativos do Alasca)"
+  },
+  "11154": {
+    "it": "Miscela di condimenti secca, chili, originale",
+    "fr": "Mélange d'assaisonnement sec, chili, original",
+    "es": "Mezcla de condimentos seca, chili, original",
+    "de": "Trockene Gewürzmischung, Chili, Original",
+    "pt": "Mistura de temperos seca, chili, original"
+  },
+  "11155": {
+    "it": "Miscela di condimenti secca, sazón, coriandolo e annatto",
+    "fr": "Mélange d'assaisonnement sec, sazón, coriandre et rocou",
+    "es": "Mezcla de condimentos seca, sazón, cilantro y achiote",
+    "de": "Trockene Gewürzmischung, Sazón, Koriander und Annatto",
+    "pt": "Mistura de temperos seca, sazón, coentro e urucum"
+  },
+  "11156": {
+    "it": "Miscela di condimenti secca, taco, originale",
+    "fr": "Mélange d'assaisonnement sec, taco, original",
+    "es": "Mezcla de condimentos seca, taco, original",
+    "de": "Trockene Gewürzmischung, Taco, Original",
+    "pt": "Mistura de temperos seca, taco, original"
+  },
+  "11157": {
+    "it": "Alga marina, agar, essiccata",
+    "fr": "Algue marine, agar, séchée",
+    "es": "Alga marina, agar, seca",
+    "de": "Meeresalge, Agar, getrocknet",
+    "pt": "Alga marinha, ágar, seca"
+  },
+  "11158": {
+    "it": "Alga marina, agar, cruda",
+    "fr": "Algue marine, agar, crue",
+    "es": "Alga marina, agar, cruda",
+    "de": "Meeresalge, Agar, roh",
+    "pt": "Alga marinha, ágar, crua"
+  },
+  "11159": {
+    "it": "Alga marina, EMI-TSUNOMATA coltivata in Canada, secca",
+    "fr": "Algue marine, EMI-TSUNOMATA cultivée au Canada, sèche",
+    "es": "Alga marina, EMI-TSUNOMATA cultivada en Canadá, seca",
+    "de": "Meeresalge, EMI-TSUNOMATA, in Kanada angebaut, trocken",
+    "pt": "Alga marinha, EMI-TSUNOMATA cultivada no Canadá, seca"
+  },
+  "11160": {
+    "it": "Alga marina, EMI-TSUNOMATA coltivata in Canada, reidratata",
+    "fr": "Algue marine, EMI-TSUNOMATA cultivée au Canada, réhydratée",
+    "es": "Alga marina, EMI-TSUNOMATA cultivada en Canadá, rehidratada",
+    "de": "Meeresalge, EMI-TSUNOMATA, in Kanada angebaut, rehydriert",
+    "pt": "Alga marinha, EMI-TSUNOMATA cultivada no Canadá, reidratada"
+  },
+  "11161": {
+    "it": "Alghe marine, cotte, con grassi aggiunti",
+    "fr": "Algues marines, cuites, avec matières grasses ajoutées",
+    "es": "Algas marinas, cocidas, con grasa añadida",
+    "de": "Meeresalgen, gekocht, mit zugesetztem Fett",
+    "pt": "Algas marinhas, cozidas, com gordura adicionada"
+  },
+  "11162": {
+    "it": "Alghe marine, cotte, senza grassi aggiunti",
+    "fr": "Algues marines, cuites, sans matières grasses ajoutées",
+    "es": "Algas marinas, cocidas, sin grasa añadida",
+    "de": "Meeresalgen, gekocht, ohne zugesetztes Fett",
+    "pt": "Algas marinhas, cozidas, sem gordura adicionada"
+  },
+  "11163": {
+    "it": "Alghe marine, essiccate",
+    "fr": "Algues marines, séchées",
+    "es": "Algas marinas, secas",
+    "de": "Meeresalgen, getrocknet",
+    "pt": "Algas marinhas, secas"
+  },
+  "11164": {
+    "it": "Alga marina, muschio d'Irlanda, cruda",
+    "fr": "Algue marine, mousse d'Irlande, crue",
+    "es": "Alga marina, musgo irlandés, cruda",
+    "de": "Meeresalge, Irisches Moos, roh",
+    "pt": "Alga marinha, musgo-irlandês, crua"
+  },
+  "11165": {
+    "it": "Alga marina, kelp, cruda",
+    "fr": "Algue marine, kelp, crue",
+    "es": "Alga marina, kelp, cruda",
+    "de": "Meeresalge, Kelp, roh",
+    "pt": "Alga marinha, kelp, crua"
+  },
+  "11166": {
+    "it": "Alga marina, laver, cruda",
+    "fr": "Algue marine, laver, crue",
+    "es": "Alga marina, laver, cruda",
+    "de": "Meeresalge, Laver, roh",
+    "pt": "Alga marinha, laver, crua"
+  },
+  "11167": {
+    "it": "Alghe marine, in salamoia",
+    "fr": "Algues marines, marinées",
+    "es": "Algas marinas, encurtidas",
+    "de": "Meeresalgen, eingelegt",
+    "pt": "Algas marinhas, em conserva"
+  },
+  "11168": {
+    "it": "Alghe marine, crude",
+    "fr": "Algues marines, crues",
+    "es": "Algas marinas, crudas",
+    "de": "Meeresalgen, roh",
+    "pt": "Algas marinhas, cruas"
+  },
+  "11169": {
+    "it": "Alga marina, spirulina, essiccata",
+    "fr": "Algue marine, spiruline, séchée",
+    "es": "Alga marina, espirulina, seca",
+    "de": "Meeresalge, Spirulina, getrocknet",
+    "pt": "Alga marinha, spirulina, seca"
+  },
+  "11170": {
+    "it": "Alga marina, spirulina, cruda",
+    "fr": "Algue marine, spiruline, crue",
+    "es": "Alga marina, espirulina, cruda",
+    "de": "Meeresalge, Spirulina, roh",
+    "pt": "Alga marinha, spirulina, crua"
+  },
+  "11171": {
+    "it": "Alga marina, wakame, cruda",
+    "fr": "Algue marine, wakamé, crue",
+    "es": "Alga marina, wakame, cruda",
+    "de": "Meeresalge, Wakame, roh",
+    "pt": "Alga marinha, wakame, crua"
+  },
+  "11172": {
+    "it": "Semi, semi dell'albero del pane, bolliti",
+    "fr": "Graines, graines de fruit à pain, bouillies",
+    "es": "Semillas, semillas de árbol del pan, hervidas",
+    "de": "Samen, Brotfruchtkerne, gekocht",
+    "pt": "Sementes, sementes de fruta-pão, cozidas"
+  },
+  "11173": {
+    "it": "Semi, semi dell'albero del pane, crudi",
+    "fr": "Graines, graines de fruit à pain, crues",
+    "es": "Semillas, semillas de árbol del pan, crudas",
+    "de": "Samen, Brotfruchtkerne, roh",
+    "pt": "Sementes, sementes de fruta-pão, cruas"
+  },
+  "11174": {
+    "it": "Semi, semi dell'albero del pane, tostati",
+    "fr": "Graines, graines de fruit à pain, grillées",
+    "es": "Semillas, semillas de árbol del pan, tostadas",
+    "de": "Samen, Brotfruchtkerne, geröstet",
+    "pt": "Sementes, sementes de fruta-pão, torradas"
+  },
+  "11175": {
+    "it": "Semi dell'albero del pane, essiccati",
+    "fr": "Graines de l'arbre à pain, séchées",
+    "es": "Semillas del árbol del pan, secas",
+    "de": "Brotfruchtbaumsamen, getrocknet",
+    "pt": "Sementes da fruta-pão, secas"
+  },
+  "11176": {
+    "it": "Semi dell'albero del pane, crudi",
+    "fr": "Graines de l'arbre à pain, crues",
+    "es": "Semillas del árbol del pan, crudas",
+    "de": "Brotfruchtbaumsamen, roh",
+    "pt": "Sementes da fruta-pão, cruas"
+  },
+  "11177": {
+    "it": "Semi di chia, essiccati",
+    "fr": "Graines de chia, séchées",
+    "es": "Semillas de chía, secas",
+    "de": "Chiasamen, getrocknet",
+    "pt": "Sementes de chia, secas"
+  },
+  "11178": {
+    "it": "Semi, farina di semi di cotone, a basso contenuto di grassi (senza ghiandole)",
+    "fr": "Graines, farine de graines de coton, pauvre en matières grasses (sans glandes)",
+    "es": "Semillas, harina de semillas de algodón, baja en grasa (sin glándulas)",
+    "de": "Samen, Baumwollsamenmehl, fettarm (drüsenfrei)",
+    "pt": "Sementes, farinha de sementes de algodão, com baixo teor de gordura (sem glândulas)"
+  },
+  "11179": {
+    "it": "Semi, farina di semi di cotone, parzialmente sgrassata (senza ghiandole)",
+    "fr": "Graines, farine de graines de coton, partiellement dégraissée (sans glandes)",
+    "es": "Semillas, harina de semillas de algodón, parcialmente desgrasada (sin glándulas)",
+    "de": "Samen, Baumwollsamenmehl, teilweise entfettet (drüsenfrei)",
+    "pt": "Sementes, farinha de sementes de algodão, parcialmente desengordurada (sem glândulas)"
+  },
+  "11180": {
+    "it": "Semi, gherigli di semi di cotone, tostati (senza ghiandole)",
+    "fr": "Graines, amandes de graines de coton, grillées (sans glandes)",
+    "es": "Semillas, pepitas de semillas de algodón, tostadas (sin glándulas)",
+    "de": "Samen, Baumwollsamenkerne, geröstet (drüsenfrei)",
+    "pt": "Sementes, miolos de sementes de algodão, torrados (sem glândulas)"
+  },
+  "11181": {
+    "it": "Semi, farina di semi di cotone, parzialmente sgrassata (senza ghiandole)",
+    "fr": "Graines, tourteau de graines de coton, partiellement dégraissé (sans glandes)",
+    "es": "Semillas, harina de semillas de algodón, parcialmente desgrasada (sin glándulas)",
+    "de": "Samen, Baumwollsamenmehl, teilweise entfettet (drüsenfrei)",
+    "pt": "Sementes, farelo de sementes de algodão, parcialmente desengordurado (sem glândulas)"
+  },
+  "11182": {
+    "it": "Semi di lino",
+    "fr": "Graines de lin",
+    "es": "Semillas de lino",
+    "de": "Leinsamen",
+    "pt": "Sementes de linhaça"
+  },
+  "11183": {
+    "it": "Semi di canapa, decorticati",
+    "fr": "Graines de chanvre, décortiquées",
+    "es": "Semillas de cáñamo, peladas",
+    "de": "Hanfsamen, geschält",
+    "pt": "Sementes de cânhamo, descascadas"
+  },
+  "11184": {
+    "it": "Semi di loto, essiccati",
+    "fr": "Graines de lotus, séchées",
+    "es": "Semillas de loto, secas",
+    "de": "Lotussamen, getrocknet",
+    "pt": "Sementes de lótus, secas"
+  },
+  "11185": {
+    "it": "Semi di loto, crudi",
+    "fr": "Graines de lotus, crues",
+    "es": "Semillas de loto, crudas",
+    "de": "Lotussamen, roh",
+    "pt": "Sementes de lótus, cruas"
+  },
+  "11186": {
+    "it": "Semi di zucca e di altre cucurbitacee, gherigli, essiccati",
+    "fr": "Graines de citrouille et de courge, amandes, séchées",
+    "es": "Semillas de calabaza y otras cucurbitáceas, pepitas, secas",
+    "de": "Kürbis- und andere Kürbiskerne, Kerne, getrocknet",
+    "pt": "Sementes de abóbora e outras cucurbitáceas, miolos, secos"
+  },
+  "11187": {
+    "it": "Semi di zucca e di altre cucurbitacee, gherigli, tostati, con sale aggiunto",
+    "fr": "Graines de citrouille et de courge, amandes, grillées, avec sel ajouté",
+    "es": "Semillas de calabaza y otras cucurbitáceas, pepitas, tostadas, con sal añadida",
+    "de": "Kürbis- und andere Kürbiskerne, Kerne, geröstet, mit zugesetztem Salz",
+    "pt": "Sementes de abóbora e outras cucurbitáceas, miolos, torrados, com sal adicionado"
+  },
+  "11188": {
+    "it": "Semi di zucca e di altre cucurbitacee, gherigli, tostati, senza sale",
+    "fr": "Graines de citrouille et de courge, amandes, grillées, sans sel",
+    "es": "Semillas de calabaza y otras cucurbitáceas, pepitas, tostadas, sin sal",
+    "de": "Kürbis- und andere Kürbiskerne, Kerne, geröstet, ohne Salz",
+    "pt": "Sementes de abóbora e outras cucurbitáceas, miolos, torrados, sem sal"
+  },
+  "11189": {
+    "it": "Semi di zucca e di altre cucurbitacee, interi, tostati, con sale aggiunto",
+    "fr": "Graines de citrouille et de courge, entières, grillées, avec sel ajouté",
+    "es": "Semillas de calabaza y otras cucurbitáceas, enteras, tostadas, con sal añadida",
+    "de": "Kürbis- und andere Kürbiskerne, ganz, geröstet, mit zugesetztem Salz",
+    "pt": "Sementes de abóbora e outras cucurbitáceas, inteiras, torradas, com sal adicionado"
+  },
+  "11190": {
+    "it": "Semi di zucca e di altre cucurbitacee, interi, tostati, senza sale",
+    "fr": "Graines de citrouille et de courge, entières, grillées, sans sel",
+    "es": "Semillas de calabaza y otras cucurbitáceas, enteras, tostadas, sin sal",
+    "de": "Kürbis- und andere Kürbiskerne, ganz, geröstet, ohne Salz",
+    "pt": "Sementes de abóbora e outras cucurbitáceas, inteiras, torradas, sem sal"
+  },
+  "11191": {
+    "it": "Semi di zucca (pepitas), crudi",
+    "fr": "Graines de citrouille (pepitas), crues",
+    "es": "Semillas de calabaza (pepitas), crudas",
+    "de": "Kürbiskerne (Pepitas), roh",
+    "pt": "Sementes de abóbora (pepitas), cruas"
+  },
+  "11192": {
+    "it": "Semi di cartamo, gherigli, essiccati",
+    "fr": "Graines de carthame, amandes, séchées",
+    "es": "Semillas de cártamo, pepitas, secas",
+    "de": "Färberdistelsamen, Kerne, getrocknet",
+    "pt": "Sementes de cártamo, miolos, secos"
+  },
+  "11193": {
+    "it": "Semi di cartamo, farina, parzialmente sgrassata",
+    "fr": "Graines de carthame, farine, partiellement dégraissée",
+    "es": "Semillas de cártamo, harina, parcialmente desgrasada",
+    "de": "Färberdistelsamen, Mehl, teilweise entfettet",
+    "pt": "Sementes de cártamo, farinha, parcialmente desengordurada"
+  },
+  "11194": {
+    "it": "Semi, burro di sesamo, pasta",
+    "fr": "Graines, beurre de sésame, pâte",
+    "es": "Semillas, mantequilla de sésamo, pasta",
+    "de": "Samen, Sesambutter, Paste",
+    "pt": "Sementes, manteiga de gergelim, pasta"
+  },
+  "11195": {
+    "it": "Semi, burro di sesamo, tahina, da gherigli crudi macinati a pietra",
+    "fr": "Graines, beurre de sésame, tahini, à partir de graines crues moulues à la pierre",
+    "es": "Semillas, mantequilla de sésamo, tahini, de semillas crudas molidas a la piedra",
+    "de": "Samen, Sesambutter, Tahini, aus rohen, steingemahlenen Kernen",
+    "pt": "Sementes, manteiga de gergelim, tahine, de sementes cruas moídas em pedra"
+  },
+  "11196": {
+    "it": "Semi, burro di sesamo, tahina, da gherigli tostati e torrefatti (tipo più comune)",
+    "fr": "Graines, beurre de sésame, tahini, à partir de graines grillées et torréfiées (type le plus courant)",
+    "es": "Semillas, mantequilla de sésamo, tahini, de semillas tostadas (tipo más común)",
+    "de": "Samen, Sesambutter, Tahini, aus gerösteten und getoasteten Kernen (häufigster Typ)",
+    "pt": "Sementes, manteiga de gergelim, tahine, de sementes torradas (tipo mais comum)"
+  },
+  "11197": {
+    "it": "Semi, burro di sesamo, tahina, da gherigli non tostati (rivestimento del seme non rimosso chimicamente)",
+    "fr": "Graines, beurre de sésame, tahini, à partir de graines non grillées (tégument non retiré chimiquement)",
+    "es": "Semillas, mantequilla de sésamo, tahini, de semillas sin tostar (cubierta de la semilla no eliminada químicamente)",
+    "de": "Samen, Sesambutter, Tahini, aus ungerösteten Kernen (Samenschale nicht chemisch entfernt)",
+    "pt": "Sementes, manteiga de gergelim, tahine, de sementes não torradas (tegumento não removido quimicamente)"
+  },
+  "11198": {
+    "it": "Semi, burro di sesamo, tahina, tipo di gheriglio non specificato",
+    "fr": "Graines, beurre de sésame, tahini, type de graines non précisé",
+    "es": "Semillas, mantequilla de sésamo, tahini, tipo de semilla no especificado",
+    "de": "Samen, Sesambutter, Tahini, Kernart nicht angegeben",
+    "pt": "Sementes, manteiga de gergelim, tahine, tipo de semente não especificado"
+  },
+  "11199": {
+    "it": "Semi, farina di sesamo, ad alto contenuto di grassi",
+    "fr": "Graines, farine de sésame, riche en matières grasses",
+    "es": "Semillas, harina de sésamo, alta en grasa",
+    "de": "Samen, Sesammehl, fettreich",
+    "pt": "Sementes, farinha de gergelim, com alto teor de gordura"
+  },
+  "11200": {
+    "it": "Semi, farina di sesamo, a basso contenuto di grassi",
+    "fr": "Graines, farine de sésame, pauvre en matières grasses",
+    "es": "Semillas, harina de sésamo, baja en grasa",
+    "de": "Samen, Sesammehl, fettarm",
+    "pt": "Sementes, farinha de gergelim, com baixo teor de gordura"
+  },
+  "11201": {
+    "it": "Semi, farina di sesamo, parzialmente sgrassata",
+    "fr": "Graines, farine de sésame, partiellement dégraissée",
+    "es": "Semillas, harina de sésamo, parcialmente desgrasada",
+    "de": "Samen, Sesammehl, teilweise entfettet",
+    "pt": "Sementes, farinha de gergelim, parcialmente desengordurada"
+  },
+  "11202": {
+    "it": "Semi, farina di sesamo, parzialmente sgrassata",
+    "fr": "Graines, tourteau de sésame, partiellement dégraissé",
+    "es": "Semillas, harina de sésamo, parcialmente desgrasada",
+    "de": "Samen, Sesammehl, teilweise entfettet",
+    "pt": "Sementes, farelo de gergelim, parcialmente desengordurado"
+  },
+  "11203": {
+    "it": "Semi, gherigli di sesamo, essiccati (decorticati)",
+    "fr": "Graines, graines de sésame, séchées (décortiquées)",
+    "es": "Semillas, semillas de sésamo, secas (descascarilladas)",
+    "de": "Samen, Sesamkerne, getrocknet (geschält)",
+    "pt": "Sementes, grãos de gergelim, secos (descascados)"
+  },
+  "11204": {
+    "it": "Semi, gherigli di sesamo, tostati, con sale aggiunto (decorticati)",
+    "fr": "Graines, graines de sésame, grillées, avec sel ajouté (décortiquées)",
+    "es": "Semillas, semillas de sésamo, tostadas, con sal añadida (descascarilladas)",
+    "de": "Samen, Sesamkerne, geröstet, mit zugesetztem Salz (geschält)",
+    "pt": "Sementes, grãos de gergelim, torrados, com sal adicionado (descascados)"
+  },
+  "11205": {
+    "it": "Semi, gherigli di sesamo, tostati, senza sale aggiunto (decorticati)",
+    "fr": "Graines, graines de sésame, grillées, sans sel ajouté (décortiquées)",
+    "es": "Semillas, semillas de sésamo, tostadas, sin sal añadida (descascarilladas)",
+    "de": "Samen, Sesamkerne, geröstet, ohne zugesetztes Salz (geschält)",
+    "pt": "Sementes, grãos de gergelim, torrados, sem sal adicionado (descascados)"
+  },
+  "11206": {
+    "it": "Semi di sesamo, interi, essiccati",
+    "fr": "Graines de sésame, entières, séchées",
+    "es": "Semillas de sésamo, enteras, secas",
+    "de": "Sesamsamen, ganz, getrocknet",
+    "pt": "Sementes de gergelim, inteiras, secas"
+  },
+  "11207": {
+    "it": "Semi di sesamo, interi, tostati e torrefatti",
+    "fr": "Graines de sésame, entières, grillées et torréfiées",
+    "es": "Semillas de sésamo, enteras, tostadas",
+    "de": "Sesamsamen, ganz, geröstet und getoastet",
+    "pt": "Sementes de gergelim, inteiras, torradas"
+  },
+  "11208": {
+    "it": "Semi di sisymbrium, interi, essiccati",
+    "fr": "Graines de sisymbre, entières, séchées",
+    "es": "Semillas de sisimbrio, enteras, secas",
+    "de": "Sisymbriumsamen, ganz, getrocknet",
+    "pt": "Sementes de sisymbrium, inteiras, secas"
+  },
+  "11209": {
+    "it": "Semi, burro di semi di girasole, con sale aggiunto (include alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Graines, beurre de graines de tournesol, avec sel ajouté (comprend des aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Semillas, mantequilla de semillas de girasol, con sal añadida (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Samen, Sonnenblumenkernbutter, mit zugesetztem Salz (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Sementes, manteiga de sementes de girassol, com sal adicionado (inclui alimentos do programa de distribuição de alimentos do USDA)"
+  },
+  "11210": {
+    "it": "Semi, burro di semi di girasole, senza sale",
+    "fr": "Graines, beurre de graines de tournesol, sans sel",
+    "es": "Semillas, mantequilla de semillas de girasol, sin sal",
+    "de": "Samen, Sonnenblumenkernbutter, ohne Salz",
+    "pt": "Sementes, manteiga de sementes de girassol, sem sal"
+  },
+  "11211": {
+    "it": "Semi, farina di semi di girasole, parzialmente sgrassata",
+    "fr": "Graines, farine de graines de tournesol, partiellement dégraissée",
+    "es": "Semillas, harina de semillas de girasol, parcialmente desgrasada",
+    "de": "Samen, Sonnenblumenkernmehl, teilweise entfettet",
+    "pt": "Sementes, farinha de sementes de girassol, parcialmente desengordurada"
+  },
+  "11212": {
+    "it": "Semi, gherigli di semi di girasole sgusciati, tostati a secco, con sale aggiunto",
+    "fr": "Graines, graines de tournesol décortiquées, grillées à sec, avec sel ajouté",
+    "es": "Semillas, pepitas de girasol sin cáscara, tostadas en seco, con sal añadida",
+    "de": "Samen, geschälte Sonnenblumenkerne, trocken geröstet, mit zugesetztem Salz",
+    "pt": "Sementes, miolos de girassol sem casca, torrados a seco, com sal adicionado"
+  },
+  "11213": {
+    "it": "Semi, gherigli di semi di girasole, essiccati",
+    "fr": "Graines, graines de tournesol, séchées",
+    "es": "Semillas, pepitas de girasol, secas",
+    "de": "Samen, Sonnenblumenkerne, getrocknet",
+    "pt": "Sementes, miolos de girassol, secos"
+  },
+  "11214": {
+    "it": "Semi, gherigli di semi di girasole, tostati a secco, con sale aggiunto",
+    "fr": "Graines, graines de tournesol, grillées à sec, avec sel ajouté",
+    "es": "Semillas, pepitas de girasol, tostadas en seco, con sal añadida",
+    "de": "Samen, Sonnenblumenkerne, trocken geröstet, mit zugesetztem Salz",
+    "pt": "Sementes, miolos de girassol, torrados a seco, com sal adicionado"
+  },
+  "11215": {
+    "it": "Semi, gherigli di semi di girasole, tostati a secco, senza sale",
+    "fr": "Graines, graines de tournesol, grillées à sec, sans sel",
+    "es": "Semillas, pepitas de girasol, tostadas en seco, sin sal",
+    "de": "Samen, Sonnenblumenkerne, trocken geröstet, ohne Salz",
+    "pt": "Sementes, miolos de girassol, torrados a seco, sem sal"
+  },
+  "11216": {
+    "it": "Semi, gherigli di semi di girasole, tostati in olio, con sale aggiunto",
+    "fr": "Graines, graines de tournesol, grillées à l'huile, avec sel ajouté",
+    "es": "Semillas, pepitas de girasol, tostadas en aceite, con sal añadida",
+    "de": "Samen, Sonnenblumenkerne, in Öl geröstet, mit zugesetztem Salz",
+    "pt": "Sementes, miolos de girassol, torrados em óleo, com sal adicionado"
+  },
+  "11217": {
+    "it": "Semi, gherigli di semi di girasole, tostati in olio, senza sale",
+    "fr": "Graines, graines de tournesol, grillées à l'huile, sans sel",
+    "es": "Semillas, pepitas de girasol, tostadas en aceite, sin sal",
+    "de": "Samen, Sonnenblumenkerne, in Öl geröstet, ohne Salz",
+    "pt": "Sementes, miolos de girassol, torrados em óleo, sem sal"
+  },
+  "11218": {
+    "it": "Semi, gherigli di semi di girasole, tostati, con sale aggiunto",
+    "fr": "Graines, graines de tournesol, grillées, avec sel ajouté",
+    "es": "Semillas, pepitas de girasol, tostadas, con sal añadida",
+    "de": "Samen, Sonnenblumenkerne, geröstet, mit zugesetztem Salz",
+    "pt": "Sementes, miolos de girassol, torrados, com sal adicionado"
+  },
+  "11219": {
+    "it": "Semi, gherigli di semi di girasole, tostati, senza sale",
+    "fr": "Graines, graines de tournesol, grillées, sans sel",
+    "es": "Semillas, pepitas de girasol, tostadas, sin sal",
+    "de": "Samen, Sonnenblumenkerne, geröstet, ohne Salz",
+    "pt": "Sementes, miolos de girassol, torrados, sem sal"
+  },
+  "11220": {
+    "it": "Semi di girasole, gheriglio, crudo",
+    "fr": "Graines de tournesol, amande, crue",
+    "es": "Semillas de girasol, pepita, cruda",
+    "de": "Sonnenblumensamen, Kern, roh",
+    "pt": "Sementes de girassol, miolo, cru"
+  },
+  "11221": {
+    "it": "Semi di anguria, gherigli, essiccati",
+    "fr": "Graines de pastèque, amandes, séchées",
+    "es": "Semillas de sandía, pepitas, secas",
+    "de": "Wassermelonensamen, Kerne, getrocknet",
+    "pt": "Sementes de melancia, miolos, secos"
+  },
+  "11222": {
+    "it": "Semolino, arricchito",
+    "fr": "Semoule, enrichie",
+    "es": "Sémola, enriquecida",
+    "de": "Grieß, angereichert",
+    "pt": "Sêmola, enriquecida"
+  },
+  "11223": {
+    "it": "Semolino, non arricchito",
+    "fr": "Semoule, non enrichie",
+    "es": "Sémola, no enriquecida",
+    "de": "Grieß, nicht angereichert",
+    "pt": "Sêmola, não enriquecida"
+  },
+  "11224": {
+    "it": "Burro di sesamo, cremoso",
+    "fr": "Beurre de sésame, crémeux",
+    "es": "Mantequilla de sésamo, cremosa",
+    "de": "Sesambutter, cremig",
+    "pt": "Manteiga de gergelim, cremosa"
+  },
+  "11225": {
+    "it": "Pollo al sesamo",
+    "fr": "Poulet au sésame",
+    "es": "Pollo con sésamo",
+    "de": "Sesamhähnchen",
+    "pt": "Frango com gergelim"
+  },
+  "11226": {
+    "it": "Condimento al sesamo",
+    "fr": "Sauce au sésame",
+    "es": "Aderezo de sésamo",
+    "de": "Sesamdressing",
+    "pt": "Molho de gergelim"
+  },
+  "11227": {
+    "it": "Condimento al sesamo, light",
+    "fr": "Sauce au sésame, allégée",
+    "es": "Aderezo de sésamo, light",
+    "de": "Sesamdressing, leicht",
+    "pt": "Molho de gergelim, light"
+  },
+  "11228": {
+    "it": "Olio di sesamo",
+    "fr": "Huile de sésame",
+    "es": "Aceite de sésamo",
+    "de": "Sesamöl",
+    "pt": "Óleo de gergelim"
+  },
+  "11229": {
+    "it": "Semi di sesamo",
+    "fr": "Graines de sésame",
+    "es": "Semillas de sésamo",
+    "de": "Sesamsamen",
+    "pt": "Sementes de gergelim"
+  },
+  "11230": {
+    "it": "Fiore di sesbania, cotto, al vapore, con sale",
+    "fr": "Fleur de sesbania, cuite à la vapeur, avec sel",
+    "es": "Flor de sesbania, cocida al vapor, con sal",
+    "de": "Sesbanienblüte, gedämpft, mit Salz",
+    "pt": "Flor de sesbânia, cozida no vapor, com sal"
+  },
+  "11231": {
+    "it": "Fiore di sesbania, cotto, al vapore, senza sale",
+    "fr": "Fleur de sesbania, cuite à la vapeur, sans sel",
+    "es": "Flor de sesbania, cocida al vapor, sin sal",
+    "de": "Sesbanienblüte, gedämpft, ohne Salz",
+    "pt": "Flor de sesbânia, cozida no vapor, sem sal"
+  },
+  "11232": {
+    "it": "Fiore di sesbania, crudo",
+    "fr": "Fleur de sesbania, crue",
+    "es": "Flor de sesbania, cruda",
+    "de": "Sesbanienblüte, roh",
+    "pt": "Flor de sesbânia, crua"
+  },
+  "11233": {
+    "it": "Seven and Seven",
+    "fr": "Seven and Seven",
+    "es": "Seven and Seven",
+    "de": "Seven and Seven",
+    "pt": "Seven and Seven"
+  },
+  "11234": {
+    "it": "Insalata a sette strati, insalata di lattuga preparata con cipolla, sedano, peperone verde, piselli, maionese, formaggio, uova e/o bacon",
+    "fr": "Salade à sept couches, salade de laitue préparée avec oignon, céleri, poivron vert, pois, mayonnaise, fromage, œufs et/ou bacon",
+    "es": "Ensalada de siete capas, ensalada de lechuga preparada con cebolla, apio, pimiento verde, guisantes, mayonesa, queso, huevos y/o tocino",
+    "de": "Sieben-Schichten-Salat, Blattsalat mit Zwiebeln, Sellerie, grüner Paprika, Erbsen, Mayonnaise, Käse, Eiern und/oder Speck",
+    "pt": "Salada de sete camadas, salada de alface preparada com cebola, aipo, pimentão verde, ervilhas, maionese, queijo, ovos e/ou bacon"
+  },
+  "11235": {
+    "it": "Frullato, fast food, vaniglia",
+    "fr": "Milk-shake, restauration rapide, vanille",
+    "es": "Batido, comida rápida, vainilla",
+    "de": "Shake, Fast Food, Vanille",
+    "pt": "Milk-shake, fast-food, baunilha"
+  },
+  "11236": {
+    "it": "Scalogni, liofilizzati",
+    "fr": "Échalotes, lyophilisées",
+    "es": "Chalotas, liofilizadas",
+    "de": "Schalotten, gefriergetrocknet",
+    "pt": "Chalotas, liofilizadas"
+  },
+  "11237": {
+    "it": "Scalogni, crudi",
+    "fr": "Échalotes, crues",
+    "es": "Chalotas, crudas",
+    "de": "Schalotten, roh",
+    "pt": "Chalotas, cruas"
+  },
+  "11238": {
+    "it": "Molluschi e noodles con salsa a base di pomodoro",
+    "fr": "Mollusques et nouilles avec sauce à base de tomate",
+    "es": "Mariscos y fideos con salsa a base de tomate",
+    "de": "Meeresfrüchte und Nudeln mit Tomatensauce",
+    "pt": "Moluscos e macarrão com molho à base de tomate"
+  },
+  "11239": {
+    "it": "Mix di molluschi e verdure escluse carote, broccoli e verdure a foglia verde scuro; senza patate, salsa ai funghi",
+    "fr": "Mélange de mollusques et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, sauce aux champignons",
+    "es": "Mezcla de mariscos y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, salsa de champiñones",
+    "de": "Meeresfrüchtemischung und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, Pilzsauce",
+    "pt": "Mistura de moluscos e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, molho de cogumelos"
+  },
+  "11240": {
+    "it": "Mix di molluschi e verdure escluse carote, broccoli e verdure a foglia verde scuro; senza patate, salsa a base di soia",
+    "fr": "Mélange de mollusques et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, sauce à base de soja",
+    "es": "Mezcla de mariscos y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, salsa a base de soja",
+    "de": "Meeresfrüchtemischung und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, Sojasauce",
+    "pt": "Mistura de moluscos e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, molho à base de soja"
+  },
+  "11241": {
+    "it": "Mix di molluschi e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, salsa ai funghi",
+    "fr": "Mélange de mollusques et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, sauce aux champignons",
+    "es": "Mezcla de mariscos y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, salsa de champiñones",
+    "de": "Meeresfrüchtemischung und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, Pilzsauce",
+    "pt": "Mistura de moluscos e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, molho de cogumelos"
+  },
+  "11242": {
+    "it": "Mix di molluschi e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, salsa a base di soia",
+    "fr": "Mélange de mollusques et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, sauce à base de soja",
+    "es": "Mezcla de mariscos y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, salsa a base de soja",
+    "de": "Meeresfrüchtemischung und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, Sojasauce",
+    "pt": "Mistura de moluscos e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, molho à base de soja"
+  },
+  "11243": {
+    "it": "Molluschi, non ulteriormente specificati",
+    "fr": "Mollusques, non précisés",
+    "es": "Mariscos, no especificados",
+    "de": "Meeresfrüchte, nicht näher bezeichnet",
+    "pt": "Moluscos, não especificados"
+  },
+  "11244": {
+    "it": "Shepherd's pie",
+    "fr": "Hachis parmentier",
+    "es": "Pastel de carne y puré de papa",
+    "de": "Shepherd's Pie",
+    "pt": "Torta de carne com purê de batata"
+  },
+  "11245": {
+    "it": "Sorbetto, tutti i gusti",
+    "fr": "Sorbet, toutes saveurs",
+    "es": "Sorbete, todos los sabores",
+    "de": "Sorbet, alle Geschmacksrichtungen",
+    "pt": "Sorvete de fruta, todos os sabores"
+  },
+  "11246": {
+    "it": "Sorbetto all'arancia",
+    "fr": "Sorbet à l'orange",
+    "es": "Sorbete de naranja",
+    "de": "Orangensorbet",
+    "pt": "Sorvete de laranja"
+  },
+  "11247": {
+    "it": "Shirley Temple",
+    "fr": "Shirley Temple",
+    "es": "Shirley Temple",
+    "de": "Shirley Temple",
+    "pt": "Shirley Temple"
+  },
+  "11248": {
+    "it": "Grasso alimentare per panificazione, olio di soia (idrogenato) e semi di cotone",
+    "fr": "Matière grasse de boulangerie, huile de soja (hydrogénée) et coton",
+    "es": "Grasa para panificación, aceite de soja (hidrogenado) y semilla de algodón",
+    "de": "Backfett, Sojaöl (gehärtet) und Baumwollsamen",
+    "pt": "Gordura para panificação, óleo de soja (hidrogenado) e algodão"
+  },
+  "11249": {
+    "it": "Grasso alimentare per preparati per torte, olio di soia (idrogenato) e semi di cotone (idrogenato)",
+    "fr": "Matière grasse pour préparation à gâteau, huile de soja (hydrogénée) et coton (hydrogéné)",
+    "es": "Grasa para mezcla de pastel, aceite de soja (hidrogenado) y semilla de algodón (hidrogenada)",
+    "de": "Fett für Kuchenmischungen, Sojaöl (gehärtet) und Baumwollsamenöl (gehärtet)",
+    "pt": "Gordura para mistura de bolo, óleo de soja (hidrogenado) e algodão (hidrogenado)"
+  },
+  "11250": {
+    "it": "Grasso alimentare per confetteria, cocco (idrogenato) e/o palmisto (idrogenato)",
+    "fr": "Matière grasse de confiserie, noix de coco (hydrogénée) et/ou palmiste (hydrogéné)",
+    "es": "Grasa para confitería, coco (hidrogenado) y/o palmiste (hidrogenado)",
+    "de": "Süßwarenfett, Kokos (gehärtet) und/oder Palmkern (gehärtet)",
+    "pt": "Gordura para confeitaria, coco (hidrogenado) e/ou palmiste (hidrogenado)"
+  },
+  "11251": {
+    "it": "Grasso per frittura (uso intensivo), sego bovino e semi di cotone",
+    "fr": "Matière grasse de friture (usage intensif), suif de bœuf et coton",
+    "es": "Grasa para freír (uso intensivo), sebo de res y semilla de algodón",
+    "de": "Frittierfett (für hohe Belastung), Rindertalg und Baumwollsamenöl",
+    "pt": "Gordura para fritura (uso intenso), sebo bovino e algodão"
+  },
+  "11252": {
+    "it": "Grasso per frittura (uso intensivo), palma (idrogenata)",
+    "fr": "Matière grasse de friture (usage intensif), palme (hydrogénée)",
+    "es": "Grasa para freír (uso intensivo), palma (hidrogenada)",
+    "de": "Frittierfett (für hohe Belastung), Palmöl (gehärtet)",
+    "pt": "Gordura para fritura (uso intenso), palma (hidrogenada)"
+  },
+  "11253": {
+    "it": "Grasso per frittura (uso intensivo), soia (idrogenata), linoleico (meno dell'1%)",
+    "fr": "Matière grasse de friture (usage intensif), soja (hydrogénée), linoléique (moins de 1 %)",
+    "es": "Grasa para freír (uso intensivo), soja (hidrogenada), linoleico (menos del 1 %)",
+    "de": "Frittierfett (für hohe Belastung), Soja (gehärtet), Linolsäure (unter 1 %)",
+    "pt": "Gordura para fritura (uso intenso), soja (hidrogenada), linoleico (menos de 1%)"
+  },
+  "11254": {
+    "it": "Grasso alimentare domestico, soia (idrogenata) e palma",
+    "fr": "Matière grasse ménagère, soja (hydrogénée) et palme",
+    "es": "Grasa doméstica, soja (hidrogenada) y palma",
+    "de": "Haushaltsfett, Soja (gehärtet) und Palmöl",
+    "pt": "Gordura doméstica, soja (hidrogenada) e palma"
+  },
+  "11255": {
+    "it": "Grasso alimentare industriale, strutto e olio vegetale",
+    "fr": "Matière grasse industrielle, saindoux et huile végétale",
+    "es": "Grasa industrial, manteca de cerdo y aceite vegetal",
+    "de": "Industrielles Fett, Schmalz und Pflanzenöl",
+    "pt": "Gordura industrial, banha e óleo vegetal"
+  },
+  "11256": {
+    "it": "Grasso alimentare industriale, soia (idrogenata) e semi di cotone",
+    "fr": "Matière grasse industrielle, soja (hydrogénée) et coton",
+    "es": "Grasa industrial, soja (hidrogenada) y semilla de algodón",
+    "de": "Industrielles Fett, Soja (gehärtet) und Baumwollsamenöl",
+    "pt": "Gordura industrial, soja (hidrogenada) e algodão"
+  },
+  "11257": {
+    "it": "Grasso alimentare per confetteria, palma frazionata",
+    "fr": "Matière grasse de confiserie, palme fractionnée",
+    "es": "Grasa para confitería, palma fraccionada",
+    "de": "Süßwarenfett, fraktioniertes Palmöl",
+    "pt": "Gordura para confeitaria, palma fracionada"
+  },
+  "11258": {
+    "it": "Grasso alimentare domestico, strutto e olio vegetale",
+    "fr": "Matière grasse ménagère, saindoux et huile végétale",
+    "es": "Grasa doméstica, manteca de cerdo y aceite vegetal",
+    "de": "Haushaltsfett, Schmalz und Pflanzenöl",
+    "pt": "Gordura doméstica, banha e óleo vegetal"
+  },
+  "11259": {
+    "it": "Grasso alimentare domestico, soia (parzialmente idrogenata) e semi di cotone (parzialmente idrogenati)",
+    "fr": "Matière grasse ménagère, soja (partiellement hydrogénée) et coton (partiellement hydrogéné)",
+    "es": "Grasa doméstica, soja (parcialmente hidrogenada) y semilla de algodón (parcialmente hidrogenada)",
+    "de": "Haushaltsfett, Soja (teilweise gehärtet) und Baumwollsamenöl (teilweise gehärtet)",
+    "pt": "Gordura doméstica, soja (parcialmente hidrogenada) e algodão (parcialmente hidrogenado)"
+  },
+  "11260": {
+    "it": "Grasso alimentare industriale, soia (parzialmente idrogenata) e mais, per frittura",
+    "fr": "Matière grasse industrielle, soja (partiellement hydrogénée) et maïs, pour friture",
+    "es": "Grasa industrial, soja (parcialmente hidrogenada) y maíz, para freír",
+    "de": "Industrielles Fett, Soja (teilweise gehärtet) und Mais, zum Frittieren",
+    "pt": "Gordura industrial, soja (parcialmente hidrogenada) e milho, para fritura"
+  },
+  "11261": {
+    "it": "Grasso alimentare industriale, soia (parzialmente idrogenata), per prodotti da forno e confetteria",
+    "fr": "Matière grasse industrielle, soja (partiellement hydrogénée), pour pâtisserie et confiserie",
+    "es": "Grasa industrial, soja (parcialmente hidrogenada), para hornear y confitería",
+    "de": "Industrielles Fett, Soja (teilweise gehärtet), zum Backen und für Süßwaren",
+    "pt": "Gordura industrial, soja (parcialmente hidrogenada), para panificação e confeitaria"
+  },
+  "11262": {
+    "it": "Grasso alimentare industriale, soia (parzialmente idrogenata), liquido versabile per frittura",
+    "fr": "Matière grasse industrielle, soja (partiellement hydrogénée), liquide versable pour friture",
+    "es": "Grasa industrial, soja (parcialmente hidrogenada), líquido vertible para freír",
+    "de": "Industrielles Fett, Soja (teilweise gehärtet), flüssiges Frittierfett zum Ausgießen",
+    "pt": "Gordura industrial, soja (parcialmente hidrogenada), líquido para fritura"
+  },
+  "11263": {
+    "it": "Grasso alimentare multiuso, soia (idrogenata) e palma (idrogenata)",
+    "fr": "Matière grasse polyvalente, soja (hydrogénée) et palme (hydrogénée)",
+    "es": "Grasa multiuso, soja (hidrogenada) y palma (hidrogenada)",
+    "de": "Mehrzweckfett, Soja (gehärtet) und Palmöl (gehärtet)",
+    "pt": "Gordura multiuso, soja (hidrogenada) e palma (hidrogenada)"
+  },
+  "11264": {
+    "it": "Grasso alimentare, origine vegetale o animale non specificata",
+    "fr": "Matière grasse, origine végétale ou animale non précisée",
+    "es": "Grasa, origen vegetal o animal no especificado",
+    "de": "Fett, pflanzlichen oder tierischen Ursprungs nicht angegeben",
+    "pt": "Gordura, origem vegetal ou animal não especificada"
+  },
+  "11265": {
+    "it": "Grasso alimentare speciale per prodotti da forno, soia (idrogenata), palma e semi di cotone",
+    "fr": "Matière grasse spéciale pour pâtisserie, soja (hydrogénée), palme et coton",
+    "es": "Grasa especial para hornear, soja (hidrogenada), palma y semilla de algodón",
+    "de": "Spezialfett zum Backen, Soja (gehärtet), Palmöl und Baumwollsamenöl",
+    "pt": "Gordura especial para panificação, soja (hidrogenada), palma e algodão"
+  },
+  "11266": {
+    "it": "Grasso alimentare speciale per torte e glasse, soia (idrogenata)",
+    "fr": "Matière grasse spéciale pour gâteaux et glaçages, soja (hydrogénée)",
+    "es": "Grasa especial para pasteles y glaseados, soja (hidrogenada)",
+    "de": "Spezialfett für Kuchen und Glasuren, Soja (gehärtet)",
+    "pt": "Gordura especial para bolos e coberturas, soja (hidrogenada)"
+  },
+  "11267": {
+    "it": "Grasso alimentare vegetale domestico, miscela",
+    "fr": "Matière grasse végétale ménagère, mélange",
+    "es": "Grasa vegetal doméstica, mezcla",
+    "de": "Pflanzliches Haushaltsfett, Mischung",
+    "pt": "Gordura vegetal doméstica, mistura"
+  },
+  "11268": {
+    "it": "Gamberi e noodles con salsa al formaggio",
+    "fr": "Crevettes et nouilles avec sauce au fromage",
+    "es": "Camarones y fideos con salsa de queso",
+    "de": "Garnelen und Nudeln mit Käsesauce",
+    "pt": "Camarão e macarrão com molho de queijo"
+  },
+  "11269": {
+    "it": "Gamberi e noodles con salsa alla panna o bianca",
+    "fr": "Crevettes et nouilles avec sauce à la crème ou blanche",
+    "es": "Camarones y fideos con salsa de crema o blanca",
+    "de": "Garnelen und Nudeln mit Sahne- oder weißer Sauce",
+    "pt": "Camarão e macarrão com molho branco ou cremoso"
+  },
+  "11270": {
+    "it": "Gamberi e noodles con sugo",
+    "fr": "Crevettes et nouilles avec sauce brune",
+    "es": "Camarones y fideos con salsa de carne",
+    "de": "Garnelen und Nudeln mit Bratensauce",
+    "pt": "Camarão e macarrão com molho de carne"
+  },
+  "11271": {
+    "it": "Gamberi e noodles con salsa ai funghi",
+    "fr": "Crevettes et nouilles avec sauce aux champignons",
+    "es": "Camarones y fideos con salsa de champiñones",
+    "de": "Garnelen und Nudeln mit Pilzsauce",
+    "pt": "Camarão e macarrão com molho de cogumelos"
+  },
+  "11272": {
+    "it": "Gamberi e noodles con salsa a base di soia",
+    "fr": "Crevettes et nouilles avec sauce à base de soja",
+    "es": "Camarones y fideos con salsa a base de soja",
+    "de": "Garnelen und Nudeln mit Sojasauce",
+    "pt": "Camarão e macarrão com molho à base de soja"
+  },
+  "11273": {
+    "it": "Gamberi e noodles con salsa di pomodoro",
+    "fr": "Crevettes et nouilles avec sauce tomate",
+    "es": "Camarones y fideos con salsa de tomate",
+    "de": "Garnelen und Nudeln mit Tomatensauce",
+    "pt": "Camarão e macarrão com molho de tomate"
+  },
+  "11274": {
+    "it": "Gamberi e noodles, senza salsa",
+    "fr": "Crevettes et nouilles, sans sauce",
+    "es": "Camarones y fideos, sin salsa",
+    "de": "Garnelen und Nudeln, ohne Sauce",
+    "pt": "Camarão e macarrão, sem molho"
+  },
+  "11275": {
+    "it": "Gamberi e verdure escluse carote, broccoli e verdure a foglia verde scuro; senza patate, senza salsa",
+    "fr": "Crevettes et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, sans sauce",
+    "es": "Camarones y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, sin salsa",
+    "de": "Garnelen und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, ohne Sauce",
+    "pt": "Camarão e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, sem molho"
+  },
+  "11276": {
+    "it": "Gamberi e verdure escluse carote, broccoli e verdure a foglia verde scuro; senza patate, salsa a base di soia",
+    "fr": "Crevettes et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, sauce à base de soja",
+    "es": "Camarones y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, salsa a base de soja",
+    "de": "Garnelen und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, Sojasauce",
+    "pt": "Camarão e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, molho à base de soja"
+  },
+  "11277": {
+    "it": "Gamberi e verdure in salsa con noodles, pasto dietetico surgelato",
+    "fr": "Crevettes et légumes en sauce avec nouilles, repas diététique surgelé",
+    "es": "Camarones y verduras en salsa con fideos, comida dietética congelada",
+    "de": "Garnelen und Gemüse in Sauce mit Nudeln, tiefgekühlte Diätmahlzeit",
+    "pt": "Camarão e vegetais ao molho com macarrão, refeição diet congelada"
+  },
+  "11278": {
+    "it": "Gamberi e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, senza salsa",
+    "fr": "Crevettes et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, sans sauce",
+    "es": "Camarones y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, sin salsa",
+    "de": "Garnelen und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, ohne Sauce",
+    "pt": "Camarão e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, sem molho"
+  },
+  "11279": {
+    "it": "Gamberi e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, salsa a base di soia",
+    "fr": "Crevettes et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, sauce à base de soja",
+    "es": "Camarones y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, salsa a base de soja",
+    "de": "Garnelen und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, Sojasauce",
+    "pt": "Camarão e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, molho à base de soja"
+  },
+  "11280": {
+    "it": "Chips di gamberi",
+    "fr": "Chips aux crevettes",
+    "es": "Chips de camarón",
+    "de": "Krabbenchips",
+    "pt": "Chips de camarão"
+  },
+  "11281": {
+    "it": "Chow mein o chop suey di gamberi con noodles",
+    "fr": "Chow mein ou chop suey aux crevettes avec nouilles",
+    "es": "Chow mein o chop suey de camarones con fideos",
+    "de": "Garnelen-Chow-Mein oder Chop Suey mit Nudeln",
+    "pt": "Chow mein ou chop suey de camarão com macarrão"
+  },
+  "11282": {
+    "it": "Chow mein o chop suey di gamberi, senza noodles",
+    "fr": "Chow mein ou chop suey aux crevettes, sans nouilles",
+    "es": "Chow mein o chop suey de camarones, sin fideos",
+    "de": "Garnelen-Chow-Mein oder Chop Suey, ohne Nudeln",
+    "pt": "Chow mein ou chop suey de camarão, sem macarrão"
+  },
+  "11283": {
+    "it": "Cocktail di gamberi",
+    "fr": "Cocktail de crevettes",
+    "es": "Cóctel de camarones",
+    "de": "Krabbencocktail",
+    "pt": "Coquetel de camarão"
+  },
+  "11284": {
+    "it": "Gamberi creoli, senza riso",
+    "fr": "Crevettes à la créole, sans riz",
+    "es": "Camarones criollos, sin arroz",
+    "de": "Kreolische Garnelen, ohne Reis",
+    "pt": "Camarão crioulo, sem arroz"
+  },
+  "11285": {
+    "it": "Gamberi creoli, con riso",
+    "fr": "Crevettes à la créole, avec riz",
+    "es": "Camarones criollos, con arroz",
+    "de": "Kreolische Garnelen, mit Reis",
+    "pt": "Camarão crioulo, com arroz"
+  },
+  "11286": {
+    "it": "Egg foo yung di gamberi",
+    "fr": "Egg foo yung aux crevettes",
+    "es": "Egg foo yung de camarones",
+    "de": "Egg Foo Yung mit Garnelen",
+    "pt": "Egg foo yung de camarão"
+  },
+  "11287": {
+    "it": "Insalata mista di gamberi con gamberi, lattuga, uova, pomodoro e/o carote, altre verdure, senza condimento",
+    "fr": "Salade composée de crevettes avec crevettes, laitue, œufs, tomate et/ou carottes, autres légumes, sans sauce",
+    "es": "Ensalada de camarones con camarones, lechuga, huevos, tomate y/o zanahorias, otras verduras, sin aderezo",
+    "de": "Garnelen-Gartensalat mit Garnelen, Salat, Eiern, Tomaten und/oder Karotten, anderem Gemüse, ohne Dressing",
+    "pt": "Salada de camarão com camarão, alface, ovos, tomate e/ou cenouras, outros vegetais, sem molho"
+  },
+  "11288": {
+    "it": "Insalata mista di gamberi con gamberi, lattuga, uova, verdure escluse pomodoro e carote, senza condimento",
+    "fr": "Salade composée de crevettes avec crevettes, laitue, œufs, légumes à l'exclusion des tomates et carottes, sans sauce",
+    "es": "Ensalada de camarones con camarones, lechuga, huevos, verduras excepto tomate y zanahoria, sin aderezo",
+    "de": "Garnelen-Gartensalat mit Garnelen, Salat, Eiern, Gemüse ohne Tomaten und Karotten, ohne Dressing",
+    "pt": "Salada de camarão com camarão, alface, ovos, vegetais excluindo tomate e cenoura, sem molho"
+  },
+  "11289": {
+    "it": "Gumbo di gamberi",
+    "fr": "Gumbo aux crevettes",
+    "es": "Gumbo de camarones",
+    "de": "Garnelen-Gumbo",
+    "pt": "Gumbo de camarão"
+  },
+  "11290": {
+    "it": "Gamberi in salsa all'aglio, stile portoricano",
+    "fr": "Crevettes à la sauce à l'ail, à la portoricaine",
+    "es": "Camarones en salsa de ajo, al estilo puertorriqueño",
+    "de": "Garnelen in Knoblauchsauce, puertoricanische Art",
+    "pt": "Camarão ao molho de alho, ao estilo porto-riquenho"
+  },
+  "11291": {
+    "it": "Insalata di gamberi",
+    "fr": "Salade de crevettes",
+    "es": "Ensalada de camarones",
+    "de": "Garnelensalat",
+    "pt": "Salada de camarão"
+  },
+  "11292": {
+    "it": "Gamberi scampi",
+    "fr": "Crevettes scampi",
+    "es": "Camarones scampi",
+    "de": "Garnelen Scampi",
+    "pt": "Camarão scampi"
+  },
+  "11293": {
+    "it": "Spiedino di gamberi con verdure, escluse patate",
+    "fr": "Brochette de crevettes aux légumes, sans pommes de terre",
+    "es": "Brocheta de camarones con verduras, excluidas las papas",
+    "de": "Garnelenspieß mit Gemüse, ohne Kartoffeln",
+    "pt": "Espetinho de camarão com vegetais, sem batatas"
+  },
+  "11294": {
+    "it": "Gamberi teriyaki",
+    "fr": "Crevettes teriyaki",
+    "es": "Camarones teriyaki",
+    "de": "Teriyaki-Garnelen",
+    "pt": "Camarão teriyaki"
+  },
+  "11295": {
+    "it": "Toast ai gamberi",
+    "fr": "Toast aux crevettes",
+    "es": "Tostada de camarones",
+    "de": "Garnelentoast",
+    "pt": "Torrada de camarão"
+  },
+  "11296": {
+    "it": "Gamberi con ripieno di granchio",
+    "fr": "Crevettes farcies au crabe",
+    "es": "Camarones rellenos de cangrejo",
+    "de": "Garnelen mit Krabbenfüllung",
+    "pt": "Camarão recheado com caranguejo"
+  },
+  "11297": {
+    "it": "Gamberi con salsa all'aragosta",
+    "fr": "Crevettes à la sauce au homard",
+    "es": "Camarones con salsa de langosta",
+    "de": "Garnelen mit Hummersauce",
+    "pt": "Camarão com molho de lagosta"
+  },
+  "11298": {
+    "it": "Gamberi, al forno o alla griglia",
+    "fr": "Crevettes, cuites au four ou grillées",
+    "es": "Camarones, al horno o a la parrilla",
+    "de": "Garnelen, gebacken oder gegrillt",
+    "pt": "Camarão, assado no forno ou grelhado"
+  },
+  "11299": {
+    "it": "Gamberi, al forno o alla griglia, impanati",
+    "fr": "Crevettes, cuites au four ou grillées, enrobées",
+    "es": "Camarones, al horno o a la parrilla, rebozados",
+    "de": "Garnelen, gebacken oder gegrillt, paniert",
+    "pt": "Camarão, assado no forno ou grelhado, empanado"
+  },
+  "11300": {
+    "it": "Gamberi, tortino o polpetta",
+    "fr": "Crevettes, gâteau ou galette",
+    "es": "Camarones, pastel o tortita",
+    "de": "Garnelen, Küchlein oder Patty",
+    "pt": "Camarão, bolinho ou hambúrguer"
+  },
+  "11301": {
+    "it": "Gamberi, in scatola",
+    "fr": "Crevettes, en conserve",
+    "es": "Camarones, en conserva",
+    "de": "Garnelen, aus der Dose",
+    "pt": "Camarão, enlatado"
+  },
+  "11302": {
+    "it": "Gamberi, essiccati",
+    "fr": "Crevettes, séchées",
+    "es": "Camarones, secos",
+    "de": "Garnelen, getrocknet",
+    "pt": "Camarão, seco"
+  },
+  "11303": {
+    "it": "Gamberi, fritti",
+    "fr": "Crevettes, frites",
+    "es": "Camarones, fritos",
+    "de": "Garnelen, frittiert",
+    "pt": "Camarão, frito"
+  },
+  "11304": {
+    "it": "Gamberi, alla griglia",
+    "fr": "Crevettes, grillées",
+    "es": "Camarones, a la parrilla",
+    "de": "Garnelen, gegrillt",
+    "pt": "Camarão, grelhado"
+  },
+  "11305": {
+    "it": "Gamberi, non ulteriormente specificati",
+    "fr": "Crevettes, non précisées",
+    "es": "Camarones, no especificados",
+    "de": "Garnelen, nicht näher bezeichnet",
+    "pt": "Camarão, não especificado"
+  },
+  "11306": {
+    "it": "Gamberi, al vapore o bolliti",
+    "fr": "Crevettes, cuites à la vapeur ou bouillies",
+    "es": "Camarones, al vapor o hervidos",
+    "de": "Garnelen, gedämpft oder gekocht",
+    "pt": "Camarão, cozido no vapor ou fervido"
+  },
+  "11307": {
+    "it": "SILK, yogurt di soia banana e fragola",
+    "fr": "SILK, yaourt au soja banane et fraise",
+    "es": "SILK, yogur de soja de plátano y fresa",
+    "de": "SILK, Sojajoghurt Banane-Erdbeere",
+    "pt": "SILK, iogurte de soja banana e morango"
+  },
+  "11308": {
+    "it": "SILK, yogurt di soia amarena",
+    "fr": "SILK, yaourt au soja cerise noire",
+    "es": "SILK, yogur de soja de cereza negra",
+    "de": "SILK, Sojajoghurt Schwarzkirsche",
+    "pt": "SILK, iogurte de soja cereja-preta"
+  },
+  "11309": {
+    "it": "SILK, yogurt di soia ai mirtilli",
+    "fr": "SILK, yaourt au soja aux myrtilles",
+    "es": "SILK, yogur de soja de arándanos",
+    "de": "SILK, Sojajoghurt Blaubeere",
+    "pt": "SILK, iogurte de soja de mirtilo"
+  },
+  "11310": {
+    "it": "SILK, bevanda di soia al chai",
+    "fr": "SILK, boisson au soja chai",
+    "es": "SILK, bebida de soja chai",
+    "de": "SILK, Chai-Sojadrink",
+    "pt": "SILK, bebida de soja chai"
+  },
+  "11311": {
+    "it": "SILK, bevanda di soia al cioccolato",
+    "fr": "SILK, boisson au soja chocolat",
+    "es": "SILK, bebida de soja de chocolate",
+    "de": "SILK, Schokoladen-Sojadrink",
+    "pt": "SILK, bebida de soja com chocolate"
+  },
+  "11312": {
+    "it": "SILK, bevanda di soia al caffè",
+    "fr": "SILK, boisson au soja café",
+    "es": "SILK, bebida de soja de café",
+    "de": "SILK, Kaffee-Sojadrink",
+    "pt": "SILK, bebida de soja com café"
+  },
+  "11313": {
+    "it": "SILK, crema per caffè French Vanilla",
+    "fr": "SILK, crème à café French Vanilla",
+    "es": "SILK, crema para café French Vanilla",
+    "de": "SILK, Kaffeeweißer French Vanilla",
+    "pt": "SILK, creme para café French Vanilla"
+  },
+  "11314": {
+    "it": "SILK, crema per caffè alla nocciola",
+    "fr": "SILK, crème à café noisette",
+    "es": "SILK, crema para café de avellana",
+    "de": "SILK, Kaffeeweißer Haselnuss",
+    "pt": "SILK, creme para café de avelã"
+  },
+  "11315": {
+    "it": "SILK, yogurt di soia Key Lime",
+    "fr": "SILK, yaourt au soja Key Lime",
+    "es": "SILK, yogur de soja Key Lime",
+    "de": "SILK, Sojajoghurt Key Lime",
+    "pt": "SILK, iogurte de soja Key Lime"
+  },
+  "11316": {
+    "it": "SILK, bevanda di soia light al cioccolato",
+    "fr": "SILK, boisson au soja légère au chocolat",
+    "es": "SILK, bebida de soja light de chocolate",
+    "de": "SILK, leichte Schokoladen-Sojadrink",
+    "pt": "SILK, bebida de soja light com chocolate"
+  },
+  "11317": {
+    "it": "SILK, bevanda di soia light naturale",
+    "fr": "SILK, boisson au soja nature légère",
+    "es": "SILK, bebida de soja light natural",
+    "de": "SILK, leichte Sojadrink Natur",
+    "pt": "SILK, bebida de soja light natural"
+  },
+  "11318": {
+    "it": "SILK, bevanda di soia light alla vaniglia",
+    "fr": "SILK, boisson au soja légère à la vanille",
+    "es": "SILK, bebida de soja light de vainilla",
+    "de": "SILK, leichte Vanille-Sojadrink",
+    "pt": "SILK, bebida de soja light de baunilha"
+  },
+  "11319": {
+    "it": "SILK, bevanda di soia al moka",
+    "fr": "SILK, boisson au soja moka",
+    "es": "SILK, bebida de soja moka",
+    "de": "SILK, Mokka-Sojadrink",
+    "pt": "SILK, bebida de soja moka"
+  },
+  "11320": {
+    "it": "SILK, bevanda di soia tipo eggnog",
+    "fr": "SILK, boisson au soja type lait de poule",
+    "es": "SILK, bebida de soja tipo ponche de huevo",
+    "de": "SILK, Sojadrink nach Eggnog-Art",
+    "pt": "SILK, bebida de soja tipo gemada"
+  },
+  "11321": {
+    "it": "SILK, crema per caffè originale",
+    "fr": "SILK, crème à café originale",
+    "es": "SILK, crema para café original",
+    "de": "SILK, Kaffeeweißer Original",
+    "pt": "SILK, creme para café original"
+  },
+  "11322": {
+    "it": "SILK, yogurt di soia alla pesca",
+    "fr": "SILK, yaourt au soja à la pêche",
+    "es": "SILK, yogur de soja de melocotón",
+    "de": "SILK, Sojajoghurt Pfirsich",
+    "pt": "SILK, iogurte de soja de pêssego"
+  },
+  "11323": {
+    "it": "SILK, yogurt di soia naturale",
+    "fr": "SILK, yaourt au soja nature",
+    "es": "SILK, yogur de soja natural",
+    "de": "SILK, Sojajoghurt Natur",
+    "pt": "SILK, iogurte de soja natural"
+  }
+}
