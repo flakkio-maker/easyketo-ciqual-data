@@ -1,0 +1,2088 @@
+{
+  "9536": {
+    "it": "Popcorn, al microonde, al formaggio",
+    "fr": "Pop-corn, au micro-ondes, aromatisé au fromage",
+    "es": "Palomitas de maíz, para microondas, sabor queso",
+    "de": "Mikrowellenpopcorn, Käsegeschmack",
+    "pt": "Pipoca de micro-ondas, sabor queijo"
+  },
+  "9537": {
+    "it": "Popcorn, al microonde, aromatizzato, leggero",
+    "fr": "Pop-corn, au micro-ondes, aromatisé, léger",
+    "es": "Palomitas de maíz, para microondas, saborizadas, light",
+    "de": "Mikrowellenpopcorn, aromatisiert, leicht",
+    "pt": "Pipoca de micro-ondas, saborizada, light"
+  },
+  "9538": {
+    "it": "Popcorn, al microonde, al caramello salato",
+    "fr": "Pop-corn au caramel salé",
+    "es": "Palomitas de maíz con caramelo salado",
+    "de": "Popcorn mit Salzkaramell",
+    "pt": "Pipoca com caramelo salgado"
+  },
+  "9539": {
+    "it": "Popcorn, al microonde, a basso contenuto di grassi e sodio",
+    "fr": "Pop-corn, au micro-ondes, pauvre en matières grasses et en sodium",
+    "es": "Palomitas de maíz, para microondas, bajas en grasa y sodio",
+    "de": "Mikrowellenpopcorn, fett- und natriumarm",
+    "pt": "Pipoca de micro-ondas, com baixo teor de gordura e sódio"
+  },
+  "9540": {
+    "it": "Popcorn, al microonde, a basso contenuto di sodio",
+    "fr": "Pop-corn, au micro-ondes, pauvre en sodium",
+    "es": "Palomitas de maíz, para microondas, bajas en sodio",
+    "de": "Mikrowellenpopcorn, natriumarm",
+    "pt": "Pipoca de micro-ondas, com baixo teor de sódio"
+  },
+  "9541": {
+    "it": "Popcorn, al microonde, tipo non specificato",
+    "fr": "Pop-corn, au micro-ondes, type non précisé",
+    "es": "Palomitas de maíz, para microondas, tipo no especificado",
+    "de": "Mikrowellenpopcorn, Art nicht angegeben",
+    "pt": "Pipoca de micro-ondas, tipo não especificado"
+  },
+  "9542": {
+    "it": "Popcorn, al microonde, semplice",
+    "fr": "Pop-corn, au micro-ondes, nature",
+    "es": "Palomitas de maíz, para microondas, naturales",
+    "de": "Mikrowellenpopcorn, natur",
+    "pt": "Pipoca de micro-ondas, simples"
+  },
+  "9543": {
+    "it": "Popcorn, al microonde, semplice, leggero",
+    "fr": "Pop-corn, au micro-ondes, nature, léger",
+    "es": "Palomitas de maíz, para microondas, naturales, light",
+    "de": "Mikrowellenpopcorn, natur, leicht",
+    "pt": "Pipoca de micro-ondas, simples, light"
+  },
+  "9544": {
+    "it": "Popcorn, al microonde, gusto classico (burro), preparato con olio di palma",
+    "fr": "Pop-corn, au micro-ondes, saveur classique (beurre), préparé avec de l'huile de palme",
+    "es": "Palomitas de maíz, para microondas, sabor clásico (mantequilla), preparadas con aceite de palma",
+    "de": "Mikrowellenpopcorn, klassischer Buttergeschmack, mit Palmöl zubereitet",
+    "pt": "Pipoca de micro-ondas, sabor tradicional (manteiga), preparada com óleo de palma"
+  },
+  "9545": {
+    "it": "Popcorn, da cinema, senza burro aggiunto",
+    "fr": "Pop-corn de cinéma, sans beurre ajouté",
+    "es": "Palomitas de cine, sin mantequilla añadida",
+    "de": "Kinopopcorn, ohne zugesetzte Butter",
+    "pt": "Pipoca de cinema, sem manteiga adicionada"
+  },
+  "9546": {
+    "it": "Popcorn, da cinema, con burro aggiunto",
+    "fr": "Pop-corn de cinéma, avec beurre ajouté",
+    "es": "Palomitas de cine, con mantequilla añadida",
+    "de": "Kinopopcorn, mit zugesetzter Butter",
+    "pt": "Pipoca de cinema, com manteiga adicionada"
+  },
+  "9547": {
+    "it": "Popcorn, tipo non specificato",
+    "fr": "Pop-corn, type non précisé",
+    "es": "Palomitas de maíz, tipo no especificado",
+    "de": "Popcorn, Art nicht angegeben",
+    "pt": "Pipoca, tipo não especificado"
+  },
+  "9548": {
+    "it": "Popcorn, scoppiato in olio, senza burro aggiunto",
+    "fr": "Pop-corn éclaté dans l'huile, sans beurre ajouté",
+    "es": "Palomitas de maíz hechas en aceite, sin mantequilla añadida",
+    "de": "In Öl gepopptes Popcorn, ohne zugesetzte Butter",
+    "pt": "Pipoca estourada em óleo, sem manteiga adicionada"
+  },
+  "9549": {
+    "it": "Popcorn, scoppiato in olio, con burro aggiunto",
+    "fr": "Pop-corn éclaté dans l'huile, avec beurre ajouté",
+    "es": "Palomitas de maíz hechas en aceite, con mantequilla añadida",
+    "de": "In Öl gepopptes Popcorn, mit zugesetzter Butter",
+    "pt": "Pipoca estourada em óleo, com manteiga adicionada"
+  },
+  "9550": {
+    "it": "Popcorn, pronto da mangiare, al gusto di burro",
+    "fr": "Pop-corn prêt à consommer, saveur beurre",
+    "es": "Palomitas de maíz listas para consumir, sabor mantequilla",
+    "de": "Verzehrfertiges Popcorn, Buttergeschmack",
+    "pt": "Pipoca pronta para consumo, sabor manteiga"
+  },
+  "9551": {
+    "it": "Popcorn, pronto da mangiare, al formaggio",
+    "fr": "Pop-corn prêt à consommer, saveur fromage",
+    "es": "Palomitas de maíz listas para consumir, sabor queso",
+    "de": "Verzehrfertiges Popcorn, Käsegeschmack",
+    "pt": "Pipoca pronta para consumo, sabor queijo"
+  },
+  "9552": {
+    "it": "Popcorn, pronto da mangiare, aromatizzato, leggero",
+    "fr": "Pop-corn prêt à consommer, aromatisé, léger",
+    "es": "Palomitas de maíz listas para consumir, saborizadas, light",
+    "de": "Verzehrfertiges Popcorn, aromatisiert, leicht",
+    "pt": "Pipoca pronta para consumo, saborizada, light"
+  },
+  "9553": {
+    "it": "Popcorn, pronto da mangiare, al caramello salato",
+    "fr": "Pop-corn au caramel salé",
+    "es": "Palomitas de maíz con caramelo salado",
+    "de": "Popcorn mit Salzkaramell",
+    "pt": "Pipoca com caramelo salgado"
+  },
+  "9554": {
+    "it": "Popcorn, pronto da mangiare, a basso contenuto di sodio",
+    "fr": "Pop-corn prêt à consommer, pauvre en sodium",
+    "es": "Palomitas de maíz listas para consumir, bajas en sodio",
+    "de": "Verzehrfertiges Popcorn, natriumarm",
+    "pt": "Pipoca pronta para consumo, com baixo teor de sódio"
+  },
+  "9555": {
+    "it": "Popcorn, pronto da mangiare, tipo non specificato",
+    "fr": "Pop-corn prêt à consommer, type non précisé",
+    "es": "Palomitas de maíz listas para consumir, tipo no especificado",
+    "de": "Verzehrfertiges Popcorn, Art nicht angegeben",
+    "pt": "Pipoca pronta para consumo, tipo não especificado"
+  },
+  "9556": {
+    "it": "Popcorn, pronto da mangiare, semplice",
+    "fr": "Pop-corn prêt à consommer, nature",
+    "es": "Palomitas de maíz listas para consumir, naturales",
+    "de": "Verzehrfertiges Popcorn, natur",
+    "pt": "Pipoca pronta para consumo, simples"
+  },
+  "9557": {
+    "it": "Popcorn, pronto da mangiare, semplice, leggero",
+    "fr": "Pop-corn prêt à consommer, nature, léger",
+    "es": "Palomitas de maíz listas para consumir, naturales, light",
+    "de": "Verzehrfertiges Popcorn, natur, leicht",
+    "pt": "Pipoca pronta para consumo, simples, light"
+  },
+  "9558": {
+    "it": "Popcorn, con sciroppo di zucchero/caramello, senza grassi",
+    "fr": "Pop-corn, au sirop de sucre/caramel, sans matières grasses",
+    "es": "Palomitas de maíz, con jarabe de azúcar/caramelo, sin grasa",
+    "de": "Popcorn mit Zuckersirup/Karamell, fettfrei",
+    "pt": "Pipoca com xarope de açúcar/caramelo, sem gordura"
+  },
+  "9559": {
+    "it": "Biscotto americano tipo biscuit",
+    "fr": "Biscuit américain",
+    "es": "Panecillo americano tipo biscuit",
+    "de": "Amerikanisches Biscuitbrötchen",
+    "pt": "Biscoito americano tipo biscuit"
+  },
+  "9560": {
+    "it": "POPEYES, insalata di cavolo",
+    "fr": "POPEYES, salade de chou",
+    "es": "POPEYES, ensalada de col",
+    "de": "POPEYES, Krautsalat",
+    "pt": "POPEYES, salada de repolho"
+  },
+  "9561": {
+    "it": "POPEYES, pollo fritto, delicato, petto, carne e pelle con panatura",
+    "fr": "POPEYES, poulet frit, doux, poitrine, viande et peau avec panure",
+    "es": "POPEYES, pollo frito, suave, pechuga, carne y piel con empanizado",
+    "de": "POPEYES, Brathähnchen, mild, Brust, Fleisch und Haut mit Panade",
+    "pt": "POPEYES, frango frito, suave, peito, carne e pele com empanado"
+  },
+  "9562": {
+    "it": "POPEYES, pollo fritto, delicato, petto, solo carne, senza pelle né panatura",
+    "fr": "POPEYES, poulet frit, doux, poitrine, viande seule, sans peau ni panure",
+    "es": "POPEYES, pollo frito, suave, pechuga, solo carne, sin piel ni empanizado",
+    "de": "POPEYES, Brathähnchen, mild, Brust, nur Fleisch, ohne Haut und Panade",
+    "pt": "POPEYES, frango frito, suave, peito, apenas carne, sem pele nem empanado"
+  },
+  "9563": {
+    "it": "POPEYES, pollo fritto, delicato, coscia, carne e pelle con panatura",
+    "fr": "POPEYES, poulet frit, doux, pilon, viande et peau avec panure",
+    "es": "POPEYES, pollo frito, suave, muslo, carne y piel con empanizado",
+    "de": "POPEYES, Brathähnchen, mild, Unterkeule, Fleisch und Haut mit Panade",
+    "pt": "POPEYES, frango frito, suave, coxa, carne e pele com empanado"
+  },
+  "9564": {
+    "it": "POPEYES, pollo fritto, delicato, coscia, solo carne, senza pelle né panatura",
+    "fr": "POPEYES, poulet frit, doux, pilon, viande seule, sans peau ni panure",
+    "es": "POPEYES, pollo frito, suave, muslo, solo carne, sin piel ni empanizado",
+    "de": "POPEYES, Brathähnchen, mild, Unterkeule, nur Fleisch, ohne Haut und Panade",
+    "pt": "POPEYES, frango frito, suave, coxa, apenas carne, sem pele nem empanado"
+  },
+  "9565": {
+    "it": "POPEYES, pollo fritto, delicato, pelle e panatura",
+    "fr": "POPEYES, poulet frit, doux, peau et panure",
+    "es": "POPEYES, pollo frito, suave, piel y empanizado",
+    "de": "POPEYES, Brathähnchen, mild, Haut und Panade",
+    "pt": "POPEYES, frango frito, suave, pele e empanado"
+  },
+  "9566": {
+    "it": "POPEYES, pollo fritto, delicato, sovracoscia, carne e pelle con panatura",
+    "fr": "POPEYES, poulet frit, doux, haut de cuisse, viande et peau avec panure",
+    "es": "POPEYES, pollo frito, suave, contramuslo, carne y piel con empanizado",
+    "de": "POPEYES, Brathähnchen, mild, Oberkeule, Fleisch und Haut mit Panade",
+    "pt": "POPEYES, frango frito, suave, sobrecoxa, carne e pele com empanado"
+  },
+  "9567": {
+    "it": "POPEYES, pollo fritto, delicato, sovracoscia, solo carne, senza pelle né panatura",
+    "fr": "POPEYES, poulet frit, doux, haut de cuisse, viande seule, sans peau ni panure",
+    "es": "POPEYES, pollo frito, suave, contramuslo, solo carne, sin piel ni empanizado",
+    "de": "POPEYES, Brathähnchen, mild, Oberkeule, nur Fleisch, ohne Haut und Panade",
+    "pt": "POPEYES, frango frito, suave, sobrecoxa, apenas carne, sem pele nem empanado"
+  },
+  "9568": {
+    "it": "POPEYES, pollo fritto, delicato, ala, carne e pelle con panatura",
+    "fr": "POPEYES, poulet frit, doux, aile, viande et peau avec panure",
+    "es": "POPEYES, pollo frito, suave, ala, carne y piel con empanizado",
+    "de": "POPEYES, Brathähnchen, mild, Flügel, Fleisch und Haut mit Panade",
+    "pt": "POPEYES, frango frito, suave, asa, carne e pele com empanado"
+  },
+  "9569": {
+    "it": "POPEYES, pollo fritto, delicato, ala, solo carne, senza pelle né panatura",
+    "fr": "POPEYES, poulet frit, doux, aile, viande seule, sans peau ni panure",
+    "es": "POPEYES, pollo frito, suave, ala, solo carne, sin piel ni empanizado",
+    "de": "POPEYES, Brathähnchen, mild, Flügel, nur Fleisch, ohne Haut und Panade",
+    "pt": "POPEYES, frango frito, suave, asa, apenas carne, sem pele nem empanado"
+  },
+  "9570": {
+    "it": "POPEYES, straccetti di pollo delicati, analizzati nel 2006",
+    "fr": "POPEYES, lanières de poulet douces, analysées en 2006",
+    "es": "POPEYES, tiras de pollo suaves, analizadas en 2006",
+    "de": "POPEYES, milde Hähnchenstreifen, 2006 analysiert",
+    "pt": "POPEYES, tiras de frango suaves, analisadas em 2006"
+  },
+  "9571": {
+    "it": "POPEYES, straccetti di pollo piccanti, analizzati nel 2006",
+    "fr": "POPEYES, lanières de poulet épicées, analysées en 2006",
+    "es": "POPEYES, tiras de pollo picantes, analizadas en 2006",
+    "de": "POPEYES, scharfe Hähnchenstreifen, 2006 analysiert",
+    "pt": "POPEYES, tiras de frango apimentadas, analisadas em 2006"
+  },
+  "9572": {
+    "it": "Popovers",
+    "fr": "Popovers",
+    "es": "Popovers",
+    "de": "Popovers",
+    "pt": "Popovers"
+  },
+  "9573": {
+    "it": "Popovers, preparato secco, arricchito",
+    "fr": "Popovers, préparation sèche, enrichie",
+    "es": "Popovers, mezcla seca, enriquecida",
+    "de": "Popovers, Trockenmischung, angereichert",
+    "pt": "Popovers, mistura seca, enriquecida"
+  },
+  "9574": {
+    "it": "Popovers, preparato secco, non arricchito",
+    "fr": "Popovers, préparation sèche, non enrichie",
+    "es": "Popovers, mezcla seca, sin enriquecer",
+    "de": "Popovers, Trockenmischung, nicht angereichert",
+    "pt": "Popovers, mistura seca, não enriquecida"
+  },
+  "9575": {
+    "it": "Condimento per insalata ai semi di papavero",
+    "fr": "Vinaigrette aux graines de pavot",
+    "es": "Aderezo para ensalada con semillas de amapola",
+    "de": "Mohnsamen-Salatdressing",
+    "pt": "Molho para salada com sementes de papoula"
+  },
+  "9576": {
+    "it": "Ghiacciolo",
+    "fr": "Glace à l'eau",
+    "es": "Paleta helada",
+    "de": "Wassereis",
+    "pt": "Picolé"
+  },
+  "9577": {
+    "it": "Ghiacciolo, tipo non specificato",
+    "fr": "Glace à l'eau, type non précisé",
+    "es": "Paleta helada, tipo no especificado",
+    "de": "Wassereis, Art nicht angegeben",
+    "pt": "Picolé, tipo não especificado"
+  },
+  "9578": {
+    "it": "Ghiacciolo, senza zuccheri aggiunti",
+    "fr": "Glace à l'eau, sans sucres ajoutés",
+    "es": "Paleta helada, sin azúcar añadido",
+    "de": "Wassereis, ohne zugesetzten Zucker",
+    "pt": "Picolé, sem adição de açúcar"
+  },
+  "9579": {
+    "it": "Polpette di riso e carne di maiale con salsa ai funghi",
+    "fr": "Boulettes de porc et de riz avec sauce aux champignons",
+    "es": "Albóndigas de cerdo y arroz con salsa de champiñones",
+    "de": "Schweinefleisch-Reisbällchen mit Pilzsauce",
+    "pt": "Bolinhos de carne suína e arroz com molho de cogumelos"
+  },
+  "9580": {
+    "it": "Polpette di riso e carne di maiale con salsa a base di pomodoro",
+    "fr": "Boulettes de porc et de riz avec sauce à base de tomate",
+    "es": "Albóndigas de cerdo y arroz con salsa a base de tomate",
+    "de": "Schweinefleisch-Reisbällchen mit Tomatensauce",
+    "pt": "Bolinhos de carne suína e arroz com molho à base de tomate"
+  },
+  "9581": {
+    "it": "Maiale e fagioli",
+    "fr": "Porc et haricots",
+    "es": "Cerdo con frijoles",
+    "de": "Schweinefleisch und Bohnen",
+    "pt": "Carne suína e feijão"
+  },
+  "9582": {
+    "it": "Salsiccia di maiale e manzo",
+    "fr": "Saucisse de porc et de bœuf",
+    "es": "Salchicha de cerdo y res",
+    "de": "Schweine- und Rindfleischwurst",
+    "pt": "Linguiça de carne suína e bovina"
+  },
+  "9583": {
+    "it": "Maiale e cipolle con salsa a base di soia",
+    "fr": "Porc et oignons avec sauce à base de soja",
+    "es": "Cerdo y cebollas con salsa a base de soja",
+    "de": "Schweinefleisch und Zwiebeln mit Sojasauce",
+    "pt": "Carne suína e cebolas com molho à base de soja"
+  },
+  "9584": {
+    "it": "Maiale e riso con salsa a base di pomodoro",
+    "fr": "Porc et riz avec sauce à base de tomate",
+    "es": "Cerdo y arroz con salsa a base de tomate",
+    "de": "Schweinefleisch und Reis mit Tomatensauce",
+    "pt": "Carne suína e arroz com molho à base de tomate"
+  },
+  "9585": {
+    "it": "Maiale e verdure, esclusi carote, broccoli e verdure a foglia verde scuro; senza patate, con salsa a base di soia",
+    "fr": "Porc et légumes à l'exclusion des carottes, du brocoli et des légumes-feuilles vert foncé ; sans pommes de terre, sauce à base de soja",
+    "es": "Cerdo y verduras, excepto zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, con salsa a base de soja",
+    "de": "Schweinefleisch und Gemüse außer Karotten, Brokkoli und dunkelgrünem Blattgemüse; ohne Kartoffeln, mit Sojasauce",
+    "pt": "Carne suína e vegetais, exceto cenoura, brócolis e folhas verde-escuras; sem batatas, com molho à base de soja"
+  },
+  "9586": {
+    "it": "Maiale e verdure, esclusi carote, broccoli e verdure a foglia verde scuro; senza patate, senza salsa",
+    "fr": "Porc et légumes à l'exclusion des carottes, du brocoli et des légumes-feuilles vert foncé ; sans pommes de terre, sans sauce",
+    "es": "Cerdo y verduras, excepto zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, sin salsa",
+    "de": "Schweinefleisch und Gemüse außer Karotten, Brokkoli und dunkelgrünem Blattgemüse; ohne Kartoffeln, ohne Sauce",
+    "pt": "Carne suína e vegetais, exceto cenoura, brócolis e folhas verde-escuras; sem batatas, sem molho"
+  },
+  "9587": {
+    "it": "Maiale e verdure, esclusi carote, broccoli e verdure a foglia verde scuro; senza patate, con salsa a base di pomodoro",
+    "fr": "Porc et légumes à l'exclusion des carottes, du brocoli et des légumes-feuilles vert foncé ; sans pommes de terre, sauce à base de tomate",
+    "es": "Cerdo y verduras, excepto zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, con salsa a base de tomate",
+    "de": "Schweinefleisch und Gemüse außer Karotten, Brokkoli und dunkelgrünem Blattgemüse; ohne Kartoffeln, mit Tomatensauce",
+    "pt": "Carne suína e vegetais, exceto cenoura, brócolis e folhas verde-escuras; sem batatas, com molho à base de tomate"
+  },
+  "9588": {
+    "it": "Maiale e verdure, incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, senza salsa",
+    "fr": "Porc et légumes, y compris carottes, brocoli et/ou légumes-feuilles vert foncé ; sans pommes de terre, sans sauce",
+    "es": "Cerdo y verduras, incluidas zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, sin salsa",
+    "de": "Schweinefleisch und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, ohne Sauce",
+    "pt": "Carne suína e vegetais, incluindo cenoura, brócolis e/ou folhas verde-escuras; sem batatas, sem molho"
+  },
+  "9589": {
+    "it": "Maiale e verdure, incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, con salsa a base di soia",
+    "fr": "Porc et légumes, y compris carottes, brocoli et/ou légumes-feuilles vert foncé ; sans pommes de terre, sauce à base de soja",
+    "es": "Cerdo y verduras, incluidas zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, con salsa a base de soja",
+    "de": "Schweinefleisch und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, mit Sojasauce",
+    "pt": "Carne suína e vegetais, incluindo cenoura, brócolis e/ou folhas verde-escuras; sem batatas, com molho à base de soja"
+  },
+  "9590": {
+    "it": "Maiale e verdure, incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, con salsa a base di pomodoro",
+    "fr": "Porc et légumes, y compris carottes, brocoli et/ou légumes-feuilles vert foncé ; sans pommes de terre, sauce à base de tomate",
+    "es": "Cerdo y verduras, incluidas zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, con salsa a base de tomate",
+    "de": "Schweinefleisch und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, mit Tomatensauce",
+    "pt": "Carne suína e vegetais, incluindo cenoura, brócolis e/ou folhas verde-escuras; sem batatas, com molho à base de tomate"
+  },
+  "9591": {
+    "it": "Maiale e verdure, alla hawaiana",
+    "fr": "Porc et légumes, à la hawaïenne",
+    "es": "Cerdo y verduras, estilo hawaiano",
+    "de": "Schweinefleisch und Gemüse, hawaiianische Art",
+    "pt": "Carne suína e vegetais, à moda havaiana"
+  },
+  "9592": {
+    "it": "Maiale e crescione con salsa a base di soia",
+    "fr": "Porc et cresson avec sauce à base de soja",
+    "es": "Cerdo y berros con salsa a base de soja",
+    "de": "Schweinefleisch und Brunnenkresse mit Sojasauce",
+    "pt": "Carne suína e agrião com molho à base de soja"
+  },
+  "9593": {
+    "it": "Pancetta di maiale, non specificato se fresca, affumicata o stagionata, cotta",
+    "fr": "Bacon de porc, sans précision sur son état frais, fumé ou salé, cuit",
+    "es": "Tocino de cerdo, sin especificar si fresco, ahumado o curado, cocido",
+    "de": "Schweinebauchspeck, frisch, geräuchert oder gepökelt nicht angegeben, gegart",
+    "pt": "Bacon suíno, sem especificar se fresco, defumado ou curado, cozido"
+  },
+  "9594": {
+    "it": "Pancetta di maiale, non specificato se fresca, affumicata o stagionata, a ridotto contenuto di sodio, cotta",
+    "fr": "Bacon de porc, sans précision sur son état frais, fumé ou salé, à teneur réduite en sodium, cuit",
+    "es": "Tocino de cerdo, sin especificar si fresco, ahumado o curado, reducido en sodio, cocido",
+    "de": "Schweinebauchspeck, frisch, geräuchert oder gepökelt nicht angegeben, natriumreduziert, gegart",
+    "pt": "Bacon suíno, sem especificar se fresco, defumado ou curado, com teor reduzido de sódio, cozido"
+  },
+  "9595": {
+    "it": "Pancetta di maiale, affumicata o stagionata, cotta",
+    "fr": "Bacon de porc, fumé ou salé, cuit",
+    "es": "Tocino de cerdo, ahumado o curado, cocido",
+    "de": "Schweinebauchspeck, geräuchert oder gepökelt, gegart",
+    "pt": "Bacon suíno, defumado ou curado, cozido"
+  },
+  "9596": {
+    "it": "Pancetta di maiale, affumicata o stagionata, a ridotto contenuto di sodio, cotta",
+    "fr": "Bacon de porc, fumé ou salé, à teneur réduite en sodium, cuit",
+    "es": "Tocino de cerdo, ahumado o curado, reducido en sodio, cocido",
+    "de": "Schweinebauchspeck, geräuchert oder gepökelt, natriumreduziert, gegart",
+    "pt": "Bacon suíno, defumado ou curado, com teor reduzido de sódio, cozido"
+  },
+  "9597": {
+    "it": "Maiale chow mein o chop suey con noodles",
+    "fr": "Chow mein ou chop suey au porc avec nouilles",
+    "es": "Chow mein o chop suey de cerdo con fideos",
+    "de": "Schweinefleisch-Chow-Mein oder Chop Suey mit Nudeln",
+    "pt": "Chow mein ou chop suey de carne suína com macarrão"
+  },
+  "9598": {
+    "it": "Maiale chow mein o chop suey, senza noodles",
+    "fr": "Chow mein ou chop suey au porc, sans nouilles",
+    "es": "Chow mein o chop suey de cerdo, sin fideos",
+    "de": "Schweinefleisch-Chow-Mein oder Chop Suey, ohne Nudeln",
+    "pt": "Chow mein ou chop suey de carne suína, sem macarrão"
+  },
+  "9599": {
+    "it": "Pork egg foo yung",
+    "fr": "Egg foo yung au porc",
+    "es": "Egg foo yung de cerdo",
+    "de": "Egg Foo Yung mit Schweinefleisch",
+    "pt": "Egg foo yung de carne suína"
+  },
+  "9600": {
+    "it": "Hash di maiale",
+    "fr": "Hachis de porc",
+    "es": "Picadillo de cerdo",
+    "de": "Schweinefleisch-Hash",
+    "pt": "Picadinho de carne suína"
+  },
+  "9601": {
+    "it": "Carne secca di maiale",
+    "fr": "Porc séché",
+    "es": "Carne seca de cerdo",
+    "de": "Schweinefleisch-Jerky",
+    "pt": "Carne suína seca"
+  },
+  "9602": {
+    "it": "Lombo di maiale, fresco, costine dorsali, con osso, cotto arrosto, solo parte magra",
+    "fr": "Longe de porc, fraîche, côtes levées dorsales, avec os, cuite rôtie, partie maigre seulement",
+    "es": "Lomo de cerdo, fresco, costillas de la parte dorsal, con hueso, cocido asado, solo parte magra",
+    "de": "Schweinelende, frisch, Rückenspareribs, mit Knochen, gegart und gebraten, nur magerer Anteil",
+    "pt": "Lombo suíno, fresco, costelas do lombo, com osso, assado, apenas parte magra"
+  },
+  "9603": {
+    "it": "Lombo di maiale, fresco, costine dorsali, con osso, crudo, solo parte magra",
+    "fr": "Longe de porc, fraîche, côtes levées dorsales, avec os, crue, partie maigre seulement",
+    "es": "Lomo de cerdo, fresco, costillas de la parte dorsal, con hueso, crudo, solo parte magra",
+    "de": "Schweinelende, frisch, Rückenspareribs, mit Knochen, roh, nur magerer Anteil",
+    "pt": "Lombo suíno, fresco, costelas do lombo, com osso, cru, apenas parte magra"
+  },
+  "9604": {
+    "it": "Maiale o prosciutto con salsa a base di soia",
+    "fr": "Porc ou jambon avec sauce à base de soja",
+    "es": "Cerdo o jamón con salsa a base de soja",
+    "de": "Schweinefleisch oder Schinken mit Sojasauce",
+    "pt": "Carne suína ou presunto com molho à base de soja"
+  },
+  "9605": {
+    "it": "Panino con maiale",
+    "fr": "Sandwich au porc",
+    "es": "Sándwich de cerdo",
+    "de": "Schweinefleisch-Sandwich",
+    "pt": "Sanduíche de carne suína"
+  },
+  "9606": {
+    "it": "Panino con maiale e formaggio",
+    "fr": "Sandwich au porc et au fromage",
+    "es": "Sándwich de cerdo con queso",
+    "de": "Schweinefleisch-Käse-Sandwich",
+    "pt": "Sanduíche de carne suína com queijo"
+  },
+  "9607": {
+    "it": "Salsiccia di maiale",
+    "fr": "Saucisse de porc",
+    "es": "Salchicha de cerdo",
+    "de": "Schweinefleischwurst",
+    "pt": "Linguiça suína"
+  },
+  "9608": {
+    "it": "Salsicce di riso e maiale, da rosolare e servire, cotte",
+    "fr": "Saucisses de riz et de porc, à dorer et servir, cuites",
+    "es": "Salchichas de arroz y cerdo, para dorar y servir, cocidas",
+    "de": "Schweinefleisch-Reiswürstchen, zum Anbraten und Servieren, gegart",
+    "pt": "Linguiças de arroz e carne suína, para dourar e servir, cozidas"
+  },
+  "9609": {
+    "it": "Salsiccia di maiale, in budello o polpetta, cotta in padella",
+    "fr": "Saucisse de porc, en lien ou galette, cuite à la poêle",
+    "es": "Salchicha de cerdo, en eslabón o tortita, cocida a la sartén",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, in der Pfanne gebraten",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, frita na frigideira"
+  },
+  "9610": {
+    "it": "Salsiccia di maiale, in budello o polpetta, completamente cotta, riscaldata al microonde",
+    "fr": "Saucisse de porc, en lien ou galette, entièrement cuite, réchauffée au micro-ondes",
+    "es": "Salchicha de cerdo, en eslabón o tortita, completamente cocida, calentada en microondas",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, vollständig gegart, in der Mikrowelle erhitzt",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, totalmente cozida, aquecida no micro-ondas"
+  },
+  "9611": {
+    "it": "Salsiccia di maiale, in budello o polpetta, completamente cotta, non riscaldata",
+    "fr": "Saucisse de porc, en lien ou galette, entièrement cuite, non réchauffée",
+    "es": "Salchicha de cerdo, en eslabón o tortita, completamente cocida, sin calentar",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, vollständig gegart, nicht erhitzt",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, totalmente cozida, sem aquecer"
+  },
+  "9612": {
+    "it": "Salsiccia di maiale, in budello o polpetta, a ridotto contenuto di grassi, cotta in padella",
+    "fr": "Saucisse de porc, en lien ou galette, à teneur réduite en matières grasses, cuite à la poêle",
+    "es": "Salchicha de cerdo, en eslabón o tortita, reducida en grasa, cocida a la sartén",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, fettarm, in der Pfanne gebraten",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, com baixo teor de gordura, frita na frigideira"
+  },
+  "9613": {
+    "it": "Salsiccia di maiale, in budello o polpetta, a ridotto contenuto di grassi, non preparata",
+    "fr": "Saucisse de porc, en lien ou galette, à teneur réduite en matières grasses, non préparée",
+    "es": "Salchicha de cerdo, en eslabón o tortita, reducida en grasa, sin preparar",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, fettarm, unzubereitet",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, com baixo teor de gordura, não preparada"
+  },
+  "9614": {
+    "it": "Salsiccia di maiale, in budello o polpetta, non preparata",
+    "fr": "Saucisse de porc, en lien ou galette, non préparée",
+    "es": "Salchicha de cerdo, en eslabón o tortita, sin preparar",
+    "de": "Schweinefleischwurst, als Würstchen oder Patty, unzubereitet",
+    "pt": "Linguiça suína, em gomo ou hambúrguer, não preparada"
+  },
+  "9615": {
+    "it": "Salsiccia di maiale, a ridotto contenuto di grassi",
+    "fr": "Saucisse de porc, à teneur réduite en matières grasses",
+    "es": "Salchicha de cerdo, reducida en grasa",
+    "de": "Schweinefleischwurst, fettarm",
+    "pt": "Linguiça suína, com baixo teor de gordura"
+  },
+  "9616": {
+    "it": "Salsiccia di maiale, a ridotto contenuto di sodio",
+    "fr": "Saucisse de porc, à teneur réduite en sodium",
+    "es": "Salchicha de cerdo, reducida en sodio",
+    "de": "Schweinefleischwurst, natriumreduziert",
+    "pt": "Linguiça suína, com teor reduzido de sódio"
+  },
+  "9617": {
+    "it": "Salsiccia di maiale, a ridotto contenuto di sodio, cotta",
+    "fr": "Saucisse de porc, à teneur réduite en sodium, cuite",
+    "es": "Salchicha de cerdo, reducida en sodio, cocida",
+    "de": "Schweinefleischwurst, natriumreduziert, gegart",
+    "pt": "Linguiça suína, com teor reduzido de sódio, cozida"
+  },
+  "9618": {
+    "it": "Spiedino di maiale con verdure, escluse le patate",
+    "fr": "Brochette de porc avec légumes, à l'exclusion des pommes de terre",
+    "es": "Brocheta de cerdo con verduras, excepto papas",
+    "de": "Schweinefleischspieß mit Gemüse, ohne Kartoffeln",
+    "pt": "Espetinho de carne suína com vegetais, exceto batatas"
+  },
+  "9619": {
+    "it": "Cotenna di maiale soffiata",
+    "fr": "Couennes de porc soufflées",
+    "es": "Chicharrones de cerdo",
+    "de": "Schweineschwarten",
+    "pt": "Pururuca de pele suína"
+  },
+  "9620": {
+    "it": "Maiale con peperoncino e pomodori",
+    "fr": "Porc au piment et aux tomates",
+    "es": "Cerdo con chile y tomates",
+    "de": "Schweinefleisch mit Chili und Tomaten",
+    "pt": "Carne suína com pimenta e tomates"
+  },
+  "9621": {
+    "it": "Maiale, grasso colato della pancetta, cotto",
+    "fr": "Porc, graisse fondue du bacon, cuite",
+    "es": "Cerdo, grasa de tocino derretida, cocida",
+    "de": "Schwein, ausgelassenes Speckfett, gegart",
+    "pt": "Carne suína, gordura de bacon derretida, cozida"
+  },
+  "9622": {
+    "it": "Maiale, pancetta",
+    "fr": "Porc, poitrine",
+    "es": "Cerdo, panceta",
+    "de": "Schwein, Bauchfleisch",
+    "pt": "Carne suína, barriga"
+  },
+  "9623": {
+    "it": "Maiale, pancetta, con pelle, cruda",
+    "fr": "Porc, poitrine, avec peau, crue",
+    "es": "Cerdo, panceta, con piel, cruda",
+    "de": "Schwein, Bauchfleisch, mit Haut, roh",
+    "pt": "Carne suína, barriga, com pele, crua"
+  },
+  "9624": {
+    "it": "Maiale, ossa",
+    "fr": "Porc, os",
+    "es": "Cerdo, huesos",
+    "de": "Schwein, Knochen",
+    "pt": "Carne suína, ossos"
+  },
+  "9625": {
+    "it": "Maiale, carnitas",
+    "fr": "Porc, carnitas",
+    "es": "Cerdo, carnitas",
+    "de": "Schwein, Carnitas",
+    "pt": "Carne suína, carnitas"
+  },
+  "9626": {
+    "it": "Maiale, braciola, taglio centrale, cruda",
+    "fr": "Porc, côtelette, coupe du centre, crue",
+    "es": "Cerdo, chuleta, corte central, cruda",
+    "de": "Schwein, Kotelett, Mittelstück, roh",
+    "pt": "Carne suína, costeleta, corte central, crua"
+  },
+  "9627": {
+    "it": "Maiale, braciola, impanata, consumata con parte magra e grassa",
+    "fr": "Porc, côtelette, panée, partie maigre et grasse consommées",
+    "es": "Cerdo, chuleta empanizada, se consume parte magra y grasa",
+    "de": "Schwein, Kotelett, paniert, magerer und fetter Anteil verzehrt",
+    "pt": "Carne suína, costeleta empanada, parte magra e gordura consumidas"
+  },
+  "9628": {
+    "it": "Maiale, braciola, impanata, consumata solo la parte magra",
+    "fr": "Porc, côtelette, panée, partie maigre seulement consommée",
+    "es": "Cerdo, chuleta empanizada, se consume solo la parte magra",
+    "de": "Schwein, Kotelett, paniert, nur magerer Anteil verzehrt",
+    "pt": "Carne suína, costeleta empanada, apenas a parte magra consumida"
+  },
+  "9629": {
+    "it": "Maiale, braciola, impanata, non specificato se consumata la parte grassa",
+    "fr": "Porc, côtelette, panée, sans précision sur la consommation de la partie grasse",
+    "es": "Cerdo, chuleta empanizada, sin especificar si se consume la grasa",
+    "de": "Schwein, Kotelett, paniert, Fettverzehr nicht angegeben",
+    "pt": "Carne suína, costeleta empanada, sem especificar se a gordura é consumida"
+  },
+  "9630": {
+    "it": "Maiale, braciola, consumata con parte magra e grassa",
+    "fr": "Porc, côtelette, partie maigre et grasse consommées",
+    "es": "Cerdo, chuleta, se consume parte magra y grasa",
+    "de": "Schwein, Kotelett, magerer und fetter Anteil verzehrt",
+    "pt": "Carne suína, costeleta, parte magra e gordura consumidas"
+  },
+  "9631": {
+    "it": "Maiale, braciola, consumata solo la parte magra",
+    "fr": "Porc, côtelette, partie maigre seulement consommée",
+    "es": "Cerdo, chuleta, se consume solo la parte magra",
+    "de": "Schwein, Kotelett, nur magerer Anteil verzehrt",
+    "pt": "Carne suína, costeleta, apenas a parte magra consumida"
+  },
+  "9632": {
+    "it": "Maiale, braciola, non specificato se consumata la parte grassa",
+    "fr": "Porc, côtelette, sans précision sur la consommation de la partie grasse",
+    "es": "Cerdo, chuleta, sin especificar si se consume la grasa",
+    "de": "Schwein, Kotelett, Fettverzehr nicht angegeben",
+    "pt": "Carne suína, costeleta, sem especificar se a gordura é consumida"
+  },
+  "9633": {
+    "it": "Maiale, braciola, farcita",
+    "fr": "Porc, côtelette, farcie",
+    "es": "Cerdo, chuleta, rellena",
+    "de": "Schwein, Kotelett, gefüllt",
+    "pt": "Carne suína, costeleta, recheada"
+  },
+  "9634": {
+    "it": "Ciccioli di maiale",
+    "fr": "Grattons de porc",
+    "es": "Chicharrones de cerdo",
+    "de": "Grieben",
+    "pt": "Torresmo"
+  },
+  "9635": {
+    "it": "Maiale, pancetta stagionata, cotta al forno",
+    "fr": "Porc, bacon salé, cuit au four",
+    "es": "Cerdo, tocino curado, cocido al horno",
+    "de": "Schwein, gepökelter Speck, im Ofen gebacken",
+    "pt": "Carne suína, bacon curado, assado no forno"
+  },
+  "9636": {
+    "it": "Pancetta di maiale stagionata, cotta, alla griglia, in padella o arrosto, a ridotto contenuto di sodio",
+    "fr": "Poitrine de porc salée, cuite, grillée, poêlée ou rôtie, à teneur réduite en sodium",
+    "es": "Panceta de cerdo curada, cocida, a la parrilla, frita en sartén o asada, con contenido reducido de sodio",
+    "de": "Schweinebauch, gepökelt, gegart, gegrillt, in der Pfanne gebraten oder im Ofen gebraten, natriumreduziert",
+    "pt": "Barriga de porco curada, cozida, grelhada, frita na frigideira ou assada, com teor reduzido de sódio"
+  },
+  "9637": {
+    "it": "Pancetta di maiale stagionata, cotta, al microonde",
+    "fr": "Poitrine de porc salée, cuite au micro-ondes",
+    "es": "Panceta de cerdo curada, cocida en microondas",
+    "de": "Schweinebauch, gepökelt, in der Mikrowelle gegart",
+    "pt": "Barriga de porco curada, cozida no micro-ondas"
+  },
+  "9638": {
+    "it": "Pancetta di maiale stagionata, cotta, al ristorante",
+    "fr": "Poitrine de porc salée, cuite, au restaurant",
+    "es": "Panceta de cerdo curada, cocida, de restaurante",
+    "de": "Schweinebauch, gepökelt, gegart, Restaurantzubereitung",
+    "pt": "Barriga de porco curada, cozida, de restaurante"
+  },
+  "9639": {
+    "it": "Pancetta di maiale stagionata, precotta a fette, cotta in padella",
+    "fr": "Poitrine de porc salée, précuite en tranches, poêlée",
+    "es": "Panceta de cerdo curada, precortada en lonchas, frita en sartén",
+    "de": "Schweinebauch, gepökelt, vorgeschnitten, in der Pfanne gebraten",
+    "pt": "Barriga de porco curada, pré-fatiada, frita na frigideira"
+  },
+  "9640": {
+    "it": "Pancetta di maiale stagionata, non preparata",
+    "fr": "Poitrine de porc salée, non préparée",
+    "es": "Panceta de cerdo curada, sin preparar",
+    "de": "Schweinebauch, gepökelt, unzubereitet",
+    "pt": "Barriga de porco curada, não preparada"
+  },
+  "9641": {
+    "it": "Strisce di pancetta di maiale stagionata per colazione, crude o non riscaldate",
+    "fr": "Tranches de poitrine de porc salée pour le petit-déjeuner, crues ou non réchauffées",
+    "es": "Tiras de panceta de cerdo curada para desayuno, crudas o sin calentar",
+    "de": "Frühstücksstreifen aus gepökeltem Schweinebauch, roh oder nicht erhitzt",
+    "pt": "Tiras de barriga de porco curada para o café da manhã, cruas ou não aquecidas"
+  },
+  "9642": {
+    "it": "Piedini di maiale stagionati, in salamoia",
+    "fr": "Pieds de porc salés, marinés",
+    "es": "Manitas de cerdo curadas, en escabeche",
+    "de": "Schweinefüße, gepökelt, eingelegt",
+    "pt": "Pés de porco curados, em conserva"
+  },
+  "9643": {
+    "it": "prosciutto, con acqua aggiunta, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón, con agua añadida, parte de la pierna, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, parte da perna, com osso, parte magra e gordura separáveis, aquecido, assado"
+  },
+  "9644": {
+    "it": "prosciutto, con acqua aggiunta, parte della coscia, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, partie de la cuisse, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón, con agua añadida, parte de la pierna, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto, com água adicionada, parte da perna, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9645": {
+    "it": "prosciutto, con acqua aggiunta, parte della coscia, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, partie de la cuisse, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón, con agua añadida, parte de la pierna, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, parte da perna, com osso, apenas parte magra, aquecido, assado"
+  },
+  "9646": {
+    "it": "prosciutto, con acqua aggiunta, parte della coscia, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, partie de la cuisse, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón, con agua añadida, parte de la pierna, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Keulenstück, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto, com água adicionada, parte da perna, com osso, apenas parte magra, não aquecido"
+  },
+  "9647": {
+    "it": "prosciutto, con acqua aggiunta, stinco, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, jarret, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón, con agua añadida, codillo, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, pernil, com osso, parte magra e gordura separáveis, aquecido, assado"
+  },
+  "9648": {
+    "it": "prosciutto, con acqua aggiunta, stinco, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, jarret, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón, con agua añadida, codillo, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto, com água adicionada, pernil, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9649": {
+    "it": "prosciutto, con acqua aggiunta, stinco, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, jarret, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón, con agua añadida, codillo, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, Haxe, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, pernil, com osso, apenas parte magra, aquecido, assado"
+  },
+  "9650": {
+    "it": "prosciutto, con acqua aggiunta, stinco, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, jarret, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón, con agua añadida, codillo, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Haxe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto, com água adicionada, pernil, com osso, apenas parte magra, não aquecido"
+  },
+  "9651": {
+    "it": "prosciutto, con acqua aggiunta, fetta, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
+    "fr": "jambon, avec eau ajoutée, tranche, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
+    "es": "jamón, con agua añadida, loncha, con hueso, parte magra y grasa separables, calentado, a la plancha",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto, com água adicionada, fatia, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+  },
+  "9652": {
+    "it": "prosciutto, con acqua aggiunta, fetta, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, tranche, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón, con agua añadida, loncha, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto, com água adicionada, fatia, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9653": {
+    "it": "prosciutto, con acqua aggiunta, fetta, con osso, solo parte magra, riscaldato, cotto in padella",
+    "fr": "jambon, avec eau ajoutée, tranche, avec os, partie maigre seulement, réchauffé, poêlé",
+    "es": "jamón, con agua añadida, loncha, con hueso, solo parte magra, calentado, a la plancha",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto, com água adicionada, fatia, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+  },
+  "9654": {
+    "it": "prosciutto, con acqua aggiunta, fetta, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, tranche, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón, con agua añadida, loncha, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto, com água adicionada, fatia, com osso, apenas parte magra, não aquecido"
+  },
+  "9655": {
+    "it": "prosciutto, con acqua aggiunta, fetta, disossato, parte magra e grassa separabili, riscaldato, cotto in padella",
+    "fr": "jambon, avec eau ajoutée, tranche, désossé, parties maigre et grasse séparables, réchauffé, poêlé",
+    "es": "jamón, con agua añadida, loncha, deshuesado, parte magra y grasa separables, calentado, a la plancha",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto, com água adicionada, fatia, sem osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+  },
+  "9656": {
+    "it": "prosciutto, con acqua aggiunta, fetta, disossato, solo parte magra, riscaldato, cotto in padella",
+    "fr": "jambon, avec eau ajoutée, tranche, désossé, partie maigre seulement, réchauffé, poêlé",
+    "es": "jamón, con agua añadida, loncha, deshuesado, solo parte magra, calentado, a la plancha",
+    "de": "Schinken, mit Wasserzusatz, Scheibe, ohne Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto, com água adicionada, fatia, sem osso, apenas parte magra, aquecido, grelhado na frigideira"
+  },
+  "9657": {
+    "it": "prosciutto, con acqua aggiunta, intero, disossato, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, entier, désossé, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón, con agua añadida, entero, deshuesado, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, inteiro, sem osso, parte magra e gordura separáveis, aquecido, assado"
+  },
+  "9658": {
+    "it": "prosciutto, con acqua aggiunta, intero, disossato, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, entier, désossé, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón, con agua añadida, entero, deshuesado, parte magra y grasa separables, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto, com água adicionada, inteiro, sem osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9659": {
+    "it": "prosciutto, con acqua aggiunta, intero, disossato, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon, avec eau ajoutée, entier, désossé, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón, con agua añadida, entero, deshuesado, solo parte magra, calentado, asado",
+    "de": "Schinken, mit Wasserzusatz, ganz, ohne Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto, com água adicionada, inteiro, sem osso, apenas parte magra, aquecido, assado"
+  },
+  "9660": {
+    "it": "prosciutto, con acqua aggiunta, intero, disossato, solo parte magra, non riscaldato",
+    "fr": "jambon, avec eau ajoutée, entier, désossé, partie maigre seulement, non réchauffé",
+    "es": "jamón, con agua añadida, entero, deshuesado, solo parte magra, sin calentar",
+    "de": "Schinken, mit Wasserzusatz, ganz, ohne Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto, com água adicionada, inteiro, sem osso, apenas parte magra, não aquecido"
+  },
+  "9661": {
+    "it": "prosciutto e prodotto con acqua, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón y producto con agua, parte de la pierna, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken und Wasserprodukt, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, parte da perna, com osso, parte magra e gordura separáveis, aquecido, assado"
+  },
+  "9662": {
+    "it": "prosciutto e prodotto con acqua, parte della coscia, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon et produit avec eau, partie de la cuisse, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón y producto con agua, parte de la pierna, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken und Wasserprodukt, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto e produto com água, parte da perna, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9663": {
+    "it": "prosciutto e prodotto con acqua, parte della coscia, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, partie de la cuisse, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón y producto con agua, parte de la pierna, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken und Wasserprodukt, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, parte da perna, com osso, apenas parte magra, aquecido, assado"
+  },
+  "9664": {
+    "it": "prosciutto e prodotto con acqua, parte della coscia, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon et produit avec eau, partie de la cuisse, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón y producto con agua, parte de la pierna, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken und Wasserprodukt, Keulenstück, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto e produto com água, parte da perna, com osso, apenas parte magra, não aquecido"
+  },
+  "9665": {
+    "it": "prosciutto e prodotto con acqua, stinco, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, jarret, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón y producto con agua, codillo, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken und Wasserprodukt, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, pernil, com osso, parte magra e gordura separáveis, aquecido, assado"
+  },
+  "9666": {
+    "it": "prosciutto e prodotto con acqua, stinco, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon et produit avec eau, jarret, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón y producto con agua, codillo, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken und Wasserprodukt, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto e produto com água, pernil, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9667": {
+    "it": "prosciutto e prodotto con acqua, stinco, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, jarret, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón y producto con agua, codillo, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken und Wasserprodukt, Haxe, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, pernil, com osso, apenas parte magra, aquecido, assado"
+  },
+  "9668": {
+    "it": "prosciutto e prodotto con acqua, stinco, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon et produit avec eau, jarret, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón y producto con agua, codillo, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken und Wasserprodukt, Haxe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto e produto com água, pernil, com osso, apenas parte magra, não aquecido"
+  },
+  "9669": {
+    "it": "prosciutto e prodotto con acqua, fetta, con osso, parte magra e grassa separabili, riscaldato, cotto in padella",
+    "fr": "jambon et produit avec eau, tranche, avec os, parties maigre et grasse séparables, réchauffé, poêlé",
+    "es": "jamón y producto con agua, loncha, con hueso, parte magra y grasa separables, calentado, a la plancha",
+    "de": "Schinken und Wasserprodukt, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto e produto com água, fatia, com osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+  },
+  "9670": {
+    "it": "prosciutto e prodotto con acqua, fetta, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon et produit avec eau, tranche, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón y producto con agua, loncha, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken und Wasserprodukt, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto e produto com água, fatia, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9671": {
+    "it": "prosciutto e prodotto con acqua, fetta, con osso, solo parte magra, riscaldato, cotto in padella",
+    "fr": "jambon et produit avec eau, tranche, avec os, partie maigre seulement, réchauffé, poêlé",
+    "es": "jamón y producto con agua, loncha, con hueso, solo parte magra, calentado, a la plancha",
+    "de": "Schinken und Wasserprodukt, Scheibe, mit Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto e produto com água, fatia, com osso, apenas parte magra, aquecido, grelhado na frigideira"
+  },
+  "9672": {
+    "it": "prosciutto e prodotto con acqua, fetta, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon et produit avec eau, tranche, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón y producto con agua, loncha, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken und Wasserprodukt, Scheibe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto e produto com água, fatia, com osso, apenas parte magra, não aquecido"
+  },
+  "9673": {
+    "it": "prosciutto e prodotto con acqua, fetta, disossato, parte magra e grassa separabili, riscaldato, cotto in padella",
+    "fr": "jambon et produit avec eau, tranche, désossé, parties maigre et grasse séparables, réchauffé, poêlé",
+    "es": "jamón y producto con agua, loncha, deshuesado, parte magra y grasa separables, calentado, a la plancha",
+    "de": "Schinken und Wasserprodukt, Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto e produto com água, fatia, sem osso, parte magra e gordura separáveis, aquecido, grelhado na frigideira"
+  },
+  "9674": {
+    "it": "prosciutto e prodotto con acqua, fetta, disossato, solo parte magra, riscaldato, cotto in padella",
+    "fr": "jambon et produit avec eau, tranche, désossé, partie maigre seulement, réchauffé, poêlé",
+    "es": "jamón y producto con agua, loncha, deshuesado, solo parte magra, calentado, a la plancha",
+    "de": "Schinken und Wasserprodukt, Scheibe, ohne Knochen, nur magerer Anteil, erhitzt, in der Pfanne gebraten",
+    "pt": "presunto e produto com água, fatia, sem osso, apenas parte magra, aquecido, grelhado na frigideira"
+  },
+  "9675": {
+    "it": "prosciutto e prodotto con acqua, intero, disossato, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, entier, désossé, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón y producto con agua, entero, deshuesado, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken und Wasserprodukt, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, inteiro, sem osso, parte magra e gordura separáveis, aquecido, assado"
+  },
+  "9676": {
+    "it": "prosciutto e prodotto con acqua, intero, disossato, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon et produit avec eau, entier, désossé, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón y producto con agua, entero, deshuesado, parte magra y grasa separables, sin calentar",
+    "de": "Schinken und Wasserprodukt, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto e produto com água, inteiro, sem osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9677": {
+    "it": "prosciutto e prodotto con acqua, intero, disossato, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon et produit avec eau, entier, désossé, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón y producto con agua, entero, deshuesado, solo parte magra, calentado, asado",
+    "de": "Schinken und Wasserprodukt, ganz, ohne Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto e produto com água, inteiro, sem osso, apenas parte magra, aquecido, assado"
+  },
+  "9678": {
+    "it": "prosciutto e prodotto con acqua, intero, disossato, solo parte magra, non riscaldato",
+    "fr": "jambon et produit avec eau, entier, désossé, partie maigre seulement, non réchauffé",
+    "es": "jamón y producto con agua, entero, deshuesado, solo parte magra, sin calentar",
+    "de": "Schinken und Wasserprodukt, ganz, ohne Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto e produto com água, inteiro, sem osso, apenas parte magra, não aquecido"
+  },
+  "9679": {
+    "it": "prosciutto con succhi naturali, parte della coscia, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon avec jus naturels, partie de la cuisse, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón con jugos naturales, parte de la pierna, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken mit natürlichen Säften, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, parte da perna, com osso, parte magra e gordura separáveis, aquecido, assado"
+  },
+  "9680": {
+    "it": "prosciutto con succhi naturali, parte della coscia, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon avec jus naturels, partie de la cuisse, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón con jugos naturales, parte de la pierna, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto com sucos naturais, parte da perna, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9681": {
+    "it": "prosciutto con succhi naturali, parte della coscia, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon avec jus naturels, partie de la cuisse, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón con jugos naturales, parte de la pierna, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken mit natürlichen Säften, Keulenstück, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, parte da perna, com osso, apenas parte magra, aquecido, assado"
+  },
+  "9682": {
+    "it": "prosciutto con succhi naturali, parte della coscia, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon avec jus naturels, partie de la cuisse, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón con jugos naturales, parte de la pierna, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Keulenstück, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto com sucos naturais, parte da perna, com osso, apenas parte magra, não aquecido"
+  },
+  "9683": {
+    "it": "prosciutto con succhi naturali, stinco, con osso, parte magra e grassa separabili, riscaldato, arrosto",
+    "fr": "jambon avec jus naturels, jarret, avec os, parties maigre et grasse séparables, réchauffé, rôti",
+    "es": "jamón con jugos naturales, codillo, con hueso, parte magra y grasa separables, calentado, asado",
+    "de": "Schinken mit natürlichen Säften, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, erhitzt, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, pernil, com osso, parte magra e gordura separáveis, aquecido, assado"
+  },
+  "9684": {
+    "it": "prosciutto con succhi naturali, stinco, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon avec jus naturels, jarret, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón con jugos naturales, codillo, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto com sucos naturais, pernil, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9685": {
+    "it": "prosciutto con succhi naturali, stinco, con osso, solo parte magra, riscaldato, arrosto",
+    "fr": "jambon avec jus naturels, jarret, avec os, partie maigre seulement, réchauffé, rôti",
+    "es": "jamón con jugos naturales, codillo, con hueso, solo parte magra, calentado, asado",
+    "de": "Schinken mit natürlichen Säften, Haxe, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, pernil, com osso, apenas parte magra, aquecido, assado"
+  },
+  "9686": {
+    "it": "prosciutto con succhi naturali, stinco, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon avec jus naturels, jarret, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón con jugos naturales, codillo, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Haxe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto com sucos naturais, pernil, com osso, apenas parte magra, não aquecido"
+  },
+  "9687": {
+    "it": "prosciutto con succhi naturali, fetta, con osso, parte magra e grassa separabili, cotto in padella",
+    "fr": "jambon avec jus naturels, tranche, avec os, parties maigre et grasse séparables, poêlé",
+    "es": "jamón con jugos naturales, loncha, con hueso, parte magra y grasa separables, a la plancha",
+    "de": "Schinken mit natürlichen Säften, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, in der Pfanne gebraten",
+    "pt": "presunto com sucos naturais, fatia, com osso, parte magra e gordura separáveis, grelhado na frigideira"
+  },
+  "9688": {
+    "it": "prosciutto con succhi naturali, fetta, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon avec jus naturels, tranche, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón con jugos naturales, loncha, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto com sucos naturais, fatia, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9689": {
+    "it": "prosciutto con succhi naturali, fetta, con osso, solo parte magra, cotto in padella",
+    "fr": "jambon avec jus naturels, tranche, avec os, partie maigre seulement, poêlé",
+    "es": "jamón con jugos naturales, loncha, con hueso, solo parte magra, a la plancha",
+    "de": "Schinken mit natürlichen Säften, Scheibe, mit Knochen, nur magerer Anteil, in der Pfanne gebraten",
+    "pt": "presunto com sucos naturais, fatia, com osso, apenas parte magra, grelhado na frigideira"
+  },
+  "9690": {
+    "it": "prosciutto con succhi naturali, fetta, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon avec jus naturels, tranche, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón con jugos naturales, loncha, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Scheibe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto com sucos naturais, fatia, com osso, apenas parte magra, não aquecido"
+  },
+  "9691": {
+    "it": "prosciutto con succhi naturali, fetta, disossato, parte magra e grassa separabili, cotto in padella",
+    "fr": "jambon avec jus naturels, tranche, désossé, parties maigre et grasse séparables, poêlé",
+    "es": "jamón con jugos naturales, loncha, deshuesado, parte magra y grasa separables, a la plancha",
+    "de": "Schinken mit natürlichen Säften, Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, in der Pfanne gebraten",
+    "pt": "presunto com sucos naturais, fatia, sem osso, parte magra e gordura separáveis, grelhado na frigideira"
+  },
+  "9692": {
+    "it": "prosciutto con succhi naturali, fetta, disossato, solo parte magra, cotto in padella",
+    "fr": "jambon avec jus naturels, tranche, désossé, partie maigre seulement, poêlé",
+    "es": "jamón con jugos naturales, loncha, deshuesado, solo parte magra, a la plancha",
+    "de": "Schinken mit natürlichen Säften, Scheibe, ohne Knochen, nur magerer Anteil, in der Pfanne gebraten",
+    "pt": "presunto com sucos naturais, fatia, sem osso, apenas parte magra, grelhado na frigideira"
+  },
+  "9693": {
+    "it": "prosciutto con succhi naturali, fetta tagliata a spirale, disossato, parte magra e grassa separabili, arrosto",
+    "fr": "jambon avec jus naturels, tranche coupée en spirale, désossé, parties maigre et grasse séparables, rôti",
+    "es": "jamón con jugos naturales, loncha cortada en espiral, deshuesado, parte magra y grasa separables, asado",
+    "de": "Schinken mit natürlichen Säften, spiralförmige Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, fatia cortada em espiral, sem osso, parte magra e gordura separáveis, assado"
+  },
+  "9694": {
+    "it": "prosciutto con succhi naturali, fetta tagliata a spirale, disossato, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon avec jus naturels, tranche coupée en spirale, désossé, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón con jugos naturales, loncha cortada en espiral, deshuesado, parte magra y grasa separables, sin calentar",
+    "de": "Schinken mit natürlichen Säften, spiralförmige Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto com sucos naturais, fatia cortada em espiral, sem osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9695": {
+    "it": "prosciutto con succhi naturali, fetta tagliata a spirale, disossato, solo parte magra, non riscaldato",
+    "fr": "jambon avec jus naturels, tranche coupée en spirale, désossé, partie maigre seulement, non réchauffé",
+    "es": "jamón con jugos naturales, loncha cortada en espiral, deshuesado, solo parte magra, sin calentar",
+    "de": "Schinken mit natürlichen Säften, spiralförmige Scheibe, ohne Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto com sucos naturais, fatia cortada em espiral, sem osso, apenas parte magra, não aquecido"
+  },
+  "9696": {
+    "it": "prosciutto con succhi naturali, solo carne, fetta tagliata a spirale, disossato, solo parte magra, arrosto",
+    "fr": "jambon avec jus naturels, viande seule, tranche coupée en spirale, désossé, partie maigre seulement, rôti",
+    "es": "jamón con jugos naturales, solo carne, loncha cortada en espiral, deshuesado, solo parte magra, asado",
+    "de": "Schinken mit natürlichen Säften, nur Fleisch, spiralförmige Scheibe, ohne Knochen, nur magerer Anteil, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, apenas carne, fatia cortada em espiral, sem osso, apenas parte magra, assado"
+  },
+  "9697": {
+    "it": "prosciutto con succhi naturali, intero, disossato, parte magra e grassa separabili, arrosto",
+    "fr": "jambon avec jus naturels, entier, désossé, parties maigre et grasse séparables, rôti",
+    "es": "jamón con jugos naturales, entero, deshuesado, parte magra y grasa separables, asado",
+    "de": "Schinken mit natürlichen Säften, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, inteiro, sem osso, parte magra e gordura separáveis, assado"
+  },
+  "9698": {
+    "it": "prosciutto con succhi naturali, intero, disossato, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon avec jus naturels, entier, désossé, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón con jugos naturales, entero, deshuesado, parte magra y grasa separables, sin calentar",
+    "de": "Schinken mit natürlichen Säften, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto com sucos naturais, inteiro, sem osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9699": {
+    "it": "prosciutto con succhi naturali, intero, disossato, solo parte magra, arrosto",
+    "fr": "jambon avec jus naturels, entier, désossé, partie maigre seulement, rôti",
+    "es": "jamón con jugos naturales, entero, deshuesado, solo parte magra, asado",
+    "de": "Schinken mit natürlichen Säften, ganz, ohne Knochen, nur magerer Anteil, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, inteiro, sem osso, apenas parte magra, assado"
+  },
+  "9700": {
+    "it": "prosciutto con succhi naturali, intero, disossato, solo parte magra, non riscaldato",
+    "fr": "jambon avec jus naturels, entier, désossé, partie maigre seulement, non réchauffé",
+    "es": "jamón con jugos naturales, entero, deshuesado, solo parte magra, sin calentar",
+    "de": "Schinken mit natürlichen Säften, ganz, ohne Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto com sucos naturais, inteiro, sem osso, apenas parte magra, não aquecido"
+  },
+  "9701": {
+    "it": "prosciutto di maiale stagionato, disossato, extra magro (circa 5% di grassi), arrosto",
+    "fr": "jambon de porc salé, désossé, extra-maigre (environ 5 % de matières grasses), rôti",
+    "es": "jamón de cerdo curado, deshuesado, extra magro (aproximadamente 5 % de grasa), asado",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, extra mager (ca. 5 % Fett), im Ofen gebraten",
+    "pt": "presunto de porco curado, sem osso, extramagro (aproximadamente 5% de gordura), assado"
+  },
+  "9702": {
+    "it": "prosciutto di maiale stagionato, disossato, arrosto",
+    "fr": "jambon de porc salé, désossé, rôti",
+    "es": "jamón de cerdo curado, deshuesado, asado",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, im Ofen gebraten",
+    "pt": "presunto de porco curado, sem osso, assado"
+  },
+  "9703": {
+    "it": "prosciutto di maiale stagionato, disossato, non riscaldato",
+    "fr": "jambon de porc salé, désossé, non réchauffé",
+    "es": "jamón de cerdo curado, deshuesado, sin calentar",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, nicht erhitzt",
+    "pt": "presunto de porco curado, sem osso, não aquecido"
+  },
+  "9704": {
+    "it": "prosciutto di maiale stagionato, disossato, extra magro (circa 5% di grassi), a basso contenuto di sodio, arrosto",
+    "fr": "jambon de porc salé, désossé, extra-maigre (environ 5 % de matières grasses), à faible teneur en sodium, rôti",
+    "es": "jamón de cerdo curado, deshuesado, extra magro (aproximadamente 5 % de grasa), bajo en sodio, asado",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, extra mager (ca. 5 % Fett), natriumarm, im Ofen gebraten",
+    "pt": "presunto de porco curado, sem osso, extramagro (aproximadamente 5% de gordura), com baixo teor de sódio, assado"
+  },
+  "9705": {
+    "it": "prosciutto di maiale stagionato, disossato, a basso contenuto di sodio, arrosto",
+    "fr": "jambon de porc salé, désossé, à faible teneur en sodium, rôti",
+    "es": "jamón de cerdo curado, deshuesado, bajo en sodio, asado",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, natriumarm, im Ofen gebraten",
+    "pt": "presunto de porco curado, sem osso, com baixo teor de sódio, assado"
+  },
+  "9706": {
+    "it": "prosciutto di maiale stagionato, disossato, normale (circa 11% di grassi), arrosto",
+    "fr": "jambon de porc salé, désossé, standard (environ 11 % de matières grasses), rôti",
+    "es": "jamón de cerdo curado, deshuesado, normal (aproximadamente 11 % de grasa), asado",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, normal (ca. 11 % Fett), im Ofen gebraten",
+    "pt": "presunto de porco curado, sem osso, tradicional (aproximadamente 11% de gordura), assado"
+  },
+  "9707": {
+    "it": "prosciutto di maiale stagionato, fetta centrale, solo parte magra, tipo tradizionale, crudo",
+    "fr": "jambon de porc salé, tranche du centre, partie maigre seulement, à la mode rustique, cru",
+    "es": "jamón de cerdo curado, loncha central, solo parte magra, estilo tradicional, crudo",
+    "de": "Schweineschinken, gepökelt, mittlere Scheibe, nur magerer Anteil, nach Landart, roh",
+    "pt": "presunto de porco curado, fatia central, apenas parte magra, estilo caipira, cru"
+  },
+  "9708": {
+    "it": "prosciutto di maiale stagionato, fetta centrale, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon de porc salé, tranche du centre, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón de cerdo curado, loncha central, parte magra y grasa separables, sin calentar",
+    "de": "Schweineschinken, gepökelt, mittlere Scheibe, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, fatia central, parte magra e gordura separáveis, não aquecido"
+  },
+  "9709": {
+    "it": "prosciutto di maiale stagionato, extra magro (circa 4% di grassi), in scatola, arrosto",
+    "fr": "jambon de porc salé, extra-maigre (environ 4 % de matières grasses), en conserve, rôti",
+    "es": "jamón de cerdo curado, extra magro (aproximadamente 4 % de grasa), en conserva, asado",
+    "de": "Schweineschinken, gepökelt, extra mager (ca. 4 % Fett), aus der Dose, im Ofen gebraten",
+    "pt": "presunto de porco curado, extramagro (aproximadamente 4% de gordura), enlatado, assado"
+  },
+  "9710": {
+    "it": "prosciutto di maiale stagionato, extra magro (circa 4% di grassi), in scatola, non riscaldato",
+    "fr": "jambon de porc salé, extra-maigre (environ 4 % de matières grasses), en conserve, non réchauffé",
+    "es": "jamón de cerdo curado, extra magro (aproximadamente 4 % de grasa), en conserva, sin calentar",
+    "de": "Schweineschinken, gepökelt, extra mager (ca. 4 % Fett), aus der Dose, nicht erhitzt",
+    "pt": "presunto de porco curado, extramagro (aproximadamente 4% de gordura), enlatado, não aquecido"
+  },
+  "9711": {
+    "it": "prosciutto di maiale stagionato, in scatola, arrosto",
+    "fr": "jambon de porc salé, en conserve, rôti",
+    "es": "jamón de cerdo curado, en conserva, asado",
+    "de": "Schweineschinken, gepökelt, aus der Dose, im Ofen gebraten",
+    "pt": "presunto de porco curado, enlatado, assado"
+  },
+  "9712": {
+    "it": "prosciutto di maiale stagionato, in scatola, non riscaldato",
+    "fr": "jambon de porc salé, en conserve, non réchauffé",
+    "es": "jamón de cerdo curado, en conserva, sin calentar",
+    "de": "Schweineschinken, gepökelt, aus der Dose, nicht erhitzt",
+    "pt": "presunto de porco curado, enlatado, não aquecido"
+  },
+  "9713": {
+    "it": "prosciutto di maiale stagionato, magro e grasso, a basso contenuto di sodio, cotto",
+    "fr": "jambon de porc salé, maigre et gras, à faible teneur en sodium, cuit",
+    "es": "jamón de cerdo curado, magro y grasa, bajo en sodio, cocido",
+    "de": "Schweineschinken, gepökelt, mager und fett, natriumarm, gegart",
+    "pt": "presunto de porco curado, magro e gordura, com baixo teor de sódio, cozido"
+  },
+  "9714": {
+    "it": "prosciutto di maiale stagionato, polpette, non riscaldato",
+    "fr": "jambon de porc salé, galettes, non réchauffé",
+    "es": "jamón de cerdo curado, tortitas, sin calentar",
+    "de": "Schweineschinken, gepökelt, Bratlinge, nicht erhitzt",
+    "pt": "presunto de porco curado, hambúrgueres, não aquecido"
+  },
+  "9715": {
+    "it": "prosciutto di maiale stagionato, normale (circa 13% di grassi), in scatola, arrosto",
+    "fr": "jambon de porc salé, standard (environ 13 % de matières grasses), en conserve, rôti",
+    "es": "jamón de cerdo curado, normal (aproximadamente 13 % de grasa), en conserva, asado",
+    "de": "Schweineschinken, gepökelt, normal (ca. 13 % Fett), aus der Dose, im Ofen gebraten",
+    "pt": "presunto de porco curado, tradicional (aproximadamente 13% de gordura), enlatado, assado"
+  },
+  "9716": {
+    "it": "prosciutto di maiale stagionato, parte della coscia, con osso, parte magra e grassa separabili, arrosto",
+    "fr": "jambon de porc salé, partie de la cuisse, avec os, parties maigre et grasse séparables, rôti",
+    "es": "jamón de cerdo curado, parte de la pierna, con hueso, parte magra y grasa separables, asado",
+    "de": "Schweineschinken, gepökelt, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "presunto de porco curado, parte da perna, com osso, parte magra e gordura separáveis, assado"
+  },
+  "9717": {
+    "it": "prosciutto di maiale stagionato, parte della coscia, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon de porc salé, partie de la cuisse, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón de cerdo curado, parte de la pierna, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schweineschinken, gepökelt, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, parte da perna, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9718": {
+    "it": "prosciutto di maiale stagionato, parte della coscia, con osso, solo parte magra, arrosto",
+    "fr": "jambon de porc salé, partie de la cuisse, avec os, partie maigre seulement, rôti",
+    "es": "jamón de cerdo curado, parte de la pierna, con hueso, solo parte magra, asado",
+    "de": "Schweineschinken, gepökelt, Keulenstück, mit Knochen, nur magerer Anteil, im Ofen gebraten",
+    "pt": "presunto de porco curado, parte da perna, com osso, apenas parte magra, assado"
+  },
+  "9719": {
+    "it": "prosciutto di maiale stagionato, parte della coscia, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon de porc salé, partie de la cuisse, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón de cerdo curado, parte de la pierna, con hueso, solo parte magra, sin calentar",
+    "de": "Schweineschinken, gepökelt, Keulenstück, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto de porco curado, parte da perna, com osso, apenas parte magra, não aquecido"
+  },
+  "9720": {
+    "it": "prosciutto di maiale stagionato, disossato, solo grasso separabile",
+    "fr": "jambon de porc salé, désossé, gras séparable seulement",
+    "es": "jamón de cerdo curado, deshuesado, solo grasa separable",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, nur abtrennbares Fett",
+    "pt": "presunto de porco curado, sem osso, apenas gordura separável"
+  },
+  "9721": {
+    "it": "prosciutto di maiale stagionato, disossato, solo grasso separabile, non riscaldato",
+    "fr": "jambon de porc salé, désossé, gras séparable seulement, non réchauffé",
+    "es": "jamón de cerdo curado, deshuesado, solo grasa separable, sin calentar",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, nur abtrennbares Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, sem osso, apenas gordura separável, não aquecido"
+  },
+  "9722": {
+    "it": "prosciutto di maiale stagionato, stinco, con osso, parte magra e grassa separabili, arrosto",
+    "fr": "jambon de porc salé, jarret, avec os, parties maigre et grasse séparables, rôti",
+    "es": "jamón de cerdo curado, codillo, con hueso, parte magra y grasa separables, asado",
+    "de": "Schweineschinken, gepökelt, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "presunto de porco curado, pernil, com osso, parte magra e gordura separáveis, assado"
+  },
+  "9723": {
+    "it": "prosciutto di maiale stagionato, stinco, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon de porc salé, jarret, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón de cerdo curado, codillo, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schweineschinken, gepökelt, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, pernil, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9724": {
+    "it": "prosciutto di maiale stagionato, stinco, con osso, solo parte magra, arrosto",
+    "fr": "jambon de porc salé, jarret, avec os, partie maigre seulement, rôti",
+    "es": "jamón de cerdo curado, codillo, con hueso, solo parte magra, asado",
+    "de": "Schweineschinken, gepökelt, Haxe, mit Knochen, nur magerer Anteil, im Ofen gebraten",
+    "pt": "presunto de porco curado, pernil, com osso, apenas parte magra, assado"
+  },
+  "9725": {
+    "it": "prosciutto di maiale stagionato, stinco, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon de porc salé, jarret, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón de cerdo curado, codillo, con hueso, solo parte magra, sin calentar",
+    "de": "Schweineschinken, gepökelt, Haxe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto de porco curado, pernil, com osso, apenas parte magra, não aquecido"
+  },
+  "9726": {
+    "it": "prosciutto di maiale stagionato, fetta, con osso, parte magra e grassa separabili, cotto in padella",
+    "fr": "jambon de porc salé, tranche, avec os, parties maigre et grasse séparables, poêlé",
+    "es": "jamón de cerdo curado, loncha, con hueso, parte magra y grasa separables, a la plancha",
+    "de": "Schweineschinken, gepökelt, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, in der Pfanne gebraten",
+    "pt": "presunto de porco curado, fatia, com osso, parte magra e gordura separáveis, grelhado na frigideira"
+  },
+  "9727": {
+    "it": "prosciutto di maiale stagionato, fetta, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon de porc salé, tranche, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón de cerdo curado, loncha, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schweineschinken, gepökelt, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, fatia, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9728": {
+    "it": "prosciutto di maiale stagionato, fetta, con osso, solo parte magra, cotto in padella",
+    "fr": "jambon de porc salé, tranche, avec os, partie maigre seulement, poêlé",
+    "es": "jamón de cerdo curado, loncha, con hueso, solo parte magra, a la plancha",
+    "de": "Schweineschinken, gepökelt, Scheibe, mit Knochen, nur magerer Anteil, in der Pfanne gebraten",
+    "pt": "presunto de porco curado, fatia, com osso, apenas parte magra, grelhado na frigideira"
+  },
+  "9729": {
+    "it": "prosciutto di maiale stagionato, fetta, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon de porc salé, tranche, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón de cerdo curado, loncha, con hueso, solo parte magra, sin calentar",
+    "de": "Schweineschinken, gepökelt, Scheibe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto de porco curado, fatia, com osso, apenas parte magra, não aquecido"
+  },
+  "9730": {
+    "it": "prosciutto di maiale stagionato, disossato, non riscaldato",
+    "fr": "jambon de porc salé, désossé, non réchauffé",
+    "es": "jamón de cerdo curado, deshuesado, sin calentar",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, nicht erhitzt",
+    "pt": "presunto de porco curado, sem osso, não aquecido"
+  },
+  "9731": {
+    "it": "prosciutto di maiale stagionato, intero, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon de porc salé, entier, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón de cerdo curado, entero, parte magra y grasa separables, sin calentar",
+    "de": "Schweineschinken, gepökelt, ganz, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, inteiro, parte magra e gordura separáveis, não aquecido"
+  },
+  "9732": {
+    "it": "prosciutto di maiale stagionato, intero, solo parte magra, arrosto",
+    "fr": "jambon de porc salé, entier, partie maigre seulement, rôti",
+    "es": "jamón de cerdo curado, entero, solo parte magra, asado",
+    "de": "Schweineschinken, gepökelt, ganz, nur magerer Anteil, im Ofen gebraten",
+    "pt": "presunto de porco curado, inteiro, apenas parte magra, assado"
+  },
+  "9733": {
+    "it": "prosciutto di maiale stagionato, intero, solo parte magra, non riscaldato",
+    "fr": "jambon de porc salé, entier, partie maigre seulement, non réchauffé",
+    "es": "jamón de cerdo curado, entero, solo parte magra, sin calentar",
+    "de": "Schweineschinken, gepökelt, ganz, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto de porco curado, inteiro, apenas parte magra, não aquecido"
+  },
+  "9734": {
+    "it": "prosciutto di maiale stagionato, crudo",
+    "fr": "jambon de porc salé, cru",
+    "es": "jamón de cerdo curado, crudo",
+    "de": "Schweineschinken, gepökelt, roh",
+    "pt": "presunto de porco curado, cru"
+  },
+  "9735": {
+    "it": "prosciutto di maiale stagionato, solo grasso separabile, arrosto",
+    "fr": "jambon de porc salé, gras séparable seulement, rôti",
+    "es": "jamón de cerdo curado, solo grasa separable, asado",
+    "de": "Schweineschinken, gepökelt, nur abtrennbares Fett, im Ofen gebraten",
+    "pt": "presunto de porco curado, apenas gordura separável, assado"
+  },
+  "9736": {
+    "it": "Maiale, stagionato, grasso separabile (da prosciutto e spalla picnic), non riscaldato",
+    "fr": "Porc, salé, gras séparable (du jambon et de l’épaule picnic), non réchauffé",
+    "es": "Cerdo, curado, grasa separable (de jamón y paleta picnic), sin calentar",
+    "de": "Schwein, gepökelt, abtrennbares Fett (aus Schinken und Picnic-Schulter), nicht erhitzt",
+    "pt": "Porco, curado, gordura separável (de presunto e paleta picnic), não aquecido"
+  },
+  "9737": {
+    "it": "Maiale, stagionato, spalla, parte inferiore (picnic), parte magra e grassa separabili, arrosto",
+    "fr": "Porc, salé, épaule, partie inférieure (picnic), parties maigre et grasse séparables, rôti",
+    "es": "Cerdo, curado, paleta, parte inferior (picnic), parte magra y grasa separables, asado",
+    "de": "Schwein, gepökelt, Schulter, unterer Teil (Picnic), trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "Porco, curado, paleta, parte inferior (picnic), parte magra e gordura separáveis, assado"
+  },
+  "9738": {
+    "it": "Maiale, stagionato, spalla, parte inferiore (picnic), solo parte magra, arrosto",
+    "fr": "Porc, salé, épaule, partie inférieure (picnic), partie maigre seulement, rôti",
+    "es": "Cerdo, curado, paleta, parte inferior (picnic), solo parte magra, asado",
+    "de": "Schwein, gepökelt, Schulter, unterer Teil (Picnic), nur magerer Anteil, im Ofen gebraten",
+    "pt": "Porco, curado, paleta, parte inferior (picnic), apenas parte magra, assado"
+  },
+  "9739": {
+    "it": "Maiale, stagionato, spalla, rotolo della parte della scapola, parte magra e grassa separabili, arrosto",
+    "fr": "Porc, salé, épaule, roulé de palette, parties maigre et grasse séparables, rôti",
+    "es": "Cerdo, curado, paleta, rollo de la parte de la paleta, parte magra y grasa separables, asado",
+    "de": "Schwein, gepökelt, Schulter, Schulterrollbraten, trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "Porco, curado, paleta, rocambole da parte da espádua, parte magra e gordura separáveis, assado"
+  },
+  "9740": {
+    "it": "Maiale, stagionato, spalla, rotolo della parte della scapola, parte magra e grassa separabili, non riscaldato",
+    "fr": "Porc, salé, épaule, roulé de palette, parties maigre et grasse séparables, non réchauffé",
+    "es": "Cerdo, curado, paleta, rollo de la parte de la paleta, parte magra y grasa separables, sin calentar",
+    "de": "Schwein, gepökelt, Schulter, Schulterrollbraten, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "Porco, curado, paleta, rocambole da parte da espádua, parte magra e gordura separáveis, não aquecido"
+  },
+  "9741": {
+    "it": "maiale, orecchie",
+    "fr": "porc, oreilles",
+    "es": "cerdo, orejas",
+    "de": "Schwein, Ohren",
+    "pt": "porco, orelhas"
+  },
+  "9742": {
+    "it": "maiale, fresco, grasso dorsale, crudo",
+    "fr": "porc, frais, gras dorsal, cru",
+    "es": "cerdo, fresco, grasa dorsal, crudo",
+    "de": "Schwein, frisch, Rückenspeck, roh",
+    "pt": "porco, fresco, gordura dorsal, cru"
+  },
+  "9743": {
+    "it": "maiale, fresco, costine dorsali, parte magra e grassa separabili, cotto, arrosto",
+    "fr": "porc, frais, côtes levées du dos, parties maigre et grasse séparables, cuit, rôti",
+    "es": "cerdo, fresco, costillas dorsales, parte magra y grasa separables, cocido, asado",
+    "de": "Schwein, frisch, Rückenkotelett-Rippchen, trennbarer magerer Anteil und Fett, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, costelas do lombo, parte magra e gordura separáveis, cozido, assado"
+  },
+  "9744": {
+    "it": "maiale, fresco, costine dorsali, parte magra e grassa separabili, crudo",
+    "fr": "porc, frais, côtes levées du dos, parties maigre et grasse séparables, cru",
+    "es": "cerdo, fresco, costillas dorsales, parte magra y grasa separables, crudo",
+    "de": "Schwein, frisch, Rückenkotelett-Rippchen, trennbarer magerer Anteil und Fett, roh",
+    "pt": "porco, fresco, costelas do lombo, parte magra e gordura separáveis, cru"
+  },
+  "9745": {
+    "it": "maiale, fresco, pancia, crudo",
+    "fr": "porc, frais, poitrine, cru",
+    "es": "cerdo, fresco, panceta, crudo",
+    "de": "Schwein, frisch, Bauch, roh",
+    "pt": "porco, fresco, barriga, cru"
+  },
+  "9746": {
+    "it": "maiale, fresco, parte magra e grassa separabili, disossato, cotto, alla griglia",
+    "fr": "porc, frais, parties maigre et grasse séparables, désossé, cuit, grillé",
+    "es": "cerdo, fresco, parte magra y grasa separables, deshuesado, cocido, a la parrilla",
+    "de": "Schwein, frisch, trennbarer magerer Anteil und Fett, ohne Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, parte magra e gordura separáveis, sem osso, cozido, grelhado"
+  },
+  "9747": {
+    "it": "maiale, fresco, carcassa, parte magra e grassa separabili, crudo",
+    "fr": "porc, frais, carcasse, parties maigre et grasse séparables, cru",
+    "es": "cerdo, fresco, canal, parte magra y grasa separables, crudo",
+    "de": "Schwein, frisch, Schlachtkörper, trennbarer magerer Anteil und Fett, roh",
+    "pt": "porco, fresco, carcaça, parte magra e gordura separáveis, cru"
+  },
+  "9748": {
+    "it": "maiale, fresco, m, con soluzione aggiunta, solo grasso separabile, cotto",
+    "fr": "porc, frais, i, avec solution ajoutée, gras séparable seulement, cuit",
+    "es": "cerdo, fresco, s, con solución añadida, solo grasa separable, cocido",
+    "de": "Schwein, frisch, c, mit zugesetzter Lösung, nur abtrennbares Fett, gegart",
+    "pt": "porco, fresco, e, com solução adicionada, apenas gordura separável, cozido"
+  },
+  "9749": {
+    "it": "maiale, fresco, m, con soluzione aggiunta, solo grasso separabile, crudo",
+    "fr": "porc, frais, i, avec solution ajoutée, gras séparable seulement, cru",
+    "es": "cerdo, fresco, s, con solución añadida, solo grasa separable, crudo",
+    "de": "Schwein, frisch, c, mit zugesetzter Lösung, nur abtrennbares Fett, roh",
+    "pt": "porco, fresco, e, com solução adicionada, apenas gordura separável, cru"
+  },
+  "9750": {
+    "it": "maiale, fresco, miscela di tagli rifilati di coscia, lombata, spalla e costine, lombata, rifilato, parte magra e grassa separabili, crudo",
+    "fr": "porc, frais, mélange de morceaux parés de cuisse, longe, épaule et travers, longe, paré, parties maigre et grasse séparables, cru",
+    "es": "cerdo, fresco, mezcla de cortes recortados de pierna, lomo, paleta y costillas, lomo, recortado, parte magra y grasa separables, crudo",
+    "de": "Schwein, frisch, Mischung aus zugeschnittenen Keulen-, Lenden-, Schulter- und Rippenstücken, Lende, zugeschnitten, trennbarer magerer Anteil und Fett, roh",
+    "pt": "porco, fresco, mistura de cortes aparados de perna, lombo, paleta e costelas, lombo, aparado, parte magra e gordura separáveis, cru"
+  },
+  "9751": {
+    "it": "maiale, fresco, miscela di tagli commerciali rifilati, lombata, rifilato, solo parte magra, cotto",
+    "fr": "porc, frais, mélange de morceaux de détail parés, longe, paré, partie maigre seulement, cuit",
+    "es": "cerdo, fresco, mezcla de cortes comerciales recortados, lomo, recortado, solo parte magra, cocido",
+    "de": "Schwein, frisch, Mischung aus zugeschnittenen Verkaufsstücken, Lende, zugeschnitten, nur magerer Anteil, gegart",
+    "pt": "porco, fresco, mistura de cortes comerciais aparados, lombo, aparado, apenas parte magra, cozido"
+  },
+  "9752": {
+    "it": "maiale, fresco, miscela di tagli commerciali rifilati, lombata, rifilato, solo parte magra, crudo",
+    "fr": "porc, frais, mélange de morceaux de détail parés, longe, paré, partie maigre seulement, cru",
+    "es": "cerdo, fresco, mezcla de cortes comerciales recortados, lomo, recortado, solo parte magra, crudo",
+    "de": "Schwein, frisch, Mischung aus zugeschnittenen Verkaufsstücken, Lende, zugeschnitten, nur magerer Anteil, roh",
+    "pt": "porco, fresco, mistura de cortes comerciais aparados, lombo, aparado, apenas parte magra, cru"
+  },
+  "9753": {
+    "it": "maiale, fresco, miscela di tagli commerciali rifilati, lombata, rifilato, parte magra e grassa separabili, cotto",
+    "fr": "porc, frais, mélange de morceaux de détail parés, longe, paré, parties maigre et grasse séparables, cuit",
+    "es": "cerdo, fresco, mezcla de cortes comerciales recortados, lomo, recortado, parte magra y grasa separables, cocido",
+    "de": "Schwein, frisch, Mischung aus zugeschnittenen Verkaufsstücken, Lende, zugeschnitten, trennbarer magerer Anteil und Fett, gegart",
+    "pt": "porco, fresco, mistura de cortes comerciais aparados, lombo, aparado, parte magra e gordura separáveis, cozido"
+  },
+  "9754": {
+    "it": "maiale, fresco, miscela di tagli commerciali rifilati, lombata, rifilato, parte magra e grassa separabili, crudo",
+    "fr": "porc, frais, mélange de morceaux de détail parés, longe, paré, parties maigre et grasse séparables, cru",
+    "es": "cerdo, fresco, mezcla de cortes comerciales recortados, lomo, recortado, parte magra y grasa separables, crudo",
+    "de": "Schwein, frisch, Mischung aus zugeschnittenen Verkaufsstücken, Lende, zugeschnitten, trennbarer magerer Anteil und Fett, roh",
+    "pt": "porco, fresco, mistura de cortes comerciais aparados, lombo, aparado, parte magra e gordura separáveis, cru"
+  },
+  "9755": {
+    "it": "maiale, fresco, miscela di tagli commerciali rifilati, lombata, rifilato, parte magra e grassa separabili, cotto",
+    "fr": "porc, frais, mélange de morceaux de détail parés, longe, paré, parties maigre et grasse séparables, cuit",
+    "es": "cerdo, fresco, mezcla de cortes comerciales recortados, lomo, recortado, parte magra y grasa separables, cocido",
+    "de": "Schwein, frisch, Mischung aus zugeschnittenen Verkaufsstücken, Lende, zugeschnitten, trennbarer magerer Anteil und Fett, gegart",
+    "pt": "porco, fresco, mistura de cortes comerciais aparados, lombo, aparado, parte magra e gordura separáveis, cozido"
+  },
+  "9756": {
+    "it": "maiale, fresco, miscela di tagli commerciali rifilati, lombata, rifilato, parte magra e grassa separabili, crudo",
+    "fr": "porc, frais, mélange de morceaux de détail parés, longe, paré, parties maigre et grasse séparables, cru",
+    "es": "cerdo, fresco, mezcla de cortes comerciales recortados, lomo, recortado, parte magra y grasa separables, crudo",
+    "de": "Schwein, frisch, Mischung aus zugeschnittenen Verkaufsstücken, Lende, zugeschnitten, trennbarer magerer Anteil und Fett, roh",
+    "pt": "porco, fresco, mistura de cortes comerciais aparados, lombo, aparado, parte magra e gordura separáveis, cru"
+  },
+  "9757": {
+    "it": "maiale, fresco, miscela di tagli commerciali rifilati, lombata, rifilato, solo parte magra, cotto",
+    "fr": "porc, frais, mélange de morceaux de détail parés, longe, paré, partie maigre seulement, cuit",
+    "es": "cerdo, fresco, mezcla de cortes comerciales recortados, lomo, recortado, solo parte magra, cocido",
+    "de": "Schwein, frisch, Mischung aus zugeschnittenen Verkaufsstücken, Lende, zugeschnitten, nur magerer Anteil, gegart",
+    "pt": "porco, fresco, mistura de cortes comerciais aparados, lombo, aparado, apenas parte magra, cozido"
+  },
+  "9758": {
+    "it": "maiale, fresco, miscela di tagli commerciali rifilati, lombata, rifilato, solo parte magra, crudo",
+    "fr": "porc, frais, mélange de morceaux de détail parés, longe, paré, partie maigre seulement, cru",
+    "es": "cerdo, fresco, mezcla de cortes comerciales recortados, lomo, recortado, solo parte magra, crudo",
+    "de": "Schwein, frisch, Mischung aus zugeschnittenen Verkaufsstücken, Lende, zugeschnitten, nur magerer Anteil, roh",
+    "pt": "porco, fresco, mistura de cortes comerciais aparados, lombo, aparado, apenas parte magra, cru"
+  },
+  "9759": {
+    "it": "maiale, fresco, lombata, filetto, trattato con soluzione aggiunta, solo parte magra, crudo",
+    "fr": "porc, frais, longe, filet, traité avec une solution ajoutée, partie maigre seulement, cru",
+    "es": "cerdo, fresco, lomo, solomillo, tratado con solución añadida, solo parte magra, crudo",
+    "de": "Schwein, frisch, Lende, Filet, mit zugesetzter Lösung behandelt, nur magerer Anteil, roh",
+    "pt": "porco, fresco, lombo, filé-mignon, tratado com solução adicionada, apenas parte magra, cru"
+  },
+  "9760": {
+    "it": "maiale, fresco, macinato, cotto",
+    "fr": "porc, frais, haché, cuit",
+    "es": "cerdo, fresco, molido, cocido",
+    "de": "Schwein, frisch, Hackfleisch, gegart",
+    "pt": "porco, fresco, moído, cozido"
+  },
+  "9761": {
+    "it": "maiale, fresco, macinato, crudo",
+    "fr": "porc, frais, haché, cru",
+    "es": "cerdo, fresco, molido, crudo",
+    "de": "Schwein, frisch, Hackfleisch, roh",
+    "pt": "porco, fresco, moído, cru"
+  },
+  "9762": {
+    "it": "maiale, fresco, coscia (prosciutto), metà superiore, parte magra e grassa separabili, cotto, arrosto",
+    "fr": "porc, frais, cuisse (jambon), moitié supérieure, parties maigre et grasse séparables, cuit, rôti",
+    "es": "cerdo, fresco, pierna (jamón), mitad superior, parte magra y grasa separables, cocido, asado",
+    "de": "Schwein, frisch, Keule (Schinken), obere Hälfte, trennbarer magerer Anteil und Fett, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, perna (presunto), metade superior, parte magra e gordura separáveis, cozido, assado"
+  },
+  "9763": {
+    "it": "maiale, fresco, coscia (prosciutto), metà superiore, parte magra e grassa separabili, crudo",
+    "fr": "porc, frais, cuisse (jambon), moitié supérieure, parties maigre et grasse séparables, cru",
+    "es": "cerdo, fresco, pierna (jamón), mitad superior, parte magra y grasa separables, crudo",
+    "de": "Schwein, frisch, Keule (Schinken), obere Hälfte, trennbarer magerer Anteil und Fett, roh",
+    "pt": "porco, fresco, perna (presunto), metade superior, parte magra e gordura separáveis, cru"
+  },
+  "9764": {
+    "it": "maiale, fresco, coscia (prosciutto), metà superiore, solo parte magra, cotto, arrosto",
+    "fr": "porc, frais, cuisse (jambon), moitié supérieure, partie maigre seulement, cuit, rôti",
+    "es": "cerdo, fresco, pierna (jamón), mitad superior, solo parte magra, cocido, asado",
+    "de": "Schwein, frisch, Keule (Schinken), obere Hälfte, nur magerer Anteil, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, perna (presunto), metade superior, apenas parte magra, cozido, assado"
+  },
+  "9765": {
+    "it": "maiale, fresco, coscia (prosciutto), metà superiore, solo parte magra, crudo, include alimenti del programma di distribuzione alimentare dell'USDA",
+    "fr": "porc, frais, cuisse (jambon), moitié supérieure, partie maigre seulement, cru, comprend des aliments du programme de distribution alimentaire de l'USDA",
+    "es": "cerdo, fresco, pierna (jamón), mitad superior, solo parte magra, crudo, incluye alimentos del programa de distribución de alimentos del USDA",
+    "de": "Schwein, frisch, Keule (Schinken), obere Hälfte, nur magerer Anteil, roh, einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms",
+    "pt": "porco, fresco, perna (presunto), metade superior, apenas parte magra, cru, inclui alimentos do programa de distribuição de alimentos do USDA"
+  },
+  "9766": {
+    "it": "maiale, fresco, coscia (prosciutto), metà dello stinco, parte magra e grassa separabili, cotto, arrosto",
+    "fr": "porc, frais, cuisse (jambon), moitié du jarret, parties maigre et grasse séparables, cuit, rôti",
+    "es": "cerdo, fresco, pierna (jamón), mitad del codillo, parte magra y grasa separables, cocido, asado",
+    "de": "Schwein, frisch, Keule (Schinken), Haxenhälfte, trennbarer magerer Anteil und Fett, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, perna (presunto), metade do pernil, parte magra e gordura separáveis, cozido, assado"
+  },
+  "9767": {
+    "it": "maiale, fresco, coscia (prosciutto), metà dello stinco, parte magra e grassa separabili, crudo",
+    "fr": "porc, frais, cuisse (jambon), moitié du jarret, parties maigre et grasse séparables, cru",
+    "es": "cerdo, fresco, pierna (jamón), mitad del codillo, parte magra y grasa separables, crudo",
+    "de": "Schwein, frisch, Keule (Schinken), Haxenhälfte, trennbarer magerer Anteil und Fett, roh",
+    "pt": "porco, fresco, perna (presunto), metade do pernil, parte magra e gordura separáveis, cru"
+  },
+  "9768": {
+    "it": "maiale, fresco, coscia (prosciutto), metà dello stinco, solo parte magra, cotto, arrosto",
+    "fr": "porc, frais, cuisse (jambon), moitié du jarret, partie maigre seulement, cuit, rôti",
+    "es": "cerdo, fresco, pierna (jamón), mitad del codillo, solo parte magra, cocido, asado",
+    "de": "Schwein, frisch, Keule (Schinken), Haxenhälfte, nur magerer Anteil, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, perna (presunto), metade do pernil, apenas parte magra, cozido, assado"
+  },
+  "9769": {
+    "it": "maiale, fresco, coscia (prosciutto), metà dello stinco, solo parte magra, crudo",
+    "fr": "porc, frais, cuisse (jambon), moitié du jarret, partie maigre seulement, cru",
+    "es": "cerdo, fresco, pierna (jamón), mitad del codillo, solo parte magra, crudo",
+    "de": "Schwein, frisch, Keule (Schinken), Haxenhälfte, nur magerer Anteil, roh",
+    "pt": "porco, fresco, perna (presunto), metade do pernil, apenas parte magra, cru"
+  },
+  "9770": {
+    "it": "maiale, fresco, coscia (prosciutto), intero, parte magra e grassa separabili, cotto, arrosto",
+    "fr": "porc, frais, cuisse (jambon), entier, parties maigre et grasse séparables, cuit, rôti",
+    "es": "cerdo, fresco, pierna (jamón), entero, parte magra y grasa separables, cocido, asado",
+    "de": "Schwein, frisch, Keule (Schinken), ganz, trennbarer magerer Anteil und Fett, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, perna (presunto), inteiro, parte magra e gordura separáveis, cozido, assado"
+  },
+  "9771": {
+    "it": "maiale, fresco, coscia (prosciutto), intero, parte magra e grassa separabili, crudo",
+    "fr": "porc, frais, cuisse (jambon), entier, parties maigre et grasse séparables, cru",
+    "es": "cerdo, fresco, pierna (jamón), entero, parte magra y grasa separables, crudo",
+    "de": "Schwein, frisch, Keule (Schinken), ganz, trennbarer magerer Anteil und Fett, roh",
+    "pt": "porco, fresco, perna (presunto), inteiro, parte magra e gordura separáveis, cru"
+  },
+  "9772": {
+    "it": "maiale, fresco, coscia (prosciutto), intero, solo parte magra, cotto, arrosto",
+    "fr": "porc, frais, cuisse (jambon), entier, partie maigre seulement, cuit, rôti",
+    "es": "cerdo, fresco, pierna (jamón), entero, solo parte magra, cocido, asado",
+    "de": "Schwein, frisch, Keule (Schinken), ganz, nur magerer Anteil, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, perna (presunto), inteiro, apenas parte magra, cozido, assado"
+  },
+  "9773": {
+    "it": "maiale, fresco, coscia (prosciutto), intero, solo parte magra, crudo",
+    "fr": "porc, frais, cuisse (jambon), entier, partie maigre seulement, cru",
+    "es": "cerdo, fresco, pierna (jamón), entero, solo parte magra, crudo",
+    "de": "Schwein, frisch, Keule (Schinken), ganz, nur magerer Anteil, roh",
+    "pt": "porco, fresco, perna (presunto), inteiro, apenas parte magra, cru"
+  },
+  "9774": {
+    "it": "maiale, fresco, lombata, spalla (braciole o arrosti), parte magra e grassa separabili, con osso, crudo",
+    "fr": "porc, frais, longe, palette (côtelettes ou rôtis), parties maigre et grasse séparables, avec os, cru",
+    "es": "cerdo, fresco, lomo, paleta (chuletas o asados), parte magra y grasa separables, con hueso, crudo",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts oder Braten), trennbarer magerer Anteil und Fett, mit Knochen, roh",
+    "pt": "porco, fresco, lombo, paleta (costeletas ou assados), parte magra e gordura separáveis, com osso, cru"
+  },
+  "9775": {
+    "it": "maiale, fresco, lombata, spalla (braciole o arrosti), solo parte magra, con osso, crudo",
+    "fr": "porc, frais, longe, palette (côtelettes ou rôtis), partie maigre seulement, avec os, cru",
+    "es": "cerdo, fresco, lomo, paleta (chuletas o asados), solo parte magra, con hueso, crudo",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts oder Braten), nur magerer Anteil, mit Knochen, roh",
+    "pt": "porco, fresco, lombo, paleta (costeletas ou assados), apenas parte magra, com osso, cru"
+  },
+  "9776": {
+    "it": "maiale, fresco, lombata, spalla (braciole o arrosti), parte magra e grassa separabili, disossato, crudo",
+    "fr": "porc, frais, longe, palette (côtelettes ou rôtis), parties maigre et grasse séparables, désossé, cru",
+    "es": "cerdo, fresco, lomo, paleta (chuletas o asados), parte magra y grasa separables, deshuesado, crudo",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts oder Braten), trennbarer magerer Anteil und Fett, ohne Knochen, roh",
+    "pt": "porco, fresco, lombo, paleta (costeletas ou assados), parte magra e gordura separáveis, sem osso, cru"
+  },
+  "9777": {
+    "it": "maiale, fresco, lombata, spalla (braciole o arrosti), solo parte magra, disossato, crudo",
+    "fr": "porc, frais, longe, palette (côtelettes ou rôtis), partie maigre seulement, désossé, cru",
+    "es": "cerdo, fresco, lomo, paleta (chuletas o asados), solo parte magra, deshuesado, crudo",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts oder Braten), nur magerer Anteil, ohne Knochen, roh",
+    "pt": "porco, fresco, lombo, paleta (costeletas ou assados), apenas parte magra, sem osso, cru"
+  },
+  "9778": {
+    "it": "maiale, fresco, lombata, spalla (braciole), parte magra e grassa separabili, con osso, cotto, brasato",
+    "fr": "porc, frais, longe, palette (côtelettes), parties maigre et grasse séparables, avec os, cuit, braisé",
+    "es": "cerdo, fresco, lomo, paleta (chuletas), parte magra y grasa separables, con hueso, cocido, estofado",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, paleta (costeletas), parte magra e gordura separáveis, com osso, cozido, refogado"
+  },
+  "9779": {
+    "it": "maiale, fresco, lombata, spalla (braciole), parte magra e grassa separabili, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, palette (côtelettes), parties maigre et grasse séparables, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, paleta (chuletas), parte magra y grasa separables, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, paleta (costeletas), parte magra e gordura separáveis, com osso, cozido, grelhado"
+  },
+  "9780": {
+    "it": "maiale, fresco, lombata, spalla (braciole), parte magra e grassa separabili, con osso, cotto, fritto in padella",
+    "fr": "porc, frais, longe, palette (côtelettes), parties maigre et grasse séparables, avec os, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, paleta (chuletas), parte magra y grasa separables, con hueso, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, paleta (costeletas), parte magra e gordura separáveis, com osso, cozido, frito na frigideira"
+  },
+  "9781": {
+    "it": "maiale, fresco, lombata, spalla (braciole), solo parte magra, con osso, cotto, brasato",
+    "fr": "porc, frais, longe, palette (côtelettes), partie maigre seulement, avec os, cuit, braisé",
+    "es": "cerdo, fresco, lomo, paleta (chuletas), solo parte magra, con hueso, cocido, estofado",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts), nur magerer Anteil, mit Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, paleta (costeletas), apenas parte magra, com osso, cozido, refogado"
+  },
+  "9782": {
+    "it": "maiale, fresco, lombata, spalla (braciole), solo parte magra, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, palette (côtelettes), partie maigre seulement, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, paleta (chuletas), solo parte magra, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts), nur magerer Anteil, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, paleta (costeletas), apenas parte magra, com osso, cozido, grelhado"
+  },
+  "9783": {
+    "it": "maiale, fresco, lombata, spalla (braciole), solo parte magra, con osso, cotto, fritto in padella",
+    "fr": "porc, frais, longe, palette (côtelettes), partie maigre seulement, avec os, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, paleta (chuletas), solo parte magra, con hueso, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts), nur magerer Anteil, mit Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, paleta (costeletas), apenas parte magra, com osso, cozido, frito na frigideira"
+  },
+  "9784": {
+    "it": "maiale, fresco, lombata, spalla (braciole), solo parte magra, disossato, cotto, alla griglia",
+    "fr": "porc, frais, longe, palette (côtelettes), partie maigre seulement, désossé, cuit, grillé",
+    "es": "cerdo, fresco, lomo, paleta (chuletas), solo parte magra, deshuesado, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Schulter (Koteletts), nur magerer Anteil, ohne Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, paleta (costeletas), apenas parte magra, sem osso, cozido, grelhado"
+  },
+  "9785": {
+    "it": "maiale, fresco, lombata, spalla (arrosti), parte magra e grassa separabili, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, palette (rôtis), parties maigre et grasse séparables, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, paleta (asados), parte magra y grasa separables, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, Schulter (Braten), trennbarer magerer Anteil und Fett, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, paleta (assados), parte magra e gordura separáveis, com osso, cozido, assado"
+  },
+  "9786": {
+    "it": "maiale, fresco, lombata, spalla (arrosti), solo parte magra, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, palette (rôtis), partie maigre seulement, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, paleta (asados), solo parte magra, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, Schulter (Braten), nur magerer Anteil, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, paleta (assados), apenas parte magra, com osso, cozido, assado"
+  },
+  "9787": {
+    "it": "maiale, fresco, lombata, spalla (arrosti), parte magra e grassa separabili, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, palette (rôtis), parties maigre et grasse séparables, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, paleta (asados), parte magra y grasa separables, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, Schulter (Braten), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, paleta (assados), parte magra e gordura separáveis, sem osso, cozido, assado"
+  },
+  "9788": {
+    "it": "maiale, fresco, lombata, spalla (arrosti), solo parte magra, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, palette (rôtis), partie maigre seulement, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, paleta (asados), solo parte magra, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, Schulter (Braten), nur magerer Anteil, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, paleta (assados), apenas parte magra, sem osso, cozido, assado"
+  },
+  "9789": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, con osso, cotto, brasato",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, avec os, cuit, braisé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, con hueso, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, com osso, cozido, refogado"
+  },
+  "9790": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, com osso, cozido, grelhado"
+  },
+  "9791": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, con osso, cotto, fritto in padella",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, avec os, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, con hueso, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, com osso, cozido, frito na frigideira"
+  },
+  "9792": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, con osso, crudo",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, avec os, cru",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, con hueso, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, roh",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, com osso, cru"
+  },
+  "9793": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, con osso, cotto, brasato",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, avec os, cuit, braisé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, con hueso, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, com osso, cozido, refogado"
+  },
+  "9794": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, com osso, cozido, grelhado"
+  },
+  "9795": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, con osso, cotto, fritto in padella",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, avec os, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, con hueso, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, com osso, cozido, frito na frigideira"
+  },
+  "9796": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, con osso, crudo",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, avec os, cru",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, con hueso, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, mit Knochen, roh",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, com osso, cru"
+  },
+  "9797": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, disossato, cotto, alla griglia, cotto alla piastra in padella",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, désossé, cuit, grillé, grillé à la poêle",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, deshuesado, cocido, a la parrilla, a la plancha en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, gegrillt, in der Pfanne gegrillt",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, sem osso, cozido, grelhado, grelhado na frigideira"
+  },
+  "9798": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, disossato, crudo",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, désossé, cru",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, deshuesado, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, roh",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, sem osso, cru"
+  },
+  "9799": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, disossato, cotto, alla griglia, cotto alla piastra in padella",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, désossé, cuit, grillé, grillé à la poêle",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, deshuesado, cocido, a la parrilla, a la plancha en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, ohne Knochen, gegart, gegrillt, in der Pfanne gegrillt",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, sem osso, cozido, grelhado, grelhado na frigideira"
+  },
+  "9800": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, disossato, crudo",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, désossé, cru",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, deshuesado, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, ohne Knochen, roh",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, sem osso, cru"
+  },
+  "9801": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (arrosti), parte magra e grassa separabili, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, partie centrale de la longe (rôtis), parties maigre et grasse séparables, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, parte central del lomo (asados), parte magra y grasa separables, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Braten), trennbarer magerer Anteil und Fett, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, parte central do lombo (assados), parte magra e gordura separáveis, com osso, cozido, assado"
+  },
+  "9802": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (arrosti), solo parte magra, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, partie centrale de la longe (rôtis), partie maigre seulement, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, parte central del lomo (asados), solo parte magra, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Braten), nur magerer Anteil, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, parte central do lombo (assados), apenas parte magra, com osso, cozido, assado"
+  },
+  "9803": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, con osso, crudo",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, avec os, cru",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, con hueso, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, roh",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, com osso, cru"
+  },
+  "9804": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, con osso, crudo",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, avec os, cru",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, con hueso, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, mit Knochen, roh",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, com osso, cru"
+  },
+  "9805": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, disossato, crudo",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, désossé, cru",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, deshuesado, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, roh",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, sem osso, cru"
+  },
+  "9806": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, disossato, crudo",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, désossé, cru",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, deshuesado, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, ohne Knochen, roh",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, sem osso, cru"
+  },
+  "9807": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, con osso, cotto, brasato",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, avec os, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, con hueso, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, com osso, cozido, refogado"
+  },
+  "9808": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, com osso, cozido, grelhado"
+  },
+  "9809": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, con osso, cotto, fritto in padella",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, avec os, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, con hueso, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, com osso, cozido, frito na frigideira"
+  },
+  "9810": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, con osso, cotto, brasato",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, avec os, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, con hueso, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, com osso, cozido, refogado"
+  },
+  "9811": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, com osso, cozido, grelhado"
+  },
+  "9812": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, con osso, cotto, fritto in padella",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, avec os, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, con hueso, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, com osso, cozido, frito na frigideira"
+  },
+  "9813": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, disossato, cotto, brasato",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, désossé, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, deshuesado, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, sem osso, cozido, refogado"
+  },
+  "9814": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, disossato, cotto, alla griglia",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, désossé, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, deshuesado, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, sem osso, cozido, grelhado"
+  },
+  "9815": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, disossato, cotto, fritto in padella",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, désossé, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, deshuesado, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, sem osso, cozido, frito na frigideira"
+  },
+  "9816": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, disossato, cotto, brasato",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, désossé, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, deshuesado, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, ohne Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, sem osso, cozido, refogado"
+  },
+  "9817": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, disossato, cotto, alla griglia",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, désossé, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, deshuesado, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, ohne Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, sem osso, cozido, grelhado"
+  },
+  "9818": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, disossato, cotto, fritto in padella",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, désossé, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, deshuesado, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, ohne Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, sem osso, cozido, frito na frigideira"
+  },
+  "9819": {
+    "it": "maiale, fresco, lombata, costata centrale (arrosti), parte magra e grassa separabili, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, côte centrale (rôtis), parties maigre et grasse séparables, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillar central (asados), parte magra y grasa separables, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Braten), trennbarer magerer Anteil und Fett, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costela central (assados), parte magra e gordura separáveis, com osso, cozido, assado"
+  },
+  "9820": {
+    "it": "maiale, fresco, lombata, costata centrale (arrosti), solo parte magra, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, côte centrale (rôtis), partie maigre seulement, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillar central (asados), solo parte magra, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Braten), nur magerer Anteil, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costela central (assados), apenas parte magra, com osso, cozido, assado"
+  },
+  "9821": {
+    "it": "maiale, fresco, lombata, costata centrale (arrosti), parte magra e grassa separabili, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, côte centrale (rôtis), parties maigre et grasse séparables, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillar central (asados), parte magra y grasa separables, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Braten), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costela central (assados), parte magra e gordura separáveis, sem osso, cozido, assado"
+  },
+  "9822": {
+    "it": "maiale, fresco, lombata, costata centrale (arrosti), solo parte magra, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, côte centrale (rôtis), partie maigre seulement, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillar central (asados), solo parte magra, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Braten), nur magerer Anteil, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costela central (assados), apenas parte magra, sem osso, cozido, assado"
+  },
+  "9823": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, com osso, cozido, grelhado"
+  },
+  "9824": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, com osso, cozido, assado"
+  },
+  "9825": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, disossato, cotto, alla griglia",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, désossé, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, deshuesado, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, ohne Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, sem osso, cozido, grelhado"
+  },
+  "9826": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, sem osso, cozido, assado"
+  },
+  "9827": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, cotto, brasato",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, cocido, estofado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, cozido, refogado"
+  },
+  "9828": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, crudo",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, cru",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, crudo",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, roh",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, cru"
+  },
+  "9829": {
+    "it": "maiale, fresco, lombata, costine stile country, solo parte magra, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, partie maigre seulement, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, solo parte magra, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, nur magerer Anteil, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, apenas parte magra, com osso, cozido, grelhado"
+  },
+  "9830": {
+    "it": "maiale, fresco, lombata, costine stile country, solo parte magra, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, partie maigre seulement, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, solo parte magra, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, nur magerer Anteil, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, apenas parte magra, com osso, cozido, assado"
+  },
+  "9831": {
+    "it": "maiale, fresco, lombata, costine stile country, solo parte magra, disossato, cotto, alla griglia",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, partie maigre seulement, désossé, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, solo parte magra, deshuesado, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, nur magerer Anteil, ohne Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, apenas parte magra, sem osso, cozido, grelhado"
+  },
+  "9832": {
+    "it": "maiale, fresco, lombata, costine stile country, solo parte magra, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, partie maigre seulement, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, solo parte magra, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, nur magerer Anteil, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, apenas parte magra, sem osso, cozido, assado"
+  },
+  "9833": {
+    "it": "maiale, fresco, lombata, costine stile country, solo parte magra, cotto, brasato",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, partie maigre seulement, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, solo parte magra, cocido, estofado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, nur magerer Anteil, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, apenas parte magra, cozido, refogado"
+  }
+}
