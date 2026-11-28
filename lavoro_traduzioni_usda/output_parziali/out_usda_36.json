@@ -1398,5 +1398,355 @@
     "es": "Arroz integral de grano medio, cocido (incluye alimentos del programa de distribución de alimentos del USDA)",
     "de": "Mittelkorn-Vollkornreis, gekocht (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
     "pt": "Arroz integral de grão médio, cozido (inclui alimentos do programa de distribuição de alimentos do USDA)"
+  },
+  "10630": {
+    "it": "Riso integrale, a chicco medio, crudo (include alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Riz complet, à grain moyen, cru (comprend des aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Arroz integral, de grano medio, crudo (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Vollkornreis, Mittelkorn, roh (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Arroz integral, de grão médio, cru (inclui alimentos do programa de distribuição de alimentos do USDA)"
+  },
+  "10631": {
+    "it": "Riso integrale, parboiled, cotto, UNCLE BEN'S",
+    "fr": "Riz complet, étuvé, cuit, UNCLE BEN'S",
+    "es": "Arroz integral, vaporizado, cocido, UNCLE BEN'S",
+    "de": "Vollkornreis, parboiled, gekocht, UNCLE BEN'S",
+    "pt": "Arroz integral, parboilizado, cozido, UNCLE BEN'S"
+  },
+  "10632": {
+    "it": "Riso integrale, parboiled, secco, UNCLE BEN'S",
+    "fr": "Riz complet, étuvé, sec, UNCLE BEN'S",
+    "es": "Arroz integral, vaporizado, seco, UNCLE BEN'S",
+    "de": "Vollkornreis, parboiled, trocken, UNCLE BEN'S",
+    "pt": "Arroz integral, parboilizado, seco, UNCLE BEN'S"
+  },
+  "10633": {
+    "it": "Riso integrale, con verdure a foglia verde scuro, grassi aggiunti",
+    "fr": "Riz complet, avec légumes vert foncé, matières grasses ajoutées",
+    "es": "Arroz integral, con verduras de hoja verde oscuro, grasa añadida",
+    "de": "Vollkornreis, mit dunkelgrünes Gemüse, zugesetztes Fett",
+    "pt": "Arroz integral, com vegetais verde-escuros, gordura adicionada"
+  },
+  "10634": {
+    "it": "Riso integrale, con verdure a foglia verde scuro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec légumes vert foncé, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con verduras de hoja verde oscuro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit dunkelgrünes Gemüse, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com vegetais verde-escuros, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10635": {
+    "it": "Riso integrale, con verdure a foglia verde scuro, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec légumes vert foncé, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con verduras de hoja verde oscuro, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit dunkelgrünes Gemüse, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com vegetais verde-escuros, teor de gordura não especificado"
+  },
+  "10636": {
+    "it": "Riso integrale, con pomodori e/o salsa a base di pomodoro, grassi aggiunti",
+    "fr": "Riz complet, avec tomates et/ou sauce à base de tomate, matières grasses ajoutées",
+    "es": "Arroz integral, con tomates y/o salsa a base de tomate, grasa añadida",
+    "de": "Vollkornreis, mit Tomaten und/oder tomatenbasierte Sauce, zugesetztes Fett",
+    "pt": "Arroz integral, com tomates e/ou molho à base de tomate, gordura adicionada"
+  },
+  "10637": {
+    "it": "Riso integrale, con pomodori e/o salsa a base di pomodoro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec tomates et/ou sauce à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con tomates y/o salsa a base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Tomaten und/oder tomatenbasierte Sauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com tomates e/ou molho à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10638": {
+    "it": "Riso integrale, con pomodori e/o salsa a base di pomodoro, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec tomates et/ou sauce à base de tomate, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con tomates y/o salsa a base de tomate, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Tomaten und/oder tomatenbasierte Sauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com tomates e/ou molho à base de tomate, teor de gordura não especificado"
+  },
+  "10639": {
+    "it": "Riso integrale, con pomodori e/o salsa a base di pomodoro, grassi aggiunti",
+    "fr": "Riz complet, avec tomates et/ou sauce à base de tomate, matières grasses ajoutées",
+    "es": "Arroz integral, con tomates y/o salsa a base de tomate, grasa añadida",
+    "de": "Vollkornreis, mit Tomaten und/oder tomatenbasierte Sauce, zugesetztes Fett",
+    "pt": "Arroz integral, com tomates e/ou molho à base de tomate, gordura adicionada"
+  },
+  "10640": {
+    "it": "Riso integrale, con pomodori e/o salsa a base di pomodoro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec tomates et/ou sauce à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con tomates y/o salsa a base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Tomaten und/oder tomatenbasierte Sauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com tomates e/ou molho à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10641": {
+    "it": "Riso integrale, con pomodori e/o salsa a base di pomodoro, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec tomates et/ou sauce à base de tomate, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con tomates y/o salsa a base de tomate, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Tomaten und/oder tomatenbasierte Sauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com tomates e/ou molho à base de tomate, teor de gordura não especificado"
+  },
+  "10642": {
+    "it": "Riso integrale, con carote, grassi aggiunti",
+    "fr": "Riz complet, avec carottes, matières grasses ajoutées",
+    "es": "Arroz integral, con zanahorias, grasa añadida",
+    "de": "Vollkornreis, mit Karotten, zugesetztes Fett",
+    "pt": "Arroz integral, com cenouras, gordura adicionada"
+  },
+  "10643": {
+    "it": "Riso integrale, con carote, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec carottes, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con zanahorias, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Karotten, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com cenouras, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10644": {
+    "it": "Riso integrale, con carote, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec carottes, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con zanahorias, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Karotten, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com cenouras, teor de gordura não especificado"
+  },
+  "10645": {
+    "it": "Riso integrale, con formaggio e/o salsa a base di panna, grassi aggiunti",
+    "fr": "Riz complet, avec fromage et/ou sauce à base de crème, matières grasses ajoutées",
+    "es": "Arroz integral, con queso y/o salsa a base de crema, grasa añadida",
+    "de": "Vollkornreis, mit Käse und/oder Sahnesauce, zugesetztes Fett",
+    "pt": "Arroz integral, com queijo e/ou molho à base de creme, gordura adicionada"
+  },
+  "10646": {
+    "it": "Riso integrale, con formaggio e/o salsa a base di panna, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec fromage et/ou sauce à base de crème, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con queso y/o salsa a base de crema, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Käse und/oder Sahnesauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com queijo e/ou molho à base de creme, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10647": {
+    "it": "Riso integrale, con formaggio e/o salsa a base di panna, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec fromage et/ou sauce à base de crème, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con queso y/o salsa a base de crema, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Käse und/oder Sahnesauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com queijo e/ou molho à base de creme, teor de gordura não especificado"
+  },
+  "10648": {
+    "it": "Riso integrale, con mais, grassi aggiunti",
+    "fr": "Riz complet, avec maïs, matières grasses ajoutées",
+    "es": "Arroz integral, con maíz, grasa añadida",
+    "de": "Vollkornreis, mit Mais, zugesetztes Fett",
+    "pt": "Arroz integral, com milho, gordura adicionada"
+  },
+  "10649": {
+    "it": "Riso integrale, con mais, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec maïs, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con maíz, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Mais, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com milho, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10650": {
+    "it": "Riso integrale, con mais, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec maïs, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con maíz, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Mais, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com milho, teor de gordura não especificado"
+  },
+  "10651": {
+    "it": "Riso integrale, con pomodori e/o salsa a base di pomodoro, grassi aggiunti",
+    "fr": "Riz complet, avec tomates et/ou sauce à base de tomate, matières grasses ajoutées",
+    "es": "Arroz integral, con tomates y/o salsa a base de tomate, grasa añadida",
+    "de": "Vollkornreis, mit Tomaten und/oder tomatenbasierte Sauce, zugesetztes Fett",
+    "pt": "Arroz integral, com tomates e/ou molho à base de tomate, gordura adicionada"
+  },
+  "10652": {
+    "it": "Riso integrale, con pomodori e/o salsa a base di pomodoro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec tomates et/ou sauce à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con tomates y/o salsa a base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Tomaten und/oder tomatenbasierte Sauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com tomates e/ou molho à base de tomate, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10653": {
+    "it": "Riso integrale, con pomodori e/o salsa a base di pomodoro, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec tomates et/ou sauce à base de tomate, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con tomates y/o salsa a base de tomate, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Tomaten und/oder tomatenbasierte Sauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com tomates e/ou molho à base de tomate, teor de gordura não especificado"
+  },
+  "10654": {
+    "it": "Riso integrale, con verdure a foglia verde scuro, grassi aggiunti",
+    "fr": "Riz complet, avec légumes vert foncé, matières grasses ajoutées",
+    "es": "Arroz integral, con verduras de hoja verde oscuro, grasa añadida",
+    "de": "Vollkornreis, mit dunkelgrünes Gemüse, zugesetztes Fett",
+    "pt": "Arroz integral, com vegetais verde-escuros, gordura adicionada"
+  },
+  "10655": {
+    "it": "Riso integrale, con verdure a foglia verde scuro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec légumes vert foncé, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con verduras de hoja verde oscuro, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit dunkelgrünes Gemüse, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com vegetais verde-escuros, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10656": {
+    "it": "Riso integrale, con verdure a foglia verde scuro, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec légumes vert foncé, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con verduras de hoja verde oscuro, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit dunkelgrünes Gemüse, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com vegetais verde-escuros, teor de gordura não especificado"
+  },
+  "10657": {
+    "it": "Riso integrale, con sugo, grassi aggiunti",
+    "fr": "Riz complet, avec sauce brune, matières grasses ajoutées",
+    "es": "Arroz integral, con salsa de carne, grasa añadida",
+    "de": "Vollkornreis, mit Bratensauce, zugesetztes Fett",
+    "pt": "Arroz integral, com molho de carne, gordura adicionada"
+  },
+  "10658": {
+    "it": "Riso integrale, con sugo, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec sauce brune, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con salsa de carne, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Bratensauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com molho de carne, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10659": {
+    "it": "Riso integrale, con sugo, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec sauce brune, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con salsa de carne, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Bratensauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com molho de carne, teor de gordura não especificado"
+  },
+  "10660": {
+    "it": "Riso integrale, con altre verdure, grassi aggiunti",
+    "fr": "Riz complet, avec autres légumes, matières grasses ajoutées",
+    "es": "Arroz integral, con otras verduras, grasa añadida",
+    "de": "Vollkornreis, mit anderes Gemüse, zugesetztes Fett",
+    "pt": "Arroz integral, com outros vegetais, gordura adicionada"
+  },
+  "10661": {
+    "it": "Riso integrale, con altre verdure, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec autres légumes, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con otras verduras, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit anderes Gemüse, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com outros vegetais, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10662": {
+    "it": "Riso integrale, con altre verdure, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec autres légumes, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con otras verduras, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit anderes Gemüse, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com outros vegetais, teor de gordura não especificado"
+  },
+  "10663": {
+    "it": "Riso integrale, con piselli e carote, grassi aggiunti",
+    "fr": "Riz complet, avec pois et carottes, matières grasses ajoutées",
+    "es": "Arroz integral, con guisantes y zanahorias, grasa añadida",
+    "de": "Vollkornreis, mit Erbsen und Karotten, zugesetztes Fett",
+    "pt": "Arroz integral, com ervilhas e cenouras, gordura adicionada"
+  },
+  "10664": {
+    "it": "Riso integrale, con piselli e carote, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec pois et carottes, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con guisantes y zanahorias, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Erbsen und Karotten, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com ervilhas e cenouras, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10665": {
+    "it": "Riso integrale, con piselli e carote, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec pois et carottes, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con guisantes y zanahorias, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Erbsen und Karotten, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com ervilhas e cenouras, teor de gordura não especificado"
+  },
+  "10666": {
+    "it": "Riso integrale, con piselli, grassi aggiunti",
+    "fr": "Riz complet, avec pois, matières grasses ajoutées",
+    "es": "Arroz integral, con guisantes, grasa añadida",
+    "de": "Vollkornreis, mit Erbsen, zugesetztes Fett",
+    "pt": "Arroz integral, com ervilhas, gordura adicionada"
+  },
+  "10667": {
+    "it": "Riso integrale, con piselli, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec pois, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con guisantes, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Erbsen, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com ervilhas, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10668": {
+    "it": "Riso integrale, con piselli, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec pois, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con guisantes, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Erbsen, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com ervilhas, teor de gordura não especificado"
+  },
+  "10669": {
+    "it": "Riso integrale, con salsa a base di soia, grassi aggiunti",
+    "fr": "Riz complet, avec sauce à base de soja, matières grasses ajoutées",
+    "es": "Arroz integral, con salsa a base de soja, grasa añadida",
+    "de": "Vollkornreis, mit Sojasauce, zugesetztes Fett",
+    "pt": "Arroz integral, com molho à base de soja, gordura adicionada"
+  },
+  "10670": {
+    "it": "Riso integrale, con salsa a base di soia, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec sauce à base de soja, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con salsa a base de soja, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Sojasauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com molho à base de soja, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10671": {
+    "it": "Riso integrale, con salsa a base di soia, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec sauce à base de soja, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con salsa a base de soja, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Sojasauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com molho à base de soja, teor de gordura não especificado"
+  },
+  "10672": {
+    "it": "Riso integrale, grassi aggiunti",
+    "fr": "Riz complet, matières grasses ajoutées",
+    "es": "Arroz integral, grasa añadida",
+    "de": "Vollkornreis, zugesetztes Fett",
+    "pt": "Arroz integral, gordura adicionada"
+  },
+  "10673": {
+    "it": "Riso integrale, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10674": {
+    "it": "Riso integrale, contenuto di grassi non specificato",
+    "fr": "Riz complet, teneur en matières grasses non précisée",
+    "es": "Arroz integral, contenido de grasa no especificado",
+    "de": "Vollkornreis, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, teor de gordura não especificado"
+  },
+  "10675": {
+    "it": "Riso integrale, con verdure e sugo, grassi aggiunti",
+    "fr": "Riz complet, avec légumes et sauce brune, matières grasses ajoutées",
+    "es": "Arroz integral, con verduras y salsa de carne, grasa añadida",
+    "de": "Vollkornreis, mit Gemüse und Bratensauce, zugesetztes Fett",
+    "pt": "Arroz integral, com vegetais e molho de carne, gordura adicionada"
+  },
+  "10676": {
+    "it": "Riso integrale, con verdure e sugo, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec légumes et sauce brune, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con verduras y salsa de carne, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Gemüse und Bratensauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com vegetais e molho de carne, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
+  },
+  "10677": {
+    "it": "Riso integrale, con verdure e sugo, contenuto di grassi non specificato",
+    "fr": "Riz complet, avec légumes et sauce brune, teneur en matières grasses non précisée",
+    "es": "Arroz integral, con verduras y salsa de carne, contenido de grasa no especificado",
+    "de": "Vollkornreis, mit Gemüse und Bratensauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz integral, com vegetais e molho de carne, teor de gordura não especificado"
+  },
+  "10678": {
+    "it": "Riso integrale, con verdure, formaggio e/o salsa a base di panna, grassi aggiunti",
+    "fr": "Riz complet, avec légumes, fromage et/ou sauce à base de crème, matières grasses ajoutées",
+    "es": "Arroz integral, con verduras, queso y/o salsa a base de crema, grasa añadida",
+    "de": "Vollkornreis, mit Gemüse, Käse und/oder Sahnesauce, zugesetztes Fett",
+    "pt": "Arroz integral, com vegetais, queijo e/ou molho à base de creme, gordura adicionada"
+  },
+  "10679": {
+    "it": "Riso integrale, con verdure, formaggio e/o salsa a base di panna, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "fr": "Riz complet, avec légumes, fromage et/ou sauce à base de crème, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "es": "Arroz integral, con verduras, queso y/o salsa a base de crema, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "de": "Vollkornreis, mit Gemüse, Käse und/oder Sahnesauce, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada",
+    "pt": "Arroz integral, com vegetais, queijo e/ou molho à base de creme, senza grassi aggiunti,sans matières grasses ajoutées,sin grasa añadida,ohne zugesetztes Fett,sem gordura adicionada"
   }
 }
