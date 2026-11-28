@@ -1748,5 +1748,341 @@
     "es": "Espaguetis, enriquecidos con proteínas, secos, enriquecidos (n x 6,25)",
     "de": "Spaghetti, proteinangereichert, trocken, angereichert (n x 6,25)",
     "pt": "Espaguete, enriquecido com proteínas, seco, enriquecido (n x 6,25)"
+  },
+  "11872": {
+    "it": "Spaghetti agli spinaci, cotti",
+    "fr": "Spaghetti aux épinards, cuits",
+    "es": "Espaguetis con espinacas, cocidos",
+    "de": "Spinatspaghetti, gekocht",
+    "pt": "Espaguete com espinafre, cozido"
+  },
+  "11873": {
+    "it": "Spaghetti agli spinaci, secchi",
+    "fr": "Spaghetti aux épinards, secs",
+    "es": "Espaguetis con espinacas, secos",
+    "de": "Spinatspaghetti, trocken",
+    "pt": "Espaguete com espinafre, seco"
+  },
+  "11874": {
+    "it": "Spaghetti con polpette in salsa di pomodoro, in scatola",
+    "fr": "Spaghetti aux boulettes de viande à la sauce tomate, en conserve",
+    "es": "Espaguetis con albóndigas en salsa de tomate, en conserva",
+    "de": "Spaghetti mit Fleischbällchen in Tomatensauce, aus der Dose",
+    "pt": "Espaguete com almôndegas ao molho de tomate, enlatado"
+  },
+  "11875": {
+    "it": "Spam",
+    "fr": "Spam",
+    "es": "Spam",
+    "de": "Spam",
+    "pt": "Spam"
+  },
+  "11876": {
+    "it": "Panino con Spam",
+    "fr": "Sandwich au Spam",
+    "es": "Sándwich de Spam",
+    "de": "Spam-Sandwich",
+    "pt": "Sanduíche de Spam"
+  },
+  "11877": {
+    "it": "Spam, a ridotto contenuto di sodio",
+    "fr": "Spam, à teneur réduite en sodium",
+    "es": "Spam, con contenido reducido de sodio",
+    "de": "Spam, natriumreduziert",
+    "pt": "Spam, com teor reduzido de sódio"
+  },
+  "11878": {
+    "it": "Spanakopita",
+    "fr": "Spanakopita",
+    "es": "Spanakopita",
+    "de": "Spanakopita",
+    "pt": "Spanakopita"
+  },
+  "11879": {
+    "it": "Miscela per riso alla spagnola, miscela secca, preparata (con miscela di olio di colza/vegetale o pomodori a cubetti e margarina)",
+    "fr": "Mélange pour riz à l'espagnole, préparation sèche, préparée (avec mélange d'huile de colza/végétale ou tomates en dés et margarine)",
+    "es": "Mezcla para arroz a la española, mezcla seca, preparada (con mezcla de aceite de canola/vegetal o tomates en cubos y margarina)",
+    "de": "Spanische Reismischung, Trockenmischung, zubereitet (mit Raps-/Pflanzenölmischung oder gewürfelten Tomaten und Margarine)",
+    "pt": "Mistura para arroz à espanhola, mistura seca, preparada (com mistura de óleo de canola/vegetal ou tomates em cubos e margarina)"
+  },
+  "11880": {
+    "it": "Miscela per riso alla spagnola, miscela secca, non preparata",
+    "fr": "Mélange pour riz à l'espagnole, préparation sèche, non préparée",
+    "es": "Mezcla para arroz a la española, mezcla seca, sin preparar",
+    "de": "Spanische Reismischung, Trockenmischung, unzubereitet",
+    "pt": "Mistura para arroz à espanhola, mistura seca, não preparada"
+  },
+  "11881": {
+    "it": "Riso alla spagnola con manzo macinato",
+    "fr": "Riz à l'espagnole avec bœuf haché",
+    "es": "Arroz a la española con carne de res molida",
+    "de": "Spanischer Reis mit Rinderhackfleisch",
+    "pt": "Arroz à espanhola com carne bovina moída"
+  },
+  "11882": {
+    "it": "Riso alla spagnola, con grassi aggiunti",
+    "fr": "Riz à l'espagnole, avec matières grasses ajoutées",
+    "es": "Arroz a la española, con grasa añadida",
+    "de": "Spanischer Reis, mit zugesetztem Fett",
+    "pt": "Arroz à espanhola, com gordura adicionada"
+  },
+  "11883": {
+    "it": "Riso alla spagnola, da ristorante",
+    "fr": "Riz à l'espagnole, de restaurant",
+    "es": "Arroz a la española, de restaurante",
+    "de": "Spanischer Reis, Restaurantzubereitung",
+    "pt": "Arroz à espanhola, de restaurante"
+  },
+  "11884": {
+    "it": "Riso alla spagnola, senza grassi aggiunti",
+    "fr": "Riz à l'espagnole, sans matières grasses ajoutées",
+    "es": "Arroz a la española, sin grasa añadida",
+    "de": "Spanischer Reis, ohne zugesetztes Fett",
+    "pt": "Arroz à espanhola, sem gordura adicionada"
+  },
+  "11885": {
+    "it": "Riso alla spagnola, contenuto di grassi non specificato",
+    "fr": "Riz à l'espagnole, teneur en matières grasses non précisée",
+    "es": "Arroz a la española, contenido de grasa no especificado",
+    "de": "Spanischer Reis, Fettgehalt nicht angegeben",
+    "pt": "Arroz à espanhola, teor de gordura não especificado"
+  },
+  "11886": {
+    "it": "Menta verde, essiccata",
+    "fr": "Menthe verte, séchée",
+    "es": "Hierbabuena, seca",
+    "de": "Grüne Minze, getrocknet",
+    "pt": "Hortelã-verde, seca"
+  },
+  "11887": {
+    "it": "Menta verde, fresca",
+    "fr": "Menthe verte, fraîche",
+    "es": "Hierbabuena, fresca",
+    "de": "Grüne Minze, frisch",
+    "pt": "Hortelã-verde, fresca"
+  },
+  "11888": {
+    "it": "Farro spelta, cotto",
+    "fr": "Épeautre, cuit",
+    "es": "Espelta, cocida",
+    "de": "Dinkel, gekocht",
+    "pt": "Espelta, cozida"
+  },
+  "11889": {
+    "it": "Farro spelta, non cotto",
+    "fr": "Épeautre, non cuit",
+    "es": "Espelta, sin cocinar",
+    "de": "Dinkel, ungekocht",
+    "pt": "Espelta, não cozida"
+  },
+  "11890": {
+    "it": "Spezie, pimento, macinato",
+    "fr": "Épices, piment de la Jamaïque, moulu",
+    "es": "Especias, pimienta de Jamaica, molida",
+    "de": "Gewürze, Piment, gemahlen",
+    "pt": "Especiarias, pimenta-da-jamaica, moída"
+  },
+  "11891": {
+    "it": "Spezie, semi di anice",
+    "fr": "Épices, graines d'anis",
+    "es": "Especias, semillas de anís",
+    "de": "Gewürze, Anissamen",
+    "pt": "Especiarias, sementes de anis"
+  },
+  "11892": {
+    "it": "Spezie, basilico, essiccato",
+    "fr": "Épices, basilic, séché",
+    "es": "Especias, albahaca, seca",
+    "de": "Gewürze, Basilikum, getrocknet",
+    "pt": "Especiarias, manjericão, seco"
+  },
+  "11893": {
+    "it": "Spezie, alloro",
+    "fr": "Épices, feuille de laurier",
+    "es": "Especias, hoja de laurel",
+    "de": "Gewürze, Lorbeerblatt",
+    "pt": "Especiarias, folha de louro"
+  },
+  "11894": {
+    "it": "Spezie, semi di cumino dei prati",
+    "fr": "Épices, graines de carvi",
+    "es": "Especias, semillas de alcaravea",
+    "de": "Gewürze, Kümmelsamen",
+    "pt": "Especiarias, sementes de alcaravia"
+  },
+  "11895": {
+    "it": "Spezie, cardamomo",
+    "fr": "Épices, cardamome",
+    "es": "Especias, cardamomo",
+    "de": "Gewürze, Kardamom",
+    "pt": "Especiarias, cardamomo"
+  },
+  "11896": {
+    "it": "Spezie, semi di sedano",
+    "fr": "Épices, graines de céleri",
+    "es": "Especias, semillas de apio",
+    "de": "Gewürze, Selleriesamen",
+    "pt": "Especiarias, sementes de aipo"
+  },
+  "11897": {
+    "it": "Spezie, cerfoglio, essiccato",
+    "fr": "Épices, cerfeuil, séché",
+    "es": "Especias, perifollo, seco",
+    "de": "Gewürze, Kerbel, getrocknet",
+    "pt": "Especiarias, cerefólio, seco"
+  },
+  "11898": {
+    "it": "Spezie, peperoncino in polvere",
+    "fr": "Épices, poudre de chili",
+    "es": "Especias, chile en polvo",
+    "de": "Gewürze, Chilipulver",
+    "pt": "Especiarias, pimenta chili em pó"
+  },
+  "11899": {
+    "it": "Spezie, cannella, macinata",
+    "fr": "Épices, cannelle, moulue",
+    "es": "Especias, canela, molida",
+    "de": "Gewürze, Zimt, gemahlen",
+    "pt": "Especiarias, canela, moída"
+  },
+  "11900": {
+    "it": "Spezie, chiodi di garofano, macinati",
+    "fr": "Épices, clous de girofle, moulus",
+    "es": "Especias, clavos de olor, molidos",
+    "de": "Gewürze, Nelken, gemahlen",
+    "pt": "Especiarias, cravo-da-índia, moído"
+  },
+  "11901": {
+    "it": "Spezie, foglie di coriandolo, essiccate",
+    "fr": "Épices, feuilles de coriandre, séchées",
+    "es": "Especias, hojas de cilantro, secas",
+    "de": "Gewürze, Korianderblätter, getrocknet",
+    "pt": "Especiarias, folhas de coentro, secas"
+  },
+  "11902": {
+    "it": "Spezie, semi di coriandolo",
+    "fr": "Épices, graines de coriandre",
+    "es": "Especias, semillas de cilantro",
+    "de": "Gewürze, Koriandersamen",
+    "pt": "Especiarias, sementes de coentro"
+  },
+  "11903": {
+    "it": "Spezie, semi di cumino",
+    "fr": "Épices, graines de cumin",
+    "es": "Especias, semillas de comino",
+    "de": "Gewürze, Kreuzkümmelsamen",
+    "pt": "Especiarias, sementes de cominho"
+  },
+  "11904": {
+    "it": "Spezie, curry in polvere",
+    "fr": "Épices, poudre de curry",
+    "es": "Especias, curry en polvo",
+    "de": "Gewürze, Currypulver",
+    "pt": "Especiarias, curry em pó"
+  },
+  "11905": {
+    "it": "Spezie, semi di aneto",
+    "fr": "Épices, graines d'aneth",
+    "es": "Especias, semillas de eneldo",
+    "de": "Gewürze, Dillsamen",
+    "pt": "Especiarias, sementes de endro"
+  },
+  "11906": {
+    "it": "Spezie, aneto, essiccato",
+    "fr": "Épices, aneth, séché",
+    "es": "Especias, eneldo, seco",
+    "de": "Gewürze, Dillkraut, getrocknet",
+    "pt": "Especiarias, endro, seco"
+  },
+  "11907": {
+    "it": "Spezie, semi di finocchio",
+    "fr": "Épices, graines de fenouil",
+    "es": "Especias, semillas de hinojo",
+    "de": "Gewürze, Fenchelsamen",
+    "pt": "Especiarias, sementes de erva-doce"
+  },
+  "11908": {
+    "it": "Spezie, semi di fieno greco",
+    "fr": "Épices, graines de fenugrec",
+    "es": "Especias, semillas de fenogreco",
+    "de": "Gewürze, Bockshornkleesamen",
+    "pt": "Especiarias, sementes de feno-grego"
+  },
+  "11909": {
+    "it": "Spezie, aglio in polvere",
+    "fr": "Épices, ail en poudre",
+    "es": "Especias, ajo en polvo",
+    "de": "Gewürze, Knoblauchpulver",
+    "pt": "Especiarias, alho em pó"
+  },
+  "11910": {
+    "it": "Spezie, zenzero, macinato",
+    "fr": "Épices, gingembre, moulu",
+    "es": "Especias, jengibre, molido",
+    "de": "Gewürze, Ingwer, gemahlen",
+    "pt": "Especiarias, gengibre, moído"
+  },
+  "11911": {
+    "it": "Spezie, macis, macinato",
+    "fr": "Épices, macis, moulu",
+    "es": "Especias, macis, molido",
+    "de": "Gewürze, Macis, gemahlen",
+    "pt": "Especiarias, macis, moído"
+  },
+  "11912": {
+    "it": "Spezie, maggiorana, essiccata",
+    "fr": "Épices, marjolaine, séchée",
+    "es": "Especias, mejorana, seca",
+    "de": "Gewürze, Majoran, getrocknet",
+    "pt": "Especiarias, manjerona, seca"
+  },
+  "11913": {
+    "it": "Spezie, semi di senape, macinati",
+    "fr": "Épices, graines de moutarde, moulues",
+    "es": "Especias, semillas de mostaza, molidas",
+    "de": "Gewürze, Senfkörner, gemahlen",
+    "pt": "Especiarias, sementes de mostarda, moídas"
+  },
+  "11914": {
+    "it": "Spezie, noce moscata, macinata",
+    "fr": "Épices, noix de muscade, moulue",
+    "es": "Especias, nuez moscada, molida",
+    "de": "Gewürze, Muskatnuss, gemahlen",
+    "pt": "Especiarias, noz-moscada, moída"
+  },
+  "11915": {
+    "it": "Spezie, cipolla in polvere",
+    "fr": "Épices, oignon en poudre",
+    "es": "Especias, cebolla en polvo",
+    "de": "Gewürze, Zwiebelpulver",
+    "pt": "Especiarias, cebola em pó"
+  },
+  "11916": {
+    "it": "Spezie, origano, essiccato",
+    "fr": "Épices, origan, séché",
+    "es": "Especias, orégano, seco",
+    "de": "Gewürze, Oregano, getrocknet",
+    "pt": "Especiarias, orégano, seco"
+  },
+  "11917": {
+    "it": "Spezie, paprika",
+    "fr": "Épices, paprika",
+    "es": "Especias, pimentón",
+    "de": "Gewürze, Paprika",
+    "pt": "Especiarias, páprica"
+  },
+  "11918": {
+    "it": "Spezie, prezzemolo, essiccato",
+    "fr": "Épices, persil, séché",
+    "es": "Especias, perejil, seco",
+    "de": "Gewürze, Petersilie, getrocknet",
+    "pt": "Especiarias, salsa, seca"
+  },
+  "11919": {
+    "it": "Spezie, pepe nero",
+    "fr": "Épices, poivre noir",
+    "es": "Especias, pimienta negra",
+    "de": "Gewürze, schwarzer Pfeffer",
+    "pt": "Especiarias, pimenta-do-reino"
   }
 }
