@@ -1748,5 +1748,341 @@
     "es": "Fórmula para niños pequeños, PediaSure",
     "de": "Kleinkindnahrung, PediaSure",
     "pt": "Fórmula para crianças pequenas, PediaSure"
+  },
+  "12468": {
+    "it": "Formula per bambini piccoli, Similac Go and Grow",
+    "fr": "Préparation pour tout-petits, Similac Go and Grow",
+    "es": "Fórmula para niños pequeños, Similac Go and Grow",
+    "de": "Kleinkindnahrung, Similac Go and Grow",
+    "pt": "Fórmula para crianças pequenas, Similac Go and Grow"
+  },
+  "12469": {
+    "it": "Formula per bambini piccoli, marca del distributore, fase iniziale o successiva",
+    "fr": "Préparation pour tout-petits, marque de distributeur, étape initiale ou suivante",
+    "es": "Fórmula para niños pequeños, marca propia, etapa inicial o siguiente",
+    "de": "Kleinkindnahrung, Handelsmarke, Anfangs- oder Folgestufe",
+    "pt": "Fórmula para crianças pequenas, marca própria, estágio inicial ou seguinte"
+  },
+  "12470": {
+    "it": "Formula per bambini piccoli, marca del distributore, bevanda pediatrica",
+    "fr": "Préparation pour tout-petits, marque de distributeur, boisson pédiatrique",
+    "es": "Fórmula para niños pequeños, marca propia, batido pediátrico",
+    "de": "Kleinkindnahrung, Handelsmarke, pädiatrischer Shake",
+    "pt": "Fórmula para crianças pequenas, marca própria, bebida pediátrica"
+  },
+  "12471": {
+    "it": "Pasto per bambini piccoli, carne e verdure",
+    "fr": "Repas pour tout-petits, viande et légumes",
+    "es": "Comida para niños pequeños, carne y verduras",
+    "de": "Kleinkindmahlzeit, Fleisch und Gemüse",
+    "pt": "Refeição para crianças pequenas, carne e vegetais"
+  },
+  "12472": {
+    "it": "Pasto per bambini piccoli, non ulteriormente specificato",
+    "fr": "Repas pour tout-petits, non précisé",
+    "es": "Comida para niños pequeños, no especificada",
+    "de": "Kleinkindmahlzeit, nicht näher bezeichnet",
+    "pt": "Refeição para crianças pequenas, não especificada"
+  },
+  "12473": {
+    "it": "Pasto per bambini piccoli, pasta",
+    "fr": "Repas pour tout-petits, pâtes",
+    "es": "Comida para niños pequeños, pasta",
+    "de": "Kleinkindmahlzeit, Nudeln",
+    "pt": "Refeição para crianças pequenas, massa"
+  },
+  "12474": {
+    "it": "Pasto per bambini piccoli, pasta e verdure",
+    "fr": "Repas pour tout-petits, pâtes et légumes",
+    "es": "Comida para niños pequeños, pasta y verduras",
+    "de": "Kleinkindmahlzeit, Nudeln und Gemüse",
+    "pt": "Refeição para crianças pequenas, massa e vegetais"
+  },
+  "12475": {
+    "it": "Pasto per bambini piccoli, riso e verdure",
+    "fr": "Repas pour tout-petits, riz et légumes",
+    "es": "Comida para niños pequeños, arroz y verduras",
+    "de": "Kleinkindmahlzeit, Reis und Gemüse",
+    "pt": "Refeição para crianças pequenas, arroz e vegetais"
+  },
+  "12476": {
+    "it": "Tofu e verdure escluse carote, broccoli e verdure a foglia verde scuro; senza patate, con salsa a base di soia",
+    "fr": "Tofu et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, avec sauce à base de soja",
+    "es": "Tofu y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, con salsa a base de soja",
+    "de": "Tofu und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, mit Sojasauce",
+    "pt": "Tofu e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, com molho à base de soja"
+  },
+  "12477": {
+    "it": "Tofu e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, con salsa a base di soia",
+    "fr": "Tofu et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, avec sauce à base de soja",
+    "es": "Tofu y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, con salsa a base de soja",
+    "de": "Tofu und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, mit Sojasauce",
+    "pt": "Tofu e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, com molho à base de soja"
+  },
+  "12478": {
+    "it": "Yogurt di tofu",
+    "fr": "Yaourt au tofu",
+    "es": "Yogur de tofu",
+    "de": "Tofu-Joghurt",
+    "pt": "Iogurte de tofu"
+  },
+  "12479": {
+    "it": "Tofu essiccato e surgelato (koyadofu)",
+    "fr": "Tofu séché et surgelé (koyadofu)",
+    "es": "Tofu seco y congelado (koyadofu)",
+    "de": "Getrockneter und tiefgekühlter Tofu (Koyadofu)",
+    "pt": "Tofu seco e congelado (koyadofu)"
+  },
+  "12480": {
+    "it": "Tofu essiccato e surgelato (koyadofu), preparato con solfato di calcio",
+    "fr": "Tofu séché et surgelé (koyadofu), préparé avec du sulfate de calcium",
+    "es": "Tofu seco y congelado (koyadofu), preparado con sulfato de calcio",
+    "de": "Getrockneter und tiefgekühlter Tofu (Koyadofu), mit Calciumsulfat zubereitet",
+    "pt": "Tofu seco e congelado (koyadofu), preparado com sulfato de cálcio"
+  },
+  "12481": {
+    "it": "Tofu extra sodo, preparato con nigari",
+    "fr": "Tofu extra ferme, préparé avec du nigari",
+    "es": "Tofu extra firme, preparado con nigari",
+    "de": "Extra fester Tofu, mit Nigari zubereitet",
+    "pt": "Tofu extra firme, preparado com nigari"
+  },
+  "12482": {
+    "it": "Tofu sodo, preparato con solfato di calcio e cloruro di magnesio (nigari)",
+    "fr": "Tofu ferme, préparé avec du sulfate de calcium et du chlorure de magnésium (nigari)",
+    "es": "Tofu firme, preparado con sulfato de calcio y cloruro de magnesio (nigari)",
+    "de": "Fester Tofu, mit Calciumsulfat und Magnesiumchlorid (Nigari) zubereitet",
+    "pt": "Tofu firme, preparado com sulfato de cálcio e cloreto de magnésio (nigari)"
+  },
+  "12483": {
+    "it": "Tofu fritto",
+    "fr": "Tofu frit",
+    "es": "Tofu frito",
+    "de": "Frittierter Tofu",
+    "pt": "Tofu frito"
+  },
+  "12484": {
+    "it": "Tofu fritto, preparato con solfato di calcio",
+    "fr": "Tofu frit, préparé avec du sulfate de calcium",
+    "es": "Tofu frito, preparado con sulfato de calcio",
+    "de": "Frittierter Tofu, mit Calciumsulfat zubereitet",
+    "pt": "Tofu frito, preparado com sulfato de cálcio"
+  },
+  "12485": {
+    "it": "Tofu duro, preparato con nigari",
+    "fr": "Tofu dur, préparé avec du nigari",
+    "es": "Tofu duro, preparado con nigari",
+    "de": "Harter Tofu, mit Nigari zubereitet",
+    "pt": "Tofu duro, preparado com nigari"
+  },
+  "12486": {
+    "it": "Tofu crudo, sodo, preparato con solfato di calcio",
+    "fr": "Tofu cru, ferme, préparé avec du sulfate de calcium",
+    "es": "Tofu crudo, firme, preparado con sulfato de calcio",
+    "de": "Roher Tofu, fest, mit Calciumsulfat zubereitet",
+    "pt": "Tofu cru, firme, preparado com sulfato de cálcio"
+  },
+  "12487": {
+    "it": "Tofu crudo, normale, preparato con solfato di calcio",
+    "fr": "Tofu cru, classique, préparé avec du sulfate de calcium",
+    "es": "Tofu crudo, regular, preparado con sulfato de calcio",
+    "de": "Roher Tofu, normal, mit Calciumsulfat zubereitet",
+    "pt": "Tofu cru, tradicional, preparado com sulfato de cálcio"
+  },
+  "12488": {
+    "it": "Tofu salato e fermentato (fuyu)",
+    "fr": "Tofu salé et fermenté (fuyu)",
+    "es": "Tofu salado y fermentado (fuyu)",
+    "de": "Gesalzener und fermentierter Tofu (Fuyu)",
+    "pt": "Tofu salgado e fermentado (fuyu)"
+  },
+  "12489": {
+    "it": "Tofu salato e fermentato (fuyu), preparato con solfato di calcio",
+    "fr": "Tofu salé et fermenté (fuyu), préparé avec du sulfate de calcium",
+    "es": "Tofu salado y fermentado (fuyu), preparado con sulfato de calcio",
+    "de": "Gesalzener und fermentierter Tofu (Fuyu), mit Calciumsulfat zubereitet",
+    "pt": "Tofu salgado e fermentado (fuyu), preparado com sulfato de cálcio"
+  },
+  "12490": {
+    "it": "Tofu morbido, preparato con solfato di calcio e cloruro di magnesio (nigari)",
+    "fr": "Tofu mou, préparé avec du sulfate de calcium et du chlorure de magnésium (nigari)",
+    "es": "Tofu suave, preparado con sulfato de calcio y cloruro de magnesio (nigari)",
+    "de": "Weicher Tofu, mit Calciumsulfat und Magnesiumchlorid (Nigari) zubereitet",
+    "pt": "Tofu macio, preparado com sulfato de cálcio e cloreto de magnésio (nigari)"
+  },
+  "12491": {
+    "it": "Tom Collins",
+    "fr": "Tom Collins",
+    "es": "Tom Collins",
+    "de": "Tom Collins",
+    "pt": "Tom Collins"
+  },
+  "12492": {
+    "it": "Tomatillo, crudo",
+    "fr": "Tomatille, cru",
+    "es": "Tomatillo, crudo",
+    "de": "Tomatillo, roh",
+    "pt": "Tomatillo, cru"
+  },
+  "12493": {
+    "it": "Insalata di pomodori e cetrioli preparata con pomodoro, cetriolo, olio e aceto",
+    "fr": "Salade de tomates et concombres préparée avec tomate, concombre, huile et vinaigre",
+    "es": "Ensalada de tomate y pepino preparada con tomate, pepino, aceite y vinagre",
+    "de": "Tomaten-Gurken-Salat mit Tomaten, Gurke, Öl und Essig",
+    "pt": "Salada de tomate e pepino preparada com tomate, pepino, óleo e vinagre"
+  },
+  "12494": {
+    "it": "Succo di pomodoro e verdure, 100%",
+    "fr": "Jus de tomate et de légumes, 100 %",
+    "es": "Jugo de tomate y verduras, 100 %",
+    "de": "Tomaten-Gemüsesaft, 100 %",
+    "pt": "Suco de tomate e vegetais, 100%"
+  },
+  "12495": {
+    "it": "Succo di pomodoro e verdure, 100%, a basso contenuto di sodio",
+    "fr": "Jus de tomate et de légumes, 100 %, pauvre en sodium",
+    "es": "Jugo de tomate y verduras, 100 %, bajo en sodio",
+    "de": "Tomaten-Gemüsesaft, 100 %, natriumarm",
+    "pt": "Suco de tomate e vegetais, 100%, com baixo teor de sódio"
+  },
+  "12496": {
+    "it": "Succo di pomodoro e verdure, a basso contenuto di sodio",
+    "fr": "Jus de tomate et de légumes, pauvre en sodium",
+    "es": "Jugo de tomate y verduras, bajo en sodio",
+    "de": "Tomaten-Gemüsesaft, natriumarm",
+    "pt": "Suco de tomate e vegetais, com baixo teor de sódio"
+  },
+  "12497": {
+    "it": "Salsa chili al pomodoro",
+    "fr": "Sauce chili à la tomate",
+    "es": "Salsa de chile con tomate",
+    "de": "Tomaten-Chilisauce",
+    "pt": "Molho de tomate com pimenta chili"
+  },
+  "12498": {
+    "it": "Cocktail di succo di pomodoro",
+    "fr": "Cocktail de jus de tomate",
+    "es": "Cóctel de jugo de tomate",
+    "de": "Tomatensaftcocktail",
+    "pt": "Coquetel de suco de tomate"
+  },
+  "12499": {
+    "it": "Succo di pomodoro, 100%",
+    "fr": "Jus de tomate, 100 %",
+    "es": "Jugo de tomate, 100 %",
+    "de": "Tomatensaft, 100 %",
+    "pt": "Suco de tomate, 100%"
+  },
+  "12500": {
+    "it": "Succo di pomodoro, 100%, a basso contenuto di sodio",
+    "fr": "Jus de tomate, 100 %, pauvre en sodium",
+    "es": "Jugo de tomate, 100 %, bajo en sodio",
+    "de": "Tomatensaft, 100 %, natriumarm",
+    "pt": "Suco de tomate, 100%, com baixo teor de sódio"
+  },
+  "12501": {
+    "it": "Succo di pomodoro, in scatola, con sale aggiunto",
+    "fr": "Jus de tomate, en conserve, avec sel ajouté",
+    "es": "Jugo de tomate, en conserva, con sal añadida",
+    "de": "Tomatensaft, aus der Dose, mit zugesetztem Salz",
+    "pt": "Suco de tomate, enlatado, com sal adicionado"
+  },
+  "12502": {
+    "it": "Succo di pomodoro, in scatola, senza sale aggiunto",
+    "fr": "Jus de tomate, en conserve, sans sel ajouté",
+    "es": "Jugo de tomate, en conserva, sin sal añadida",
+    "de": "Tomatensaft, aus der Dose, ohne zugesetztes Salz",
+    "pt": "Suco de tomate, enlatado, sem sal adicionado"
+  },
+  "12503": {
+    "it": "Succo di pomodoro con ingredienti aggiunti, da concentrato, conservabile a temperatura ambiente",
+    "fr": "Jus de tomate avec ingrédients ajoutés, à partir de concentré, stable à température ambiante",
+    "es": "Jugo de tomate con ingredientes añadidos, a partir de concentrado, estable a temperatura ambiente",
+    "de": "Tomatensaft mit zugesetzten Zutaten, aus Konzentrat, ungekühlt haltbar",
+    "pt": "Suco de tomate com ingredientes adicionados, de concentrado, estável em temperatura ambiente"
+  },
+  "12504": {
+    "it": "Pomodoro in polvere",
+    "fr": "Tomate en poudre",
+    "es": "Tomate en polvo",
+    "de": "Tomatenpulver",
+    "pt": "Tomate em pó"
+  },
+  "12505": {
+    "it": "Prodotti a base di pomodoro, in scatola, concentrato, senza sale aggiunto (include alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Produits à base de tomate, en conserve, concentré, sans sel ajouté (comprend des aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Productos de tomate, en conserva, pasta, sin sal añadida (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Tomatenprodukte, aus der Dose, Paste, ohne zugesetztes Salz (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Produtos de tomate, enlatados, extrato, sem sal adicionado (inclui alimentos do programa de distribuição de alimentos do USDA)"
+  },
+  "12506": {
+    "it": "Prodotti a base di pomodoro, in scatola, passata, con sale aggiunto",
+    "fr": "Produits à base de tomate, en conserve, purée, avec sel ajouté",
+    "es": "Productos de tomate, en conserva, puré, con sal añadida",
+    "de": "Tomatenprodukte, aus der Dose, Püree, mit zugesetztem Salz",
+    "pt": "Produtos de tomate, enlatados, purê, com sal adicionado"
+  },
+  "12507": {
+    "it": "Prodotti a base di pomodoro, in scatola, passata, senza sale aggiunto",
+    "fr": "Produits à base de tomate, en conserve, purée, sans sel ajouté",
+    "es": "Productos de tomate, en conserva, puré, sin sal añadida",
+    "de": "Tomatenprodukte, aus der Dose, Püree, ohne zugesetztes Salz",
+    "pt": "Produtos de tomate, enlatados, purê, sem sal adicionado"
+  },
+  "12508": {
+    "it": "Prodotti a base di pomodoro, in scatola, salsa",
+    "fr": "Produits à base de tomate, en conserve, sauce",
+    "es": "Productos de tomate, en conserva, salsa",
+    "de": "Tomatenprodukte, aus der Dose, Sauce",
+    "pt": "Produtos de tomate, enlatados, molho"
+  },
+  "12509": {
+    "it": "Prodotti a base di pomodoro, in scatola, salsa, stile spagnolo",
+    "fr": "Produits à base de tomate, en conserve, sauce, à l'espagnole",
+    "es": "Productos de tomate, en conserva, salsa, estilo español",
+    "de": "Tomatenprodukte, aus der Dose, Sauce, spanische Art",
+    "pt": "Produtos de tomate, enlatados, molho, estilo espanhol"
+  },
+  "12510": {
+    "it": "Prodotti a base di pomodoro, in scatola, salsa, con erbe e formaggio",
+    "fr": "Produits à base de tomate, en conserve, sauce, aux herbes et au fromage",
+    "es": "Productos de tomate, en conserva, salsa, con hierbas y queso",
+    "de": "Tomatenprodukte, aus der Dose, Sauce, mit Kräutern und Käse",
+    "pt": "Produtos de tomate, enlatados, molho, com ervas e queijo"
+  },
+  "12511": {
+    "it": "Prodotti a base di pomodoro, in scatola, salsa, con funghi",
+    "fr": "Produits à base de tomate, en conserve, sauce, aux champignons",
+    "es": "Productos de tomate, en conserva, salsa, con champiñones",
+    "de": "Tomatenprodukte, aus der Dose, Sauce, mit Pilzen",
+    "pt": "Produtos de tomate, enlatados, molho, com cogumelos"
+  },
+  "12512": {
+    "it": "Prodotti a base di pomodoro, in scatola, salsa, con cipolle",
+    "fr": "Produits à base de tomate, en conserve, sauce, aux oignons",
+    "es": "Productos de tomate, en conserva, salsa, con cebollas",
+    "de": "Tomatenprodukte, aus der Dose, Sauce, mit Zwiebeln",
+    "pt": "Produtos de tomate, enlatados, molho, com cebolas"
+  },
+  "12513": {
+    "it": "Prodotti a base di pomodoro, in scatola, salsa, con cipolle, peperoni verdi e sedano",
+    "fr": "Produits à base de tomate, en conserve, sauce, aux oignons, poivrons verts et céleri",
+    "es": "Productos de tomate, en conserva, salsa, con cebollas, pimientos verdes y apio",
+    "de": "Tomatenprodukte, aus der Dose, Sauce, mit Zwiebeln, grüner Paprika und Sellerie",
+    "pt": "Produtos de tomate, enlatados, molho, com cebolas, pimentões verdes e aipo"
+  },
+  "12514": {
+    "it": "Prodotti a base di pomodoro, in scatola, salsa, con pezzetti di pomodoro",
+    "fr": "Produits à base de tomate, en conserve, sauce, avec morceaux de tomate",
+    "es": "Productos de tomate, en conserva, salsa, con trocitos de tomate",
+    "de": "Tomatenprodukte, aus der Dose, Sauce, mit Tomatenstückchen",
+    "pt": "Produtos de tomate, enlatados, molho, com pedaços de tomate"
+  },
+  "12515": {
+    "it": "Panino al pomodoro su pane integrale",
+    "fr": "Sandwich à la tomate sur pain de blé",
+    "es": "Sándwich de tomate en pan de trigo",
+    "de": "Tomatensandwich auf Weizenbrot",
+    "pt": "Sanduíche de tomate no pão de trigo"
   }
 }
