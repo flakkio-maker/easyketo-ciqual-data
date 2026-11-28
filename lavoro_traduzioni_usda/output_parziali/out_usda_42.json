@@ -1398,5 +1398,355 @@
     "es": "Té helado, infusionado, negro, preendulzado con azúcar",
     "de": "Eistee, aufgebrüht, schwarz, mit Zucker vorgesüßt",
     "pt": "Chá gelado, preparado por infusão, preto, pré-adoçado com açúcar"
+  },
+  "12418": {
+    "it": "Tè freddo, infuso, nero, non zuccherato",
+    "fr": "Thé glacé, infusé, noir, non sucré",
+    "es": "Té helado, infusionado, negro, sin azúcar",
+    "de": "Eistee, aufgebrüht, schwarz, ungesüßt",
+    "pt": "Chá gelado, preparado por infusão, preto, sem açúcar"
+  },
+  "12419": {
+    "it": "Tè freddo, infuso, verde, decaffeinato, pre-zuccherato con dolcificante ipocalorico",
+    "fr": "Thé glacé, infusé, vert, décaféiné, pré-sucré avec édulcorant hypocalorique",
+    "es": "Té helado, infusionado, verde, descafeinado, preendulzado con edulcorante bajo en calorías",
+    "de": "Eistee, aufgebrüht, grün, entkoffeiniert, mit kalorienarmem Süßungsmittel vorgesüßt",
+    "pt": "Chá gelado, preparado por infusão, verde, descafeinado, pré-adoçado com adoçante de baixa caloria"
+  },
+  "12420": {
+    "it": "Tè freddo, infuso, verde, decaffeinato, pre-zuccherato con zucchero",
+    "fr": "Thé glacé, infusé, vert, décaféiné, pré-sucré avec sucre",
+    "es": "Té helado, infusionado, verde, descafeinado, preendulzado con azúcar",
+    "de": "Eistee, aufgebrüht, grün, entkoffeiniert, mit Zucker vorgesüßt",
+    "pt": "Chá gelado, preparado por infusão, verde, descafeinado, pré-adoçado com açúcar"
+  },
+  "12421": {
+    "it": "Tè freddo, infuso, verde, decaffeinato, non zuccherato",
+    "fr": "Thé glacé, infusé, vert, décaféiné, non sucré",
+    "es": "Té helado, infusionado, verde, descafeinado, sin azúcar",
+    "de": "Eistee, aufgebrüht, grün, entkoffeiniert, ungesüßt",
+    "pt": "Chá gelado, preparado por infusão, verde, descafeinado, sem açúcar"
+  },
+  "12422": {
+    "it": "Tè freddo, infuso, verde, pre-zuccherato con dolcificante ipocalorico",
+    "fr": "Thé glacé, infusé, vert, pré-sucré avec édulcorant hypocalorique",
+    "es": "Té helado, infusionado, verde, preendulzado con edulcorante bajo en calorías",
+    "de": "Eistee, aufgebrüht, grün, mit kalorienarmem Süßungsmittel vorgesüßt",
+    "pt": "Chá gelado, preparado por infusão, verde, pré-adoçado com adoçante de baixa caloria"
+  },
+  "12423": {
+    "it": "Tè freddo, infuso, verde, pre-zuccherato con zucchero",
+    "fr": "Thé glacé, infusé, vert, pré-sucré avec sucre",
+    "es": "Té helado, infusionado, verde, preendulzado con azúcar",
+    "de": "Eistee, aufgebrüht, grün, mit Zucker vorgesüßt",
+    "pt": "Chá gelado, preparado por infusão, verde, pré-adoçado com açúcar"
+  },
+  "12424": {
+    "it": "Tè freddo, infuso, verde, non zuccherato",
+    "fr": "Thé glacé, infusé, vert, non sucré",
+    "es": "Té helado, infusionado, verde, sin azúcar",
+    "de": "Eistee, aufgebrüht, grün, ungesüßt",
+    "pt": "Chá gelado, preparado por infusão, verde, sem açúcar"
+  },
+  "12425": {
+    "it": "Tè freddo, istantaneo, nero, decaffeinato, pre-zuccherato con dolcificante ipocalorico",
+    "fr": "Thé glacé, instantané, noir, décaféiné, pré-sucré avec édulcorant hypocalorique",
+    "es": "Té helado, instantáneo, negro, descafeinado, preendulzado con edulcorante bajo en calorías",
+    "de": "Eistee, Instantpulver, schwarz, entkoffeiniert, mit kalorienarmem Süßungsmittel vorgesüßt",
+    "pt": "Chá gelado, instantâneo, preto, descafeinado, pré-adoçado com adoçante de baixa caloria"
+  },
+  "12426": {
+    "it": "Tè freddo, istantaneo, nero, decaffeinato, pre-zuccherato con zucchero",
+    "fr": "Thé glacé, instantané, noir, décaféiné, pré-sucré avec sucre",
+    "es": "Té helado, instantáneo, negro, descafeinado, preendulzado con azúcar",
+    "de": "Eistee, Instantpulver, schwarz, entkoffeiniert, mit Zucker vorgesüßt",
+    "pt": "Chá gelado, instantâneo, preto, descafeinado, pré-adoçado com açúcar"
+  },
+  "12427": {
+    "it": "Tè freddo, istantaneo, nero, decaffeinato, non zuccherato",
+    "fr": "Thé glacé, instantané, noir, décaféiné, non sucré",
+    "es": "Té helado, instantáneo, negro, descafeinado, sin azúcar",
+    "de": "Eistee, Instantpulver, schwarz, entkoffeiniert, ungesüßt",
+    "pt": "Chá gelado, instantâneo, preto, descafeinado, sem açúcar"
+  },
+  "12428": {
+    "it": "Tè freddo, istantaneo, nero, pre-zuccherato con dolcificante ipocalorico",
+    "fr": "Thé glacé, instantané, noir, pré-sucré avec édulcorant hypocalorique",
+    "es": "Té helado, instantáneo, negro, preendulzado con edulcorante bajo en calorías",
+    "de": "Eistee, Instantpulver, schwarz, mit kalorienarmem Süßungsmittel vorgesüßt",
+    "pt": "Chá gelado, instantâneo, preto, pré-adoçado com adoçante de baixa caloria"
+  },
+  "12429": {
+    "it": "Tè freddo, istantaneo, nero, pre-zuccherato con zucchero",
+    "fr": "Thé glacé, instantané, noir, pré-sucré avec sucre",
+    "es": "Té helado, instantáneo, negro, preendulzado con azúcar",
+    "de": "Eistee, Instantpulver, schwarz, mit Zucker vorgesüßt",
+    "pt": "Chá gelado, instantâneo, preto, pré-adoçado com açúcar"
+  },
+  "12430": {
+    "it": "Tè freddo, istantaneo, nero, pre-zuccherato, secco",
+    "fr": "Thé glacé, instantané, noir, pré-sucré, sec",
+    "es": "Té helado, instantáneo, negro, preendulzado, seco",
+    "de": "Eistee, Instantpulver, schwarz, vorgesüßt, trocken",
+    "pt": "Chá gelado, instantâneo, preto, pré-adoçado, seco"
+  },
+  "12431": {
+    "it": "Tè freddo, istantaneo, nero, non zuccherato",
+    "fr": "Thé glacé, instantané, noir, non sucré",
+    "es": "Té helado, instantáneo, negro, sin azúcar",
+    "de": "Eistee, Instantpulver, schwarz, ungesüßt",
+    "pt": "Chá gelado, instantâneo, preto, sem açúcar"
+  },
+  "12432": {
+    "it": "Tè freddo, istantaneo, nero, non zuccherato, secco",
+    "fr": "Thé glacé, instantané, noir, non sucré, sec",
+    "es": "Té helado, instantáneo, negro, sin azúcar, seco",
+    "de": "Eistee, Instantpulver, schwarz, ungesüßt, trocken",
+    "pt": "Chá gelado, instantâneo, preto, sem açúcar, seco"
+  },
+  "12433": {
+    "it": "Tè freddo, istantaneo, verde, pre-zuccherato con dolcificante ipocalorico",
+    "fr": "Thé glacé, instantané, vert, pré-sucré avec édulcorant hypocalorique",
+    "es": "Té helado, instantáneo, verde, preendulzado con edulcorante bajo en calorías",
+    "de": "Eistee, Instantpulver, grün, mit kalorienarmem Süßungsmittel vorgesüßt",
+    "pt": "Chá gelado, instantâneo, verde, pré-adoçado com adoçante de baixa caloria"
+  },
+  "12434": {
+    "it": "Tè freddo, istantaneo, verde, pre-zuccherato con zucchero",
+    "fr": "Thé glacé, instantané, vert, pré-sucré avec sucre",
+    "es": "Té helado, instantáneo, verde, preendulzado con azúcar",
+    "de": "Eistee, Instantpulver, grün, mit Zucker vorgesüßt",
+    "pt": "Chá gelado, instantâneo, verde, pré-adoçado com açúcar"
+  },
+  "12435": {
+    "it": "Tè freddo, istantaneo, verde, non zuccherato",
+    "fr": "Thé glacé, instantané, vert, non sucré",
+    "es": "Té helado, instantáneo, verde, sin azúcar",
+    "de": "Eistee, Instantpulver, grün, ungesüßt",
+    "pt": "Chá gelado, instantâneo, verde, sem açúcar"
+  },
+  "12436": {
+    "it": "Tè kombucha",
+    "fr": "Thé kombucha",
+    "es": "Té kombucha",
+    "de": "Kombucha-Tee",
+    "pt": "Chá kombucha"
+  },
+  "12437": {
+    "it": "Tè, miscela di erbe della tundra e Labrador (popolazioni native dell'Alaska)",
+    "fr": "Thé, mélange d'herbes de la toundra et du Labrador (peuples autochtones d'Alaska)",
+    "es": "Té, mezcla de hierbas de tundra y Labrador (pueblos nativos de Alaska)",
+    "de": "Tee, Kräutermischung aus Tundra und Labrador (indigene Bevölkerung Alaskas)",
+    "pt": "Chá, mistura de ervas da tundra e Labrador (povos nativos do Alasca)"
+  },
+  "12438": {
+    "it": "Teff, cotto",
+    "fr": "Teff, cuit",
+    "es": "Teff, cocido",
+    "de": "Teff, gekocht",
+    "pt": "Teff, cozido"
+  },
+  "12439": {
+    "it": "Teff, non cotto",
+    "fr": "Teff, non cuit",
+    "es": "Teff, sin cocinar",
+    "de": "Teff, ungekocht",
+    "pt": "Teff, não cozido"
+  },
+  "12440": {
+    "it": "Tempeh",
+    "fr": "Tempeh",
+    "es": "Tempeh",
+    "de": "Tempeh",
+    "pt": "Tempeh"
+  },
+  "12441": {
+    "it": "Tempeh, cotto",
+    "fr": "Tempeh, cuit",
+    "es": "Tempeh, cocido",
+    "de": "Tempeh, gekocht",
+    "pt": "Tempeh, cozido"
+  },
+  "12442": {
+    "it": "Tennis Bread, semplice (Apache)",
+    "fr": "Tennis Bread, nature (Apache)",
+    "es": "Tennis Bread, simple (Apache)",
+    "de": "Tennis Bread, natur (Apache)",
+    "pt": "Tennis Bread, simples (Apache)"
+  },
+  "12443": {
+    "it": "Tequila",
+    "fr": "Tequila",
+    "es": "Tequila",
+    "de": "Tequila",
+    "pt": "Tequila"
+  },
+  "12444": {
+    "it": "Tequila Sunrise",
+    "fr": "Tequila Sunrise",
+    "es": "Tequila Sunrise",
+    "de": "Tequila Sunrise",
+    "pt": "Tequila Sunrise"
+  },
+  "12445": {
+    "it": "Pollo teriyaki con riso e verdure, pasto dietetico surgelato",
+    "fr": "Poulet teriyaki avec riz et légumes, repas diététique surgelé",
+    "es": "Pollo teriyaki con arroz y verduras, comida dietética congelada",
+    "de": "Teriyaki-Hähnchen mit Reis und Gemüse, tiefgekühlte Diätmahlzeit",
+    "pt": "Frango teriyaki com arroz e vegetais, refeição diet congelada"
+  },
+  "12446": {
+    "it": "Salsa teriyaki",
+    "fr": "Sauce teriyaki",
+    "es": "Salsa teriyaki",
+    "de": "Teriyakisauce",
+    "pt": "Molho teriyaki"
+  },
+  "12447": {
+    "it": "Salsa teriyaki, a ridotto contenuto di sodio",
+    "fr": "Sauce teriyaki, à teneur réduite en sodium",
+    "es": "Salsa teriyaki, con contenido reducido de sodio",
+    "de": "Teriyakisauce, natriumreduziert",
+    "pt": "Molho teriyaki, com teor reduzido de sódio"
+  },
+  "12448": {
+    "it": "Proteine vegetali testurizzate, secche",
+    "fr": "Protéines végétales texturées, sèches",
+    "es": "Proteína vegetal texturizada, seca",
+    "de": "Texturiertes Pflanzenprotein, trocken",
+    "pt": "Proteína vegetal texturizada, seca"
+  },
+  "12449": {
+    "it": "Condimento per insalata Thousand Island",
+    "fr": "Sauce à salade Thousand Island",
+    "es": "Aderezo para ensalada Thousand Island",
+    "de": "Thousand-Island-Salatdressing",
+    "pt": "Molho para salada Thousand Island"
+  },
+  "12450": {
+    "it": "Condimento per insalata Thousand Island, senza grassi",
+    "fr": "Sauce à salade Thousand Island, sans matières grasses",
+    "es": "Aderezo para ensalada Thousand Island, sin grasa",
+    "de": "Thousand-Island-Salatdressing, fettfrei",
+    "pt": "Molho para salada Thousand Island, sem gordura"
+  },
+  "12451": {
+    "it": "Condimento per insalata Thousand Island, light",
+    "fr": "Sauce à salade Thousand Island, allégée",
+    "es": "Aderezo para ensalada Thousand Island, light",
+    "de": "Thousand-Island-Salatdressing, leicht",
+    "pt": "Molho para salada Thousand Island, light"
+  },
+  "12452": {
+    "it": "Thüringer",
+    "fr": "Thüringer",
+    "es": "Thüringer",
+    "de": "Thüringer",
+    "pt": "Thüringer"
+  },
+  "12453": {
+    "it": "Thüringer, cervelat, salsiccia estiva, manzo e maiale",
+    "fr": "Thüringer, cervelas, saucisse d'été, bœuf et porc",
+    "es": "Thüringer, cervelat, salchicha de verano, res y cerdo",
+    "de": "Thüringer, Cervelat, Sommerwurst, Rind und Schwein",
+    "pt": "Thüringer, cervelat, linguiça de verão, carne bovina e porco"
+  },
+  "12454": {
+    "it": "Timo, fresco",
+    "fr": "Thym, frais",
+    "es": "Tomillo, fresco",
+    "de": "Thymian, frisch",
+    "pt": "Tomilho, fresco"
+  },
+  "12455": {
+    "it": "Tiramisù",
+    "fr": "Tiramisu",
+    "es": "Tiramisú",
+    "de": "Tiramisu",
+    "pt": "Tiramisù"
+  },
+  "12456": {
+    "it": "Pasticcini da tostapane, zucchero di canna e cannella",
+    "fr": "Pâtisseries à griller, sucre brun et cannelle",
+    "es": "Pastelitos para tostadora, azúcar moreno y canela",
+    "de": "Toastergebäck, brauner Zucker und Zimt",
+    "pt": "Pastéis para torradeira, açúcar mascavo e canela"
+  },
+  "12457": {
+    "it": "Pasticcini da tostapane, alla frutta (include mela, mirtillo, ciliegia, fragola)",
+    "fr": "Pâtisseries à griller, aux fruits (comprend pomme, myrtille, cerise, fraise)",
+    "es": "Pastelitos para tostadora, de frutas (incluye manzana, arándano, cereza, fresa)",
+    "de": "Toastergebäck, Frucht (einschließlich Apfel, Heidelbeere, Kirsche, Erdbeere)",
+    "pt": "Pastéis para torradeira, de frutas (inclui maçã, mirtilo, cereja, morango)"
+  },
+  "12458": {
+    "it": "Pasticcini da tostapane, alla frutta, glassati (include mela, mirtillo, ciliegia, fragola)",
+    "fr": "Pâtisseries à griller, aux fruits, glacées (comprend pomme, myrtille, cerise, fraise)",
+    "es": "Pastelitos para tostadora, de frutas, glaseados (incluye manzana, arándano, cereza, fresa)",
+    "de": "Toastergebäck, Frucht, glasiert (einschließlich Apfel, Heidelbeere, Kirsche, Erdbeere)",
+    "pt": "Pastéis para torradeira, de frutas, com cobertura (inclui maçã, mirtilo, cereja, morango)"
+  },
+  "12459": {
+    "it": "Pasticcini da tostapane, alla frutta, tostati (include mela, mirtillo, ciliegia, fragola)",
+    "fr": "Pâtisseries à griller, aux fruits, grillées (comprend pomme, myrtille, cerise, fraise)",
+    "es": "Pastelitos para tostadora, de frutas, tostados (incluye manzana, arándano, cereza, fresa)",
+    "de": "Toastergebäck, Frucht, getoastet (einschließlich Apfel, Heidelbeere, Kirsche, Erdbeere)",
+    "pt": "Pastéis para torradeira, de frutas, tostados (inclui maçã, mirtilo, cereja, morango)"
+  },
+  "12460": {
+    "it": "Bevanda per bambini, MEAD JOHNSON, PurAmino Toddler Powder, con ARA e DHA, non ricostituita",
+    "fr": "Boisson pour tout-petits, MEAD JOHNSON, PurAmino Toddler Powder, avec ARA et DHA, non reconstituée",
+    "es": "Bebida para niños pequeños, MEAD JOHNSON, PurAmino Toddler Powder, con ARA y DHA, sin reconstituir",
+    "de": "Kleinkindgetränk, MEAD JOHNSON, PurAmino Toddler Powder, mit ARA und DHA, nicht rekonstituiert",
+    "pt": "Bebida para crianças pequenas, MEAD JOHNSON, PurAmino Toddler Powder, com ARA e DHA, não reconstituída"
+  },
+  "12461": {
+    "it": "Formula per bambini piccoli, Enfamil Enfagrow",
+    "fr": "Préparation pour tout-petits, Enfamil Enfagrow",
+    "es": "Fórmula para niños pequeños, Enfamil Enfagrow",
+    "de": "Kleinkindnahrung, Enfamil Enfagrow",
+    "pt": "Fórmula para crianças pequenas, Enfamil Enfagrow"
+  },
+  "12462": {
+    "it": "Formula per bambini piccoli, Gerber Good Start, fase 3",
+    "fr": "Préparation pour tout-petits, Gerber Good Start, étape 3",
+    "es": "Fórmula para niños pequeños, Gerber Good Start, etapa 3",
+    "de": "Kleinkindnahrung, Gerber Good Start, Stufe 3",
+    "pt": "Fórmula para crianças pequenas, Gerber Good Start, estágio 3"
+  },
+  "12463": {
+    "it": "Formula per bambini piccoli, MEAD JOHNSON, ENFAGROW PREMIUM (precedentemente ENFAMIL, LIPIL, NEXT STEP), pronta da bere",
+    "fr": "Préparation pour tout-petits, MEAD JOHNSON, ENFAGROW PREMIUM (anciennement ENFAMIL, LIPIL, NEXT STEP), prête à boire",
+    "es": "Fórmula para niños pequeños, MEAD JOHNSON, ENFAGROW PREMIUM (antes ENFAMIL, LIPIL, NEXT STEP), lista para consumir",
+    "de": "Kleinkindnahrung, MEAD JOHNSON, ENFAGROW PREMIUM (früher ENFAMIL, LIPIL, NEXT STEP), trinkfertig",
+    "pt": "Fórmula para crianças pequenas, MEAD JOHNSON, ENFAGROW PREMIUM (anteriormente ENFAMIL, LIPIL, NEXT STEP), pronta para beber"
+  },
+  "12464": {
+    "it": "Formula per bambini piccoli, MEAD JOHNSON, ENFAGROW, Toddler Transitions, con ARA e DHA, in polvere",
+    "fr": "Préparation pour tout-petits, MEAD JOHNSON, ENFAGROW, Toddler Transitions, avec ARA et DHA, en poudre",
+    "es": "Fórmula para niños pequeños, MEAD JOHNSON, ENFAGROW, Toddler Transitions, con ARA y DHA, en polvo",
+    "de": "Kleinkindnahrung, MEAD JOHNSON, ENFAGROW, Toddler Transitions, mit ARA und DHA, Pulver",
+    "pt": "Fórmula para crianças pequenas, MEAD JOHNSON, ENFAGROW, Toddler Transitions, com ARA e DHA, em pó"
+  },
+  "12465": {
+    "it": "Formula per bambini piccoli, MEAD JOHNSON, Nutramigen Toddler with LGG Powder, con ARA e DHA, non ricostituita",
+    "fr": "Préparation pour tout-petits, MEAD JOHNSON, Nutramigen Toddler with LGG Powder, avec ARA et DHA, non reconstituée",
+    "es": "Fórmula para niños pequeños, MEAD JOHNSON, Nutramigen Toddler with LGG Powder, con ARA y DHA, sin reconstituir",
+    "de": "Kleinkindnahrung, MEAD JOHNSON, Nutramigen Toddler with LGG Powder, mit ARA und DHA, nicht rekonstituiert",
+    "pt": "Fórmula para crianças pequenas, MEAD JOHNSON, Nutramigen Toddler with LGG Powder, com ARA e DHA, não reconstituída"
+  },
+  "12466": {
+    "it": "Formula per bambini piccoli, Nido Kinder",
+    "fr": "Préparation pour tout-petits, Nido Kinder",
+    "es": "Fórmula para niños pequeños, Nido Kinder",
+    "de": "Kleinkindnahrung, Nido Kinder",
+    "pt": "Fórmula para crianças pequenas, Nido Kinder"
+  },
+  "12467": {
+    "it": "Formula per bambini piccoli, PediaSure",
+    "fr": "Préparation pour tout-petits, PediaSure",
+    "es": "Fórmula para niños pequeños, PediaSure",
+    "de": "Kleinkindnahrung, PediaSure",
+    "pt": "Fórmula para crianças pequenas, PediaSure"
   }
 }
