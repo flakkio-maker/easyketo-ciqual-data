@@ -698,5 +698,355 @@
     "es": "Panecillo blanco, tipo hoagie o submarine",
     "de": "Weißes Brötchen, Hoagie- oder Submarine-Art",
     "pt": "Pão branco, tipo hoagie ou submarine"
+  },
+  "10828": {
+    "it": "Panino bianco, per hot dog",
+    "fr": "Petit pain blanc, pour hot-dog",
+    "es": "Panecillo blanco, para perrito caliente",
+    "de": "Weißes Hotdog-Brötchen",
+    "pt": "Pãozinho branco para cachorro-quente"
+  },
+  "10829": {
+    "it": "Panino bianco, morbido",
+    "fr": "Petit pain blanc, moelleux",
+    "es": "Panecillo blanco, blando",
+    "de": "Weißes, weiches Brötchen",
+    "pt": "Pãozinho branco, macio"
+  },
+  "10830": {
+    "it": "Panino bianco integrale",
+    "fr": "Petit pain blanc à grains entiers",
+    "es": "Panecillo blanco integral",
+    "de": "Weißes Vollkornbrötchen",
+    "pt": "Pãozinho branco integral"
+  },
+  "10831": {
+    "it": "Panino bianco integrale, per hamburger",
+    "fr": "Petit pain blanc à grains entiers, pour hamburger",
+    "es": "Panecillo blanco integral, para hamburguesa",
+    "de": "Weißes Vollkorn-Hamburgerbrötchen",
+    "pt": "Pãozinho branco integral para hambúrguer"
+  },
+  "10832": {
+    "it": "Panino bianco integrale, per hot dog",
+    "fr": "Petit pain blanc à grains entiers, pour hot-dog",
+    "es": "Panecillo blanco integral, para perrito caliente",
+    "de": "Weißes Vollkorn-Hotdog-Brötchen",
+    "pt": "Pãozinho branco integral para cachorro-quente"
+  },
+  "10833": {
+    "it": "Panino integrale",
+    "fr": "Petit pain de blé complet",
+    "es": "Panecillo integral",
+    "de": "Vollkornbrötchen",
+    "pt": "Pãozinho integral"
+  },
+  "10834": {
+    "it": "Panino integrale, per hamburger",
+    "fr": "Petit pain de blé complet, pour hamburger",
+    "es": "Panecillo integral, para hamburguesa",
+    "de": "Vollkorn-Hamburgerbrötchen",
+    "pt": "Pãozinho integral para hambúrguer"
+  },
+  "10835": {
+    "it": "Panino integrale, per hot dog",
+    "fr": "Petit pain de blé complet, pour hot-dog",
+    "es": "Panecillo integral, para perrito caliente",
+    "de": "Vollkorn-Hotdog-Brötchen",
+    "pt": "Pãozinho integral para cachorro-quente"
+  },
+  "10836": {
+    "it": "Panini da cena, all'uovo",
+    "fr": "Petits pains de dîner, aux œufs",
+    "es": "Panecillos de cena, de huevo",
+    "de": "Abendbrötchen, mit Ei",
+    "pt": "Pãezinhos de jantar, com ovo"
+  },
+  "10837": {
+    "it": "Panini da cena, alla crusca d'avena",
+    "fr": "Petits pains de dîner, au son d'avoine",
+    "es": "Panecillos de cena, de salvado de avena",
+    "de": "Abendbrötchen, mit Haferkleie",
+    "pt": "Pãezinhos de jantar, com farelo de aveia"
+  },
+  "10838": {
+    "it": "Panini da cena, semplici, preparati commercialmente (include brown-and-serve)",
+    "fr": "Petits pains de dîner, nature, préparés industriellement (comprend les petits pains à réchauffer)",
+    "es": "Panecillos de cena, simples, preparados comercialmente (incluye brown-and-serve)",
+    "de": "Abendbrötchen, natur, industriell hergestellt (einschließlich Brown-and-Serve)",
+    "pt": "Pãezinhos de jantar, simples, preparados comercialmente (inclui brown-and-serve)"
+  },
+  "10839": {
+    "it": "Panini da cena, semplici, preparati da ricetta con latte a basso contenuto di grassi (2%)",
+    "fr": "Petits pains de dîner, nature, préparés selon une recette avec du lait allégé (2 %)",
+    "es": "Panecillos de cena, simples, preparados según receta con leche baja en grasa (2 %)",
+    "de": "Abendbrötchen, natur, nach Rezept mit fettarmer Milch (2 %) zubereitet",
+    "pt": "Pãezinhos de jantar, simples, preparados conforme receita com leite com baixo teor de gordura (2%)"
+  },
+  "10840": {
+    "it": "Panini da cena, di segale",
+    "fr": "Petits pains de dîner, au seigle",
+    "es": "Panecillos de cena, de centeno",
+    "de": "Abendbrötchen, Roggen",
+    "pt": "Pãezinhos de jantar, de centeio"
+  },
+  "10841": {
+    "it": "Panini da cena, dolci",
+    "fr": "Petits pains de dîner, sucrés",
+    "es": "Panecillos de cena, dulces",
+    "de": "Abendbrötchen, süß",
+    "pt": "Pãezinhos de jantar, doces"
+  },
+  "10842": {
+    "it": "Panini da cena, di frumento",
+    "fr": "Petits pains de dîner, au blé",
+    "es": "Panecillos de cena, de trigo",
+    "de": "Abendbrötchen, Weizen",
+    "pt": "Pãezinhos de jantar, de trigo"
+  },
+  "10843": {
+    "it": "Panini da cena, integrali",
+    "fr": "Petits pains de dîner, au blé complet",
+    "es": "Panecillos de cena, integrales",
+    "de": "Abendbrötchen, Vollkorn",
+    "pt": "Pãezinhos de jantar, integrais"
+  },
+  "10844": {
+    "it": "Panini francesi",
+    "fr": "Petits pains français",
+    "es": "Panecillos franceses",
+    "de": "Französische Brötchen",
+    "pt": "Pãezinhos franceses"
+  },
+  "10845": {
+    "it": "Panini senza glutine, bianchi, preparati con farina di riso integrale, amido di tapioca e amido di patate",
+    "fr": "Petits pains sans gluten, blancs, préparés avec farine de riz complet, amidon de tapioca et amidon de pomme de terre",
+    "es": "Panecillos sin gluten, blancos, elaborados con harina de arroz integral, almidón de tapioca y almidón de patata",
+    "de": "Glutenfreie Brötchen, weiß, aus Vollkornreismehl, Tapiokastärke und Kartoffelstärke",
+    "pt": "Pãezinhos sem glúten, brancos, feitos com farinha de arroz integral, fécula de tapioca e fécula de batata"
+  },
+  "10846": {
+    "it": "Panini senza glutine, bianchi, preparati con farina di riso integrale, amido di tapioca e farina di sorgo",
+    "fr": "Petits pains sans gluten, blancs, préparés avec farine de riz complet, amidon de tapioca et farine de sorgho",
+    "es": "Panecillos sin gluten, blancos, elaborados con harina de arroz integral, almidón de tapioca y harina de sorgo",
+    "de": "Glutenfreie Brötchen, weiß, aus Vollkornreismehl, Tapiokastärke und Sorghummehl",
+    "pt": "Pãezinhos sem glúten, brancos, feitos com farinha de arroz integral, fécula de tapioca e farinha de sorgo"
+  },
+  "10847": {
+    "it": "Panini senza glutine, bianchi, preparati con farina di riso, amido di riso e amido di mais",
+    "fr": "Petits pains sans gluten, blancs, préparés avec farine de riz, amidon de riz et amidon de maïs",
+    "es": "Panecillos sin gluten, blancos, elaborados con harina de arroz, almidón de arroz y almidón de maíz",
+    "de": "Glutenfreie Brötchen, weiß, aus Reismehl, Reisstärke und Maisstärke",
+    "pt": "Pãezinhos sem glúten, brancos, feitos com farinha de arroz, fécula de arroz e amido de milho"
+  },
+  "10848": {
+    "it": "Panini senza glutine, integrali, preparati con amido di tapioca e farina di riso integrale",
+    "fr": "Petits pains sans gluten, complets, préparés avec amidon de tapioca et farine de riz complet",
+    "es": "Panecillos sin gluten, integrales, elaborados con almidón de tapioca y harina de arroz integral",
+    "de": "Glutenfreie Vollkornbrötchen aus Tapiokastärke und Vollkornreismehl",
+    "pt": "Pãezinhos sem glúten, integrais, feitos com fécula de tapioca e farinha de arroz integral"
+  },
+  "10849": {
+    "it": "Panini per hamburger o hot dog, di frumento/frumento spezzato",
+    "fr": "Petits pains pour hamburger ou hot-dog, au blé/blé concassé",
+    "es": "Panecillos para hamburguesa o perrito caliente, de trigo/trigo partido",
+    "de": "Hamburger- oder Hotdog-Brötchen, aus Weizen/Schrot",
+    "pt": "Pãezinhos para hambúrguer ou cachorro-quente, de trigo/trigo quebrado"
+  },
+  "10850": {
+    "it": "Panini per hamburger o hot dog, integrali",
+    "fr": "Petits pains pour hamburger ou hot-dog, au blé complet",
+    "es": "Panecillos para hamburguesa o perrito caliente, integrales",
+    "de": "Vollkorn-Hamburger- oder Hotdog-Brötchen",
+    "pt": "Pãezinhos integrais para hambúrguer ou cachorro-quente"
+  },
+  "10851": {
+    "it": "Panini per hamburger o hot dog, multicereali",
+    "fr": "Petits pains pour hamburger ou hot-dog, mult céréales",
+    "es": "Panecillos para hamburguesa o perrito caliente, multicereales",
+    "de": "Mehrkorn-Hamburger- oder Hotdog-Brötchen",
+    "pt": "Pãezinhos multigrãos para hambúrguer ou cachorro-quente"
+  },
+  "10852": {
+    "it": "Panini per hamburger o hot dog, semplici",
+    "fr": "Petits pains pour hamburger ou hot-dog, nature",
+    "es": "Panecillos para hamburguesa o perrito caliente, simples",
+    "de": "Hamburger- oder Hotdog-Brötchen, natur",
+    "pt": "Pãezinhos simples para hambúrguer ou cachorro-quente"
+  },
+  "10853": {
+    "it": "Panini per hamburger, bianchi integrali, arricchiti con calcio",
+    "fr": "Petits pains pour hamburger, blancs à grains entiers, enrichis en calcium",
+    "es": "Panecillos para hamburguesa, blancos integrales, enriquecidos con calcio",
+    "de": "Hamburgerbrötchen, weißes Vollkorn, mit Kalzium angereichert",
+    "pt": "Pãezinhos para hambúrguer, brancos integrais, enriquecidos com cálcio"
+  },
+  "10854": {
+    "it": "Panini duri (include Kaiser)",
+    "fr": "Petits pains durs (comprend les petits pains Kaiser)",
+    "es": "Panecillos duros (incluye los tipo Kaiser)",
+    "de": "Harte Brötchen (einschließlich Kaiserbrötchen)",
+    "pt": "Pãezinhos duros (inclui os tipo Kaiser)"
+  },
+  "10855": {
+    "it": "Panino pumpernickel",
+    "fr": "Petit pain pumpernickel",
+    "es": "Panecillo pumpernickel",
+    "de": "Pumpernickelbrötchen",
+    "pt": "Pãozinho pumpernickel"
+  },
+  "10856": {
+    "it": "Lattuga romana, cruda",
+    "fr": "Laitue romaine, crue",
+    "es": "Lechuga romana, cruda",
+    "de": "Römersalat, roh",
+    "pt": "Alface-romana, crua"
+  },
+  "10857": {
+    "it": "Cinorrodi, selvatici (popolazioni indigene delle Northern Plains)",
+    "fr": "Cynorrhodons sauvages (peuples autochtones des Northern Plains)",
+    "es": "Escaramujos silvestres (pueblos indígenas de las Northern Plains)",
+    "de": "Wilde Hagebutten (indigene Völker der Northern Plains)",
+    "pt": "Frutos de roseira-brava silvestres (povos indígenas das Northern Plains)"
+  },
+  "10858": {
+    "it": "Mele rosa, crude",
+    "fr": "Pommes roses, crues",
+    "es": "Manzanas de agua, crudas",
+    "de": "Rosenäpfel, roh",
+    "pt": "Jambo-rosa, cru"
+  },
+  "10859": {
+    "it": "Rosella, cruda",
+    "fr": "Roselle, crue",
+    "es": "Rosella, cruda",
+    "de": "Roselle, roh",
+    "pt": "Rosela, crua"
+  },
+  "10860": {
+    "it": "Rosmarino, fresco",
+    "fr": "Romarin, frais",
+    "es": "Romero, fresco",
+    "de": "Rosmarin, frisch",
+    "pt": "Alecrim, fresco"
+  },
+  "10861": {
+    "it": "Rowal, crudo",
+    "fr": "Rowal, cru",
+    "es": "Rowal, crudo",
+    "de": "Rowal, roh",
+    "pt": "Rowal, cru"
+  },
+  "10862": {
+    "it": "Miscela di succo Ruby Red (pompelmo, uva, mela), OCEAN SPRAY, in bottiglia, con vitamina C aggiunta",
+    "fr": "Mélange de jus Ruby Red (pamplemousse, raisin, pomme), OCEAN SPRAY, en bouteille, avec vitamine C ajoutée",
+    "es": "Mezcla de jugo Ruby Red (pomelo, uva, manzana), OCEAN SPRAY, embotellada, con vitamina C añadida",
+    "de": "Ruby-Red-Saftmischung (Grapefruit, Traube, Apfel), OCEAN SPRAY, abgefüllt, mit zugesetztem Vitamin C",
+    "pt": "Mistura de suco Ruby Red (toranja, uva, maçã), OCEAN SPRAY, engarrafada, com vitamina C adicionada"
+  },
+  "10863": {
+    "it": "Rudi's, Gluten-Free Bakery, pane originale per sandwich",
+    "fr": "Rudi's, Gluten-Free Bakery, pain à sandwich original",
+    "es": "Rudi's, Gluten-Free Bakery, pan original para sándwich",
+    "de": "Rudi's, Gluten-Free Bakery, Original-Sandwichbrot",
+    "pt": "Rudi's, Gluten-Free Bakery, pão original para sanduíche"
+  },
+  "10864": {
+    "it": "Fagiano di monte, petto, senza pelle, crudo",
+    "fr": "Tétras, poitrine, sans peau, cru",
+    "es": "Urogallo, pechuga, sin piel, cruda",
+    "de": "Raufußhuhn, Brust, ohne Haut, roh",
+    "pt": "Tetraz, peito, sem pele, cru"
+  },
+  "10865": {
+    "it": "Rum",
+    "fr": "Rhum",
+    "es": "Ron",
+    "de": "Rum",
+    "pt": "Rum"
+  },
+  "10866": {
+    "it": "Rum e cola",
+    "fr": "Rhum et cola",
+    "es": "Ron con cola",
+    "de": "Rum mit Cola",
+    "pt": "Rum com cola"
+  },
+  "10867": {
+    "it": "Rum e cola dietetica",
+    "fr": "Rhum et cola light",
+    "es": "Ron con cola dietética",
+    "de": "Rum mit Cola light",
+    "pt": "Rum com refrigerante de cola diet"
+  },
+  "10868": {
+    "it": "Rum, caldo al burro",
+    "fr": "Rhum chaud au beurre",
+    "es": "Ron caliente con mantequilla",
+    "de": "Heißer Rum mit Butter",
+    "pt": "Rum quente com manteiga"
+  },
+  "10869": {
+    "it": "Condimento russo",
+    "fr": "Sauce russe",
+    "es": "Aderezo ruso",
+    "de": "Russisches Dressing",
+    "pt": "Molho russo"
+  },
+  "10870": {
+    "it": "Rusty Nail",
+    "fr": "Rusty Nail",
+    "es": "Rusty Nail",
+    "de": "Rusty Nail",
+    "pt": "Rusty Nail"
+  },
+  "10871": {
+    "it": "Rutabaga, cotta",
+    "fr": "Rutabaga, cuite",
+    "es": "Nabo sueco, cocido",
+    "de": "Steckrübe, gekocht",
+    "pt": "Nabo sueco, cozido"
+  },
+  "10872": {
+    "it": "Rutabaga, cruda",
+    "fr": "Rutabaga, crue",
+    "es": "Nabo sueco, crudo",
+    "de": "Steckrübe, roh",
+    "pt": "Nabo sueco, cru"
+  },
+  "10873": {
+    "it": "Rutabaga, cotta, bollita, sgocciolata, con sale",
+    "fr": "Rutabaga, cuite, bouillie, égouttée, avec sel",
+    "es": "Nabo sueco, cocido, hervido, escurrido, con sal",
+    "de": "Steckrübe, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Nabo sueco, cozido, fervido, escorrido, com sal"
+  },
+  "10874": {
+    "it": "Rutabaga, cotta, bollita, sgocciolata, senza sale",
+    "fr": "Rutabaga, cuite, bouillie, égouttée, sans sel",
+    "es": "Nabo sueco, cocido, hervido, escurrido, sin sal",
+    "de": "Steckrübe, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Nabo sueco, cozido, fervido, escorrido, sem sal"
+  },
+  "10875": {
+    "it": "Rutabaga, cruda",
+    "fr": "Rutabaga, crue",
+    "es": "Nabo sueco, crudo",
+    "de": "Steckrübe, roh",
+    "pt": "Nabo sueco, cru"
+  },
+  "10876": {
+    "it": "Farina di segale, scura",
+    "fr": "Farine de seigle, foncée",
+    "es": "Harina de centeno, oscura",
+    "de": "Roggenmehl, dunkel",
+    "pt": "Farinha de centeio, escura"
+  },
+  "10877": {
+    "it": "Farina di segale, chiara",
+    "fr": "Farine de seigle, claire",
+    "es": "Harina de centeno, clara",
+    "de": "Roggenmehl, hell",
+    "pt": "Farinha de centeio, clara"
   }
 }
