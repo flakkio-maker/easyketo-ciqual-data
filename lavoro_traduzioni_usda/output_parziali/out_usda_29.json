@@ -1076,5 +1076,355 @@
     "es": "Harina de avena, parcialmente descascarillada",
     "de": "Hafermehl, teilweise entkleiet",
     "pt": "Farinha de aveia, parcialmente sem farelo"
+  },
+  "8498": {
+    "it": "Latte d'avena",
+    "fr": "Lait d'avoine",
+    "es": "Leche de avena",
+    "de": "Hafermilch",
+    "pt": "Leite de aveia"
+  },
+  "8499": {
+    "it": "Latte d'avena, non zuccherato, naturale, refrigerato",
+    "fr": "Lait d'avoine, non sucré, nature, réfrigéré",
+    "es": "Leche de avena, sin azúcar, natural, refrigerada",
+    "de": "Hafermilch, ungesüßt, natur, gekühlt",
+    "pt": "Leite de aveia, sem açúcar, natural, refrigerado"
+  },
+  "8500": {
+    "it": "Porridge d'avena, da fast food, aromatizzato",
+    "fr": "Porridge d'avoine, de restauration rapide, aromatisé",
+    "es": "Avena cocida, de comida rápida, saborizada",
+    "de": "Haferbrei, Fast Food, aromatisiert",
+    "pt": "Mingau de aveia, de fast food, saborizado"
+  },
+  "8501": {
+    "it": "Porridge d'avena, da fast food, semplice",
+    "fr": "Porridge d'avoine, de restauration rapide, nature",
+    "es": "Avena cocida, de comida rápida, natural",
+    "de": "Haferbrei, Fast Food, natur",
+    "pt": "Mingau de aveia, de fast food, simples"
+  },
+  "8502": {
+    "it": "Porridge d'avena, istantaneo, aromatizzato alla frutta, con grassi aggiunti",
+    "fr": "Porridge d'avoine, instantané, aromatisé aux fruits, avec matières grasses ajoutées",
+    "es": "Avena instantánea, sabor fruta, con grasa añadida",
+    "de": "Haferbrei, Instant, fruchtaromatisiert, mit zugesetztem Fett",
+    "pt": "Mingau de aveia instantâneo, sabor frutas, com gordura adicionada"
+  },
+  "8503": {
+    "it": "Porridge d'avena, istantaneo, aromatizzato alla frutta, senza grassi aggiunti",
+    "fr": "Porridge d'avoine, instantané, aromatisé aux fruits, sans matières grasses ajoutées",
+    "es": "Avena instantánea, sabor fruta, sin grasa añadida",
+    "de": "Haferbrei, Instant, fruchtaromatisiert, ohne zugesetztes Fett",
+    "pt": "Mingau de aveia instantâneo, sabor frutas, sem gordura adicionada"
+  },
+  "8504": {
+    "it": "Porridge d'avena, istantaneo, aromatizzato all'acero, con grassi aggiunti",
+    "fr": "Porridge d'avoine, instantané, aromatisé à l'érable, avec matières grasses ajoutées",
+    "es": "Avena instantánea, sabor arce, con grasa añadida",
+    "de": "Haferbrei, Instant, Ahornaroma, mit zugesetztem Fett",
+    "pt": "Mingau de aveia instantâneo, sabor maple, com gordura adicionada"
+  },
+  "8505": {
+    "it": "Porridge d'avena, istantaneo, aromatizzato all'acero, senza grassi aggiunti",
+    "fr": "Porridge d'avoine, instantané, aromatisé à l'érable, sans matières grasses ajoutées",
+    "es": "Avena instantánea, sabor arce, sin grasa añadida",
+    "de": "Haferbrei, Instant, Ahornaroma, ohne zugesetztes Fett",
+    "pt": "Mingau de aveia instantâneo, sabor maple, sem gordura adicionada"
+  },
+  "8506": {
+    "it": "Porridge d'avena, istantaneo, semplice, preparato con latte, con grassi aggiunti",
+    "fr": "Porridge d'avoine, instantané, nature, préparé avec du lait, avec matières grasses ajoutées",
+    "es": "Avena instantánea, natural, preparada con leche, con grasa añadida",
+    "de": "Haferbrei, Instant, natur, mit Milch zubereitet, mit zugesetztem Fett",
+    "pt": "Mingau de aveia instantâneo, simples, preparado com leite, com gordura adicionada"
+  },
+  "8507": {
+    "it": "Porridge d'avena, istantaneo, semplice, preparato con latte, senza grassi aggiunti",
+    "fr": "Porridge d'avoine, instantané, nature, préparé avec du lait, sans matières grasses ajoutées",
+    "es": "Avena instantánea, natural, preparada con leche, sin grasa añadida",
+    "de": "Haferbrei, Instant, natur, mit Milch zubereitet, ohne zugesetztes Fett",
+    "pt": "Mingau de aveia instantâneo, simples, preparado com leite, sem gordura adicionada"
+  },
+  "8508": {
+    "it": "Porridge d'avena, istantaneo, semplice, preparato con latte vegetale, con grassi aggiunti",
+    "fr": "Porridge d'avoine, instantané, nature, préparé avec une boisson végétale, avec matières grasses ajoutées",
+    "es": "Avena instantánea, natural, preparada con bebida vegetal, con grasa añadida",
+    "de": "Haferbrei, Instant, natur, mit pflanzlicher Milchalternative zubereitet, mit zugesetztem Fett",
+    "pt": "Mingau de aveia instantâneo, simples, preparado com bebida vegetal, com gordura adicionada"
+  },
+  "8509": {
+    "it": "Porridge d'avena, istantaneo, semplice, preparato con latte vegetale, senza grassi aggiunti",
+    "fr": "Porridge d'avoine, instantané, nature, préparé avec une boisson végétale, sans matières grasses ajoutées",
+    "es": "Avena instantánea, natural, preparada con bebida vegetal, sin grasa añadida",
+    "de": "Haferbrei, Instant, natur, mit pflanzlicher Milchalternative zubereitet, ohne zugesetztes Fett",
+    "pt": "Mingau de aveia instantâneo, simples, preparado com bebida vegetal, sem gordura adicionada"
+  },
+  "8510": {
+    "it": "Porridge d'avena, istantaneo, semplice, preparato con acqua, con grassi aggiunti",
+    "fr": "Porridge d'avoine, instantané, nature, préparé avec de l'eau, avec matières grasses ajoutées",
+    "es": "Avena instantánea, natural, preparada con agua, con grasa añadida",
+    "de": "Haferbrei, Instant, natur, mit Wasser zubereitet, mit zugesetztem Fett",
+    "pt": "Mingau de aveia instantâneo, simples, preparado com água, com gordura adicionada"
+  },
+  "8511": {
+    "it": "Porridge d'avena, istantaneo, semplice, preparato con acqua, senza grassi aggiunti",
+    "fr": "Porridge d'avoine, instantané, nature, préparé avec de l'eau, sans matières grasses ajoutées",
+    "es": "Avena instantánea, natural, preparada con agua, sin grasa añadida",
+    "de": "Haferbrei, Instant, natur, mit Wasser zubereitet, ohne zugesetztes Fett",
+    "pt": "Mingau de aveia instantâneo, simples, preparado com água, sem gordura adicionada"
+  },
+  "8512": {
+    "it": "Porridge d'avena, multicereali",
+    "fr": "Porridge d'avoine, mult céréales",
+    "es": "Avena cocida, multicereales",
+    "de": "Haferbrei, Mehrkorn",
+    "pt": "Mingau de aveia, multigrãos"
+  },
+  "8513": {
+    "it": "Porridge d'avena, tipo non specificato",
+    "fr": "Porridge d'avoine, type non précisé",
+    "es": "Avena cocida, tipo no especificado",
+    "de": "Haferbrei, Art nicht angegeben",
+    "pt": "Mingau de aveia, tipo não especificado"
+  },
+  "8514": {
+    "it": "Porridge d'avena, a ridotto contenuto di zuccheri",
+    "fr": "Porridge d'avoine, à teneur réduite en sucre",
+    "es": "Avena cocida, con azúcar reducido",
+    "de": "Haferbrei, zuckerreduziert",
+    "pt": "Mingau de aveia, com teor reduzido de açúcar"
+  },
+  "8515": {
+    "it": "Porridge d'avena, normale o a cottura rapida, preparato con latte, con grassi aggiunti",
+    "fr": "Porridge d'avoine, classique ou à cuisson rapide, préparé avec du lait, avec matières grasses ajoutées",
+    "es": "Avena cocida, normal o de cocción rápida, preparada con leche, con grasa añadida",
+    "de": "Haferbrei, normal oder schnellkochend, mit Milch zubereitet, mit zugesetztem Fett",
+    "pt": "Mingau de aveia, tradicional ou de preparo rápido, preparado com leite, com gordura adicionada"
+  },
+  "8516": {
+    "it": "Porridge d'avena, normale o a cottura rapida, preparato con latte, senza grassi aggiunti",
+    "fr": "Porridge d'avoine, classique ou à cuisson rapide, préparé avec du lait, sans matières grasses ajoutées",
+    "es": "Avena cocida, normal o de cocción rápida, preparada con leche, sin grasa añadida",
+    "de": "Haferbrei, normal oder schnellkochend, mit Milch zubereitet, ohne zugesetztes Fett",
+    "pt": "Mingau de aveia, tradicional ou de preparo rápido, preparado com leite, sem gordura adicionada"
+  },
+  "8517": {
+    "it": "Porridge d'avena, normale o a cottura rapida, preparato con latte vegetale, con grassi aggiunti",
+    "fr": "Porridge d'avoine, classique ou à cuisson rapide, préparé avec une boisson végétale, avec matières grasses ajoutées",
+    "es": "Avena cocida, normal o de cocción rápida, preparada con bebida vegetal, con grasa añadida",
+    "de": "Haferbrei, normal oder schnellkochend, mit pflanzlicher Milchalternative zubereitet, mit zugesetztem Fett",
+    "pt": "Mingau de aveia, tradicional ou de preparo rápido, preparado com bebida vegetal, com gordura adicionada"
+  },
+  "8518": {
+    "it": "Porridge d'avena, normale o a cottura rapida, preparato con latte vegetale, senza grassi aggiunti",
+    "fr": "Porridge d'avoine, classique ou à cuisson rapide, préparé avec une boisson végétale, sans matières grasses ajoutées",
+    "es": "Avena cocida, normal o de cocción rápida, preparada con bebida vegetal, sin grasa añadida",
+    "de": "Haferbrei, normal oder schnellkochend, mit pflanzlicher Milchalternative zubereitet, ohne zugesetztes Fett",
+    "pt": "Mingau de aveia, tradicional ou de preparo rápido, preparado com bebida vegetal, sem gordura adicionada"
+  },
+  "8519": {
+    "it": "Porridge d'avena, normale o a cottura rapida, preparato con acqua, con grassi aggiunti",
+    "fr": "Porridge d'avoine, classique ou à cuisson rapide, préparé avec de l'eau, avec matières grasses ajoutées",
+    "es": "Avena cocida, normal o de cocción rápida, preparada con agua, con grasa añadida",
+    "de": "Haferbrei, normal oder schnellkochend, mit Wasser zubereitet, mit zugesetztem Fett",
+    "pt": "Mingau de aveia, tradicional ou de preparo rápido, preparado com água, com gordura adicionada"
+  },
+  "8520": {
+    "it": "Porridge d'avena, normale o a cottura rapida, preparato con acqua, senza grassi aggiunti",
+    "fr": "Porridge d'avoine, classique ou à cuisson rapide, préparé avec de l'eau, sans matières grasses ajoutées",
+    "es": "Avena cocida, normal o de cocción rápida, preparada con agua, sin grasa añadida",
+    "de": "Haferbrei, normal oder schnellkochend, mit Wasser zubereitet, ohne zugesetztes Fett",
+    "pt": "Mingau de aveia, tradicional ou de preparo rápido, preparado com água, sem gordura adicionada"
+  },
+  "8521": {
+    "it": "Avena (include gli alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Avoine (comprend les aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Avena (incluye alimentos del Programa de Distribución de Alimentos del USDA)",
+    "de": "Hafer (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Aveia (inclui alimentos do Programa de Distribuição de Alimentos do USDA)"
+  },
+  "8522": {
+    "it": "Avena soffiata",
+    "fr": "Avoine soufflée",
+    "es": "Avena inflada",
+    "de": "Gepuffter Hafer",
+    "pt": "Aveia expandida"
+  },
+  "8523": {
+    "it": "Avena, cruda",
+    "fr": "Avoine, crue",
+    "es": "Avena, cruda",
+    "de": "Hafer, roh",
+    "pt": "Aveia, crua"
+  },
+  "8524": {
+    "it": "Avena integrale, in fiocchi, tipo tradizionale",
+    "fr": "Avoine complète, en flocons, à l'ancienne",
+    "es": "Avena integral, en copos, tradicional",
+    "de": "Vollkornhafer, Flocken, traditionelle Art",
+    "pt": "Aveia integral, em flocos, tradicional"
+  },
+  "8525": {
+    "it": "Avena integrale, tagliata a pezzi (steel-cut)",
+    "fr": "Avoine complète, coupée en morceaux (steel-cut)",
+    "es": "Avena integral, cortada en trozos (steel-cut)",
+    "de": "Vollkornhafer, grob geschnitten (Steel-Cut)",
+    "pt": "Aveia integral, cortada em pedaços (steel-cut)"
+  },
+  "8526": {
+    "it": "Polpo",
+    "fr": "Poulpe",
+    "es": "Pulpo",
+    "de": "Krake",
+    "pt": "Polvo"
+  },
+  "8527": {
+    "it": "Polpo (nativo dell'Alaska)",
+    "fr": "Poulpe (autochtone d'Alaska)",
+    "es": "Pulpo (nativo de Alaska)",
+    "de": "Krake (Alaska Native)",
+    "pt": "Polvo (nativo do Alasca)"
+  },
+  "8528": {
+    "it": "Insalata di polpo, stile portoricano",
+    "fr": "Salade de poulpe, à la portoricaine",
+    "es": "Ensalada de pulpo, estilo puertorriqueño",
+    "de": "Oktopussalat, puerto-ricanische Art",
+    "pt": "Salada de polvo, à moda porto-riquenha"
+  },
+  "8529": {
+    "it": "Oheloberries, crude",
+    "fr": "Oheloberries, crues",
+    "es": "Oheloberries, crudas",
+    "de": "Oheloberries, roh",
+    "pt": "Oheloberries, cruas"
+  },
+  "8530": {
+    "it": "Olio o grasso da tavola, tipo non specificato",
+    "fr": "Huile ou matière grasse de table, type non précisé",
+    "es": "Aceite o grasa de mesa, tipo no especificado",
+    "de": "Speiseöl oder Tafelfett, Art nicht angegeben",
+    "pt": "Óleo ou gordura de mesa, tipo não especificado"
+  },
+  "8531": {
+    "it": "Olio di mandorle",
+    "fr": "Huile d'amande",
+    "es": "Aceite de almendra",
+    "de": "Mandelöl",
+    "pt": "Óleo de amêndoas"
+  },
+  "8532": {
+    "it": "Olio di nocciolo di albicocca",
+    "fr": "Huile de noyau d'abricot",
+    "es": "Aceite de hueso de albaricoque",
+    "de": "Aprikosenkernöl",
+    "pt": "Óleo de caroço de damasco"
+  },
+  "8533": {
+    "it": "Olio di avocado",
+    "fr": "Huile d'avocat",
+    "es": "Aceite de aguacate",
+    "de": "Avocadoöl",
+    "pt": "Óleo de abacate"
+  },
+  "8534": {
+    "it": "Olio di babassu",
+    "fr": "Huile de babassu",
+    "es": "Aceite de babasú",
+    "de": "Babassuöl",
+    "pt": "Óleo de babaçu"
+  },
+  "8535": {
+    "it": "Olio di foca barbata (Oogruk) (nativo dell'Alaska)",
+    "fr": "Huile de phoque barbu (Oogruk) (autochtone d'Alaska)",
+    "es": "Aceite de foca barbuda (Oogruk) (nativo de Alaska)",
+    "de": "Bartrobbenöl (Oogruk) (Alaska Native)",
+    "pt": "Óleo de foca-barbuda (Oogruk) (nativo do Alasca)"
+  },
+  "8536": {
+    "it": "Olio di beluga, balena (nativo dell'Alaska)",
+    "fr": "Huile de béluga, baleine (autochtone d'Alaska)",
+    "es": "Aceite de beluga, ballena (nativo de Alaska)",
+    "de": "Beluga-Walöl (Alaska Native)",
+    "pt": "Óleo de beluga, baleia (nativo do Alasca)"
+  },
+  "8537": {
+    "it": "Olio di colza",
+    "fr": "Huile de colza",
+    "es": "Aceite de canola",
+    "de": "Rapsöl",
+    "pt": "Óleo de canola"
+  },
+  "8538": {
+    "it": "Burro di cacao",
+    "fr": "Beurre de cacao",
+    "es": "Manteca de cacao",
+    "de": "Kakaobutter",
+    "pt": "Manteiga de cacau"
+  },
+  "8539": {
+    "it": "Olio di cocco",
+    "fr": "Huile de coco",
+    "es": "Aceite de coco",
+    "de": "Kokosöl",
+    "pt": "Óleo de coco"
+  },
+  "8540": {
+    "it": "Olio da cucina e per insalate, ENOVA, 80% digliceridi",
+    "fr": "Huile de cuisson et pour salade, ENOVA, 80 % de diglycérides",
+    "es": "Aceite para cocinar y ensaladas, ENOVA, 80 % de diglicéridos",
+    "de": "Speise- und Salatöl, ENOVA, 80 % Diglyceride",
+    "pt": "Óleo para cozinhar e saladas, ENOVA, 80% diglicerídeos"
+  },
+  "8541": {
+    "it": "Olio di mais e colza",
+    "fr": "Huile de maïs et de colza",
+    "es": "Aceite de maíz y canola",
+    "de": "Mais- und Rapsöl",
+    "pt": "Óleo de milho e canola"
+  },
+  "8542": {
+    "it": "Olio di mais, per uso industriale e al dettaglio, multiuso per insalate o cucina",
+    "fr": "Huile de maïs, à usage industriel et de détail, polyvalente pour salades ou cuisson",
+    "es": "Aceite de maíz, industrial y minorista, multiuso para ensaladas o cocina",
+    "de": "Maisöl, Industrie- und Einzelhandelsqualität, vielseitig für Salate oder zum Kochen",
+    "pt": "Óleo de milho, industrial e para varejo, multiuso para saladas ou cozinhar"
+  },
+  "8543": {
+    "it": "Olio di mais, arachidi e oliva",
+    "fr": "Huile de maïs, d'arachide et d'olive",
+    "es": "Aceite de maíz, cacahuete y oliva",
+    "de": "Mais-, Erdnuss- und Olivenöl",
+    "pt": "Óleo de milho, amendoim e oliva"
+  },
+  "8544": {
+    "it": "Olio di semi di cotone, per insalate o cucina",
+    "fr": "Huile de coton, pour salades ou cuisson",
+    "es": "Aceite de semilla de algodón, para ensaladas o cocinar",
+    "de": "Baumwollsamenöl, für Salate oder zum Kochen",
+    "pt": "Óleo de semente de algodão, para saladas ou cozinhar"
+  },
+  "8545": {
+    "it": "Olio di cupuaçu",
+    "fr": "Huile de cupuaçu",
+    "es": "Aceite de copoazú",
+    "de": "Cupuaçuöl",
+    "pt": "Óleo de cupuaçu"
+  },
+  "8546": {
+    "it": "Olio di semi di lino, spremuto a freddo",
+    "fr": "Huile de lin, pressée à froid",
+    "es": "Aceite de linaza, prensado en frío",
+    "de": "Leinsamenöl, kaltgepresst",
+    "pt": "Óleo de linhaça, prensado a frio"
+  },
+  "8547": {
+    "it": "Olio di semi di lino, con aggiunta di semi di lino a fette",
+    "fr": "Huile de lin, avec ajout de graines de lin tranchées",
+    "es": "Aceite de linaza, con semillas de linaza en láminas añadidas",
+    "de": "Leinsamenöl, mit zugesetzten Leinsamenstücken",
+    "pt": "Óleo de linhaça, com adição de sementes de linhaça fatiadas"
   }
 }
