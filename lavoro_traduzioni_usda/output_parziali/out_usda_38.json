@@ -348,5 +348,355 @@
     "es": "Salchicha, fideos y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; salsa a base de tomate",
     "de": "Wurst, Nudeln und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; Tomatensauce",
     "pt": "Linguiça, macarrão e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; molho à base de tomate"
+  },
+  "11076": {
+    "it": "Salsiccia, noodles e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; salsa a base di pomodoro",
+    "fr": "Saucisse, nouilles et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sauce à base de tomate",
+    "es": "Salchicha, fideos y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; salsa a base de tomate",
+    "de": "Wurst, Nudeln und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; Tomatensauce",
+    "pt": "Linguiça, macarrão e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; molho à base de tomate"
+  },
+  "11077": {
+    "it": "Salsiccia polacca, manzo e pollo, piccante",
+    "fr": "Saucisse polonaise, bœuf et poulet, piquante",
+    "es": "Salchicha polaca, res y pollo, picante",
+    "de": "Polnische Wurst, Rind und Hähnchen, scharf",
+    "pt": "Linguiça polonesa, carne bovina e frango, picante"
+  },
+  "11078": {
+    "it": "Salsiccia polacca, maiale e manzo, affumicata",
+    "fr": "Saucisse polonaise, porc et bœuf, fumée",
+    "es": "Salchicha polaca, cerdo y res, ahumada",
+    "de": "Polnische Wurst, Schwein und Rind, geräuchert",
+    "pt": "Linguiça polonesa, porco e carne bovina, defumada"
+  },
+  "11079": {
+    "it": "Salsiccia di maiale e manzo, fresca, cotta",
+    "fr": "Saucisse de porc et de bœuf, fraîche, cuite",
+    "es": "Salchicha de cerdo y res, fresca, cocida",
+    "de": "Wurst aus Schwein und Rind, frisch, gegart",
+    "pt": "Linguiça de porco e carne bovina, fresca, cozida"
+  },
+  "11080": {
+    "it": "Salsiccia di maiale e manzo, con formaggio cheddar, affumicata",
+    "fr": "Saucisse de porc et de bœuf, avec cheddar, fumée",
+    "es": "Salchicha de cerdo y res, con queso cheddar, ahumada",
+    "de": "Wurst aus Schwein und Rind, mit Cheddar, geräuchert",
+    "pt": "Linguiça de porco e carne bovina, com queijo cheddar, defumada"
+  },
+  "11081": {
+    "it": "Salsiccia di maiale e tacchino, precotta",
+    "fr": "Saucisse de porc et de dinde, précuite",
+    "es": "Salchicha de cerdo y pavo, precocida",
+    "de": "Wurst aus Schwein und Pute, vorgegart",
+    "pt": "Linguiça de porco e peru, pré-cozida"
+  },
+  "11082": {
+    "it": "Salsiccia di maiale, chorizo, in budello o macinata, cotta, fritta in padella",
+    "fr": "Saucisse de porc, chorizo, en boyau ou hachée, cuite, poêlée",
+    "es": "Salchicha de cerdo, chorizo, en eslabón o molida, cocida, frita en sartén",
+    "de": "Schweinswurst, Chorizo, als Würstchen oder Hack, gegart, in der Pfanne gebraten",
+    "pt": "Linguiça de porco, chorizo, em gomo ou moída, cozida, frita na frigideira"
+  },
+  "11083": {
+    "it": "Salsiccia di maiale, chorizo, in budello o macinata, cruda",
+    "fr": "Saucisse de porc, chorizo, en boyau ou hachée, crue",
+    "es": "Salchicha de cerdo, chorizo, en eslabón o molida, cruda",
+    "de": "Schweinswurst, Chorizo, als Würstchen oder Hack, roh",
+    "pt": "Linguiça de porco, chorizo, em gomo ou moída, crua"
+  },
+  "11084": {
+    "it": "Salsiccia di tacchino, maiale e manzo, a ridotto contenuto di sodio",
+    "fr": "Saucisse de dinde, de porc et de bœuf, à teneur réduite en sodium",
+    "es": "Salchicha de pavo, cerdo y res, con contenido reducido de sodio",
+    "de": "Wurst aus Pute, Schwein und Rind, natriumreduziert",
+    "pt": "Linguiça de peru, porco e carne bovina, com teor reduzido de sódio"
+  },
+  "11085": {
+    "it": "Salsiccia, patate e verdure escluse carote, broccoli e verdure a foglia verde scuro; sugo",
+    "fr": "Saucisse, pommes de terre et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sauce brune",
+    "es": "Salchicha, papas y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; salsa de carne",
+    "de": "Wurst, Kartoffeln und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; Bratensauce",
+    "pt": "Linguiça, batatas e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; molho de carne"
+  },
+  "11086": {
+    "it": "Salsiccia, patate e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; sugo",
+    "fr": "Saucisse, pommes de terre et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sauce brune",
+    "es": "Salchicha, papas y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; salsa de carne",
+    "de": "Wurst, Kartoffeln und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; Bratensauce",
+    "pt": "Linguiça, batatas e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; molho de carne"
+  },
+  "11087": {
+    "it": "Salsiccia affumicata in budello, di maiale",
+    "fr": "Saucisse fumée en boyau, de porc",
+    "es": "Salchicha ahumada en eslabón, de cerdo",
+    "de": "Geräucherte Schweinswurst im Darm",
+    "pt": "Linguiça defumada em gomo, de porco"
+  },
+  "11088": {
+    "it": "Salsiccia affumicata in budello, di maiale e manzo",
+    "fr": "Saucisse fumée en boyau, de porc et de bœuf",
+    "es": "Salchicha ahumada en eslabón, de cerdo y res",
+    "de": "Geräucherte Wurst im Darm, Schwein und Rind",
+    "pt": "Linguiça defumada em gomo, de porco e carne bovina"
+  },
+  "11089": {
+    "it": "Salsiccia affumicata in budello, di maiale e manzo (con latte scremato in polvere senza grassi aggiunto)",
+    "fr": "Saucisse fumée en boyau, de porc et de bœuf (avec ajout de lait écrémé en poudre sans matières grasses)",
+    "es": "Salchicha ahumada en eslabón, de cerdo y res (con leche descremada en polvo sin grasa añadida)",
+    "de": "Geräucherte Wurst im Darm, Schwein und Rind (mit Zusatz von fettfreiem Magermilchpulver)",
+    "pt": "Linguiça defumada em gomo, de porco e carne bovina (com adição de leite em pó desnatado sem gordura)"
+  },
+  "11090": {
+    "it": "Salsiccia estiva, maiale e manzo, bastoncini, con formaggio cheddar",
+    "fr": "Saucisse d'été, porc et bœuf, bâtonnets, avec cheddar",
+    "es": "Salchicha de verano, cerdo y res, en palitos, con queso cheddar",
+    "de": "Sommerwurst, Schwein und Rind, Sticks, mit Cheddar",
+    "pt": "Linguiça de verão, porco e carne bovina, em palitos, com queijo cheddar"
+  },
+  "11091": {
+    "it": "Salsiccia di tacchino e maiale, fresca, sfusa, polpetta o in budello, cotta",
+    "fr": "Saucisse de dinde et de porc, fraîche, en vrac, galette ou en boyau, cuite",
+    "es": "Salchicha de pavo y cerdo, fresca, a granel, en tortita o eslabón, cocida",
+    "de": "Puten- und Schweinswurst, frisch, lose, als Patty oder Würstchen, gegart",
+    "pt": "Linguiça de peru e porco, fresca, a granel, em hambúrguer ou gomo, cozida"
+  },
+  "11092": {
+    "it": "Salsiccia di tacchino, da colazione, in budello, delicata, cruda",
+    "fr": "Saucisse de dinde pour le petit-déjeuner, en boyau, douce, crue",
+    "es": "Salchicha de pavo para desayuno, en eslabón, suave, cruda",
+    "de": "Puten-Frühstückswurst, als Würstchen, mild, roh",
+    "pt": "Linguiça de peru para café da manhã, em gomo, suave, crua"
+  },
+  "11093": {
+    "it": "Salsiccia di tacchino, fresca, cotta",
+    "fr": "Saucisse de dinde, fraîche, cuite",
+    "es": "Salchicha de pavo, fresca, cocida",
+    "de": "Putenwurst, frisch, gegart",
+    "pt": "Linguiça de peru, fresca, cozida"
+  },
+  "11094": {
+    "it": "Salsiccia di tacchino, fresca, cruda",
+    "fr": "Saucisse de dinde, fraîche, crue",
+    "es": "Salchicha de pavo, fresca, cruda",
+    "de": "Putenwurst, frisch, roh",
+    "pt": "Linguiça de peru, fresca, crua"
+  },
+  "11095": {
+    "it": "Salsiccia di tacchino, piccante, affumicata",
+    "fr": "Saucisse de dinde, piquante, fumée",
+    "es": "Salchicha de pavo, picante, ahumada",
+    "de": "Putenwurst, scharf, geräuchert",
+    "pt": "Linguiça de peru, picante, defumada"
+  },
+  "11096": {
+    "it": "Salsiccia di tacchino, maiale e manzo, a basso contenuto di grassi, affumicata",
+    "fr": "Saucisse de dinde, de porc et de bœuf, pauvre en matières grasses, fumée",
+    "es": "Salchicha de pavo, cerdo y res, baja en grasa, ahumada",
+    "de": "Wurst aus Pute, Schwein und Rind, fettarm, geräuchert",
+    "pt": "Linguiça de peru, porco e carne bovina, com baixo teor de gordura, defumada"
+  },
+  "11097": {
+    "it": "Salsiccia di tacchino, a ridotto contenuto di grassi, brown-and-serve, cotta",
+    "fr": "Saucisse de dinde, à teneur réduite en matières grasses, brown-and-serve, cuite",
+    "es": "Salchicha de pavo, reducida en grasa, brown-and-serve, cocida",
+    "de": "Putenwurst, fettreduziert, Brown-and-Serve, gegart",
+    "pt": "Linguiça de peru, com teor reduzido de gordura, brown-and-serve, cozida"
+  },
+  "11098": {
+    "it": "Salsiccia Vienna, in scatola, pollo, manzo e maiale",
+    "fr": "Saucisse de Vienne, en conserve, poulet, bœuf et porc",
+    "es": "Salchicha tipo Viena, en conserva, pollo, res y cerdo",
+    "de": "Wiener Würstchen, aus der Dose, Hähnchen, Rind und Schwein",
+    "pt": "Salsicha tipo Viena, enlatada, frango, carne bovina e porco"
+  },
+  "11099": {
+    "it": "Capesante, al forno o alla griglia",
+    "fr": "Pétoncles, cuits au four ou grillés",
+    "es": "Vieiras, al horno o a la parrilla",
+    "de": "Jakobsmuscheln, gebacken oder gegrillt",
+    "pt": "Vieiras, assadas no forno ou grelhadas"
+  },
+  "11100": {
+    "it": "Capesante di baia, patagoniche, surgelate, pescate in natura",
+    "fr": "Pétoncles de baie, de Patagonie, surgelés, pêchés à l'état sauvage",
+    "es": "Vieiras de bahía, patagónicas, congeladas, capturadas en estado silvestre",
+    "de": "Patagonische Bay-Jakobsmuscheln, tiefgekühlt, wild gefangen",
+    "pt": "Vieiras-da-baía patagônicas, congeladas, capturadas na natureza"
+  },
+  "11101": {
+    "it": "Capesante, fritte",
+    "fr": "Pétoncles, frits",
+    "es": "Vieiras, fritas",
+    "de": "Jakobsmuscheln, frittiert",
+    "pt": "Vieiras, fritas"
+  },
+  "11102": {
+    "it": "Capesante, alla griglia",
+    "fr": "Pétoncles, grillés",
+    "es": "Vieiras, a la parrilla",
+    "de": "Jakobsmuscheln, gegrillt",
+    "pt": "Vieiras, grelhadas"
+  },
+  "11103": {
+    "it": "Capesante di mare, surgelate, pescate in natura",
+    "fr": "Pétoncles de mer, surgelés, pêchés à l'état sauvage",
+    "es": "Vieiras de mar, congeladas, capturadas en estado silvestre",
+    "de": "Meeres-Jakobsmuscheln, tiefgekühlt, wild gefangen",
+    "pt": "Vieiras-do-mar, congeladas, capturadas na natureza"
+  },
+  "11104": {
+    "it": "Capesante, al vapore o bollite",
+    "fr": "Pétoncles, cuits à la vapeur ou bouillis",
+    "es": "Vieiras, al vapor o hervidas",
+    "de": "Jakobsmuscheln, gedämpft oder gekocht",
+    "pt": "Vieiras, cozidas no vapor ou fervidas"
+  },
+  "11105": {
+    "it": "Schar, Gluten-Free, panini bianchi classici",
+    "fr": "Schar, Gluten-Free, petits pains blancs classiques",
+    "es": "Schar, Gluten-Free, panecillos blancos clásicos",
+    "de": "Schar, Gluten-Free, klassische helle Brötchen",
+    "pt": "Schar, Gluten-Free, pãezinhos brancos clássicos"
+  },
+  "11106": {
+    "it": "Schar, Gluten-Free, Wheat-Free, pane bianco classico",
+    "fr": "Schar, Gluten-Free, Wheat-Free, pain blanc classique",
+    "es": "Schar, Gluten-Free, Wheat-Free, pan blanco clásico",
+    "de": "Schar, Gluten-Free, Wheat-Free, klassisches Weißbrot",
+    "pt": "Schar, Gluten-Free, Wheat-Free, pão branco clássico"
+  },
+  "11107": {
+    "it": "SCHIFF, TIGER'S MILK BAR",
+    "fr": "SCHIFF, TIGER'S MILK BAR",
+    "es": "SCHIFF, TIGER'S MILK BAR",
+    "de": "SCHIFF, TIGER'S MILK BAR",
+    "pt": "SCHIFF, TIGER'S MILK BAR"
+  },
+  "11108": {
+    "it": "Mensa scolastica, nuggets di pollo, impanati con cereali integrali",
+    "fr": "Cantine scolaire, nuggets de poulet, panés aux céréales complètes",
+    "es": "Comedor escolar, nuggets de pollo, empanizados con cereales integrales",
+    "de": "Schulverpflegung, Hähnchen-Nuggets, mit Vollkorn paniert",
+    "pt": "Merenda escolar, nuggets de frango, empanados com grãos integrais"
+  },
+  "11109": {
+    "it": "Mensa scolastica, burger di pollo, impanato con cereali integrali",
+    "fr": "Cantine scolaire, galette de poulet, panée aux céréales complètes",
+    "es": "Comedor escolar, hamburguesa de pollo, empanizada con cereales integrales",
+    "de": "Schulverpflegung, Hähnchen-Patty, mit Vollkorn paniert",
+    "pt": "Merenda escolar, hambúrguer de frango, empanado com grãos integrais"
+  },
+  "11110": {
+    "it": "Mensa scolastica, pizza, BIG DADDY'S LS 16\", bordo arrotolato, 51% cereali integrali, al formaggio, surgelata",
+    "fr": "Cantine scolaire, pizza, BIG DADDY'S LS 16\", bord roulé, 51 % céréales complètes, au fromage, surgelée",
+    "es": "Comedor escolar, pizza, BIG DADDY'S LS 16\", borde enrollado, 51 % cereales integrales, de queso, congelada",
+    "de": "Schulverpflegung, Pizza, BIG DADDY'S LS 16\", gerollter Rand, 51 % Vollkorn, Käse, tiefgekühlt",
+    "pt": "Merenda escolar, pizza, BIG DADDY'S LS 16\", borda enrolada, 51% grãos integrais, queijo, congelada"
+  },
+  "11111": {
+    "it": "Mensa scolastica, pizza, BIG DADDY'S LS 16\", bordo arrotolato, 51% cereali integrali, al tacchino pepperoni, surgelata",
+    "fr": "Cantine scolaire, pizza, BIG DADDY'S LS 16\", bord roulé, 51 % céréales complètes, au pepperoni de dinde, surgelée",
+    "es": "Comedor escolar, pizza, BIG DADDY'S LS 16\", borde enrollado, 51 % cereales integrales, pepperoni de pavo, congelada",
+    "de": "Schulverpflegung, Pizza, BIG DADDY'S LS 16\", gerollter Rand, 51 % Vollkorn, Puten-Pepperoni, tiefgekühlt",
+    "pt": "Merenda escolar, pizza, BIG DADDY'S LS 16\", borda enrolada, 51% grãos integrais, pepperoni de peru, congelada"
+  },
+  "11112": {
+    "it": "Mensa scolastica, pizza, farcitura al formaggio, crosta spessa, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture au fromage, pâte épaisse, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de queso, masa gruesa, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Käsebelag, dicker Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de queijo, massa grossa, integral, congelada, cozida"
+  },
+  "11113": {
+    "it": "Mensa scolastica, pizza, farcitura al formaggio, crosta sottile, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture au fromage, pâte fine, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de queso, masa fina, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Käsebelag, dünner Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de queijo, massa fina, integral, congelada, cozida"
+  },
+  "11114": {
+    "it": "Mensa scolastica, pizza, farcitura al pepperoni, crosta spessa, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture au pepperoni, pâte épaisse, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de pepperoni, masa gruesa, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Pepperoni-Belag, dicker Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de pepperoni, massa grossa, integral, congelada, cozida"
+  },
+  "11115": {
+    "it": "Mensa scolastica, pizza, farcitura al pepperoni, crosta sottile, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture au pepperoni, pâte fine, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de pepperoni, masa fina, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Pepperoni-Belag, dünner Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de pepperoni, massa fina, integral, congelada, cozida"
+  },
+  "11116": {
+    "it": "Mensa scolastica, pizza, farcitura alla salsiccia, crosta spessa, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture à la saucisse, pâte épaisse, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de salchicha, masa gruesa, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Wurstbelag, dicker Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de linguiça, massa grossa, integral, congelada, cozida"
+  },
+  "11117": {
+    "it": "Mensa scolastica, pizza, farcitura alla salsiccia, crosta sottile, integrale, surgelata, cotta",
+    "fr": "Cantine scolaire, pizza, garniture à la saucisse, pâte fine, complète, surgelée, cuite",
+    "es": "Comedor escolar, pizza, cobertura de salchicha, masa fina, integral, congelada, cocida",
+    "de": "Schulverpflegung, Pizza, Wurstbelag, dünner Boden, Vollkorn, tiefgekühlt, gegart",
+    "pt": "Merenda escolar, pizza, cobertura de linguiça, massa fina, integral, congelada, cozida"
+  },
+  "11118": {
+    "it": "Mensa scolastica, pizza, TONY'S Breakfast Pizza Sausage, surgelata",
+    "fr": "Cantine scolaire, pizza, TONY'S Breakfast Pizza Sausage, surgelée",
+    "es": "Comedor escolar, pizza, TONY'S Breakfast Pizza Sausage, congelada",
+    "de": "Schulverpflegung, Pizza, TONY'S Breakfast Pizza Sausage, tiefgekühlt",
+    "pt": "Merenda escolar, pizza, TONY'S Breakfast Pizza Sausage, congelada"
+  },
+  "11119": {
+    "it": "Mensa scolastica, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, surgelata",
+    "fr": "Cantine scolaire, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, surgelée",
+    "es": "Comedor escolar, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, congelada",
+    "de": "Schulverpflegung, Pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, tiefgekühlt",
+    "pt": "Merenda escolar, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Cheese Pizza 50/50 Cheese, congelada"
+  },
+  "11120": {
+    "it": "Mensa scolastica, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese, surgelata",
+    "fr": "Cantine scolaire, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese, surgelée",
+    "es": "Comedor escolar, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese, congelada",
+    "de": "Schulverpflegung, Pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese, tiefgekühlt",
+    "pt": "Merenda escolar, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni Pizza 50/50 Cheese, congelada"
+  },
+  "11121": {
+    "it": "Scone",
+    "fr": "Scone",
+    "es": "Scone",
+    "de": "Scone",
+    "pt": "Scone"
+  },
+  "11122": {
+    "it": "Scone, con frutta",
+    "fr": "Scone, aux fruits",
+    "es": "Scone, con fruta",
+    "de": "Scone, mit Früchten",
+    "pt": "Scone, com frutas"
+  },
+  "11123": {
+    "it": "Scotch whisky",
+    "fr": "Scotch",
+    "es": "Scotch",
+    "de": "Scotch Whisky",
+    "pt": "Uísque escocês"
+  },
+  "11124": {
+    "it": "Scrapple, cotto",
+    "fr": "Scrapple, cuit",
+    "es": "Scrapple, cocido",
+    "de": "Scrapple, gegart",
+    "pt": "Scrapple, cozido"
+  },
+  "11125": {
+    "it": "Scrapple, di maiale",
+    "fr": "Scrapple, au porc",
+    "es": "Scrapple, de cerdo",
+    "de": "Scrapple, Schwein",
+    "pt": "Scrapple, de porco"
   }
 }
