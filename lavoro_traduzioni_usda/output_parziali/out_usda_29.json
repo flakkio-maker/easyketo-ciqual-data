@@ -516,5 +516,215 @@
     "es": "Frutos secos, nueces butternut, secas",
     "de": "Nüsse, Butternüsse, getrocknet",
     "pt": "Frutas oleaginosas, nozes butternut, secas"
+  },
+  "8418": {
+    "it": "Frutta a guscio, crema di anacardi semplice, con sale aggiunto",
+    "fr": "Fruits à coque, purée de noix de cajou nature, avec sel ajouté",
+    "es": "Frutos secos, crema de anacardos natural, con sal añadida",
+    "de": "Nüsse, Cashewmus, natur, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, pasta de castanha-de-caju simples, com adição de sal"
+  },
+  "8419": {
+    "it": "Frutta a guscio, crema di anacardi semplice, senza sale aggiunto",
+    "fr": "Fruits à coque, purée de noix de cajou nature, sans sel ajouté",
+    "es": "Frutos secos, crema de anacardos natural, sin sal añadida",
+    "de": "Nüsse, Cashewmus, natur, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, pasta de castanha-de-caju simples, sem adição de sal"
+  },
+  "8420": {
+    "it": "Frutta a guscio, anacardi, tostati a secco, con sale aggiunto",
+    "fr": "Fruits à coque, noix de cajou, grillées à sec, avec sel ajouté",
+    "es": "Frutos secos, anacardos, tostados en seco, con sal añadida",
+    "de": "Nüsse, Cashewkerne, trocken geröstet, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, castanhas-de-caju, torradas a seco, com adição de sal"
+  },
+  "8421": {
+    "it": "Frutta a guscio, anacardi, tostati a secco, senza sale aggiunto",
+    "fr": "Fruits à coque, noix de cajou, grillées à sec, sans sel ajouté",
+    "es": "Frutos secos, anacardos, tostados en seco, sin sal añadida",
+    "de": "Nüsse, Cashewkerne, trocken geröstet, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, castanhas-de-caju, torradas a seco, sem adição de sal"
+  },
+  "8422": {
+    "it": "Frutta a guscio, anacardi, tostati in olio, con sale aggiunto",
+    "fr": "Fruits à coque, noix de cajou, grillées à l'huile, avec sel ajouté",
+    "es": "Frutos secos, anacardos, tostados en aceite, con sal añadida",
+    "de": "Nüsse, Cashewkerne, in Öl geröstet, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, castanhas-de-caju, torradas em óleo, com adição de sal"
+  },
+  "8423": {
+    "it": "Frutta a guscio, anacardi, tostati in olio, senza sale aggiunto",
+    "fr": "Fruits à coque, noix de cajou, grillées à l'huile, sans sel ajouté",
+    "es": "Frutos secos, anacardos, tostados en aceite, sin sal añadida",
+    "de": "Nüsse, Cashewkerne, in Öl geröstet, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, castanhas-de-caju, torradas em óleo, sem adição de sal"
+  },
+  "8424": {
+    "it": "Frutta a guscio, anacardi, crudi",
+    "fr": "Fruits à coque, noix de cajou, crues",
+    "es": "Frutos secos, anacardos, crudos",
+    "de": "Nüsse, Cashewkerne, roh",
+    "pt": "Frutas oleaginosas, castanhas-de-caju, cruas"
+  },
+  "8425": {
+    "it": "Frutta a guscio, castagne cinesi, bollite e cotte al vapore",
+    "fr": "Fruits à coque, châtaignes chinoises, bouillies et cuites à la vapeur",
+    "es": "Frutos secos, castañas chinas, hervidas y cocidas al vapor",
+    "de": "Nüsse, chinesische Kastanien, gekocht und gedämpft",
+    "pt": "Frutas oleaginosas, castanhas-chinesas, cozidas em água e no vapor"
+  },
+  "8426": {
+    "it": "Frutta a guscio, castagne cinesi, secche",
+    "fr": "Fruits à coque, châtaignes chinoises, séchées",
+    "es": "Frutos secos, castañas chinas, secas",
+    "de": "Nüsse, chinesische Kastanien, getrocknet",
+    "pt": "Frutas oleaginosas, castanhas-chinesas, secas"
+  },
+  "8427": {
+    "it": "Frutta a guscio, castagne cinesi, crude",
+    "fr": "Fruits à coque, châtaignes chinoises, crues",
+    "es": "Frutos secos, castañas chinas, crudas",
+    "de": "Nüsse, chinesische Kastanien, roh",
+    "pt": "Frutas oleaginosas, castanhas-chinesas, cruas"
+  },
+  "8428": {
+    "it": "Frutta a guscio, castagne cinesi, arrostite",
+    "fr": "Fruits à coque, châtaignes chinoises, grillées",
+    "es": "Frutos secos, castañas chinas, asadas",
+    "de": "Nüsse, chinesische Kastanien, geröstet",
+    "pt": "Frutas oleaginosas, castanhas-chinesas, assadas"
+  },
+  "8429": {
+    "it": "Frutta a guscio, castagne europee, bollite e cotte al vapore",
+    "fr": "Fruits à coque, châtaignes européennes, bouillies et cuites à la vapeur",
+    "es": "Frutos secos, castañas europeas, hervidas y cocidas al vapor",
+    "de": "Nüsse, europäische Kastanien, gekocht und gedämpft",
+    "pt": "Frutas oleaginosas, castanhas europeias, cozidas em água e no vapor"
+  },
+  "8430": {
+    "it": "Frutta a guscio, castagne europee, secche, sbucciate",
+    "fr": "Fruits à coque, châtaignes européennes, séchées, pelées",
+    "es": "Frutos secos, castañas europeas, secas, peladas",
+    "de": "Nüsse, europäische Kastanien, getrocknet, geschält",
+    "pt": "Frutas oleaginosas, castanhas europeias, secas, descascadas"
+  },
+  "8431": {
+    "it": "Frutta a guscio, castagne europee, secche, non sbucciate",
+    "fr": "Fruits à coque, châtaignes européennes, séchées, non pelées",
+    "es": "Frutos secos, castañas europeas, secas, sin pelar",
+    "de": "Nüsse, europäische Kastanien, getrocknet, ungeschält",
+    "pt": "Frutas oleaginosas, castanhas europeias, secas, com casca"
+  },
+  "8432": {
+    "it": "Frutta a guscio, castagne europee, crude, sbucciate",
+    "fr": "Fruits à coque, châtaignes européennes, crues, pelées",
+    "es": "Frutos secos, castañas europeas, crudas, peladas",
+    "de": "Nüsse, europäische Kastanien, roh, geschält",
+    "pt": "Frutas oleaginosas, castanhas europeias, cruas, descascadas"
+  },
+  "8433": {
+    "it": "Frutta a guscio, castagne europee, crude, non sbucciate",
+    "fr": "Fruits à coque, châtaignes européennes, crues, non pelées",
+    "es": "Frutos secos, castañas europeas, crudas, sin pelar",
+    "de": "Nüsse, europäische Kastanien, roh, ungeschält",
+    "pt": "Frutas oleaginosas, castanhas europeias, cruas, com casca"
+  },
+  "8434": {
+    "it": "Frutta a guscio, castagne europee, arrostite",
+    "fr": "Fruits à coque, châtaignes européennes, grillées",
+    "es": "Frutos secos, castañas europeas, asadas",
+    "de": "Nüsse, europäische Kastanien, geröstet",
+    "pt": "Frutas oleaginosas, castanhas europeias, assadas"
+  },
+  "8435": {
+    "it": "Frutta a guscio, castagne giapponesi, bollite e cotte al vapore",
+    "fr": "Fruits à coque, châtaignes japonaises, bouillies et cuites à la vapeur",
+    "es": "Frutos secos, castañas japonesas, hervidas y cocidas al vapor",
+    "de": "Nüsse, japanische Kastanien, gekocht und gedämpft",
+    "pt": "Frutas oleaginosas, castanhas japonesas, cozidas em água e no vapor"
+  },
+  "8436": {
+    "it": "Frutta a guscio, castagne giapponesi, secche",
+    "fr": "Fruits à coque, châtaignes japonaises, séchées",
+    "es": "Frutos secos, castañas japonesas, secas",
+    "de": "Nüsse, japanische Kastanien, getrocknet",
+    "pt": "Frutas oleaginosas, castanhas japonesas, secas"
+  },
+  "8437": {
+    "it": "Frutta a guscio, castagne giapponesi, crude",
+    "fr": "Fruits à coque, châtaignes japonaises, crues",
+    "es": "Frutos secos, castañas japonesas, crudas",
+    "de": "Nüsse, japanische Kastanien, roh",
+    "pt": "Frutas oleaginosas, castanhas japonesas, cruas"
+  },
+  "8438": {
+    "it": "Frutta a guscio, castagne giapponesi, arrostite",
+    "fr": "Fruits à coque, châtaignes japonaises, grillées",
+    "es": "Frutos secos, castañas japonesas, asadas",
+    "de": "Nüsse, japanische Kastanien, geröstet",
+    "pt": "Frutas oleaginosas, castanhas japonesas, assadas"
+  },
+  "8439": {
+    "it": "Frutta a guscio, crema di cocco, in scatola, zuccherata",
+    "fr": "Fruits à coque, crème de coco, en conserve, sucrée",
+    "es": "Frutos secos, crema de coco, en conserva, azucarada",
+    "de": "Nüsse, Kokoscreme, aus der Dose, gezuckert",
+    "pt": "Frutas oleaginosas, creme de coco, enlatado, adoçado"
+  },
+  "8440": {
+    "it": "Frutta a guscio, crema di cocco, cruda (liquido estratto dalla polpa grattugiata)",
+    "fr": "Fruits à coque, crème de coco, crue (liquide extrait de la pulpe râpée)",
+    "es": "Frutos secos, crema de coco, cruda (líquido extraído de la pulpa rallada)",
+    "de": "Nüsse, Kokoscreme, roh (Flüssigkeit aus geraspeltem Fruchtfleisch)",
+    "pt": "Frutas oleaginosas, creme de coco, cru (líquido extraído da polpa ralada)"
+  },
+  "8441": {
+    "it": "Frutta a guscio, polpa di cocco essiccata (disidratata), cremosa",
+    "fr": "Fruits à coque, chair de noix de coco séchée (desséchée), crémeuse",
+    "es": "Frutos secos, pulpa de coco seca (deshidratada), cremosa",
+    "de": "Nüsse, Kokosfleisch, getrocknet (desikkatiert), cremig",
+    "pt": "Frutas oleaginosas, polpa de coco seca (desidratada), cremosa"
+  },
+  "8442": {
+    "it": "Frutta a guscio, polpa di cocco essiccata (disidratata), non zuccherata",
+    "fr": "Fruits à coque, chair de noix de coco séchée (desséchée), non sucrée",
+    "es": "Frutos secos, pulpa de coco seca (deshidratada), sin azúcar",
+    "de": "Nüsse, Kokosfleisch, getrocknet (desikkatiert), ungesüßt",
+    "pt": "Frutas oleaginosas, polpa de coco seca (desidratada), sem açúcar"
+  },
+  "8443": {
+    "it": "Frutta a guscio, polpa di cocco essiccata (disidratata), zuccherata, in scaglie, in scatola",
+    "fr": "Fruits à coque, chair de noix de coco séchée (desséchée), sucrée, en flocons, en conserve",
+    "es": "Frutos secos, pulpa de coco seca (deshidratada), azucarada, en copos, en conserva",
+    "de": "Nüsse, Kokosfleisch, getrocknet (desikkatiert), gezuckert, geraspelt, aus der Dose",
+    "pt": "Frutas oleaginosas, polpa de coco seca (desidratada), adoçada, em flocos, enlatada"
+  },
+  "8444": {
+    "it": "Frutta a guscio, polpa di cocco essiccata (disidratata), zuccherata, in scaglie, confezionata",
+    "fr": "Fruits à coque, chair de noix de coco séchée (desséchée), sucrée, en flocons, conditionnée",
+    "es": "Frutos secos, pulpa de coco seca (deshidratada), azucarada, en copos, envasada",
+    "de": "Nüsse, Kokosfleisch, getrocknet (desikkatiert), gezuckert, geraspelt, verpackt",
+    "pt": "Frutas oleaginosas, polpa de coco seca (desidratada), adoçada, em flocos, embalada"
+  },
+  "8445": {
+    "it": "Frutta a guscio, polpa di cocco essiccata (disidratata), zuccherata, grattugiata",
+    "fr": "Fruits à coque, chair de noix de coco séchée (desséchée), sucrée, râpée",
+    "es": "Frutos secos, pulpa de coco seca (deshidratada), azucarada, rallada",
+    "de": "Nüsse, Kokosfleisch, getrocknet (desikkatiert), gezuckert, geraspelt",
+    "pt": "Frutas oleaginosas, polpa de coco seca (desidratada), adoçada, ralada"
+  },
+  "8446": {
+    "it": "Frutta a guscio, polpa di cocco essiccata (disidratata), tostata",
+    "fr": "Fruits à coque, chair de noix de coco séchée (desséchée), grillée",
+    "es": "Frutos secos, pulpa de coco seca (deshidratada), tostada",
+    "de": "Nüsse, Kokosfleisch, getrocknet (desikkatiert), geröstet",
+    "pt": "Frutas oleaginosas, polpa de coco seca (desidratada), torrada"
+  },
+  "8447": {
+    "it": "Frutta a guscio, polpa di cocco, cruda",
+    "fr": "Fruits à coque, chair de noix de coco, crue",
+    "es": "Frutos secos, pulpa de coco, cruda",
+    "de": "Nüsse, Kokosfleisch, roh",
+    "pt": "Frutas oleaginosas, polpa de coco, crua"
   }
 }
