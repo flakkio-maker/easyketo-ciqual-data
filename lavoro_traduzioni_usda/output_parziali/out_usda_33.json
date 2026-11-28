@@ -1048,5 +1048,355 @@
     "es": "jambon avec jus naturels, codillo, con hueso, solo parte magra, calentado, asado",
     "de": "jamón con jugos naturales, Haxe, mit Knochen, nur magerer Anteil, erhitzt, im Ofen gebraten",
     "pt": "Schinken mit natürlichen Säften, pernil, com osso, apenas parte magra, aquecido, assado"
+  },
+  "9686": {
+    "it": "prosciutto con succhi naturali, stinco, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon avec jus naturels, jarret, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón con jugos naturales, codillo, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Haxe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto com sucos naturais, pernil, com osso, apenas parte magra, não aquecido"
+  },
+  "9687": {
+    "it": "prosciutto con succhi naturali, fetta, con osso, parte magra e grassa separabili, cotto in padella",
+    "fr": "jambon avec jus naturels, tranche, avec os, parties maigre et grasse séparables, poêlé",
+    "es": "jamón con jugos naturales, loncha, con hueso, parte magra y grasa separables, a la plancha",
+    "de": "Schinken mit natürlichen Säften, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, in der Pfanne gebraten",
+    "pt": "presunto com sucos naturais, fatia, com osso, parte magra e gordura separáveis, grelhado na frigideira"
+  },
+  "9688": {
+    "it": "prosciutto con succhi naturali, fetta, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon avec jus naturels, tranche, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón con jugos naturales, loncha, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto com sucos naturais, fatia, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9689": {
+    "it": "prosciutto con succhi naturali, fetta, con osso, solo parte magra, cotto in padella",
+    "fr": "jambon avec jus naturels, tranche, avec os, partie maigre seulement, poêlé",
+    "es": "jamón con jugos naturales, loncha, con hueso, solo parte magra, a la plancha",
+    "de": "Schinken mit natürlichen Säften, Scheibe, mit Knochen, nur magerer Anteil, in der Pfanne gebraten",
+    "pt": "presunto com sucos naturais, fatia, com osso, apenas parte magra, grelhado na frigideira"
+  },
+  "9690": {
+    "it": "prosciutto con succhi naturali, fetta, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon avec jus naturels, tranche, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón con jugos naturales, loncha, con hueso, solo parte magra, sin calentar",
+    "de": "Schinken mit natürlichen Säften, Scheibe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto com sucos naturais, fatia, com osso, apenas parte magra, não aquecido"
+  },
+  "9691": {
+    "it": "prosciutto con succhi naturali, fetta, disossato, parte magra e grassa separabili, cotto in padella",
+    "fr": "jambon avec jus naturels, tranche, désossé, parties maigre et grasse séparables, poêlé",
+    "es": "jamón con jugos naturales, loncha, deshuesado, parte magra y grasa separables, a la plancha",
+    "de": "Schinken mit natürlichen Säften, Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, in der Pfanne gebraten",
+    "pt": "presunto com sucos naturais, fatia, sem osso, parte magra e gordura separáveis, grelhado na frigideira"
+  },
+  "9692": {
+    "it": "prosciutto con succhi naturali, fetta, disossato, solo parte magra, cotto in padella",
+    "fr": "jambon avec jus naturels, tranche, désossé, partie maigre seulement, poêlé",
+    "es": "jamón con jugos naturales, loncha, deshuesado, solo parte magra, a la plancha",
+    "de": "Schinken mit natürlichen Säften, Scheibe, ohne Knochen, nur magerer Anteil, in der Pfanne gebraten",
+    "pt": "presunto com sucos naturais, fatia, sem osso, apenas parte magra, grelhado na frigideira"
+  },
+  "9693": {
+    "it": "prosciutto con succhi naturali, fetta tagliata a spirale, disossato, parte magra e grassa separabili, arrosto",
+    "fr": "jambon avec jus naturels, tranche coupée en spirale, désossé, parties maigre et grasse séparables, rôti",
+    "es": "jamón con jugos naturales, loncha cortada en espiral, deshuesado, parte magra y grasa separables, asado",
+    "de": "Schinken mit natürlichen Säften, spiralförmige Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, fatia cortada em espiral, sem osso, parte magra e gordura separáveis, assado"
+  },
+  "9694": {
+    "it": "prosciutto con succhi naturali, fetta tagliata a spirale, disossato, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon avec jus naturels, tranche coupée en spirale, désossé, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón con jugos naturales, loncha cortada en espiral, deshuesado, parte magra y grasa separables, sin calentar",
+    "de": "Schinken mit natürlichen Säften, spiralförmige Scheibe, ohne Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto com sucos naturais, fatia cortada em espiral, sem osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9695": {
+    "it": "prosciutto con succhi naturali, fetta tagliata a spirale, disossato, solo parte magra, non riscaldato",
+    "fr": "jambon avec jus naturels, tranche coupée en spirale, désossé, partie maigre seulement, non réchauffé",
+    "es": "jamón con jugos naturales, loncha cortada en espiral, deshuesado, solo parte magra, sin calentar",
+    "de": "Schinken mit natürlichen Säften, spiralförmige Scheibe, ohne Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto com sucos naturais, fatia cortada em espiral, sem osso, apenas parte magra, não aquecido"
+  },
+  "9696": {
+    "it": "prosciutto con succhi naturali, solo carne, fetta tagliata a spirale, disossato, solo parte magra, arrosto",
+    "fr": "jambon avec jus naturels, viande seule, tranche coupée en spirale, désossé, partie maigre seulement, rôti",
+    "es": "jamón con jugos naturales, solo carne, loncha cortada en espiral, deshuesado, solo parte magra, asado",
+    "de": "Schinken mit natürlichen Säften, nur Fleisch, spiralförmige Scheibe, ohne Knochen, nur magerer Anteil, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, apenas carne, fatia cortada em espiral, sem osso, apenas parte magra, assado"
+  },
+  "9697": {
+    "it": "prosciutto con succhi naturali, intero, disossato, parte magra e grassa separabili, arrosto",
+    "fr": "jambon avec jus naturels, entier, désossé, parties maigre et grasse séparables, rôti",
+    "es": "jamón con jugos naturales, entero, deshuesado, parte magra y grasa separables, asado",
+    "de": "Schinken mit natürlichen Säften, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, inteiro, sem osso, parte magra e gordura separáveis, assado"
+  },
+  "9698": {
+    "it": "prosciutto con succhi naturali, intero, disossato, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon avec jus naturels, entier, désossé, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón con jugos naturales, entero, deshuesado, parte magra y grasa separables, sin calentar",
+    "de": "Schinken mit natürlichen Säften, ganz, ohne Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto com sucos naturais, inteiro, sem osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9699": {
+    "it": "prosciutto con succhi naturali, intero, disossato, solo parte magra, arrosto",
+    "fr": "jambon avec jus naturels, entier, désossé, partie maigre seulement, rôti",
+    "es": "jamón con jugos naturales, entero, deshuesado, solo parte magra, asado",
+    "de": "Schinken mit natürlichen Säften, ganz, ohne Knochen, nur magerer Anteil, im Ofen gebraten",
+    "pt": "presunto com sucos naturais, inteiro, sem osso, apenas parte magra, assado"
+  },
+  "9700": {
+    "it": "prosciutto con succhi naturali, intero, disossato, solo parte magra, non riscaldato",
+    "fr": "jambon avec jus naturels, entier, désossé, partie maigre seulement, non réchauffé",
+    "es": "jamón con jugos naturales, entero, deshuesado, solo parte magra, sin calentar",
+    "de": "Schinken mit natürlichen Säften, ganz, ohne Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto com sucos naturais, inteiro, sem osso, apenas parte magra, não aquecido"
+  },
+  "9701": {
+    "it": "prosciutto di maiale stagionato, disossato, extra magro (circa 5% di grassi), arrosto",
+    "fr": "jambon de porc salé, désossé, extra-maigre (environ 5 % de matières grasses), rôti",
+    "es": "jamón de cerdo curado, deshuesado, extra magro (aproximadamente 5 % de grasa), asado",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, extra mager (ca. 5 % Fett), im Ofen gebraten",
+    "pt": "presunto de porco curado, sem osso, extramagro (aproximadamente 5% de gordura), assado"
+  },
+  "9702": {
+    "it": "prosciutto di maiale stagionato, disossato, arrosto",
+    "fr": "jambon de porc salé, désossé, rôti",
+    "es": "jamón de cerdo curado, deshuesado, asado",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, im Ofen gebraten",
+    "pt": "presunto de porco curado, sem osso, assado"
+  },
+  "9703": {
+    "it": "prosciutto di maiale stagionato, disossato, non riscaldato",
+    "fr": "jambon de porc salé, désossé, non réchauffé",
+    "es": "jamón de cerdo curado, deshuesado, sin calentar",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, nicht erhitzt",
+    "pt": "presunto de porco curado, sem osso, não aquecido"
+  },
+  "9704": {
+    "it": "prosciutto di maiale stagionato, disossato, extra magro (circa 5% di grassi), a basso contenuto di sodio, arrosto",
+    "fr": "jambon de porc salé, désossé, extra-maigre (environ 5 % de matières grasses), à faible teneur en sodium, rôti",
+    "es": "jamón de cerdo curado, deshuesado, extra magro (aproximadamente 5 % de grasa), bajo en sodio, asado",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, extra mager (ca. 5 % Fett), natriumarm, im Ofen gebraten",
+    "pt": "presunto de porco curado, sem osso, extramagro (aproximadamente 5% de gordura), com baixo teor de sódio, assado"
+  },
+  "9705": {
+    "it": "prosciutto di maiale stagionato, disossato, a basso contenuto di sodio, arrosto",
+    "fr": "jambon de porc salé, désossé, à faible teneur en sodium, rôti",
+    "es": "jamón de cerdo curado, deshuesado, bajo en sodio, asado",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, natriumarm, im Ofen gebraten",
+    "pt": "presunto de porco curado, sem osso, com baixo teor de sódio, assado"
+  },
+  "9706": {
+    "it": "prosciutto di maiale stagionato, disossato, normale (circa 11% di grassi), arrosto",
+    "fr": "jambon de porc salé, désossé, standard (environ 11 % de matières grasses), rôti",
+    "es": "jamón de cerdo curado, deshuesado, normal (aproximadamente 11 % de grasa), asado",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, normal (ca. 11 % Fett), im Ofen gebraten",
+    "pt": "presunto de porco curado, sem osso, tradicional (aproximadamente 11% de gordura), assado"
+  },
+  "9707": {
+    "it": "prosciutto di maiale stagionato, fetta centrale, solo parte magra, tipo tradizionale, crudo",
+    "fr": "jambon de porc salé, tranche du centre, partie maigre seulement, à la mode rustique, cru",
+    "es": "jamón de cerdo curado, loncha central, solo parte magra, estilo tradicional, crudo",
+    "de": "Schweineschinken, gepökelt, mittlere Scheibe, nur magerer Anteil, nach Landart, roh",
+    "pt": "presunto de porco curado, fatia central, apenas parte magra, estilo caipira, cru"
+  },
+  "9708": {
+    "it": "prosciutto di maiale stagionato, fetta centrale, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon de porc salé, tranche du centre, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón de cerdo curado, loncha central, parte magra y grasa separables, sin calentar",
+    "de": "Schweineschinken, gepökelt, mittlere Scheibe, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, fatia central, parte magra e gordura separáveis, não aquecido"
+  },
+  "9709": {
+    "it": "prosciutto di maiale stagionato, extra magro (circa 4% di grassi), in scatola, arrosto",
+    "fr": "jambon de porc salé, extra-maigre (environ 4 % de matières grasses), en conserve, rôti",
+    "es": "jamón de cerdo curado, extra magro (aproximadamente 4 % de grasa), en conserva, asado",
+    "de": "Schweineschinken, gepökelt, extra mager (ca. 4 % Fett), aus der Dose, im Ofen gebraten",
+    "pt": "presunto de porco curado, extramagro (aproximadamente 4% de gordura), enlatado, assado"
+  },
+  "9710": {
+    "it": "prosciutto di maiale stagionato, extra magro (circa 4% di grassi), in scatola, non riscaldato",
+    "fr": "jambon de porc salé, extra-maigre (environ 4 % de matières grasses), en conserve, non réchauffé",
+    "es": "jamón de cerdo curado, extra magro (aproximadamente 4 % de grasa), en conserva, sin calentar",
+    "de": "Schweineschinken, gepökelt, extra mager (ca. 4 % Fett), aus der Dose, nicht erhitzt",
+    "pt": "presunto de porco curado, extramagro (aproximadamente 4% de gordura), enlatado, não aquecido"
+  },
+  "9711": {
+    "it": "prosciutto di maiale stagionato, in scatola, arrosto",
+    "fr": "jambon de porc salé, en conserve, rôti",
+    "es": "jamón de cerdo curado, en conserva, asado",
+    "de": "Schweineschinken, gepökelt, aus der Dose, im Ofen gebraten",
+    "pt": "presunto de porco curado, enlatado, assado"
+  },
+  "9712": {
+    "it": "prosciutto di maiale stagionato, in scatola, non riscaldato",
+    "fr": "jambon de porc salé, en conserve, non réchauffé",
+    "es": "jamón de cerdo curado, en conserva, sin calentar",
+    "de": "Schweineschinken, gepökelt, aus der Dose, nicht erhitzt",
+    "pt": "presunto de porco curado, enlatado, não aquecido"
+  },
+  "9713": {
+    "it": "prosciutto di maiale stagionato, magro e grasso, a basso contenuto di sodio, cotto",
+    "fr": "jambon de porc salé, maigre et gras, à faible teneur en sodium, cuit",
+    "es": "jamón de cerdo curado, magro y grasa, bajo en sodio, cocido",
+    "de": "Schweineschinken, gepökelt, mager und fett, natriumarm, gegart",
+    "pt": "presunto de porco curado, magro e gordura, com baixo teor de sódio, cozido"
+  },
+  "9714": {
+    "it": "prosciutto di maiale stagionato, polpette, non riscaldato",
+    "fr": "jambon de porc salé, galettes, non réchauffé",
+    "es": "jamón de cerdo curado, tortitas, sin calentar",
+    "de": "Schweineschinken, gepökelt, Bratlinge, nicht erhitzt",
+    "pt": "presunto de porco curado, hambúrgueres, não aquecido"
+  },
+  "9715": {
+    "it": "prosciutto di maiale stagionato, normale (circa 13% di grassi), in scatola, arrosto",
+    "fr": "jambon de porc salé, standard (environ 13 % de matières grasses), en conserve, rôti",
+    "es": "jamón de cerdo curado, normal (aproximadamente 13 % de grasa), en conserva, asado",
+    "de": "Schweineschinken, gepökelt, normal (ca. 13 % Fett), aus der Dose, im Ofen gebraten",
+    "pt": "presunto de porco curado, tradicional (aproximadamente 13% de gordura), enlatado, assado"
+  },
+  "9716": {
+    "it": "prosciutto di maiale stagionato, parte della coscia, con osso, parte magra e grassa separabili, arrosto",
+    "fr": "jambon de porc salé, partie de la cuisse, avec os, parties maigre et grasse séparables, rôti",
+    "es": "jamón de cerdo curado, parte de la pierna, con hueso, parte magra y grasa separables, asado",
+    "de": "Schweineschinken, gepökelt, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "presunto de porco curado, parte da perna, com osso, parte magra e gordura separáveis, assado"
+  },
+  "9717": {
+    "it": "prosciutto di maiale stagionato, parte della coscia, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon de porc salé, partie de la cuisse, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón de cerdo curado, parte de la pierna, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schweineschinken, gepökelt, Keulenstück, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, parte da perna, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9718": {
+    "it": "prosciutto di maiale stagionato, parte della coscia, con osso, solo parte magra, arrosto",
+    "fr": "jambon de porc salé, partie de la cuisse, avec os, partie maigre seulement, rôti",
+    "es": "jamón de cerdo curado, parte de la pierna, con hueso, solo parte magra, asado",
+    "de": "Schweineschinken, gepökelt, Keulenstück, mit Knochen, nur magerer Anteil, im Ofen gebraten",
+    "pt": "presunto de porco curado, parte da perna, com osso, apenas parte magra, assado"
+  },
+  "9719": {
+    "it": "prosciutto di maiale stagionato, parte della coscia, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon de porc salé, partie de la cuisse, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón de cerdo curado, parte de la pierna, con hueso, solo parte magra, sin calentar",
+    "de": "Schweineschinken, gepökelt, Keulenstück, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto de porco curado, parte da perna, com osso, apenas parte magra, não aquecido"
+  },
+  "9720": {
+    "it": "prosciutto di maiale stagionato, disossato, solo grasso separabile",
+    "fr": "jambon de porc salé, désossé, gras séparable seulement",
+    "es": "jamón de cerdo curado, deshuesado, solo grasa separable",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, nur abtrennbares Fett",
+    "pt": "presunto de porco curado, sem osso, apenas gordura separável"
+  },
+  "9721": {
+    "it": "prosciutto di maiale stagionato, disossato, solo grasso separabile, non riscaldato",
+    "fr": "jambon de porc salé, désossé, gras séparable seulement, non réchauffé",
+    "es": "jamón de cerdo curado, deshuesado, solo grasa separable, sin calentar",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, nur abtrennbares Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, sem osso, apenas gordura separável, não aquecido"
+  },
+  "9722": {
+    "it": "prosciutto di maiale stagionato, stinco, con osso, parte magra e grassa separabili, arrosto",
+    "fr": "jambon de porc salé, jarret, avec os, parties maigre et grasse séparables, rôti",
+    "es": "jamón de cerdo curado, codillo, con hueso, parte magra y grasa separables, asado",
+    "de": "Schweineschinken, gepökelt, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "presunto de porco curado, pernil, com osso, parte magra e gordura separáveis, assado"
+  },
+  "9723": {
+    "it": "prosciutto di maiale stagionato, stinco, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon de porc salé, jarret, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón de cerdo curado, codillo, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schweineschinken, gepökelt, Haxe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, pernil, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9724": {
+    "it": "prosciutto di maiale stagionato, stinco, con osso, solo parte magra, arrosto",
+    "fr": "jambon de porc salé, jarret, avec os, partie maigre seulement, rôti",
+    "es": "jamón de cerdo curado, codillo, con hueso, solo parte magra, asado",
+    "de": "Schweineschinken, gepökelt, Haxe, mit Knochen, nur magerer Anteil, im Ofen gebraten",
+    "pt": "presunto de porco curado, pernil, com osso, apenas parte magra, assado"
+  },
+  "9725": {
+    "it": "prosciutto di maiale stagionato, stinco, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon de porc salé, jarret, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón de cerdo curado, codillo, con hueso, solo parte magra, sin calentar",
+    "de": "Schweineschinken, gepökelt, Haxe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto de porco curado, pernil, com osso, apenas parte magra, não aquecido"
+  },
+  "9726": {
+    "it": "prosciutto di maiale stagionato, fetta, con osso, parte magra e grassa separabili, cotto in padella",
+    "fr": "jambon de porc salé, tranche, avec os, parties maigre et grasse séparables, poêlé",
+    "es": "jamón de cerdo curado, loncha, con hueso, parte magra y grasa separables, a la plancha",
+    "de": "Schweineschinken, gepökelt, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, in der Pfanne gebraten",
+    "pt": "presunto de porco curado, fatia, com osso, parte magra e gordura separáveis, grelhado na frigideira"
+  },
+  "9727": {
+    "it": "prosciutto di maiale stagionato, fetta, con osso, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon de porc salé, tranche, avec os, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón de cerdo curado, loncha, con hueso, parte magra y grasa separables, sin calentar",
+    "de": "Schweineschinken, gepökelt, Scheibe, mit Knochen, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, fatia, com osso, parte magra e gordura separáveis, não aquecido"
+  },
+  "9728": {
+    "it": "prosciutto di maiale stagionato, fetta, con osso, solo parte magra, cotto in padella",
+    "fr": "jambon de porc salé, tranche, avec os, partie maigre seulement, poêlé",
+    "es": "jamón de cerdo curado, loncha, con hueso, solo parte magra, a la plancha",
+    "de": "Schweineschinken, gepökelt, Scheibe, mit Knochen, nur magerer Anteil, in der Pfanne gebraten",
+    "pt": "presunto de porco curado, fatia, com osso, apenas parte magra, grelhado na frigideira"
+  },
+  "9729": {
+    "it": "prosciutto di maiale stagionato, fetta, con osso, solo parte magra, non riscaldato",
+    "fr": "jambon de porc salé, tranche, avec os, partie maigre seulement, non réchauffé",
+    "es": "jamón de cerdo curado, loncha, con hueso, solo parte magra, sin calentar",
+    "de": "Schweineschinken, gepökelt, Scheibe, mit Knochen, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto de porco curado, fatia, com osso, apenas parte magra, não aquecido"
+  },
+  "9730": {
+    "it": "prosciutto di maiale stagionato, disossato, non riscaldato",
+    "fr": "jambon de porc salé, désossé, non réchauffé",
+    "es": "jamón de cerdo curado, deshuesado, sin calentar",
+    "de": "Schweineschinken, gepökelt, ohne Knochen, nicht erhitzt",
+    "pt": "presunto de porco curado, sem osso, não aquecido"
+  },
+  "9731": {
+    "it": "prosciutto di maiale stagionato, intero, parte magra e grassa separabili, non riscaldato",
+    "fr": "jambon de porc salé, entier, parties maigre et grasse séparables, non réchauffé",
+    "es": "jamón de cerdo curado, entero, parte magra y grasa separables, sin calentar",
+    "de": "Schweineschinken, gepökelt, ganz, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "presunto de porco curado, inteiro, parte magra e gordura separáveis, não aquecido"
+  },
+  "9732": {
+    "it": "prosciutto di maiale stagionato, intero, solo parte magra, arrosto",
+    "fr": "jambon de porc salé, entier, partie maigre seulement, rôti",
+    "es": "jamón de cerdo curado, entero, solo parte magra, asado",
+    "de": "Schweineschinken, gepökelt, ganz, nur magerer Anteil, im Ofen gebraten",
+    "pt": "presunto de porco curado, inteiro, apenas parte magra, assado"
+  },
+  "9733": {
+    "it": "prosciutto di maiale stagionato, intero, solo parte magra, non riscaldato",
+    "fr": "jambon de porc salé, entier, partie maigre seulement, non réchauffé",
+    "es": "jamón de cerdo curado, entero, solo parte magra, sin calentar",
+    "de": "Schweineschinken, gepökelt, ganz, nur magerer Anteil, nicht erhitzt",
+    "pt": "presunto de porco curado, inteiro, apenas parte magra, não aquecido"
+  },
+  "9734": {
+    "it": "prosciutto di maiale stagionato, crudo",
+    "fr": "jambon de porc salé, cru",
+    "es": "jamón de cerdo curado, crudo",
+    "de": "Schweineschinken, gepökelt, roh",
+    "pt": "presunto de porco curado, cru"
+  },
+  "9735": {
+    "it": "prosciutto di maiale stagionato, solo grasso separabile, arrosto",
+    "fr": "jambon de porc salé, gras séparable seulement, rôti",
+    "es": "jamón de cerdo curado, solo grasa separable, asado",
+    "de": "Schweineschinken, gepökelt, nur abtrennbares Fett, im Ofen gebraten",
+    "pt": "presunto de porco curado, apenas gordura separável, assado"
   }
 }
