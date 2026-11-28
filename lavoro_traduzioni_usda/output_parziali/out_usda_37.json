@@ -348,5 +348,355 @@
     "es": "Arroz blanco, con verduras y salsa de carne, grasa añadida",
     "de": "Weißer Reis, mit Gemüse und Bratensauce, zugesetztes Fett",
     "pt": "Arroz branco, com vegetais e molho de carne, gordura adicionada"
+  },
+  "10778": {
+    "it": "Riso bianco, con verdure e sugo, senza grassi aggiunti",
+    "fr": "Riz blanc, avec légumes et sauce brune, sans matières grasses ajoutées",
+    "es": "Arroz blanco, con verduras y salsa de carne, sin grasa añadida",
+    "de": "Weißer Reis, mit Gemüse und Bratensauce, ohne zugesetztes Fett",
+    "pt": "Arroz branco, com vegetais e molho de carne, sem gordura adicionada"
+  },
+  "10779": {
+    "it": "Riso bianco, con verdure e sugo, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec légumes et sauce brune, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con verduras y salsa de carne, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Gemüse und Bratensauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com vegetais e molho de carne, teor de gordura não especificado"
+  },
+  "10780": {
+    "it": "Riso bianco, con verdure, formaggio e/o salsa a base di panna, con grassi aggiunti",
+    "fr": "Riz blanc, avec légumes, fromage et/ou sauce à base de crème, avec matières grasses ajoutées",
+    "es": "Arroz blanco, con verduras, queso y/o salsa a base de crema, con grasa añadida",
+    "de": "Weißer Reis, mit Gemüse, Käse und/oder Sahnesauce, mit zugesetztem Fett",
+    "pt": "Arroz branco, com vegetais, queijo e/ou molho à base de creme, com gordura adicionada"
+  },
+  "10781": {
+    "it": "Riso bianco, con verdure, formaggio e/o salsa a base di panna, senza grassi aggiunti",
+    "fr": "Riz blanc, avec légumes, fromage et/ou sauce à base de crème, sans matières grasses ajoutées",
+    "es": "Arroz blanco, con verduras, queso y/o salsa a base de crema, sin grasa añadida",
+    "de": "Weißer Reis, mit Gemüse, Käse und/oder Sahnesauce, ohne zugesetztes Fett",
+    "pt": "Arroz branco, com vegetais, queijo e/ou molho à base de creme, sem gordura adicionada"
+  },
+  "10782": {
+    "it": "Riso bianco, con verdure, formaggio e/o salsa a base di panna, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec légumes, fromage et/ou sauce à base de crème, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con verduras, queso y/o salsa a base de crema, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Gemüse, Käse und/oder Sahnesauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com vegetais, queijo e/ou molho à base de creme, teor de gordura não especificado"
+  },
+  "10783": {
+    "it": "Riso bianco, con verdure e salsa a base di soia, con grassi aggiunti",
+    "fr": "Riz blanc, avec légumes et sauce à base de soja, avec matières grasses ajoutées",
+    "es": "Arroz blanco, con verduras y salsa a base de soja, con grasa añadida",
+    "de": "Weißer Reis, mit Gemüse und Sojasauce, mit zugesetztem Fett",
+    "pt": "Arroz branco, com vegetais e molho à base de soja, com gordura adicionada"
+  },
+  "10784": {
+    "it": "Riso bianco, con verdure e salsa a base di soia, senza grassi aggiunti",
+    "fr": "Riz blanc, avec légumes et sauce à base de soja, sans matières grasses ajoutées",
+    "es": "Arroz blanco, con verduras y salsa a base de soja, sin grasa añadida",
+    "de": "Weißer Reis, mit Gemüse und Sojasauce, ohne zugesetztes Fett",
+    "pt": "Arroz branco, com vegetais e molho à base de soja, sem gordura adicionada"
+  },
+  "10785": {
+    "it": "Riso bianco, con verdure e salsa a base di soia, contenuto di grassi non specificato",
+    "fr": "Riz blanc, avec légumes et sauce à base de soja, teneur en matières grasses non précisée",
+    "es": "Arroz blanco, con verduras y salsa a base de soja, contenido de grasa no especificado",
+    "de": "Weißer Reis, mit Gemüse und Sojasauce, Fettgehalt nicht angegeben",
+    "pt": "Arroz branco, com vegetais e molho à base de soja, teor de gordura não especificado"
+  },
+  "10786": {
+    "it": "Riso selvatico, 100%, cotto, con grassi aggiunti",
+    "fr": "Riz sauvage, 100 %, cuit, avec matières grasses ajoutées",
+    "es": "Arroz salvaje, 100 %, cocido, con grasa añadida",
+    "de": "Wildreis, 100 %, gekocht, mit zugesetztem Fett",
+    "pt": "Arroz selvagem, 100%, cozido, com gordura adicionada"
+  },
+  "10787": {
+    "it": "Riso selvatico, 100%, cotto, senza grassi aggiunti",
+    "fr": "Riz sauvage, 100 %, cuit, sans matières grasses ajoutées",
+    "es": "Arroz salvaje, 100 %, cocido, sin grasa añadida",
+    "de": "Wildreis, 100 %, gekocht, ohne zugesetztes Fett",
+    "pt": "Arroz selvagem, 100%, cozido, sem gordura adicionada"
+  },
+  "10788": {
+    "it": "Riso selvatico, 100%, cotto, contenuto di grassi non specificato",
+    "fr": "Riz sauvage, 100 %, cuit, teneur en matières grasses non précisée",
+    "es": "Arroz salvaje, 100 %, cocido, contenido de grasa no especificado",
+    "de": "Wildreis, 100 %, gekocht, Fettgehalt nicht angegeben",
+    "pt": "Arroz selvagem, 100%, cozido, teor de gordura não especificado"
+  },
+  "10789": {
+    "it": "RICE-A-RONI, gusto pollo, non preparato",
+    "fr": "RICE-A-RONI, saveur poulet, non préparé",
+    "es": "RICE-A-RONI, sabor a pollo, sin preparar",
+    "de": "RICE-A-RONI, Hähnchengeschmack, unzubereitet",
+    "pt": "RICE-A-RONI, sabor frango, não preparado"
+  },
+  "10790": {
+    "it": "Torta salata di platano maturo con carne, stile portoricano",
+    "fr": "Tourte à la banane plantain mûre et à la viande, à la portoricaine",
+    "es": "Pastel de plátano maduro con carne, al estilo puertorriqueño",
+    "de": "Pastete mit reifer Kochbanane und Fleisch, puertoricanische Art",
+    "pt": "Torta salgada de banana-da-terra madura com carne, ao estilo porto-riquenho"
+  },
+  "10791": {
+    "it": "Panino con roast beef su pane integrale",
+    "fr": "Sandwich au rosbif sur pain de blé",
+    "es": "Sándwich de rosbif en pan de trigo",
+    "de": "Roastbeef-Sandwich auf Weizenbrot",
+    "pt": "Sanduíche de rosbife no pão de trigo"
+  },
+  "10792": {
+    "it": "Panino con roast beef su pane integrale, con formaggio",
+    "fr": "Sandwich au rosbif sur pain de blé, avec fromage",
+    "es": "Sándwich de rosbif en pan de trigo, con queso",
+    "de": "Roastbeef-Sandwich auf Weizenbrot, mit Käse",
+    "pt": "Sanduíche de rosbife no pão de trigo, com queijo"
+  },
+  "10793": {
+    "it": "Panino con roast beef su pane bianco",
+    "fr": "Sandwich au rosbif sur pain blanc",
+    "es": "Sándwich de rosbif en pan blanco",
+    "de": "Roastbeef-Sandwich auf Weißbrot",
+    "pt": "Sanduíche de rosbife no pão branco"
+  },
+  "10794": {
+    "it": "Panino con roast beef su pane bianco, con formaggio",
+    "fr": "Sandwich au rosbif sur pain blanc, avec fromage",
+    "es": "Sándwich de rosbif en pan blanco, con queso",
+    "de": "Roastbeef-Sandwich auf Weißbrot, mit Käse",
+    "pt": "Sanduíche de rosbife no pão branco, com queijo"
+  },
+  "10795": {
+    "it": "Crema spalmabile di roast beef",
+    "fr": "Tartinade de rosbif",
+    "es": "Pasta para untar de rosbif",
+    "de": "Roastbeef-Aufstrich",
+    "pt": "Pasta de rosbife para passar no pão"
+  },
+  "10796": {
+    "it": "Roast beef, tipo gastronomia, preconfezionato, a fette",
+    "fr": "Rosbif, style charcuterie, préemballé, en tranches",
+    "es": "Rosbif, estilo charcutería, preenvasado, en lonchas",
+    "de": "Roastbeef, Feinkostart, vorverpackt, in Scheiben",
+    "pt": "Rosbife, estilo deli, pré-embalado, fatiado"
+  },
+  "10797": {
+    "it": "Rob Roy",
+    "fr": "Rob Roy",
+    "es": "Rob Roy",
+    "de": "Rob Roy",
+    "pt": "Rob Roy"
+  },
+  "10798": {
+    "it": "Involtino con carne e/o gamberi, verdure e carta di riso, non fritto",
+    "fr": "Rouleau avec viande et/ou crevettes, légumes et feuille de riz, non frit",
+    "es": "Rollito con carne y/o camarones, verduras y papel de arroz, sin freír",
+    "de": "Rolle mit Fleisch und/oder Garnelen, Gemüse und Reispapier, nicht frittiert",
+    "pt": "Rolinho com carne e/ou camarão, vegetais e papel de arroz, não frito"
+  },
+  "10799": {
+    "it": "Panino, alla crusca, tipo di crusca non specificato",
+    "fr": "Petit pain au son, type de son non précisé",
+    "es": "Panecillo de salvado, tipo de salvado no especificado",
+    "de": "Kleiebrötchen, Kleieart nicht angegeben",
+    "pt": "Pãozinho de farelo, tipo de farelo não especificado"
+  },
+  "10800": {
+    "it": "Panino al formaggio",
+    "fr": "Petit pain au fromage",
+    "es": "Panecillo de queso",
+    "de": "Käsebrötchen",
+    "pt": "Pãozinho de queijo"
+  },
+  "10801": {
+    "it": "Panino dietetico",
+    "fr": "Petit pain diététique",
+    "es": "Panecillo dietético",
+    "de": "Diätbrötchen",
+    "pt": "Pãozinho dietético"
+  },
+  "10802": {
+    "it": "Panino al pane all'uovo",
+    "fr": "Petit pain au pain aux œufs",
+    "es": "Panecillo de pan de huevo",
+    "de": "Eierbrötchen",
+    "pt": "Pãozinho de pão de ovos"
+  },
+  "10803": {
+    "it": "Panino francese o viennese",
+    "fr": "Petit pain français ou viennois",
+    "es": "Panecillo francés o vienés",
+    "de": "Französisches oder Wiener Brötchen",
+    "pt": "Pãozinho francês ou vienense"
+  },
+  "10804": {
+    "it": "Panino all'aglio",
+    "fr": "Petit pain à l'ail",
+    "es": "Panecillo de ajo",
+    "de": "Knoblauchbrötchen",
+    "pt": "Pãozinho de alho"
+  },
+  "10805": {
+    "it": "Panino senza glutine",
+    "fr": "Petit pain sans gluten",
+    "es": "Panecillo sin gluten",
+    "de": "Glutenfreies Brötchen",
+    "pt": "Pãozinho sem glúten"
+  },
+  "10806": {
+    "it": "Panino duro, farina principale non specificata",
+    "fr": "Petit pain dur, farine principale non précisée",
+    "es": "Panecillo duro, harina principal no especificada",
+    "de": "Hartes Brötchen, Hauptmehlsorte nicht angegeben",
+    "pt": "Pãozinho duro, farinha principal não especificada"
+  },
+  "10807": {
+    "it": "Panino messicano, bolillo",
+    "fr": "Petit pain mexicain, bolillo",
+    "es": "Panecillo mexicano, bolillo",
+    "de": "Mexikanisches Brötchen, Bolillo",
+    "pt": "Pão mexicano, bolillo"
+  },
+  "10808": {
+    "it": "Panino multicereali",
+    "fr": "Petit pain mult céréales",
+    "es": "Panecillo multicereales",
+    "de": "Mehrkornbrötchen",
+    "pt": "Pãozinho multigrãos"
+  },
+  "10809": {
+    "it": "Panino multicereali, per hamburger",
+    "fr": "Petit pain mult céréales, pour hamburger",
+    "es": "Panecillo multicereales, para hamburguesa",
+    "de": "Mehrkorn-Hamburgerbrötchen",
+    "pt": "Pãozinho multigrãos para hambúrguer"
+  },
+  "10810": {
+    "it": "Panino multicereali, per hot dog",
+    "fr": "Petit pain mult céréales, pour hot-dog",
+    "es": "Panecillo multicereales, para perrito caliente",
+    "de": "Mehrkorn-Hotdog-Brötchen",
+    "pt": "Pãozinho multigrãos para cachorro-quente"
+  },
+  "10811": {
+    "it": "Panino, farina principale non specificata",
+    "fr": "Petit pain, farine principale non précisée",
+    "es": "Panecillo, harina principal no especificada",
+    "de": "Brötchen, Hauptmehlsorte nicht angegeben",
+    "pt": "Pãozinho, farinha principal não especificada"
+  },
+  "10812": {
+    "it": "Panino all'avena",
+    "fr": "Petit pain à l'avoine",
+    "es": "Panecillo de avena",
+    "de": "Haferbrötchen",
+    "pt": "Pãozinho de aveia"
+  },
+  "10813": {
+    "it": "Panino pumpernickel",
+    "fr": "Petit pain pumpernickel",
+    "es": "Panecillo pumpernickel",
+    "de": "Pumpernickelbrötchen",
+    "pt": "Pãozinho pumpernickel"
+  },
+  "10814": {
+    "it": "Panino di segale",
+    "fr": "Petit pain de seigle",
+    "es": "Panecillo de centeno",
+    "de": "Roggenbrötchen",
+    "pt": "Pãozinho de centeio"
+  },
+  "10815": {
+    "it": "Panino a lievitazione naturale",
+    "fr": "Petit pain au levain",
+    "es": "Panecillo de masa madre",
+    "de": "Sauerteigbrötchen",
+    "pt": "Pãozinho de fermentação natural"
+  },
+  "10816": {
+    "it": "Panino dolce, girella alla cannella, glassato",
+    "fr": "Petit pain sucré, roulé à la cannelle, glacé",
+    "es": "Panecillo dulce, rollo de canela, glaseado",
+    "de": "Süßes Brötchen, Zimtschnecke, glasiert",
+    "pt": "Pão doce, rolinho de canela, com cobertura"
+  },
+  "10817": {
+    "it": "Panino dolce, girella alla cannella, senza glassa",
+    "fr": "Petit pain sucré, roulé à la cannelle, sans glaçage",
+    "es": "Panecillo dulce, rollo de canela, sin glaseado",
+    "de": "Süßes Brötchen, Zimtschnecke, ohne Glasur",
+    "pt": "Pão doce, rolinho de canela, sem cobertura"
+  },
+  "10818": {
+    "it": "Panino dolce, glassato",
+    "fr": "Petit pain sucré, glacé",
+    "es": "Panecillo dulce, glaseado",
+    "de": "Süßes Brötchen, glasiert",
+    "pt": "Pão doce, com cobertura"
+  },
+  "10819": {
+    "it": "Panino dolce, senza glassa",
+    "fr": "Petit pain sucré, sans glaçage",
+    "es": "Panecillo dulce, sin glaseado",
+    "de": "Süßes Brötchen, ohne Glasur",
+    "pt": "Pão doce, sem cobertura"
+  },
+  "10820": {
+    "it": "Panino dolce, con frutta, glassato",
+    "fr": "Petit pain sucré, aux fruits, glacé",
+    "es": "Panecillo dulce, con fruta, glaseado",
+    "de": "Süßes Brötchen, mit Früchten, glasiert",
+    "pt": "Pão doce, com frutas, com cobertura"
+  },
+  "10821": {
+    "it": "Panino dolce, con frutta, glassato, dietetico",
+    "fr": "Petit pain sucré, aux fruits, glacé, diététique",
+    "es": "Panecillo dulce, con fruta, glaseado, dietético",
+    "de": "Süßes Brötchen, mit Früchten, glasiert, Diätvariante",
+    "pt": "Pão doce, com frutas, com cobertura, dietético"
+  },
+  "10822": {
+    "it": "Panino di frumento o frumento spezzato",
+    "fr": "Petit pain de blé ou de blé concassé",
+    "es": "Panecillo de trigo o trigo partido",
+    "de": "Weizen- oder Schrotbrötchen",
+    "pt": "Pãozinho de trigo ou trigo quebrado"
+  },
+  "10823": {
+    "it": "Panino di frumento o frumento spezzato, per hamburger",
+    "fr": "Petit pain de blé ou de blé concassé, pour hamburger",
+    "es": "Panecillo de trigo o trigo partido, para hamburguesa",
+    "de": "Weizen- oder Schrot-Hamburgerbrötchen",
+    "pt": "Pãozinho de trigo ou trigo quebrado para hambúrguer"
+  },
+  "10824": {
+    "it": "Panino di frumento o frumento spezzato, per hot dog",
+    "fr": "Petit pain de blé ou de blé concassé, pour hot-dog",
+    "es": "Panecillo de trigo o trigo partido, para perrito caliente",
+    "de": "Weizen- oder Schrot-Hotdog-Brötchen",
+    "pt": "Pãozinho de trigo ou trigo quebrado para cachorro-quente"
+  },
+  "10825": {
+    "it": "Panino bianco, per hamburger",
+    "fr": "Petit pain blanc, pour hamburger",
+    "es": "Panecillo blanco, para hamburguesa",
+    "de": "Weißes Hamburgerbrötchen",
+    "pt": "Pãozinho branco para hambúrguer"
+  },
+  "10826": {
+    "it": "Panino bianco, duro",
+    "fr": "Petit pain blanc, dur",
+    "es": "Panecillo blanco, duro",
+    "de": "Weißes, hartes Brötchen",
+    "pt": "Pãozinho branco, duro"
+  },
+  "10827": {
+    "it": "Panino bianco, tipo hoagie o submarine",
+    "fr": "Petit pain blanc, type hoagie ou submarine",
+    "es": "Panecillo blanco, tipo hoagie o submarine",
+    "de": "Weißes Brötchen, Hoagie- oder Submarine-Art",
+    "pt": "Pão branco, tipo hoagie ou submarine"
   }
 }
