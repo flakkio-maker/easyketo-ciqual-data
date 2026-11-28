@@ -306,5 +306,215 @@
     "es": "Mezcla en polvo para bebida nutricional alta en proteínas (Slim Fast)",
     "de": "Proteinreiches Nährstoffpulver zum Anrühren (Slim Fast)",
     "pt": "Mistura em pó para bebida nutricional rica em proteínas (Slim Fast)"
+  },
+  "8388": {
+    "it": "Preparato nutrizionale in polvere ad alto contenuto proteico, tipo non specificato",
+    "fr": "Mélange nutritionnel en poudre riche en protéines, type non précisé",
+    "es": "Mezcla nutricional en polvo rica en proteínas, tipo no especificado",
+    "de": "Proteinreiches Nährstoffpulver, Art nicht angegeben",
+    "pt": "Mistura nutricional em pó rica em proteínas, tipo não especificado"
+  },
+  "8389": {
+    "it": "Preparato nutrizionale in polvere, leggero (Muscle Milk)",
+    "fr": "Mélange nutritionnel en poudre, léger (Muscle Milk)",
+    "es": "Mezcla nutricional en polvo, ligera (Muscle Milk)",
+    "de": "Leichtes Nährstoffpulver (Muscle Milk)",
+    "pt": "Mistura nutricional em pó, leve (Muscle Milk)"
+  },
+  "8390": {
+    "it": "Preparato nutrizionale in polvere, tipo non specificato",
+    "fr": "Mélange nutritionnel en poudre, type non précisé",
+    "es": "Mezcla nutricional en polvo, tipo no especificado",
+    "de": "Nährstoffpulver, Art nicht angegeben",
+    "pt": "Mistura nutricional em pó, tipo não especificado"
+  },
+  "8391": {
+    "it": "Preparato proteico nutrizionale in polvere, leggero, tipo non specificato",
+    "fr": "Mélange nutritionnel protéiné en poudre, léger, type non précisé",
+    "es": "Mezcla nutricional proteica en polvo, ligera, tipo no especificado",
+    "de": "Leichtes Protein-Nährstoffpulver, Art nicht angegeben",
+    "pt": "Mistura nutricional proteica em pó, leve, tipo não especificado"
+  },
+  "8392": {
+    "it": "Preparato proteico nutrizionale in polvere, tipo non specificato",
+    "fr": "Mélange nutritionnel protéiné en poudre, type non précisé",
+    "es": "Mezcla nutricional proteica en polvo, tipo no especificado",
+    "de": "Protein-Nährstoffpulver, Art nicht angegeben",
+    "pt": "Mistura nutricional proteica em pó, tipo não especificado"
+  },
+  "8393": {
+    "it": "Preparato proteico nutrizionale in polvere a base di soia, tipo non specificato",
+    "fr": "Mélange nutritionnel protéiné en poudre à base de soja, type non précisé",
+    "es": "Mezcla nutricional proteica en polvo a base de soja, tipo no especificado",
+    "de": "Protein-Nährstoffpulver auf Sojabasis, Art nicht angegeben",
+    "pt": "Mistura nutricional proteica em pó à base de soja, tipo não especificado"
+  },
+  "8394": {
+    "it": "Preparato nutrizionale in polvere senza zucchero (Carnation Instant Breakfast)",
+    "fr": "Mélange nutritionnel en poudre sans sucre (Carnation Instant Breakfast)",
+    "es": "Mezcla nutricional en polvo sin azúcar (Carnation Instant Breakfast)",
+    "de": "Zuckerfreies Nährstoffpulver (Carnation Instant Breakfast)",
+    "pt": "Mistura nutricional em pó sem açúcar (Carnation Instant Breakfast)"
+  },
+  "8395": {
+    "it": "Preparato nutrizionale in polvere senza zucchero (Slim Fast)",
+    "fr": "Mélange nutritionnel en poudre sans sucre (Slim Fast)",
+    "es": "Mezcla nutricional en polvo sin azúcar (Slim Fast)",
+    "de": "Zuckerfreies Nährstoffpulver (Slim Fast)",
+    "pt": "Mistura nutricional em pó sem açúcar (Slim Fast)"
+  },
+  "8396": {
+    "it": "Preparato nutrizionale in polvere a base di proteine del siero del latte, tipo non specificato",
+    "fr": "Mélange nutritionnel en poudre à base de protéines de lactosérum, type non précisé",
+    "es": "Mezcla nutricional en polvo a base de proteína de suero de leche, tipo no especificado",
+    "de": "Nährstoffpulver auf Molkenproteinbasis, Art nicht angegeben",
+    "pt": "Mistura nutricional em pó à base de proteína do soro do leite, tipo não especificado"
+  },
+  "8397": {
+    "it": "Integratore nutrizionale liquido per persone con diabete",
+    "fr": "Complément nutritionnel liquide pour les personnes diabétiques",
+    "es": "Suplemento nutricional líquido para personas con diabetes",
+    "de": "Flüssige Nahrungsergänzung für Menschen mit Diabetes",
+    "pt": "Suplemento nutricional líquido para pessoas com diabetes"
+  },
+  "8398": {
+    "it": "Frutta a guscio, farina di ghiande, intera (con tutti i grassi)",
+    "fr": "Fruits à coque, farine de glands, entière (teneur complète en matières grasses)",
+    "es": "Frutos secos, harina de bellota, con toda su grasa",
+    "de": "Nüsse, Eichelmehl, vollfetthaltig",
+    "pt": "Frutas oleaginosas, farinha de bolota, integral (com teor total de gordura)"
+  },
+  "8399": {
+    "it": "Frutta a guscio, ghiande, secche",
+    "fr": "Fruits à coque, glands, séchés",
+    "es": "Frutos secos, bellotas, secas",
+    "de": "Nüsse, Eicheln, getrocknet",
+    "pt": "Frutas oleaginosas, bolotas, secas"
+  },
+  "8400": {
+    "it": "Frutta a guscio, ghiande, crude",
+    "fr": "Fruits à coque, glands, crus",
+    "es": "Frutos secos, bellotas, crudas",
+    "de": "Nüsse, Eicheln, roh",
+    "pt": "Frutas oleaginosas, bolotas, cruas"
+  },
+  "8401": {
+    "it": "Frutta a guscio, crema di mandorle semplice, con sale aggiunto",
+    "fr": "Fruits à coque, purée d'amandes nature, avec sel ajouté",
+    "es": "Frutos secos, crema de almendras natural, con sal añadida",
+    "de": "Nüsse, Mandelmus, natur, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, pasta de amêndoas simples, com adição de sal"
+  },
+  "8402": {
+    "it": "Frutta a guscio, crema di mandorle semplice, senza sale aggiunto",
+    "fr": "Fruits à coque, purée d'amandes nature, sans sel ajouté",
+    "es": "Frutos secos, crema de almendras natural, sin sal añadida",
+    "de": "Nüsse, Mandelmus, natur, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, pasta de amêndoas simples, sem adição de sal"
+  },
+  "8403": {
+    "it": "Frutta a guscio, pasta di mandorle",
+    "fr": "Fruits à coque, pâte d'amandes",
+    "es": "Frutos secos, pasta de almendras",
+    "de": "Nüsse, Mandelmasse",
+    "pt": "Frutas oleaginosas, pasta de amêndoas"
+  },
+  "8404": {
+    "it": "Frutta a guscio, mandorle",
+    "fr": "Fruits à coque, amandes",
+    "es": "Frutos secos, almendras",
+    "de": "Nüsse, Mandeln",
+    "pt": "Frutas oleaginosas, amêndoas"
+  },
+  "8405": {
+    "it": "Frutta a guscio, mandorle, sbollentate e pelate",
+    "fr": "Fruits à coque, amandes, blanchies et pelées",
+    "es": "Frutos secos, almendras, escaldadas y peladas",
+    "de": "Nüsse, Mandeln, blanchiert und geschält",
+    "pt": "Frutas oleaginosas, amêndoas, escaldadas e sem pele"
+  },
+  "8406": {
+    "it": "Frutta a guscio, mandorle, tostate a secco, con sale aggiunto",
+    "fr": "Fruits à coque, amandes, grillées à sec, avec sel ajouté",
+    "es": "Frutos secos, almendras, tostadas en seco, con sal añadida",
+    "de": "Nüsse, Mandeln, trocken geröstet, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, amêndoas, torradas a seco, com adição de sal"
+  },
+  "8407": {
+    "it": "Frutta a guscio, mandorle, tostate a secco, senza sale aggiunto",
+    "fr": "Fruits à coque, amandes, grillées à sec, sans sel ajouté",
+    "es": "Frutos secos, almendras, tostadas en seco, sin sal añadida",
+    "de": "Nüsse, Mandeln, trocken geröstet, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, amêndoas, torradas a seco, sem adição de sal"
+  },
+  "8408": {
+    "it": "Frutta a guscio, mandorle, tostate al miele, non sbollentate",
+    "fr": "Fruits à coque, amandes, grillées au miel, non blanchies",
+    "es": "Frutos secos, almendras, tostadas con miel, sin escaldar",
+    "de": "Nüsse, Mandeln, honiggeröstet, nicht blanchiert",
+    "pt": "Frutas oleaginosas, amêndoas, torradas com mel, não escaldadas"
+  },
+  "8409": {
+    "it": "Frutta a guscio, mandorle, tostate in olio, leggermente salate",
+    "fr": "Fruits à coque, amandes, grillées à l'huile, légèrement salées",
+    "es": "Frutos secos, almendras, tostadas en aceite, ligeramente saladas",
+    "de": "Nüsse, Mandeln, in Öl geröstet, leicht gesalzen",
+    "pt": "Frutas oleaginosas, amêndoas, torradas em óleo, levemente salgadas"
+  },
+  "8410": {
+    "it": "Frutta a guscio, mandorle, tostate in olio, con sale aggiunto",
+    "fr": "Fruits à coque, amandes, grillées à l'huile, avec sel ajouté",
+    "es": "Frutos secos, almendras, tostadas en aceite, con sal añadida",
+    "de": "Nüsse, Mandeln, in Öl geröstet, mit zugesetztem Salz",
+    "pt": "Frutas oleaginosas, amêndoas, torradas em óleo, com adição de sal"
+  },
+  "8411": {
+    "it": "Frutta a guscio, mandorle, tostate in olio, con sale aggiunto, aroma affumicato",
+    "fr": "Fruits à coque, amandes, grillées à l'huile, avec sel ajouté, arôme fumé",
+    "es": "Frutos secos, almendras, tostadas en aceite, con sal añadida, sabor ahumado",
+    "de": "Nüsse, Mandeln, in Öl geröstet, mit zugesetztem Salz, Raucharoma",
+    "pt": "Frutas oleaginosas, amêndoas, torradas em óleo, com adição de sal, sabor defumado"
+  },
+  "8412": {
+    "it": "Frutta a guscio, mandorle, tostate in olio, senza sale aggiunto",
+    "fr": "Fruits à coque, amandes, grillées à l'huile, sans sel ajouté",
+    "es": "Frutos secos, almendras, tostadas en aceite, sin sal añadida",
+    "de": "Nüsse, Mandeln, in Öl geröstet, ohne zugesetztes Salz",
+    "pt": "Frutas oleaginosas, amêndoas, torradas em óleo, sem adição de sal"
+  },
+  "8413": {
+    "it": "Frutta a guscio, mandorle intere, crude",
+    "fr": "Fruits à coque, amandes entières, crues",
+    "es": "Frutos secos, almendras enteras, crudas",
+    "de": "Nüsse, Mandeln, ganz, roh",
+    "pt": "Frutas oleaginosas, amêndoas inteiras, cruas"
+  },
+  "8414": {
+    "it": "Frutta a guscio, faggiole, secche",
+    "fr": "Fruits à coque, faînes, séchées",
+    "es": "Frutos secos, hayucos, secos",
+    "de": "Nüsse, Bucheckern, getrocknet",
+    "pt": "Frutas oleaginosas, faias, secas"
+  },
+  "8415": {
+    "it": "Frutta a guscio, noci del Brasile, secche, non sbollentate",
+    "fr": "Fruits à coque, noix du Brésil, séchées, non blanchies",
+    "es": "Frutos secos, nueces de Brasil, secas, sin escaldar",
+    "de": "Nüsse, Paranüsse, getrocknet, nicht blanchiert",
+    "pt": "Frutas oleaginosas, castanhas-do-pará, secas, não escaldadas"
+  },
+  "8416": {
+    "it": "Frutta a guscio, noci del Brasile, crude",
+    "fr": "Fruits à coque, noix du Brésil, crues",
+    "es": "Frutos secos, nueces de Brasil, crudas",
+    "de": "Nüsse, Paranüsse, roh",
+    "pt": "Frutas oleaginosas, castanhas-do-pará, cruas"
+  },
+  "8417": {
+    "it": "Frutta a guscio, noci butternut, secche",
+    "fr": "Fruits à coque, noix cendrés, séchées",
+    "es": "Frutos secos, nueces butternut, secas",
+    "de": "Nüsse, Butternüsse, getrocknet",
+    "pt": "Frutas oleaginosas, nozes butternut, secas"
   }
 }
