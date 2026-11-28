@@ -1776,5 +1776,313 @@
     "es": "Aceite de semillas de té",
     "de": "Teesamenöl",
     "pt": "Óleo de sementes de chá"
+  },
+  "8598": {
+    "it": "Olio di semi di pomodoro",
+    "fr": "Huile de graines de tomate",
+    "es": "Aceite de semilla de tomate",
+    "de": "Tomatensamenöl",
+    "pt": "Óleo de sementes de tomate"
+  },
+  "8599": {
+    "it": "Olio di burro di ucuhuba",
+    "fr": "Huile de beurre d'ucuhuba",
+    "es": "Aceite de manteca de ucuhuba",
+    "de": "Ucuhubabutteröl",
+    "pt": "Óleo de manteiga de ucuhuba"
+  },
+  "8600": {
+    "it": "Olio vegetale, Natreon di colza, alta stabilità, non trans, ad alto contenuto di acido oleico (70%)",
+    "fr": "Huile végétale, colza Natreon, haute stabilité, sans acides gras trans, à haute teneur en acide oléique (70 %)",
+    "es": "Aceite vegetal, canola Natreon, alta estabilidad, sin grasas trans, alto en ácido oleico (70 %)",
+    "de": "Pflanzenöl, Natreon-Rapsöl, hohe Stabilität, ohne Transfette, high-oleic (70 %)",
+    "pt": "Óleo vegetal, canola Natreon, alta estabilidade, sem gorduras trans, com alto teor de ácido oleico (70%)"
+  },
+  "8601": {
+    "it": "Olio vegetale, di soia, raffinato",
+    "fr": "Huile végétale, soja, raffinée",
+    "es": "Aceite vegetal, de soja, refinado",
+    "de": "Pflanzenöl, Sojaöl, raffiniert",
+    "pt": "Óleo vegetal, de soja, refinado"
+  },
+  "8602": {
+    "it": "Olio di noci",
+    "fr": "Huile de noix",
+    "es": "Aceite de nuez",
+    "de": "Walnussöl",
+    "pt": "Óleo de noz"
+  },
+  "8603": {
+    "it": "Olio di tricheco (nativo dell'Alaska)",
+    "fr": "Huile de morse (autochtone d'Alaska)",
+    "es": "Aceite de morsa (nativo de Alaska)",
+    "de": "Walrossöl (Alaska Native)",
+    "pt": "Óleo de morsa (nativo do Alasca)"
+  },
+  "8604": {
+    "it": "Olio di balena, balena della Groenlandia (nativo dell'Alaska)",
+    "fr": "Huile de baleine, baleine boréale (autochtone d'Alaska)",
+    "es": "Aceite de ballena, ballena boreal (nativo de Alaska)",
+    "de": "Walöl, Grönlandwal (Alaska Native)",
+    "pt": "Óleo de baleia, baleia-da-groenlândia (nativo do Alasca)"
+  },
+  "8605": {
+    "it": "Olio di germe di grano",
+    "fr": "Huile de germe de blé",
+    "es": "Aceite de germen de trigo",
+    "de": "Weizenkeimöl",
+    "pt": "Óleo de gérmen de trigo"
+  },
+  "8606": {
+    "it": "Okara",
+    "fr": "Okara",
+    "es": "Okara",
+    "de": "Okara",
+    "pt": "Okara"
+  },
+  "8607": {
+    "it": "Gombo, cotto, bollito, sgocciolato, con sale",
+    "fr": "Gombo, cuit, bouilli, égoutté, avec sel",
+    "es": "Quimbombó, cocido, hervido, escurrido, con sal",
+    "de": "Okra, gekocht, gekocht, abgetropft, mit Salz",
+    "pt": "Quiabo, cozido em água, escorrido, com sal"
+  },
+  "8608": {
+    "it": "Gombo, cotto, bollito, sgocciolato, senza sale",
+    "fr": "Gombo, cuit, bouilli, égoutté, sans sel",
+    "es": "Quimbombó, cocido, hervido, escurrido, sin sal",
+    "de": "Okra, gekocht, gekocht, abgetropft, ohne Salz",
+    "pt": "Quiabo, cozido em água, escorrido, sem sal"
+  },
+  "8609": {
+    "it": "Gombo fresco, cotto, con grassi aggiunti",
+    "fr": "Gombo frais, cuit, avec matières grasses ajoutées",
+    "es": "Quimbombó fresco, cocido, con grasa añadida",
+    "de": "Frische Okra, gekocht, mit zugesetztem Fett",
+    "pt": "Quiabo fresco, cozido, com gordura adicionada"
+  },
+  "8610": {
+    "it": "Gombo fresco, cotto, senza grassi aggiunti",
+    "fr": "Gombo frais, cuit, sans matières grasses ajoutées",
+    "es": "Quimbombó fresco, cocido, sin grasa añadida",
+    "de": "Frische Okra, gekocht, ohne zugesetztes Fett",
+    "pt": "Quiabo fresco, cozido, sem gordura adicionada"
+  },
+  "8611": {
+    "it": "Gombo surgelato, cotto, bollito, sgocciolato, con sale",
+    "fr": "Gombo surgelé, cuit, bouilli, égoutté, avec sel",
+    "es": "Quimbombó congelado, cocido, hervido, escurrido, con sal",
+    "de": "Tiefgekühlte Okra, gekocht, gekocht, abgetropft, mit Salz",
+    "pt": "Quiabo congelado, cozido em água, escorrido, com sal"
+  },
+  "8612": {
+    "it": "Gombo surgelato, cotto, bollito, sgocciolato, senza sale",
+    "fr": "Gombo surgelé, cuit, bouilli, égoutté, sans sel",
+    "es": "Quimbombó congelado, cocido, hervido, escurrido, sin sal",
+    "de": "Tiefgekühlte Okra, gekocht, gekocht, abgetropft, ohne Salz",
+    "pt": "Quiabo congelado, cozido em água, escorrido, sem sal"
+  },
+  "8613": {
+    "it": "Gombo surgelato, cotto, con grassi aggiunti",
+    "fr": "Gombo surgelé, cuit, avec matières grasses ajoutées",
+    "es": "Quimbombó congelado, cocido, con grasa añadida",
+    "de": "Tiefgekühlte Okra, gekocht, mit zugesetztem Fett",
+    "pt": "Quiabo congelado, cozido, com gordura adicionada"
+  },
+  "8614": {
+    "it": "Gombo surgelato, cotto, senza grassi aggiunti",
+    "fr": "Gombo surgelé, cuit, sans matières grasses ajoutées",
+    "es": "Quimbombó congelado, cocido, sin grasa añadida",
+    "de": "Tiefgekühlte Okra, gekocht, ohne zugesetztes Fett",
+    "pt": "Quiabo congelado, cozido, sem gordura adicionada"
+  },
+  "8615": {
+    "it": "Gombo surgelato, non preparato",
+    "fr": "Gombo surgelé, non préparé",
+    "es": "Quimbombó congelado, sin preparar",
+    "de": "Tiefgekühlte Okra, unzubereitet",
+    "pt": "Quiabo congelado, não preparado"
+  },
+  "8616": {
+    "it": "Gombo, forma non specificata, cotto",
+    "fr": "Gombo, forme non précisée, cuit",
+    "es": "Quimbombó, forma no especificada, cocido",
+    "de": "Okra, Form nicht angegeben, gekocht",
+    "pt": "Quiabo, forma não especificada, cozido"
+  },
+  "8617": {
+    "it": "Gombo, in salamoia",
+    "fr": "Gombo, mariné",
+    "es": "Quimbombó, encurtido",
+    "de": "Okra, eingelegt",
+    "pt": "Quiabo, em conserva"
+  },
+  "8618": {
+    "it": "Gombo, crudo",
+    "fr": "Gombo, cru",
+    "es": "Quimbombó, crudo",
+    "de": "Okra, roh",
+    "pt": "Quiabo, cru"
+  },
+  "8619": {
+    "it": "Old fashioned",
+    "fr": "Old fashioned",
+    "es": "Old fashioned",
+    "de": "Old Fashioned",
+    "pt": "Old fashioned"
+  },
+  "8620": {
+    "it": "OLIVE GARDEN, ravioli al formaggio con salsa marinara",
+    "fr": "OLIVE GARDEN, raviolis au fromage avec sauce marinara",
+    "es": "OLIVE GARDEN, raviolis de queso con salsa marinara",
+    "de": "OLIVE GARDEN, Käseravioli mit Marinara-Sauce",
+    "pt": "OLIVE GARDEN, ravióli de queijo com molho marinara"
+  },
+  "8621": {
+    "it": "OLIVE GARDEN, pollo alla parmigiana senza pasta",
+    "fr": "OLIVE GARDEN, poulet parmigiana sans pâtes",
+    "es": "OLIVE GARDEN, pollo a la parmesana sin pasta",
+    "de": "OLIVE GARDEN, Hähnchen Parmigiana ohne Pasta",
+    "pt": "OLIVE GARDEN, frango à parmegiana sem massa"
+  },
+  "8622": {
+    "it": "OLIVE GARDEN, lasagna classico",
+    "fr": "OLIVE GARDEN, lasagnes classiques",
+    "es": "OLIVE GARDEN, lasaña clásica",
+    "de": "OLIVE GARDEN, klassische Lasagne",
+    "pt": "OLIVE GARDEN, lasanha clássica"
+  },
+  "8623": {
+    "it": "OLIVE GARDEN, spaghetti con ragù di carne",
+    "fr": "OLIVE GARDEN, spaghetti à la sauce à la viande",
+    "es": "OLIVE GARDEN, espaguetis con salsa de carne",
+    "de": "OLIVE GARDEN, Spaghetti mit Fleischsauce",
+    "pt": "OLIVE GARDEN, espaguete com molho de carne"
+  },
+  "8624": {
+    "it": "OLIVE GARDEN, spaghetti con salsa al pomodoro",
+    "fr": "OLIVE GARDEN, spaghetti à la sauce tomate",
+    "es": "OLIVE GARDEN, espaguetis con salsa de tomate",
+    "de": "OLIVE GARDEN, Spaghetti mit Tomatensauce",
+    "pt": "OLIVE GARDEN, espaguete com molho de tomate"
+  },
+  "8625": {
+    "it": "Salume tipo olive loaf, di maiale",
+    "fr": "Pain de viande aux olives, porc",
+    "es": "Fiambre tipo olive loaf, de cerdo",
+    "de": "Oliven-Fleischaufschnitt, Schweinefleisch",
+    "pt": "Embutido tipo olive loaf, suíno"
+  },
+  "8626": {
+    "it": "Olio di oliva",
+    "fr": "Huile d'olive",
+    "es": "Aceite de oliva",
+    "de": "Olivenöl",
+    "pt": "Azeite de oliva"
+  },
+  "8627": {
+    "it": "Tapenade di olive",
+    "fr": "Tapenade d'olives",
+    "es": "Tapenade de aceitunas",
+    "de": "Oliventapenade",
+    "pt": "Tapenade de azeitonas"
+  },
+  "8628": {
+    "it": "Olive nere",
+    "fr": "Olives noires",
+    "es": "Aceitunas negras",
+    "de": "Schwarze Oliven",
+    "pt": "Azeitonas pretas"
+  },
+  "8629": {
+    "it": "Olive verdi",
+    "fr": "Olives vertes",
+    "es": "Aceitunas verdes",
+    "de": "Grüne Oliven",
+    "pt": "Azeitonas verdes"
+  },
+  "8630": {
+    "it": "Olive verdi, Manzanilla, farcite con peperone",
+    "fr": "Olives vertes, Manzanilla, farcies au piment",
+    "es": "Aceitunas verdes, Manzanilla, rellenas de pimiento",
+    "de": "Grüne Oliven, Manzanilla, mit Paprika gefüllt",
+    "pt": "Azeitonas verdes, Manzanilla, recheadas com pimentão"
+  },
+  "8631": {
+    "it": "Olive, tipo non specificato",
+    "fr": "Olives, type non précisé",
+    "es": "Aceitunas, tipo no especificado",
+    "de": "Oliven, Art nicht angegeben",
+    "pt": "Azeitonas, tipo não especificado"
+  },
+  "8632": {
+    "it": "Olive verdi, in salamoia, in scatola o in bottiglia",
+    "fr": "Olives vertes, marinées, en conserve ou en bouteille",
+    "es": "Aceitunas verdes, encurtidas, enlatadas o embotelladas",
+    "de": "Grüne Oliven, eingelegt, aus der Dose oder Flasche",
+    "pt": "Azeitonas verdes, em conserva, enlatadas ou engarrafadas"
+  },
+  "8633": {
+    "it": "Olive mature, in scatola (jumbo-super colossal)",
+    "fr": "Olives mûres, en conserve (jumbo-super colossal)",
+    "es": "Aceitunas maduras, en conserva (jumbo-super colossal)",
+    "de": "Reife Oliven, aus der Dose (Jumbo-Super-Colossal)",
+    "pt": "Azeitonas maduras, enlatadas (jumbo-super colossal)"
+  },
+  "8634": {
+    "it": "Olive mature, in scatola (small-extra large)",
+    "fr": "Olives mûres, en conserve (small-extra large)",
+    "es": "Aceitunas maduras, en conserva (small-extra large)",
+    "de": "Reife Oliven, aus der Dose (Small-Extra Large)",
+    "pt": "Azeitonas maduras, enlatadas (small-extra large)"
+  },
+  "8635": {
+    "it": "Olive farcite",
+    "fr": "Olives farcies",
+    "es": "Aceitunas rellenas",
+    "de": "Gefüllte Oliven",
+    "pt": "Azeitonas recheadas"
+  },
+  "8636": {
+    "it": "ON THE BORDER, enchilada al formaggio",
+    "fr": "ON THE BORDER, enchilada au fromage",
+    "es": "ON THE BORDER, enchilada de queso",
+    "de": "ON THE BORDER, Käse-Enchilada",
+    "pt": "ON THE BORDER, enchilada de queijo"
+  },
+  "8637": {
+    "it": "ON THE BORDER, quesadilla al formaggio",
+    "fr": "ON THE BORDER, quesadilla au fromage",
+    "es": "ON THE BORDER, quesadilla de queso",
+    "de": "ON THE BORDER, Käse-Quesadilla",
+    "pt": "ON THE BORDER, quesadilla de queijo"
+  },
+  "8638": {
+    "it": "ON THE BORDER, riso messicano",
+    "fr": "ON THE BORDER, riz mexicain",
+    "es": "ON THE BORDER, arroz mexicano",
+    "de": "ON THE BORDER, mexikanischer Reis",
+    "pt": "ON THE BORDER, arroz mexicano"
+  },
+  "8639": {
+    "it": "ON THE BORDER, fagioli fritti e schiacciati",
+    "fr": "ON THE BORDER, haricots frits et écrasés",
+    "es": "ON THE BORDER, frijoles refritos",
+    "de": "ON THE BORDER, gebratene Bohnenmus",
+    "pt": "ON THE BORDER, feijão refrito"
+  },
+  "8640": {
+    "it": "ON THE BORDER, taco morbido con carne macinata di manzo, formaggio e lattuga",
+    "fr": "ON THE BORDER, taco souple au bœuf haché, fromage et laitue",
+    "es": "ON THE BORDER, taco blando con carne de res molida, queso y lechuga",
+    "de": "ON THE BORDER, weicher Taco mit Rinderhackfleisch, Käse und Salat",
+    "pt": "ON THE BORDER, taco macio com carne bovina moída, queijo e alface"
+  },
+  "8641": {
+    "it": "Salsa di cipolle, leggera",
+    "fr": "Trempette à l'oignon, légère",
+    "es": "Dip de cebolla, ligero",
+    "de": "Zwiebeldip, leicht",
+    "pt": "Molho cremoso de cebola, light"
   }
 }
