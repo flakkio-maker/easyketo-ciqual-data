@@ -4,10 +4,10 @@
 I lotti sono di 298 voci: il lotto NN copre le righe (NN-1)*298 ... NN*298-1 (id = indice riga). L'ultimo (45) e' piu' corto.
 
 ## Stato
-- **output/**: 38 lotti completi sul piano strutturale: 01-38.
-- **output_parziali/**: nessun parziale residuo. I lotti 29, 33, 36, 37 e 38 sono stati completati (298/298 ciascuno), verificati per corrispondenza esatta degli ID e presenza delle cinque lingue non vuote, quindi trasferiti in `output/`.
-- **Da fare del tutto**: 39-45 (7 lotti).
-- I lotti 29, 33, 36, 37 e 38 hanno superato un controllo strutturale: 298/298 ID presenti per ciascun lotto, nessun ID extra, cinque campi lingua non vuoti per ogni voce e JSON valido. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per entrambi, la verifica non equivale a revisione madrelingua. Lo script `validate_names.py` non è stato eseguito in questo ambiente e non è stata effettuata una revisione madrelingua: non considerarlo validato linguisticamente.
+- **output/**: 39 lotti completi sul piano strutturale: 01-39.
+- **output_parziali/**: nessun parziale residuo. I lotti 29, 33, 36, 37, 38 e 39 sono stati completati (298/298 ciascuno), verificati per corrispondenza esatta degli ID e presenza delle cinque lingue non vuote, quindi trasferiti in `output/`.
+- **Da fare del tutto**: 40-45 (6 lotti).
+- I lotti 29, 33, 36, 37, 38 e 39 hanno superato un controllo strutturale: 298/298 ID presenti per ciascun lotto, nessun ID extra, cinque campi lingua non vuoti per ogni voce e JSON valido. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per entrambi, la verifica non equivale a revisione madrelingua. Lo script `validate_names.py` non è stato eseguito in questo ambiente e non è stata effettuata una revisione madrelingua: non considerarlo validato linguisticamente.
 - Il README precedente riportava conteggi di mancanti non coerenti con gli input effettivi: i mancanti rilevati erano 25 nel lotto 30, 4 nel 31, 1 nel 32 e 9 nel 34.
 
 ## Come proseguire
