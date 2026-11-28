@@ -1398,5 +1398,355 @@
     "es": "Conchas de pasta rellenas de queso y espinacas, sin salsa",
     "de": "Gefüllte Nudelschalen mit Käse und Spinat, ohne Sauce",
     "pt": "Conchas de massa recheadas com queijo e espinafre, sem molho"
+  },
+  "12120": {
+    "it": "Conchiglioni ripieni di formaggio, senza salsa",
+    "fr": "Grosses pâtes farcies au fromage, sans sauce",
+    "es": "Conchas de pasta rellenas de queso, sin salsa",
+    "de": "Gefüllte Nudelschalen mit Käse, ohne Sauce",
+    "pt": "Conchas de massa recheadas com queijo, sem molho"
+  },
+  "12121": {
+    "it": "Conchiglioni ripieni di formaggio, con ragù",
+    "fr": "Grosses pâtes farcies au fromage, avec sauce à la viande",
+    "es": "Conchas de pasta rellenas de queso, con salsa de carne",
+    "de": "Gefüllte Nudelschalen mit Käse, mit Fleischsauce",
+    "pt": "Conchas de massa recheadas com queijo, com molho de carne"
+  },
+  "12122": {
+    "it": "Conchiglioni ripieni di formaggio, con salsa di pomodoro, senza carne",
+    "fr": "Grosses pâtes farcies au fromage, avec sauce tomate, sans viande",
+    "es": "Conchas de pasta rellenas de queso, con salsa de tomate, sin carne",
+    "de": "Gefüllte Nudelschalen mit Käse, mit Tomatensauce, fleischlos",
+    "pt": "Conchas de massa recheadas com queijo, com molho de tomate, sem carne"
+  },
+  "12123": {
+    "it": "Conchiglioni ripieni di pollo, con salsa di pomodoro",
+    "fr": "Grosses pâtes farcies au poulet, avec sauce tomate",
+    "es": "Conchas de pasta rellenas de pollo, con salsa de tomate",
+    "de": "Gefüllte Nudelschalen mit Hähnchen, mit Tomatensauce",
+    "pt": "Conchas de massa recheadas com frango, com molho de tomate"
+  },
+  "12124": {
+    "it": "Conchiglioni ripieni di pesce e/o frutti di mare, con salsa di pomodoro",
+    "fr": "Grosses pâtes farcies au poisson et/ou aux fruits de mer, avec sauce tomate",
+    "es": "Conchas de pasta rellenas de pescado y/o mariscos, con salsa de tomate",
+    "de": "Gefüllte Nudelschalen mit Fisch und/oder Meeresfrüchten, mit Tomatensauce",
+    "pt": "Conchas de massa recheadas com peixe e/ou frutos do mar, com molho de tomate"
+  },
+  "12125": {
+    "it": "Pomodoro ripieno, con riso e carne",
+    "fr": "Tomate farcie, avec riz et viande",
+    "es": "Tomate relleno, con arroz y carne",
+    "de": "Gefüllte Tomate, mit Reis und Fleisch",
+    "pt": "Tomate recheado, com arroz e carne"
+  },
+  "12126": {
+    "it": "Pomodoro ripieno, con riso, senza carne",
+    "fr": "Tomate farcie, avec riz, sans viande",
+    "es": "Tomate relleno, con arroz, sin carne",
+    "de": "Gefüllte Tomate, mit Reis, fleischlos",
+    "pt": "Tomate recheado, com arroz, sem carne"
+  },
+  "12127": {
+    "it": "SUBWAY, sub B.L.T. su pane bianco con bacon, lattuga e pomodoro",
+    "fr": "SUBWAY, sandwich B.L.T. sur pain blanc avec bacon, laitue et tomate",
+    "es": "SUBWAY, sándwich B.L.T. en pan blanco con tocino, lechuga y tomate",
+    "de": "SUBWAY, B.L.T.-Sub auf Weißbrot mit Speck, Salat und Tomate",
+    "pt": "SUBWAY, sanduíche B.L.T. no pão branco com bacon, alface e tomate"
+  },
+  "12128": {
+    "it": "SUBWAY, sub al prosciutto Black Forest su pane bianco con lattuga e pomodoro",
+    "fr": "SUBWAY, sandwich au jambon Black Forest sur pain blanc avec laitue et tomate",
+    "es": "SUBWAY, sándwich de jamón Black Forest en pan blanco con lechuga y tomate",
+    "de": "SUBWAY, Black-Forest-Schinken-Sub auf Weißbrot mit Salat und Tomate",
+    "pt": "SUBWAY, sanduíche de presunto Black Forest no pão branco com alface e tomate"
+  },
+  "12129": {
+    "it": "SUBWAY, sub con salumi assortiti su pane bianco con lattuga e pomodoro",
+    "fr": "SUBWAY, sandwich aux charcuteries assorties sur pain blanc avec laitue et tomate",
+    "es": "SUBWAY, sándwich de carnes frías variadas en pan blanco con lechuga y tomate",
+    "de": "SUBWAY, Sub mit gemischtem Aufschnitt auf Weißbrot mit Salat und Tomate",
+    "pt": "SUBWAY, sanduíche de frios variados no pão branco com alface e tomate"
+  },
+  "12130": {
+    "it": "SUBWAY, sub con polpette alla marinara su pane bianco (senza condimenti)",
+    "fr": "SUBWAY, sandwich aux boulettes marinara sur pain blanc (sans garniture)",
+    "es": "SUBWAY, sándwich de albóndigas marinara en pan blanco (sin aderezos)",
+    "de": "SUBWAY, Meatball-Marinara-Sub auf Weißbrot (ohne Belag)",
+    "pt": "SUBWAY, sanduíche de almôndegas marinara no pão branco (sem complementos)"
+  },
+  "12131": {
+    "it": "SUBWAY, sub con pollo arrosto al forno su pane bianco con lattuga e pomodoro",
+    "fr": "SUBWAY, sandwich au poulet rôti au four sur pain blanc avec laitue et tomate",
+    "es": "SUBWAY, sándwich de pollo asado al horno en pan blanco con lechuga y tomate",
+    "de": "SUBWAY, Ofenbrathähnchen-Sub auf Weißbrot mit Salat und Tomate",
+    "pt": "SUBWAY, sanduíche de frango assado no forno no pão branco com alface e tomate"
+  },
+  "12132": {
+    "it": "SUBWAY, sub con roast beef su pane bianco con lattuga e pomodoro",
+    "fr": "SUBWAY, sandwich au rosbif sur pain blanc avec laitue et tomate",
+    "es": "SUBWAY, sándwich de rosbif en pan blanco con lechuga y tomate",
+    "de": "SUBWAY, Roastbeef-Sub auf Weißbrot mit Salat und Tomate",
+    "pt": "SUBWAY, sanduíche de rosbife no pão branco com alface e tomate"
+  },
+  "12133": {
+    "it": "SUBWAY, sub steak & cheese su pane bianco con formaggio americano, lattuga e pomodoro",
+    "fr": "SUBWAY, sandwich steak & cheese sur pain blanc avec fromage américain, laitue et tomate",
+    "es": "SUBWAY, sándwich steak & cheese en pan blanco con queso americano, lechuga y tomate",
+    "de": "SUBWAY, Steak-&-Cheese-Sub auf Weißbrot mit amerikanischem Käse, Salat und Tomate",
+    "pt": "SUBWAY, sanduíche steak & cheese no pão branco com queijo americano, alface e tomate"
+  },
+  "12134": {
+    "it": "SUBWAY, sub SUBWAY CLUB su pane bianco con lattuga e pomodoro",
+    "fr": "SUBWAY, sandwich SUBWAY CLUB sur pain blanc avec laitue et tomate",
+    "es": "SUBWAY, sándwich SUBWAY CLUB en pan blanco con lechuga y tomate",
+    "de": "SUBWAY, SUBWAY-CLUB-Sub auf Weißbrot mit Salat und Tomate",
+    "pt": "SUBWAY, sanduíche SUBWAY CLUB no pão branco com alface e tomate"
+  },
+  "12135": {
+    "it": "SUBWAY, sub pollo teriyaki alla cipolla dolce su pane bianco con lattuga, pomodoro e salsa alla cipolla dolce",
+    "fr": "SUBWAY, sandwich au poulet teriyaki à l'oignon doux sur pain blanc avec laitue, tomate et sauce à l'oignon doux",
+    "es": "SUBWAY, sándwich de pollo teriyaki con cebolla dulce en pan blanco con lechuga, tomate y salsa de cebolla dulce",
+    "de": "SUBWAY, Sweet-Onion-Chicken-Teriyaki-Sub auf Weißbrot mit Salat, Tomate und süßer Zwiebelsauce",
+    "pt": "SUBWAY, sanduíche de frango teriyaki com cebola doce no pão branco com alface, tomate e molho de cebola doce"
+  },
+  "12136": {
+    "it": "SUBWAY, sub al tonno su pane bianco con lattuga e pomodoro",
+    "fr": "SUBWAY, sandwich au thon sur pain blanc avec laitue et tomate",
+    "es": "SUBWAY, sándwich de atún en pan blanco con lechuga y tomate",
+    "de": "SUBWAY, Thunfisch-Sub auf Weißbrot mit Salat und Tomate",
+    "pt": "SUBWAY, sanduíche de atum no pão branco com alface e tomate"
+  },
+  "12137": {
+    "it": "SUBWAY, sub al petto di tacchino su pane bianco con lattuga e pomodoro",
+    "fr": "SUBWAY, sandwich à la poitrine de dinde sur pain blanc avec laitue et tomate",
+    "es": "SUBWAY, sándwich de pechuga de pavo en pan blanco con lechuga y tomate",
+    "de": "SUBWAY, Putenbrust-Sub auf Weißbrot mit Salat und Tomate",
+    "pt": "SUBWAY, sanduíche de peito de peru no pão branco com alface e tomate"
+  },
+  "12138": {
+    "it": "Succotash (mais e fagioli di Lima), in scatola, con mais in crema",
+    "fr": "Succotash (maïs et haricots de Lima), en conserve, avec maïs en crème",
+    "es": "Succotash (maíz y habas de Lima), en conserva, con maíz cremoso",
+    "de": "Succotash (Mais und Limabohnen), aus der Dose, mit Rahmmais",
+    "pt": "Succotash (milho e feijão-de-lima), enlatado, com milho cremoso"
+  },
+  "12139": {
+    "it": "Succotash (mais e fagioli di Lima), in scatola, con mais in chicchi interi, solidi e liquidi",
+    "fr": "Succotash (maïs et haricots de Lima), en conserve, avec maïs en grains entiers, solides et liquides",
+    "es": "Succotash (maíz y habas de Lima), en conserva, con maíz en grano entero, sólidos y líquidos",
+    "de": "Succotash (Mais und Limabohnen), aus der Dose, mit ganzen Maiskörnern, feste und flüssige Bestandteile",
+    "pt": "Succotash (milho e feijão-de-lima), enlatado, com milho em grãos inteiros, sólidos e líquidos"
+  },
+  "12140": {
+    "it": "Succotash (mais e fagioli di Lima), cotto, bollito, sgocciolato, con sale",
+    "fr": "Succotash (maïs et haricots de Lima), cuit, bouilli, égoutté, avec sel",
+    "es": "Succotash (maíz y habas de Lima), cocido, hervido, escurrido, con sal",
+    "de": "Succotash (Mais und Limabohnen), gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Succotash (milho e feijão-de-lima), cozido, fervido, escorrido, com sal"
+  },
+  "12141": {
+    "it": "Succotash (mais e fagioli di Lima), cotto, bollito, sgocciolato, senza sale",
+    "fr": "Succotash (maïs et haricots de Lima), cuit, bouilli, égoutté, sans sel",
+    "es": "Succotash (maíz y habas de Lima), cocido, hervido, escurrido, sin sal",
+    "de": "Succotash (Mais und Limabohnen), gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Succotash (milho e feijão-de-lima), cozido, fervido, escorrido, sem sal"
+  },
+  "12142": {
+    "it": "Succotash (mais e fagioli di Lima), surgelato, cotto, bollito, sgocciolato, con sale",
+    "fr": "Succotash (maïs et haricots de Lima), surgelé, cuit, bouilli, égoutté, avec sel",
+    "es": "Succotash (maíz y habas de Lima), congelado, cocido, hervido, escurrido, con sal",
+    "de": "Succotash (Mais und Limabohnen), tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Succotash (milho e feijão-de-lima), congelado, cozido, fervido, escorrido, com sal"
+  },
+  "12143": {
+    "it": "Succotash (mais e fagioli di Lima), surgelato, cotto, bollito, sgocciolato, senza sale",
+    "fr": "Succotash (maïs et haricots de Lima), surgelé, cuit, bouilli, égoutté, sans sel",
+    "es": "Succotash (maíz y habas de Lima), congelado, cocido, hervido, escurrido, sin sal",
+    "de": "Succotash (Mais und Limabohnen), tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Succotash (milho e feijão-de-lima), congelado, cozido, fervido, escorrido, sem sal"
+  },
+  "12144": {
+    "it": "Succotash (mais e fagioli di Lima), surgelato, non preparato",
+    "fr": "Succotash (maïs et haricots de Lima), surgelé, non préparé",
+    "es": "Succotash (maíz y habas de Lima), congelado, sin preparar",
+    "de": "Succotash (Mais und Limabohnen), tiefgekühlt, unzubereitet",
+    "pt": "Succotash (milho e feijão-de-lima), congelado, não preparado"
+  },
+  "12145": {
+    "it": "Succotash (mais e fagioli di Lima), crudo",
+    "fr": "Succotash (maïs et haricots de Lima), cru",
+    "es": "Succotash (maíz y habas de Lima), crudo",
+    "de": "Succotash (Mais und Limabohnen), roh",
+    "pt": "Succotash (milho e feijão-de-lima), cru"
+  },
+  "12146": {
+    "it": "Bevanda di canna da zucchero",
+    "fr": "Boisson à la canne à sucre",
+    "es": "Bebida de caña de azúcar",
+    "de": "Zuckerrohrgetränk",
+    "pt": "Bebida de cana-de-açúcar"
+  },
+  "12147": {
+    "it": "Sostituto dello zucchero e miscela di zucchero",
+    "fr": "Substitut de sucre et mélange de sucre",
+    "es": "Sustituto del azúcar y mezcla de azúcar",
+    "de": "Zuckerersatz und Zuckermischung",
+    "pt": "Substituto do açúcar e mistura de açúcar"
+  },
+  "12148": {
+    "it": "Sostituto dello zucchero, aspartame, in polvere",
+    "fr": "Substitut de sucre, aspartame, en poudre",
+    "es": "Sustituto del azúcar, aspartamo, en polvo",
+    "de": "Zuckerersatz, Aspartam, Pulver",
+    "pt": "Substituto do açúcar, aspartame, em pó"
+  },
+  "12149": {
+    "it": "Sostituto dello zucchero, liquido, non ulteriormente specificato",
+    "fr": "Substitut de sucre, liquide, non précisé",
+    "es": "Sustituto del azúcar, líquido, no especificado",
+    "de": "Zuckerersatz, flüssig, nicht näher bezeichnet",
+    "pt": "Substituto do açúcar, líquido, não especificado"
+  },
+  "12150": {
+    "it": "Sostituto dello zucchero, frutto del monaco, in polvere",
+    "fr": "Substitut de sucre, fruit du moine, en poudre",
+    "es": "Sustituto del azúcar, fruto del monje, en polvo",
+    "de": "Zuckerersatz, Mönchsfrucht, Pulver",
+    "pt": "Substituto do açúcar, fruta-do-monge, em pó"
+  },
+  "12151": {
+    "it": "Sostituto dello zucchero, in polvere, non ulteriormente specificato",
+    "fr": "Substitut de sucre, en poudre, non précisé",
+    "es": "Sustituto del azúcar, en polvo, no especificado",
+    "de": "Zuckerersatz, Pulver, nicht näher bezeichnet",
+    "pt": "Substituto do açúcar, em pó, não especificado"
+  },
+  "12152": {
+    "it": "Sostituto dello zucchero, saccarina, liquido",
+    "fr": "Substitut de sucre, saccharine, liquide",
+    "es": "Sustituto del azúcar, sacarina, líquido",
+    "de": "Zuckerersatz, Saccharin, flüssig",
+    "pt": "Substituto do açúcar, sacarina, líquido"
+  },
+  "12153": {
+    "it": "Sostituto dello zucchero, saccarina, in polvere",
+    "fr": "Substitut de sucre, saccharine, en poudre",
+    "es": "Sustituto del azúcar, sacarina, en polvo",
+    "de": "Zuckerersatz, Saccharin, Pulver",
+    "pt": "Substituto do açúcar, sacarina, em pó"
+  },
+  "12154": {
+    "it": "Sostituto dello zucchero, stevia, liquido",
+    "fr": "Substitut de sucre, stévia, liquide",
+    "es": "Sustituto del azúcar, estevia, líquido",
+    "de": "Zuckerersatz, Stevia, flüssig",
+    "pt": "Substituto do açúcar, estévia, líquido"
+  },
+  "12155": {
+    "it": "Sostituto dello zucchero, stevia, in polvere",
+    "fr": "Substitut de sucre, stévia, en poudre",
+    "es": "Sustituto del azúcar, estevia, en polvo",
+    "de": "Zuckerersatz, Stevia, Pulver",
+    "pt": "Substituto do açúcar, estévia, em pó"
+  },
+  "12156": {
+    "it": "Sostituto dello zucchero, sucralosio, in polvere",
+    "fr": "Substitut de sucre, sucralose, en poudre",
+    "es": "Sustituto del azúcar, sucralosa, en polvo",
+    "de": "Zuckerersatz, Sucralose, Pulver",
+    "pt": "Substituto do açúcar, sucralose, em pó"
+  },
+  "12157": {
+    "it": "Zucchero di canna",
+    "fr": "Sucre brun",
+    "es": "Azúcar moreno",
+    "de": "Brauner Zucker",
+    "pt": "Açúcar mascavo"
+  },
+  "12158": {
+    "it": "Zucchero alla cannella",
+    "fr": "Sucre à la cannelle",
+    "es": "Azúcar con canela",
+    "de": "Zimtzucker",
+    "pt": "Açúcar com canela"
+  },
+  "12159": {
+    "it": "Zucchero, non ulteriormente specificato",
+    "fr": "Sucre, non précisé",
+    "es": "Azúcar, no especificado",
+    "de": "Zucker, nicht näher bezeichnet",
+    "pt": "Açúcar, não especificado"
+  },
+  "12160": {
+    "it": "Zucchero turbinado",
+    "fr": "Sucre turbinado",
+    "es": "Azúcar turbinado",
+    "de": "Turbinadozucker",
+    "pt": "Açúcar turbinado"
+  },
+  "12161": {
+    "it": "Zucchero bianco, a velo, in polvere",
+    "fr": "Sucre blanc, glace, en poudre",
+    "es": "Azúcar blanco, glas, en polvo",
+    "de": "Weißer Puderzucker",
+    "pt": "Açúcar branco, de confeiteiro, em pó"
+  },
+  "12162": {
+    "it": "Zucchero bianco, semolato o in zollette",
+    "fr": "Sucre blanc, granulé ou en morceaux",
+    "es": "Azúcar blanco, granulado o en terrones",
+    "de": "Weißer Zucker, Kristallzucker oder Würfelzucker",
+    "pt": "Açúcar branco, granulado ou em cubos"
+  },
+  "12163": {
+    "it": "Mela zuccherina (sweetsop), cruda",
+    "fr": "Pomme cannelle (sweetsop), crue",
+    "es": "Anón (sweetsop), crudo",
+    "de": "Zimtapfel (Sweetsop), roh",
+    "pt": "Ata (sweetsop), crua"
+  },
+  "12164": {
+    "it": "Zuccheri, di canna",
+    "fr": "Sucres, bruns",
+    "es": "Azúcares, morenos",
+    "de": "Zucker, braun",
+    "pt": "Açúcares, mascavos"
+  },
+  "12165": {
+    "it": "Zuccheri, semolati",
+    "fr": "Sucres, granulés",
+    "es": "Azúcares, granulados",
+    "de": "Zucker, Kristallzucker",
+    "pt": "Açúcares, granulados"
+  },
+  "12166": {
+    "it": "Zuccheri, d'acero",
+    "fr": "Sucres, d'érable",
+    "es": "Azúcares, de arce",
+    "de": "Zucker, Ahorn",
+    "pt": "Açúcares, de bordo"
+  },
+  "12167": {
+    "it": "Zuccheri, a velo",
+    "fr": "Sucres, glace",
+    "es": "Azúcares, glas",
+    "de": "Zucker, Puderzucker",
+    "pt": "Açúcares, de confeiteiro"
+  },
+  "12168": {
+    "it": "Zucca estiva, cotta, come ingrediente",
+    "fr": "Courge d'été, cuite, comme ingrédient",
+    "es": "Calabaza de verano, cocida, como ingrediente",
+    "de": "Sommerkürbis, gekocht, als Zutat",
+    "pt": "Abóbora de verão, cozida, como ingrediente"
+  },
+  "12169": {
+    "it": "Zucca estiva, verde, cruda",
+    "fr": "Courge d'été, verte, crue",
+    "es": "Calabaza de verano, verde, cruda",
+    "de": "Sommerkürbis, grün, roh",
+    "pt": "Abóbora de verão, verde, crua"
   }
 }
