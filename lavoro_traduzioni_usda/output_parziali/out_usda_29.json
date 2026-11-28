@@ -1426,5 +1426,355 @@
     "es": "Aceite de linaza, con semillas de linaza en láminas añadidas",
     "de": "Leinsamenöl, mit zugesetzten Leinsamenstücken",
     "pt": "Óleo de linhaça, com adição de sementes de linhaça fatiadas"
+  },
+  "8548": {
+    "it": "Olio di vinaccioli",
+    "fr": "Huile de pépins de raisin",
+    "es": "Aceite de semilla de uva",
+    "de": "Traubenkernöl",
+    "pt": "Óleo de semente de uva"
+  },
+  "8549": {
+    "it": "Olio di nocciola",
+    "fr": "Huile de noisette",
+    "es": "Aceite de avellana",
+    "de": "Haselnussöl",
+    "pt": "Óleo de avelã"
+  },
+  "8550": {
+    "it": "Olio industriale di colza (parzialmente idrogenato), per frittura in immersione",
+    "fr": "Huile industrielle de colza (partiellement hydrogénée), pour friture",
+    "es": "Aceite industrial de canola (parcialmente hidrogenado), para fritura profunda",
+    "de": "Industrielles Rapsöl (teilweise gehärtet), zum Frittieren",
+    "pt": "Óleo industrial de canola (parcialmente hidrogenado), para fritura por imersão"
+  },
+  "8551": {
+    "it": "Olio industriale di colza per insalate, wok e fritture leggere",
+    "fr": "Huile industrielle de colza pour salades, woks et fritures légères",
+    "es": "Aceite industrial de canola para ensaladas, wok y frituras ligeras",
+    "de": "Industrielles Rapsöl für Salate, Wokgerichte und leichtes Braten",
+    "pt": "Óleo industrial de canola para saladas, wok e frituras leves"
+  },
+  "8552": {
+    "it": "Olio industriale di colza con agente antischiuma, usi principali: insalate, wok e fritture leggere",
+    "fr": "Huile industrielle de colza avec agent antimousse, usages principaux : salades, woks et fritures légères",
+    "es": "Aceite industrial de canola con agente antiespumante, usos principales: ensaladas, wok y frituras ligeras",
+    "de": "Industrielles Rapsöl mit Antischaummittel, hauptsächlich für Salate, Wokgerichte und leichtes Braten",
+    "pt": "Óleo industrial de canola com agente antiespumante, principais usos: saladas, wok e frituras leves"
+  },
+  "8553": {
+    "it": "Olio industriale di colza, ad alto contenuto di acido oleico",
+    "fr": "Huile industrielle de colza, à haute teneur en acide oléique",
+    "es": "Aceite industrial de canola, alto en ácido oleico",
+    "de": "Industrielles Rapsöl, high-oleic",
+    "pt": "Óleo industrial de canola, com alto teor de ácido oleico"
+  },
+  "8554": {
+    "it": "Olio industriale di cocco (idrogenato), usato per guarnizioni montate e sbiancanti per caffè",
+    "fr": "Huile industrielle de coco (hydrogénée), utilisée pour les garnitures fouettées et les blanchisseurs de café",
+    "es": "Aceite industrial de coco (hidrogenado), usado para coberturas batidas y blanqueadores de café",
+    "de": "Industrielles Kokosöl (gehärtet), für aufgeschlagene Toppings und Kaffeeweißer",
+    "pt": "Óleo industrial de coco (hidrogenado), usado em coberturas batidas e cremes para café"
+  },
+  "8555": {
+    "it": "Olio industriale di cocco, grasso per confetteria, base tipica per coperture di gelato",
+    "fr": "Huile industrielle de coco, graisse de confiserie, base typique des enrobages de crème glacée",
+    "es": "Aceite industrial de coco, grasa para confitería, base típica para coberturas de helado",
+    "de": "Industrielles Kokosöl, Süßwarenfett, typische Basis für Eisüberzüge",
+    "pt": "Óleo industrial de coco, gordura para confeitaria, base típica para coberturas de sorvete"
+  },
+  "8556": {
+    "it": "Olio industriale di cocco, usi principali: coperture per dolciumi, spray oleosi, tostatura della frutta a guscio",
+    "fr": "Huile industrielle de coco, principaux usages : enrobages de confiseries, sprays d'huile, torréfaction des fruits à coque",
+    "es": "Aceite industrial de coco, usos principales: coberturas de confitería, aerosoles de aceite, tostado de frutos secos",
+    "de": "Industrielles Kokosöl, hauptsächlich für Süßwarenüberzüge, Ölsprays und das Rösten von Nüssen",
+    "pt": "Óleo industrial de coco, principais usos: coberturas de doces, sprays de óleo e torra de castanhas"
+  },
+  "8557": {
+    "it": "Olio industriale di semi di cotone, completamente idrogenato",
+    "fr": "Huile industrielle de coton, entièrement hydrogénée",
+    "es": "Aceite industrial de semilla de algodón, totalmente hidrogenado",
+    "de": "Industrielles Baumwollsamenöl, vollständig gehärtet",
+    "pt": "Óleo industrial de semente de algodão, totalmente hidrogenado"
+  },
+  "8558": {
+    "it": "Olio industriale di girasole, ad medio contenuto di acido oleico",
+    "fr": "Huile industrielle de tournesol, à teneur moyenne en acide oléique",
+    "es": "Aceite industrial de girasol, de contenido medio de ácido oleico",
+    "de": "Industrielles Sonnenblumenöl, mid-oleic",
+    "pt": "Óleo industrial de girassol, com teor médio de ácido oleico"
+  },
+  "8559": {
+    "it": "Olio industriale di palma e palmisto, grasso da farcitura (non idrogenato)",
+    "fr": "Huile industrielle de palme et de palmiste, graisse de fourrage (non hydrogénée)",
+    "es": "Aceite industrial de palma y palmiste, grasa de relleno (no hidrogenada)",
+    "de": "Industrielles Palm- und Palmkernöl, Füllfett (nicht gehärtet)",
+    "pt": "Óleo industrial de palma e palmiste, gordura para recheio (não hidrogenada)"
+  },
+  "8560": {
+    "it": "Olio industriale di palmisto (idrogenato), usato per guarnizioni montate, non lattiero-casearie",
+    "fr": "Huile industrielle de palmiste (hydrogénée), utilisée pour les garnitures fouettées non laitières",
+    "es": "Aceite industrial de palmiste (hidrogenado), usado para coberturas batidas no lácteas",
+    "de": "Industrielles Palmkernöl (gehärtet), für aufgeschlagene milchfreie Toppings",
+    "pt": "Óleo industrial de palmiste (hidrogenado), usado em coberturas batidas não lácteas"
+  },
+  "8561": {
+    "it": "Olio industriale di palmisto (idrogenato), grasso per confetteria, prodotto di qualità intermedia",
+    "fr": "Huile industrielle de palmiste (hydrogénée), graisse de confiserie, produit de qualité intermédiaire",
+    "es": "Aceite industrial de palmiste (hidrogenado), grasa para confitería, producto de calidad intermedia",
+    "de": "Industrielles Palmkernöl (gehärtet), Süßwarenfett, Produkt mittlerer Qualität",
+    "pt": "Óleo industrial de palmiste (hidrogenado), gordura para confeitaria, produto de qualidade intermediária"
+  },
+  "8562": {
+    "it": "Olio industriale di palmisto (idrogenato), grasso per confetteria, usi simili al burro duro al 95",
+    "fr": "Huile industrielle de palmiste (hydrogénée), graisse de confiserie, usages similaires au beurre dur à 95 degrés",
+    "es": "Aceite industrial de palmiste (hidrogenado), grasa para confitería, usos similares a la manteca dura de 95 grados",
+    "de": "Industrielles Palmkernöl (gehärtet), Süßwarenfett, ähnlich verwendbar wie Hartfett mit 95 Grad Schmelzpunkt",
+    "pt": "Óleo industrial de palmiste (hidrogenado), gordura para confeitaria, usos semelhantes aos da gordura dura de 95 graus"
+  },
+  "8563": {
+    "it": "Olio industriale di palmisto (idrogenato), grasso da farcitura",
+    "fr": "Huile industrielle de palmiste (hydrogénée), graisse de fourrage",
+    "es": "Aceite industrial de palmiste (hidrogenado), grasa de relleno",
+    "de": "Industrielles Palmkernöl (gehärtet), Füllfett",
+    "pt": "Óleo industrial de palmiste (hidrogenado), gordura para recheio"
+  },
+  "8564": {
+    "it": "Olio industriale di palmisto, grasso per confetteria, usi simili al burro di cacao di alta qualità",
+    "fr": "Huile industrielle de palmiste, graisse de confiserie, usages similaires au beurre de cacao de haute qualité",
+    "es": "Aceite industrial de palmiste, grasa para confitería, usos similares a la manteca de cacao de alta calidad",
+    "de": "Industrielles Palmkernöl, Süßwarenfett, ähnlich verwendbar wie hochwertige Kakaobutter",
+    "pt": "Óleo industrial de palmiste, gordura para confeitaria, usos semelhantes aos da manteiga de cacau de alta qualidade"
+  },
+  "8565": {
+    "it": "Olio industriale di soia (parzialmente idrogenato), multiuso",
+    "fr": "Huile industrielle de soja (partiellement hydrogénée), polyvalente",
+    "es": "Aceite industrial de soja (parcialmente hidrogenado), multiuso",
+    "de": "Industrielles Sojaöl (teilweise gehärtet), vielseitig verwendbar",
+    "pt": "Óleo industrial de soja (parcialmente hidrogenado), multiuso"
+  },
+  "8566": {
+    "it": "Olio industriale di soia (parzialmente idrogenato) e soia invernizzata, per frittura limpida e fluida",
+    "fr": "Huile industrielle de soja (partiellement hydrogénée) et soja hivérisé, pour friture fluide et limpide",
+    "es": "Aceite industrial de soja (parcialmente hidrogenado) y soja winterizada, para fritura fluida y clara",
+    "de": "Industrielles Sojaöl (teilweise gehärtet) und winterisiertes Sojaöl, für klares, fließfähiges Frittieröl",
+    "pt": "Óleo industrial de soja (parcialmente hidrogenado) e soja winterizada, para fritura fluida e límpida"
+  },
+  "8567": {
+    "it": "Olio industriale di soia (parzialmente idrogenato) e palma, usi principali: glasse e farciture",
+    "fr": "Huile industrielle de soja (partiellement hydrogénée) et de palme, principaux usages : glaçages et fourrages",
+    "es": "Aceite industrial de soja (parcialmente hidrogenado) y palma, usos principales: glaseados y rellenos",
+    "de": "Industrielles Sojaöl (teilweise gehärtet) und Palmöl, hauptsächlich für Glasuren und Füllungen",
+    "pt": "Óleo industrial de soja (parcialmente hidrogenado) e palma, principais usos: coberturas e recheios"
+  },
+  "8568": {
+    "it": "Olio industriale di soia (parzialmente idrogenato) e semi di cotone, uso principale come grasso per tortillas",
+    "fr": "Huile industrielle de soja (partiellement hydrogénée) et de coton, principalement utilisée comme matière grasse pour tortillas",
+    "es": "Aceite industrial de soja (parcialmente hidrogenado) y semilla de algodón, uso principal como grasa para tortillas",
+    "de": "Industrielles Sojaöl (teilweise gehärtet) und Baumwollsamenöl, hauptsächlich als Backfett für Tortillas",
+    "pt": "Óleo industrial de soja (parcialmente hidrogenado) e semente de algodão, principal uso como gordura para tortillas"
+  },
+  "8569": {
+    "it": "Olio industriale di soia (parzialmente idrogenato), multiuso per aromatizzare burro non lattiero-caseario",
+    "fr": "Huile industrielle de soja (partiellement hydrogénée), polyvalente pour arôme de beurre non laitier",
+    "es": "Aceite industrial de soja (parcialmente hidrogenado), multiuso para sabor a mantequilla no láctea",
+    "de": "Industrielles Sojaöl (teilweise gehärtet), vielseitig für Butteraroma in milchfreien Produkten",
+    "pt": "Óleo industrial de soja (parcialmente hidrogenado), multiuso para sabor de manteiga não láctea"
+  },
+  "8570": {
+    "it": "Olio industriale di soia (parzialmente idrogenato), usi principali: popcorn e aromatizzazione delle verdure",
+    "fr": "Huile industrielle de soja (partiellement hydrogénée), principaux usages : pop-corn et aromatisation des légumes",
+    "es": "Aceite industrial de soja (parcialmente hidrogenado), usos principales: palomitas y sazonado de verduras",
+    "de": "Industrielles Sojaöl (teilweise gehärtet), hauptsächlich für Popcorn und zum Aromatisieren von Gemüse",
+    "pt": "Óleo industrial de soja (parcialmente hidrogenado), principais usos: pipoca e aromatização de vegetais"
+  },
+  "8571": {
+    "it": "Olio industriale di soia, completamente idrogenato",
+    "fr": "Huile industrielle de soja, entièrement hydrogénée",
+    "es": "Aceite industrial de soja, totalmente hidrogenado",
+    "de": "Industrielles Sojaöl, vollständig gehärtet",
+    "pt": "Óleo industrial de soja, totalmente hidrogenado"
+  },
+  "8572": {
+    "it": "Olio industriale di soia, a basso contenuto di acido linolenico",
+    "fr": "Huile industrielle de soja, à faible teneur en acide linolénique",
+    "es": "Aceite industrial de soja, bajo en ácido linolénico",
+    "de": "Industrielles Sojaöl, linolensäurearm",
+    "pt": "Óleo industrial de soja, com baixo teor de ácido linolênico"
+  },
+  "8573": {
+    "it": "Olio industriale di soia, raffinato, per wok e fritture leggere",
+    "fr": "Huile industrielle de soja, raffinée, pour woks et fritures légères",
+    "es": "Aceite industrial de soja, refinado, para wok y frituras ligeras",
+    "de": "Industrielles Sojaöl, raffiniert, für Wokgerichte und leichtes Braten",
+    "pt": "Óleo industrial de soja, refinado, para wok e frituras leves"
+  },
+  "8574": {
+    "it": "Olio industriale di soia, a contenuto ultra-basso di acido linolenico",
+    "fr": "Huile industrielle de soja, à teneur ultra-faible en acide linolénique",
+    "es": "Aceite industrial de soja, con contenido ultrabajo de ácido linolénico",
+    "de": "Industrielles Sojaöl, mit extrem niedrigem Linolensäuregehalt",
+    "pt": "Óleo industrial de soja, com teor ultrabaixo de ácido linolênico"
+  },
+  "8575": {
+    "it": "Olio di senape",
+    "fr": "Huile de moutarde",
+    "es": "Aceite de mostaza",
+    "de": "Senföl",
+    "pt": "Óleo de mostarda"
+  },
+  "8576": {
+    "it": "Olio di burro di noce moscata",
+    "fr": "Huile de beurre de muscade",
+    "es": "Aceite de manteca de nuez moscada",
+    "de": "Muskatbutteröl",
+    "pt": "Óleo de manteiga de noz-moscada"
+  },
+  "8577": {
+    "it": "Olio di avena",
+    "fr": "Huile d'avoine",
+    "es": "Aceite de avena",
+    "de": "Haferöl",
+    "pt": "Óleo de aveia"
+  },
+  "8578": {
+    "it": "Olio di oliva, per insalate o cucina",
+    "fr": "Huile d'olive, pour salades ou cuisson",
+    "es": "Aceite de oliva, para ensaladas o cocinar",
+    "de": "Olivenöl, für Salate oder zum Kochen",
+    "pt": "Azeite de oliva, para saladas ou cozinhar"
+  },
+  "8579": {
+    "it": "Olio di palma",
+    "fr": "Huile de palme",
+    "es": "Aceite de palma",
+    "de": "Palmöl",
+    "pt": "Óleo de palma"
+  },
+  "8580": {
+    "it": "Olio, spray da cucina PAM, originale",
+    "fr": "Huile, spray de cuisson PAM, original",
+    "es": "Aceite en aerosol para cocinar PAM, original",
+    "de": "Öl, PAM-Kochspray, Original",
+    "pt": "Óleo em spray para cozinhar PAM, original"
+  },
+  "8581": {
+    "it": "Olio di arachidi, per insalate o cucina",
+    "fr": "Huile d'arachide, pour salades ou cuisson",
+    "es": "Aceite de cacahuete, para ensaladas o cocinar",
+    "de": "Erdnussöl, für Salate oder zum Kochen",
+    "pt": "Óleo de amendoim, para saladas ou cozinhar"
+  },
+  "8582": {
+    "it": "Olio di semi di papavero",
+    "fr": "Huile de graines de pavot",
+    "es": "Aceite de semilla de amapola",
+    "de": "Mohnöl",
+    "pt": "Óleo de sementes de papoula"
+  },
+  "8583": {
+    "it": "Olio di crusca di riso",
+    "fr": "Huile de son de riz",
+    "es": "Aceite de salvado de arroz",
+    "de": "Reiskleieöl",
+    "pt": "Óleo de farelo de arroz"
+  },
+  "8584": {
+    "it": "Olio di cartamo, per insalate o cucina, ad alto contenuto di acido oleico (principale olio di cartamo in commercio)",
+    "fr": "Huile de carthame, pour salades ou cuisson, à haute teneur en acide oléique (principale huile de carthame commercialisée)",
+    "es": "Aceite de cártamo, para ensaladas o cocinar, alto en ácido oleico (principal aceite de cártamo comercializado)",
+    "de": "Distelöl, für Salate oder zum Kochen, high-oleic (wichtigstes handelsübliches Distelöl)",
+    "pt": "Óleo de cártamo, para saladas ou cozinhar, com alto teor de ácido oleico (principal óleo de cártamo comercializado)"
+  },
+  "8585": {
+    "it": "Olio di cartamo, per insalate o cucina, linoleico (oltre il 70%)",
+    "fr": "Huile de carthame, pour salades ou cuisson, linoléique (plus de 70 %)",
+    "es": "Aceite de cártamo, para ensaladas o cocinar, linoleico (más del 70 %)",
+    "de": "Distelöl, für Salate oder zum Kochen, linolsäurereich (über 70 %)",
+    "pt": "Óleo de cártamo, para saladas ou cozinhar, linoleico (mais de 70%)"
+  },
+  "8586": {
+    "it": "Olio di sesamo, per insalate o cucina",
+    "fr": "Huile de sésame, pour salades ou cuisson",
+    "es": "Aceite de sésamo, para ensaladas o cocinar",
+    "de": "Sesamöl, für Salate oder zum Kochen",
+    "pt": "Óleo de gergelim, para saladas ou cozinhar"
+  },
+  "8587": {
+    "it": "Olio di karité",
+    "fr": "Huile de karité",
+    "es": "Aceite de karité",
+    "de": "Sheabutteröl",
+    "pt": "Óleo de karité"
+  },
+  "8588": {
+    "it": "Olio di lecitina di soia",
+    "fr": "Huile de lécithine de soja",
+    "es": "Aceite de lecitina de soja",
+    "de": "Sojalecithinöl",
+    "pt": "Óleo de lecitina de soja"
+  },
+  "8589": {
+    "it": "Olio di soia, per insalate o cucina",
+    "fr": "Huile de soja, pour salades ou cuisson",
+    "es": "Aceite de soja, para ensaladas o cocinar",
+    "de": "Sojaöl, für Salate oder zum Kochen",
+    "pt": "Óleo de soja, para saladas ou cozinhar"
+  },
+  "8590": {
+    "it": "Olio di soia, per insalate o cucina (parzialmente idrogenato)",
+    "fr": "Huile de soja, pour salades ou cuisson (partiellement hydrogénée)",
+    "es": "Aceite de soja, para ensaladas o cocinar (parcialmente hidrogenado)",
+    "de": "Sojaöl, für Salate oder zum Kochen (teilweise gehärtet)",
+    "pt": "Óleo de soja, para saladas ou cozinhar (parcialmente hidrogenado)"
+  },
+  "8591": {
+    "it": "Olio di soia, per insalate o cucina (parzialmente idrogenato) e olio di semi di cotone",
+    "fr": "Huile de soja, pour salades ou cuisson (partiellement hydrogénée) et huile de coton",
+    "es": "Aceite de soja, para ensaladas o cocinar (parcialmente hidrogenado) y aceite de semilla de algodón",
+    "de": "Sojaöl, für Salate oder zum Kochen (teilweise gehärtet) und Baumwollsamenöl",
+    "pt": "Óleo de soja, para saladas ou cozinhar (parcialmente hidrogenado) e óleo de semente de algodão"
+  },
+  "8592": {
+    "it": "Olio di foca maculata (nativo dell'Alaska)",
+    "fr": "Huile de phoque tacheté (autochtone d'Alaska)",
+    "es": "Aceite de foca moteada (nativo de Alaska)",
+    "de": "Geflecktes Robbenöl (Alaska Native)",
+    "pt": "Óleo de foca-pintada (nativo do Alasca)"
+  },
+  "8593": {
+    "it": "Olio di girasole, ad alto contenuto di acido oleico (70% e oltre)",
+    "fr": "Huile de tournesol, à haute teneur en acide oléique (70 % et plus)",
+    "es": "Aceite de girasol, alto en ácido oleico (70 % o más)",
+    "de": "Sonnenblumenöl, high-oleic (70 % und mehr)",
+    "pt": "Óleo de girassol, com alto teor de ácido oleico (70% ou mais)"
+  },
+  "8594": {
+    "it": "Olio di girasole, linoleico (meno del 60%)",
+    "fr": "Huile de tournesol, linoléique (moins de 60 %)",
+    "es": "Aceite de girasol, linoleico (menos del 60 %)",
+    "de": "Sonnenblumenöl, linolsäurereich (unter 60 %)",
+    "pt": "Óleo de girassol, linoleico (menos de 60%)"
+  },
+  "8595": {
+    "it": "Olio di girasole, linoleico (circa 65%)",
+    "fr": "Huile de tournesol, linoléique (environ 65 %)",
+    "es": "Aceite de girasol, linoleico (aprox. 65 %)",
+    "de": "Sonnenblumenöl, linolsäurereich (ca. 65 %)",
+    "pt": "Óleo de girassol, linoleico (aprox. 65%)"
+  },
+  "8596": {
+    "it": "Olio di girasole, linoleico (parzialmente idrogenato)",
+    "fr": "Huile de tournesol, linoléique (partiellement hydrogénée)",
+    "es": "Aceite de girasol, linoleico (parcialmente hidrogenado)",
+    "de": "Sonnenblumenöl, linolsäurereich (teilweise gehärtet)",
+    "pt": "Óleo de girassol, linoleico (parcialmente hidrogenado)"
+  },
+  "8597": {
+    "it": "Olio di semi di tè",
+    "fr": "Huile de graines de thé",
+    "es": "Aceite de semillas de té",
+    "de": "Teesamenöl",
+    "pt": "Óleo de sementes de chá"
   }
 }
