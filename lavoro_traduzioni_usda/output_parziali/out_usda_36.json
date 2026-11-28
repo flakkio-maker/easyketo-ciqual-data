@@ -1,0 +1,352 @@
+{
+  "10430": {
+    "it": "Quesadilla, pollo, con verdure",
+    "fr": "Quesadilla au poulet, avec légumes",
+    "es": "Quesadilla de pollo, con verduras",
+    "de": "Quesadilla mit Hähnchen und Gemüse",
+    "pt": "Quesadilla de frango com legumes"
+  },
+  "10431": {
+    "it": "Quesadilla, uovo",
+    "fr": "Quesadilla aux œufs",
+    "es": "Quesadilla de huevo",
+    "de": "Quesadilla mit Ei",
+    "pt": "Quesadilla de ovo"
+  },
+  "10432": {
+    "it": "Quesadilla, uovo, con carne",
+    "fr": "Quesadilla aux œufs, avec viande",
+    "es": "Quesadilla de huevo, con carne",
+    "de": "Quesadilla mit Ei und Fleisch",
+    "pt": "Quesadilla de ovo com carne"
+  },
+  "10433": {
+    "it": "Quesadilla, non ulteriormente specificata",
+    "fr": "Quesadilla, non précisée",
+    "es": "Quesadilla, no especificada",
+    "de": "Quesadilla, nicht näher bezeichnet",
+    "pt": "Quesadilla, não especificada"
+  },
+  "10434": {
+    "it": "Quesadilla, con verdure",
+    "fr": "Quesadilla, avec légumes",
+    "es": "Quesadilla, con verduras",
+    "de": "Quesadilla mit Gemüse",
+    "pt": "Quesadilla com legumes"
+  },
+  "10435": {
+    "it": "Queso añejo, formaggio messicano stagionato",
+    "fr": "Queso añejo, fromage mexicain affiné",
+    "es": "Queso añejo, queso mexicano curado",
+    "de": "Queso añejo, gereifter mexikanischer Käse",
+    "pt": "Queso añejo, queijo mexicano maturado"
+  },
+  "10436": {
+    "it": "Queso asadero",
+    "fr": "Queso asadero",
+    "es": "Queso asadero",
+    "de": "Queso asadero",
+    "pt": "Queso asadero"
+  },
+  "10437": {
+    "it": "Queso cotija",
+    "fr": "Queso cotija",
+    "es": "Queso cotija",
+    "de": "Queso cotija",
+    "pt": "Queso cotija"
+  },
+  "10438": {
+    "it": "Queso fresco",
+    "fr": "Queso fresco",
+    "es": "Queso fresco",
+    "de": "Queso fresco",
+    "pt": "Queso fresco"
+  },
+  "10439": {
+    "it": "Quiche con carne, pollame o pesce",
+    "fr": "Quiche à la viande, à la volaille ou au poisson",
+    "es": "Quiche con carne, aves o pescado",
+    "de": "Quiche mit Fleisch, Geflügel oder Fisch",
+    "pt": "Quiche com carne, aves ou peixe"
+  },
+  "10440": {
+    "it": "Cotogne, crude",
+    "fr": "Coings, crus",
+    "es": "Membrillos, crudos",
+    "de": "Quitten, roh",
+    "pt": "Marmelos, crus"
+  },
+  "10441": {
+    "it": "Farina di quinoa, pregelatinizzata, biologica",
+    "fr": "Farine de quinoa, prégélatinisée, biologique",
+    "es": "Harina de quinoa, preg gelatinizada, ecológica",
+    "de": "Quinoamehl, vorgelatiniert, biologisch",
+    "pt": "Farinha de quinoa, pré-gelatinizada, orgânica"
+  },
+  "10442": {
+    "it": "Quinoa, cotta",
+    "fr": "Quinoa, cuite",
+    "es": "Quinoa, cocida",
+    "de": "Quinoa, gekocht",
+    "pt": "Quinoa, cozida"
+  },
+  "10443": {
+    "it": "Quinoa, con grassi aggiunti",
+    "fr": "Quinoa, avec matières grasses ajoutées",
+    "es": "Quinoa, con grasa añadida",
+    "de": "Quinoa, mit zugesetztem Fett",
+    "pt": "Quinoa, com gordura adicionada"
+  },
+  "10444": {
+    "it": "Quinoa, senza grassi aggiunti",
+    "fr": "Quinoa, sans matières grasses ajoutées",
+    "es": "Quinoa, sin grasa añadida",
+    "de": "Quinoa, ohne zugesetztes Fett",
+    "pt": "Quinoa, sem gordura adicionada"
+  },
+  "10445": {
+    "it": "Quinoa, contenuto di grassi non specificato",
+    "fr": "Quinoa, teneur en matières grasses non précisée",
+    "es": "Quinoa, contenido de grasa no especificado",
+    "de": "Quinoa, Fettgehalt nicht angegeben",
+    "pt": "Quinoa, teor de gordura não especificado"
+  },
+  "10446": {
+    "it": "Quinoa, soffiata",
+    "fr": "Quinoa soufflé",
+    "es": "Quinoa inflada",
+    "de": "Quinoa, gepufft",
+    "pt": "Quinoa tufada"
+  },
+  "10447": {
+    "it": "Quinoa, soffiata, biologica",
+    "fr": "Quinoa soufflé, biologique",
+    "es": "Quinoa inflada, ecológica",
+    "de": "Quinoa, gepufft, biologisch",
+    "pt": "Quinoa tufada, orgânica"
+  },
+  "10448": {
+    "it": "Quinoa, non cotta",
+    "fr": "Quinoa, non cuite",
+    "es": "Quinoa, sin cocinar",
+    "de": "Quinoa, ungekocht",
+    "pt": "Quinoa, não cozida"
+  },
+  "10449": {
+    "it": "Coniglio",
+    "fr": "Lapin",
+    "es": "Conejo",
+    "de": "Kaninchen",
+    "pt": "Coelho"
+  },
+  "10450": {
+    "it": "Procione",
+    "fr": "Raton laveur",
+    "es": "Mapache",
+    "de": "Waschbär",
+    "pt": "Guaxinim"
+  },
+  "10451": {
+    "it": "Radicchio, crudo",
+    "fr": "Radicchio, cru",
+    "es": "Radicchio, crudo",
+    "de": "Radicchio, roh",
+    "pt": "Radicchio, cru"
+  },
+  "10452": {
+    "it": "Ravanello",
+    "fr": "Radis",
+    "es": "Rábano",
+    "de": "Rettich",
+    "pt": "Rabanete"
+  },
+  "10453": {
+    "it": "Semi di ravanello, germogliati, crudi",
+    "fr": "Graines de radis, germées, crues",
+    "es": "Semillas de rábano, germinadas, crudas",
+    "de": "Radieschensamen, gekeimt, roh",
+    "pt": "Sementes de rabanete, germinadas, cruas"
+  },
+  "10454": {
+    "it": "Ravanelli, alla hawaiana, in salamoia",
+    "fr": "Radis, à la hawaïenne, marinés",
+    "es": "Rábanos, al estilo hawaiano, encurtidos",
+    "de": "Radieschen, hawaiianische Art, eingelegt",
+    "pt": "Rabanetes, ao estilo havaiano, em conserva"
+  },
+  "10455": {
+    "it": "Ravanelli orientali, cotti, bolliti, sgocciolati, con sale",
+    "fr": "Radis orientaux, cuits, bouillis, égouttés, avec sel",
+    "es": "Rábanos orientales, cocidos, hervidos, escurridos, con sal",
+    "de": "Orientalische Radieschen, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Rabanetes orientais, cozidos, em água, escorridos, com sal"
+  },
+  "10456": {
+    "it": "Ravanelli orientali, cotti, bolliti, sgocciolati, senza sale",
+    "fr": "Radis orientaux, cuits, bouillis, égouttés, sans sel",
+    "es": "Rábanos orientales, cocidos, hervidos, escurridos, sin sal",
+    "de": "Orientalische Radieschen, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Rabanetes orientais, cozidos, em água, escorridos, sem sal"
+  },
+  "10457": {
+    "it": "Ravanelli orientali, essiccati",
+    "fr": "Radis orientaux, séchés",
+    "es": "Rábanos orientales, secos",
+    "de": "Orientalische Radieschen, getrocknet",
+    "pt": "Rabanetes orientais, secos"
+  },
+  "10458": {
+    "it": "Ravanelli orientali, crudi",
+    "fr": "Radis orientaux, crus",
+    "es": "Rábanos orientales, crudos",
+    "de": "Orientalische Radieschen, roh",
+    "pt": "Rabanetes orientais, crus"
+  },
+  "10459": {
+    "it": "Ravanelli, in salamoia",
+    "fr": "Radis, marinés",
+    "es": "Rábanos, encurtidos",
+    "de": "Radieschen, eingelegt",
+    "pt": "Rabanetes, em conserva"
+  },
+  "10460": {
+    "it": "Ravanelli, crudi",
+    "fr": "Radis, crus",
+    "es": "Rábanos, crudos",
+    "de": "Radieschen, roh",
+    "pt": "Rabanetes, crus"
+  },
+  "10461": {
+    "it": "Ravanelli rossi, crudi",
+    "fr": "Radis rouges, crus",
+    "es": "Rábanos rojos, crudos",
+    "de": "Rote Radieschen, roh",
+    "pt": "Rabanetes vermelhos, crus"
+  },
+  "10462": {
+    "it": "Ravanelli bianchi tipo icicle, crudi",
+    "fr": "Radis blancs de type icicle, crus",
+    "es": "Rábanos blancos tipo icicle, crudos",
+    "de": "Weiße Rettiche vom Typ Icicle, roh",
+    "pt": "Rabanetes brancos tipo icicle, crus"
+  },
+  "10463": {
+    "it": "Uvetta",
+    "fr": "Raisins secs",
+    "es": "Pasas",
+    "de": "Rosinen",
+    "pt": "Uvas-passas"
+  },
+  "10464": {
+    "it": "Uvetta scura, senza semi (include alimenti del programma di distribuzione alimentare dell'USDA)",
+    "fr": "Raisins secs foncés, sans pépins (comprend des aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Pasas oscuras, sin semillas (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Dunkle Rosinen, kernlos (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Uvas-passas escuras, sem sementes (inclui alimentos do programa de distribuição de alimentos do USDA)"
+  },
+  "10465": {
+    "it": "Uvetta dorata, senza semi",
+    "fr": "Raisins secs dorés, sans pépins",
+    "es": "Pasas doradas, sin semillas",
+    "de": "Goldene Rosinen, kernlos",
+    "pt": "Uvas-passas douradas, sem sementes"
+  },
+  "10466": {
+    "it": "Uvetta con semi",
+    "fr": "Raisins secs avec pépins",
+    "es": "Pasas con semillas",
+    "de": "Rosinen mit Kernen",
+    "pt": "Uvas-passas com sementes"
+  },
+  "10467": {
+    "it": "Rambutan, in scatola, in sciroppo",
+    "fr": "Ramboutan, en conserve, au sirop",
+    "es": "Rambután, en conserva, en almíbar",
+    "de": "Rambutan, aus der Dose, in Sirup",
+    "pt": "Rambutã, enlatado, em calda"
+  },
+  "10468": {
+    "it": "Ciotola di ramen con manzo",
+    "fr": "Bol de ramen au bœuf",
+    "es": "Bol de ramen con carne de res",
+    "de": "Ramen-Schale mit Rindfleisch",
+    "pt": "Tigela de lámen com carne bovina"
+  },
+  "10469": {
+    "it": "Ciotola di ramen con pollo",
+    "fr": "Bol de ramen au poulet",
+    "es": "Bol de ramen con pollo",
+    "de": "Ramen-Schale mit Hähnchen",
+    "pt": "Tigela de lámen com frango"
+  },
+  "10470": {
+    "it": "Ciotola di ramen con pesce",
+    "fr": "Bol de ramen au poisson",
+    "es": "Bol de ramen con pescado",
+    "de": "Ramen-Schale mit Fisch",
+    "pt": "Tigela de lámen com peixe"
+  },
+  "10471": {
+    "it": "Ciotola di ramen con carne e uovo",
+    "fr": "Bol de ramen avec viande et œuf",
+    "es": "Bol de ramen con carne y huevo",
+    "de": "Ramen-Schale mit Fleisch und Ei",
+    "pt": "Tigela de lámen com carne e ovo"
+  },
+  "10472": {
+    "it": "Ciotola di ramen, non ulteriormente specificata",
+    "fr": "Bol de ramen, non précisé",
+    "es": "Bol de ramen, no especificado",
+    "de": "Ramen-Schale, nicht näher bezeichnet",
+    "pt": "Tigela de lámen, não especificada"
+  },
+  "10473": {
+    "it": "Ciotola di ramen, vegetariana",
+    "fr": "Bol de ramen, végétarien",
+    "es": "Bol de ramen, vegetariano",
+    "de": "Ramen-Schale, vegetarisch",
+    "pt": "Tigela de lámen, vegetariana"
+  },
+  "10474": {
+    "it": "Ciotola di ramen, vegetariana con uovo",
+    "fr": "Bol de ramen, végétarien avec œuf",
+    "es": "Bol de ramen, vegetariano con huevo",
+    "de": "Ramen-Schale, vegetarisch, mit Ei",
+    "pt": "Tigela de lámen, vegetariana com ovo"
+  },
+  "10475": {
+    "it": "Salsa ranch, leggera",
+    "fr": "Trempette ranch, légère",
+    "es": "Dip ranch, ligero",
+    "de": "Ranch-Dip, leicht",
+    "pt": "Molho ranch para petiscar, light"
+  },
+  "10476": {
+    "it": "Salsa ranch, classica",
+    "fr": "Trempette ranch, classique",
+    "es": "Dip ranch, normal",
+    "de": "Ranch-Dip, normal",
+    "pt": "Molho ranch para petiscar, tradicional"
+  },
+  "10477": {
+    "it": "Salsa ranch a base di yogurt",
+    "fr": "Trempette ranch à base de yaourt",
+    "es": "Dip ranch a base de yogur",
+    "de": "Ranch-Dip auf Joghurtbasis",
+    "pt": "Molho ranch para petiscar à base de iogurte"
+  },
+  "10478": {
+    "it": "Condimento ranch",
+    "fr": "Sauce ranch",
+    "es": "Aderezo ranch",
+    "de": "Ranch-Dressing",
+    "pt": "Molho ranch"
+  },
+  "10479": {
+    "it": "Condimento ranch, senza grassi",
+    "fr": "Sauce ranch, sans matières grasses",
+    "es": "Aderezo ranch, sin grasa",
+    "de": "Ranch-Dressing, fettfrei",
+    "pt": "Molho ranch, sem gordura"
+  }
+}
