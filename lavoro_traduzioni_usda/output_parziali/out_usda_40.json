@@ -1398,5 +1398,355 @@
     "es": "Salsa de soja, con contenido reducido de sodio",
     "de": "Sojasauce, natriumreduziert",
     "pt": "Molho de soja, com teor reduzido de sódio"
+  },
+  "11822": {
+    "it": "Salsa di soia, a ridotto contenuto di sodio, preparata con proteine vegetali idrolizzate",
+    "fr": "Sauce soja, à teneur réduite en sodium, préparée à partir de protéines végétales hydrolysées",
+    "es": "Salsa de soja, con contenido reducido de sodio, elaborada con proteína vegetal hidrolizada",
+    "de": "Sojasauce, natriumreduziert, aus hydrolysiertem Pflanzenprotein",
+    "pt": "Molho de soja, com teor reduzido de sódio, feito com proteína vegetal hidrolisada"
+  },
+  "11823": {
+    "it": "Cagliata di soia",
+    "fr": "Caillé de soja",
+    "es": "Cuajada de soja",
+    "de": "Sojaquark",
+    "pt": "Coalhada de soja"
+  },
+  "11824": {
+    "it": "Formaggio di cagliata di soia",
+    "fr": "Fromage de caillé de soja",
+    "es": "Queso de cuajada de soja",
+    "de": "Sojaquarkkäse",
+    "pt": "Queijo de coalhada de soja"
+  },
+  "11825": {
+    "it": "Cagliata di soia, impanata, fritta",
+    "fr": "Caillé de soja, pané, frit",
+    "es": "Cuajada de soja, empanizada, frita",
+    "de": "Sojaquark, paniert, frittiert",
+    "pt": "Coalhada de soja, empanada, frita"
+  },
+  "11826": {
+    "it": "Cagliata di soia, fritta in immersione",
+    "fr": "Caillé de soja, frit en grande friture",
+    "es": "Cuajada de soja, frita por inmersión",
+    "de": "Sojaquark, frittiert",
+    "pt": "Coalhada de soja, frita por imersão"
+  },
+  "11827": {
+    "it": "Olio di soia",
+    "fr": "Huile de soja",
+    "es": "Aceite de soja",
+    "de": "Sojaöl",
+    "pt": "Óleo de soja"
+  },
+  "11828": {
+    "it": "Soia, cagliata",
+    "fr": "Soja, caillé",
+    "es": "Soja, cuajada",
+    "de": "Soja, Quark",
+    "pt": "Soja, coalhada"
+  },
+  "11829": {
+    "it": "Soia, cotta",
+    "fr": "Soja, cuite",
+    "es": "Soja, cocida",
+    "de": "Sojabohnen, gekocht",
+    "pt": "Soja, cozida"
+  },
+  "11830": {
+    "it": "Soia verde, cotta, bollita, sgocciolata, con sale",
+    "fr": "Soja verte, cuite, bouillie, égouttée, avec sel",
+    "es": "Soja verde, cocida, hervida, escurrida, con sal",
+    "de": "Grüne Sojabohnen, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Soja verde, cozida, fervida, escorrida, com sal"
+  },
+  "11831": {
+    "it": "Soia verde, cotta, bollita, sgocciolata, senza sale",
+    "fr": "Soja verte, cuite, bouillie, égouttée, sans sel",
+    "es": "Soja verde, cocida, hervida, escurrida, sin sal",
+    "de": "Grüne Sojabohnen, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Soja verde, cozida, fervida, escorrida, sem sal"
+  },
+  "11832": {
+    "it": "Soia verde, cruda",
+    "fr": "Soja verte, crue",
+    "es": "Soja verde, cruda",
+    "de": "Grüne Sojabohnen, roh",
+    "pt": "Soja verde, crua"
+  },
+  "11833": {
+    "it": "Soia matura, cotta, bollita, senza sale",
+    "fr": "Soja mûre, cuite, bouillie, sans sel",
+    "es": "Soja madura, cocida, hervida, sin sal",
+    "de": "Reife Sojabohnen, gekocht, abgekocht, ohne Salz",
+    "pt": "Soja madura, cozida, fervida, sem sal"
+  },
+  "11834": {
+    "it": "Semi di soia maturi, cotti, bolliti, con sale",
+    "fr": "Graines de soja mûres, cuites, bouillies, avec sel",
+    "es": "Semillas de soja maduras, cocidas, hervidas, con sal",
+    "de": "Reife Sojabohnensamen, gekocht, abgekocht, mit Salz",
+    "pt": "Sementes de soja maduras, cozidas, fervidas, com sal"
+  },
+  "11835": {
+    "it": "Semi di soia maturi, tostati a secco",
+    "fr": "Graines de soja mûres, grillées à sec",
+    "es": "Semillas de soja maduras, tostadas en seco",
+    "de": "Reife Sojabohnensamen, trocken geröstet",
+    "pt": "Sementes de soja maduras, torradas a seco"
+  },
+  "11836": {
+    "it": "Semi di soia maturi, crudi",
+    "fr": "Graines de soja mûres, crues",
+    "es": "Semillas de soja maduras, crudas",
+    "de": "Reife Sojabohnensamen, roh",
+    "pt": "Sementes de soja maduras, cruas"
+  },
+  "11837": {
+    "it": "Semi di soia maturi, tostati, senza sale aggiunto",
+    "fr": "Graines de soja mûres, grillées, sans sel ajouté",
+    "es": "Semillas de soja maduras, tostadas, sin sal añadida",
+    "de": "Reife Sojabohnensamen, geröstet, ohne zugesetztes Salz",
+    "pt": "Sementes de soja maduras, torradas, sem sal adicionado"
+  },
+  "11838": {
+    "it": "Semi di soia maturi, tostati, salati",
+    "fr": "Graines de soja mûres, grillées, salées",
+    "es": "Semillas de soja maduras, tostadas, saladas",
+    "de": "Reife Sojabohnensamen, geröstet, gesalzen",
+    "pt": "Sementes de soja maduras, torradas, salgadas"
+  },
+  "11839": {
+    "it": "Germogli di semi di soia maturi, cotti, al vapore",
+    "fr": "Graines de soja mûres germées, cuites à la vapeur",
+    "es": "Semillas de soja maduras germinadas, cocidas al vapor",
+    "de": "Gekeimte reife Sojabohnensamen, gedämpft",
+    "pt": "Sementes de soja maduras germinadas, cozidas no vapor"
+  },
+  "11840": {
+    "it": "Germogli di semi di soia maturi, cotti, al vapore, con sale",
+    "fr": "Graines de soja mûres germées, cuites à la vapeur, avec sel",
+    "es": "Semillas de soja maduras germinadas, cocidas al vapor, con sal",
+    "de": "Gekeimte reife Sojabohnensamen, gedämpft, mit Salz",
+    "pt": "Sementes de soja maduras germinadas, cozidas no vapor, com sal"
+  },
+  "11841": {
+    "it": "Germogli di semi di soia maturi, cotti, saltati in padella",
+    "fr": "Graines de soja mûres germées, cuites, sautées à la poêle",
+    "es": "Semillas de soja maduras germinadas, cocidas, salteadas",
+    "de": "Gekeimte reife Sojabohnensamen, gegart, pfannengerührt",
+    "pt": "Sementes de soja maduras germinadas, cozidas, salteadas"
+  },
+  "11842": {
+    "it": "Germogli di semi di soia maturi, cotti, saltati in padella, con sale",
+    "fr": "Graines de soja mûres germées, cuites, sautées à la poêle, avec sel",
+    "es": "Semillas de soja maduras germinadas, cocidas, salteadas, con sal",
+    "de": "Gekeimte reife Sojabohnensamen, gegart, pfannengerührt, mit Salz",
+    "pt": "Sementes de soja maduras germinadas, cozidas, salteadas, com sal"
+  },
+  "11843": {
+    "it": "Germogli di semi di soia maturi, crudi",
+    "fr": "Graines de soja mûres germées, crues",
+    "es": "Semillas de soja maduras germinadas, crudas",
+    "de": "Gekeimte reife Sojabohnensamen, roh",
+    "pt": "Sementes de soja maduras germinadas, cruas"
+  },
+  "11844": {
+    "it": "Latte di soia (tutti i gusti), arricchito",
+    "fr": "Lait de soja (toutes saveurs), enrichi",
+    "es": "Leche de soja (todos los sabores), enriquecida",
+    "de": "Sojamilch (alle Geschmacksrichtungen), angereichert",
+    "pt": "Leite de soja (todos os sabores), enriquecido"
+  },
+  "11845": {
+    "it": "Latte di soia (tutti i gusti), a basso contenuto di grassi, con calcio e vitamine A e D aggiunti",
+    "fr": "Lait de soja (toutes saveurs), allégé, avec calcium et vitamines A et D ajoutés",
+    "es": "Leche de soja (todos los sabores), baja en grasa, con calcio y vitaminas A y D añadidos",
+    "de": "Sojamilch (alle Geschmacksrichtungen), fettarm, mit zugesetztem Kalzium sowie Vitamin A und D",
+    "pt": "Leite de soja (todos os sabores), com baixo teor de gordura, com cálcio e vitaminas A e D adicionados"
+  },
+  "11846": {
+    "it": "Latte di soia (tutti i gusti), senza grassi, con calcio e vitamine A e D aggiunti",
+    "fr": "Lait de soja (toutes saveurs), sans matières grasses, avec calcium et vitamines A et D ajoutés",
+    "es": "Leche de soja (todos los sabores), sin grasa, con calcio y vitaminas A y D añadidos",
+    "de": "Sojamilch (alle Geschmacksrichtungen), fettfrei, mit zugesetztem Kalzium sowie Vitamin A und D",
+    "pt": "Leite de soja (todos os sabores), sem gordura, com cálcio e vitaminas A e D adicionados"
+  },
+  "11847": {
+    "it": "Latte di soia (tutti i gusti), non zuccherato, con calcio e vitamine A e D aggiunti",
+    "fr": "Lait de soja (toutes saveurs), non sucré, avec calcium et vitamines A et D ajoutés",
+    "es": "Leche de soja (todos los sabores), sin azúcar, con calcio y vitaminas A y D añadidos",
+    "de": "Sojamilch (alle Geschmacksrichtungen), ungesüßt, mit zugesetztem Kalzium sowie Vitamin A und D",
+    "pt": "Leite de soja (todos os sabores), sem açúcar, com cálcio e vitaminas A e D adicionados"
+  },
+  "11848": {
+    "it": "Latte di soia, al cioccolato e altri gusti, light, con calcio e vitamine A e D aggiunti",
+    "fr": "Lait de soja, chocolat et autres saveurs, allégé, avec calcium et vitamines A et D ajoutés",
+    "es": "Leche de soja, chocolate y otros sabores, light, con calcio y vitaminas A y D añadidos",
+    "de": "Sojamilch, Schokolade und andere Geschmacksrichtungen, leicht, mit zugesetztem Kalzium sowie Vitamin A und D",
+    "pt": "Leite de soja, chocolate e outros sabores, light, com cálcio e vitaminas A e D adicionados"
+  },
+  "11849": {
+    "it": "Latte di soia, al cioccolato, senza grassi, con calcio e vitamine A e D aggiunti",
+    "fr": "Lait de soja, chocolat, sans matières grasses, avec calcium et vitamines A et D ajoutés",
+    "es": "Leche de soja, chocolate, sin grasa, con calcio y vitaminas A y D añadidos",
+    "de": "Sojamilch, Schokolade, fettfrei, mit zugesetztem Kalzium sowie Vitamin A und D",
+    "pt": "Leite de soja, chocolate, sem gordura, com cálcio e vitaminas A e D adicionados"
+  },
+  "11850": {
+    "it": "Latte di soia, al cioccolato, non fortificato",
+    "fr": "Lait de soja, chocolat, non enrichi",
+    "es": "Leche de soja, chocolate, no fortificada",
+    "de": "Sojamilch, Schokolade, nicht angereichert",
+    "pt": "Leite de soja, chocolate, não fortificado"
+  },
+  "11851": {
+    "it": "Latte di soia, al cioccolato, con calcio e vitamine A e D aggiunti",
+    "fr": "Lait de soja, chocolat, avec calcium et vitamines A et D ajoutés",
+    "es": "Leche de soja, chocolate, con calcio y vitaminas A y D añadidos",
+    "de": "Sojamilch, Schokolade, mit zugesetztem Kalzium sowie Vitamin A und D",
+    "pt": "Leite de soja, chocolate, com cálcio e vitaminas A e D adicionados"
+  },
+  "11852": {
+    "it": "Latte di soia, originale e vaniglia, light, non zuccherato, con calcio e vitamine A e D aggiunti",
+    "fr": "Lait de soja, original et vanille, allégé, non sucré, avec calcium et vitamines A et D ajoutés",
+    "es": "Leche de soja, original y vainilla, light, sin azúcar, con calcio y vitaminas A y D añadidos",
+    "de": "Sojamilch, Original und Vanille, leicht, ungesüßt, mit zugesetztem Kalzium sowie Vitamin A und D",
+    "pt": "Leite de soja, original e baunilha, light, sem açúcar, com cálcio e vitaminas A e D adicionados"
+  },
+  "11853": {
+    "it": "Latte di soia, originale e vaniglia, light, con calcio e vitamine A e D aggiunti",
+    "fr": "Lait de soja, original et vanille, allégé, avec calcium et vitamines A et D ajoutés",
+    "es": "Leche de soja, original y vainilla, light, con calcio y vitaminas A y D añadidos",
+    "de": "Sojamilch, Original und Vanille, leicht, mit zugesetztem Kalzium sowie Vitamin A und D",
+    "pt": "Leite de soja, original e baunilha, light, com cálcio e vitaminas A e D adicionados"
+  },
+  "11854": {
+    "it": "Latte di soia, originale e vaniglia, non fortificato",
+    "fr": "Lait de soja, original et vanille, non enrichi",
+    "es": "Leche de soja, original y vainilla, no fortificada",
+    "de": "Sojamilch, Original und Vanille, nicht angereichert",
+    "pt": "Leite de soja, original e baunilha, não fortificado"
+  },
+  "11855": {
+    "it": "Latte di soia, originale e vaniglia, con calcio e vitamine A e D aggiunti",
+    "fr": "Lait de soja, original et vanille, avec calcium et vitamines A et D ajoutés",
+    "es": "Leche de soja, original y vainilla, con calcio y vitaminas A y D añadidos",
+    "de": "Sojamilch, Original und Vanille, mit zugesetztem Kalzium sowie Vitamin A und D",
+    "pt": "Leite de soja, original e baunilha, com cálcio e vitaminas A e D adicionados"
+  },
+  "11856": {
+    "it": "Pasto con spaghetti e polpette, non ulteriormente specificato, surgelato",
+    "fr": "Repas de spaghetti et boulettes de viande, non précisé, surgelé",
+    "es": "Comida de espaguetis con albóndigas, no especificada, congelada",
+    "de": "Spaghetti-Fleischbällchen-Mahlzeit, nicht näher bezeichnet, tiefgekühlt",
+    "pt": "Refeição de espaguete com almôndegas, não especificada, congelada"
+  },
+  "11857": {
+    "it": "Sugo per spaghetti",
+    "fr": "Sauce pour spaghetti",
+    "es": "Salsa para espaguetis",
+    "de": "Spaghettisauce",
+    "pt": "Molho para espaguete"
+  },
+  "11858": {
+    "it": "Sugo per spaghetti con verdure aggiunte",
+    "fr": "Sauce pour spaghetti avec légumes ajoutés",
+    "es": "Salsa para espaguetis con verduras añadidas",
+    "de": "Spaghettisauce mit zugesetztem Gemüse",
+    "pt": "Molho para espaguete com vegetais adicionados"
+  },
+  "11859": {
+    "it": "Sugo per spaghetti con carne",
+    "fr": "Sauce pour spaghetti avec viande",
+    "es": "Salsa para espaguetis con carne",
+    "de": "Spaghettisauce mit Fleisch",
+    "pt": "Molho para espaguete com carne"
+  },
+  "11860": {
+    "it": "Sugo per spaghetti con carne e verdure aggiunte",
+    "fr": "Sauce pour spaghetti avec viande et légumes ajoutés",
+    "es": "Salsa para espaguetis con carne y verduras añadidas",
+    "de": "Spaghettisauce mit Fleisch und zugesetztem Gemüse",
+    "pt": "Molho para espaguete com carne e vegetais adicionados"
+  },
+  "11861": {
+    "it": "Sugo per spaghetti con pollame",
+    "fr": "Sauce pour spaghetti avec volaille",
+    "es": "Salsa para espaguetis con aves",
+    "de": "Spaghettisauce mit Geflügel",
+    "pt": "Molho para espaguete com aves"
+  },
+  "11862": {
+    "it": "Sugo per spaghetti con pollame e verdure aggiunte",
+    "fr": "Sauce pour spaghetti avec volaille et légumes ajoutés",
+    "es": "Salsa para espaguetis con aves y verduras añadidas",
+    "de": "Spaghettisauce mit Geflügel und zugesetztem Gemüse",
+    "pt": "Molho para espaguete com aves e vegetais adicionados"
+  },
+  "11863": {
+    "it": "Sugo per spaghetti con frutti di mare",
+    "fr": "Sauce pour spaghetti aux fruits de mer",
+    "es": "Salsa para espaguetis con mariscos",
+    "de": "Spaghettisauce mit Meeresfrüchten",
+    "pt": "Molho para espaguete com frutos do mar"
+  },
+  "11864": {
+    "it": "Sugo per spaghetti con frutti di mare e verdure aggiunte",
+    "fr": "Sauce pour spaghetti aux fruits de mer et légumes ajoutés",
+    "es": "Salsa para espaguetis con mariscos y verduras añadidas",
+    "de": "Spaghettisauce mit Meeresfrüchten und zugesetztem Gemüse",
+    "pt": "Molho para espaguete com frutos do mar e vegetais adicionados"
+  },
+  "11865": {
+    "it": "Sugo per spaghetti, senza grassi",
+    "fr": "Sauce pour spaghetti, sans matières grasses",
+    "es": "Salsa para espaguetis, sin grasa",
+    "de": "Spaghettisauce, fettfrei",
+    "pt": "Molho para espaguete, sem gordura"
+  },
+  "11866": {
+    "it": "Sugo per spaghetti, a ridotto contenuto di sodio",
+    "fr": "Sauce pour spaghetti, à teneur réduite en sodium",
+    "es": "Salsa para espaguetis, con contenido reducido de sodio",
+    "de": "Spaghettisauce, natriumreduziert",
+    "pt": "Molho para espaguete, com teor reduzido de sódio"
+  },
+  "11867": {
+    "it": "Zucca spaghetti, cotta",
+    "fr": "Courge spaghetti, cuite",
+    "es": "Calabaza espagueti, cocida",
+    "de": "Spaghettikürbis, gekocht",
+    "pt": "Abóbora-espaguete, cozida"
+  },
+  "11868": {
+    "it": "Spaghetti al ragù, pasto dietetico surgelato",
+    "fr": "Spaghetti à la sauce à la viande, repas diététique surgelé",
+    "es": "Espaguetis con salsa de carne, comida dietética congelada",
+    "de": "Spaghetti mit Fleischsauce, tiefgekühlte Diätmahlzeit",
+    "pt": "Espaguete com molho de carne, refeição diet congelada"
+  },
+  "11869": {
+    "it": "Spaghetti al ragù, piatto pronto surgelato",
+    "fr": "Spaghetti à la sauce à la viande, plat préparé surgelé",
+    "es": "Espaguetis con salsa de carne, plato preparado congelado",
+    "de": "Spaghetti mit Fleischsauce, tiefgekühltes Fertiggericht",
+    "pt": "Espaguete com molho de carne, refeição congelada"
+  },
+  "11870": {
+    "it": "Spaghetti, arricchiti con proteine, cotti, arricchiti (n x 6,25)",
+    "fr": "Spaghetti, enrichis en protéines, cuits, enrichis (n x 6,25)",
+    "es": "Espaguetis, enriquecidos con proteínas, cocidos, enriquecidos (n x 6,25)",
+    "de": "Spaghetti, proteinangereichert, gekocht, angereichert (n x 6,25)",
+    "pt": "Espaguete, enriquecido com proteínas, cozido, enriquecido (n x 6,25)"
+  },
+  "11871": {
+    "it": "Spaghetti, arricchiti con proteine, secchi, arricchiti (n x 6,25)",
+    "fr": "Spaghetti, enrichis en protéines, secs, enrichis (n x 6,25)",
+    "es": "Espaguetis, enriquecidos con proteínas, secos, enriquecidos (n x 6,25)",
+    "de": "Spaghetti, proteinangereichert, trocken, angereichert (n x 6,25)",
+    "pt": "Espaguete, enriquecido com proteínas, seco, enriquecido (n x 6,25)"
   }
 }
