@@ -348,5 +348,355 @@
     "es": "Aderezo ranch, sin grasa",
     "de": "Ranch-Dressing, fettfrei",
     "pt": "Molho ranch, sem gordura"
+  },
+  "10480": {
+    "it": "Condimento ranch, leggero",
+    "fr": "Sauce ranch, légère",
+    "es": "Aderezo ranch, ligero",
+    "de": "Ranch-Dressing, leicht",
+    "pt": "Molho ranch, light"
+  },
+  "10481": {
+    "it": "Lamponi, in scatola, rossi, in sciroppo denso, solidi e liquidi",
+    "fr": "Framboises, en conserve, rouges, au sirop épais, solides et liquides",
+    "es": "Frambuesas, en conserva, rojas, en almíbar espeso, sólidos y líquidos",
+    "de": "Himbeeren, aus der Dose, rot, in dickem Sirup, feste und flüssige Bestandteile",
+    "pt": "Framboesas, enlatadas, vermelhas, em calda espessa, sólidos e líquidos"
+  },
+  "10482": {
+    "it": "Lamponi, surgelati",
+    "fr": "Framboises, surgelées",
+    "es": "Frambuesas, congeladas",
+    "de": "Himbeeren, tiefgekühlt",
+    "pt": "Framboesas, congeladas"
+  },
+  "10483": {
+    "it": "Lamponi, surgelati, rossi, zuccherati",
+    "fr": "Framboises, surgelées, rouges, sucrées",
+    "es": "Frambuesas, congeladas, rojas, azucaradas",
+    "de": "Himbeeren, tiefgekühlt, rot, gezuckert",
+    "pt": "Framboesas, congeladas, vermelhas, adoçadas"
+  },
+  "10484": {
+    "it": "Lamponi, surgelati, rossi, non zuccherati",
+    "fr": "Framboises, surgelées, rouges, non sucrées",
+    "es": "Frambuesas, congeladas, rojas, sin azúcar",
+    "de": "Himbeeren, tiefgekühlt, rot, ungezuckert",
+    "pt": "Framboesas, congeladas, vermelhas, sem açúcar"
+  },
+  "10485": {
+    "it": "Lamponi, purea, senza semi",
+    "fr": "Framboises, purée, sans pépins",
+    "es": "Frambuesas, puré, sin semillas",
+    "de": "Himbeeren, Püree, kernlos",
+    "pt": "Framboesas, purê, sem sementes"
+  },
+  "10486": {
+    "it": "Lamponi, purea, con semi",
+    "fr": "Framboises, purée, avec pépins",
+    "es": "Frambuesas, puré, con semillas",
+    "de": "Himbeeren, Püree, mit Kernen",
+    "pt": "Framboesas, purê, com sementes"
+  },
+  "10487": {
+    "it": "Lamponi, crudi",
+    "fr": "Framboises, crues",
+    "es": "Frambuesas, crudas",
+    "de": "Himbeeren, roh",
+    "pt": "Framboesas, cruas"
+  },
+  "10488": {
+    "it": "Lamponi, selvatici (popolazioni indigene delle Northern Plains)",
+    "fr": "Framboises, sauvages (peuples autochtones des Northern Plains)",
+    "es": "Frambuesas, silvestres (pueblos indígenas de las Northern Plains)",
+    "de": "Himbeeren, wild (indigene Völker der Northern Plains)",
+    "pt": "Framboesas, silvestres (povos indígenas das Northern Plains)"
+  },
+  "10489": {
+    "it": "Concentrato di succo di lampone",
+    "fr": "Concentré de jus de framboise",
+    "es": "Concentrado de zumo de frambuesa",
+    "de": "Himbeersaftkonzentrat",
+    "pt": "Concentrado de suco de framboesa"
+  },
+  "10490": {
+    "it": "Ratatouille",
+    "fr": "Ratatouille",
+    "es": "Ratatouille",
+    "de": "Ratatouille",
+    "pt": "Ratatouille"
+  },
+  "10491": {
+    "it": "Ravioli ripieni di formaggio e spinaci, con salsa di pomodoro",
+    "fr": "Raviolis farcis au fromage et aux épinards, avec sauce tomate",
+    "es": "Raviolis rellenos de queso y espinacas, con salsa de tomate",
+    "de": "Ravioli mit Käse-Spinat-Füllung, mit Tomatensauce",
+    "pt": "Ravióli recheado com queijo e espinafre, com molho de tomate"
+  },
+  "10492": {
+    "it": "Ravioli ripieni di formaggio e spinaci, senza salsa",
+    "fr": "Raviolis farcis au fromage et aux épinards, sans sauce",
+    "es": "Raviolis rellenos de queso y espinacas, sin salsa",
+    "de": "Ravioli mit Käse-Spinat-Füllung, ohne Sauce",
+    "pt": "Ravióli recheado com queijo e espinafre, sem molho"
+  },
+  "10493": {
+    "it": "Ravioli ripieni di formaggio e spinaci, con salsa alla panna",
+    "fr": "Raviolis farcis au fromage et aux épinards, avec sauce à la crème",
+    "es": "Raviolis rellenos de queso y espinacas, con salsa de crema",
+    "de": "Ravioli mit Käse-Spinat-Füllung, mit Sahnesauce",
+    "pt": "Ravióli recheado com queijo e espinafre, com molho cremoso"
+  },
+  "10494": {
+    "it": "Ravioli ripieni di formaggio con salsa di pomodoro, surgelati, non preparati, include piatti pronti normali e light",
+    "fr": "Raviolis farcis au fromage avec sauce tomate, surgelés, non préparés, comprend les plats réguliers et allégés",
+    "es": "Raviolis rellenos de queso con salsa de tomate, congelados, sin preparar, incluye platos regulares y ligeros",
+    "de": "Ravioli mit Käsefüllung und Tomatensauce, tiefgekühlt, unzubereitet, einschließlich normaler und leichter Fertiggerichte",
+    "pt": "Ravióli recheado com queijo e molho de tomate, congelado, não preparado, inclui refeições tradicionais e light"
+  },
+  "10495": {
+    "it": "Ravioli ripieni di formaggio, in scatola",
+    "fr": "Raviolis farcis au fromage, en conserve",
+    "es": "Raviolis rellenos de queso, en conserva",
+    "de": "Ravioli mit Käsefüllung, aus der Dose",
+    "pt": "Ravióli recheado com queijo, enlatado"
+  },
+  "10496": {
+    "it": "Ravioli ripieni di formaggio, senza salsa",
+    "fr": "Raviolis farcis au fromage, sans sauce",
+    "es": "Raviolis rellenos de queso, sin salsa",
+    "de": "Ravioli mit Käsefüllung, ohne Sauce",
+    "pt": "Ravióli recheado com queijo, sem molho"
+  },
+  "10497": {
+    "it": "Ravioli ripieni di formaggio, con salsa alla panna",
+    "fr": "Raviolis farcis au fromage, avec sauce à la crème",
+    "es": "Raviolis rellenos de queso, con salsa de crema",
+    "de": "Ravioli mit Käsefüllung, mit Sahnesauce",
+    "pt": "Ravióli recheado com queijo, com molho cremoso"
+  },
+  "10498": {
+    "it": "Ravioli ripieni di formaggio, con ragù di carne",
+    "fr": "Raviolis farcis au fromage, avec sauce à la viande",
+    "es": "Raviolis rellenos de queso, con salsa de carne",
+    "de": "Ravioli mit Käsefüllung, mit Fleischsauce",
+    "pt": "Ravióli recheado com queijo, com molho de carne"
+  },
+  "10499": {
+    "it": "Ravioli ripieni di formaggio, con salsa di pomodoro",
+    "fr": "Raviolis farcis au fromage, avec sauce tomate",
+    "es": "Raviolis rellenos de queso, con salsa de tomate",
+    "de": "Ravioli mit Käsefüllung, mit Tomatensauce",
+    "pt": "Ravióli recheado com queijo, com molho de tomate"
+  },
+  "10500": {
+    "it": "Ravioli ripieni di formaggio, con salsa di pomodoro, in scatola",
+    "fr": "Raviolis farcis au fromage, avec sauce tomate, en conserve",
+    "es": "Raviolis rellenos de queso, con salsa de tomate, en conserva",
+    "de": "Ravioli mit Käsefüllung und Tomatensauce, aus der Dose",
+    "pt": "Ravióli recheado com queijo e molho de tomate, enlatado"
+  },
+  "10501": {
+    "it": "Ravioli ripieni di carne, senza salsa",
+    "fr": "Raviolis farcis à la viande, sans sauce",
+    "es": "Raviolis rellenos de carne, sin salsa",
+    "de": "Ravioli mit Fleischfüllung, ohne Sauce",
+    "pt": "Ravióli recheado com carne, sem molho"
+  },
+  "10502": {
+    "it": "Ravioli ripieni di carne, con salsa alla panna",
+    "fr": "Raviolis farcis à la viande, avec sauce à la crème",
+    "es": "Raviolis rellenos de carne, con salsa de crema",
+    "de": "Ravioli mit Fleischfüllung, mit Sahnesauce",
+    "pt": "Ravióli recheado com carne, com molho cremoso"
+  },
+  "10503": {
+    "it": "Ravioli ripieni di carne, con salsa di pomodoro o ragù",
+    "fr": "Raviolis farcis à la viande, avec sauce tomate ou sauce à la viande",
+    "es": "Raviolis rellenos de carne, con salsa de tomate o salsa de carne",
+    "de": "Ravioli mit Fleischfüllung, mit Tomaten- oder Fleischsauce",
+    "pt": "Ravióli recheado com carne, com molho de tomate ou molho de carne"
+  },
+  "10504": {
+    "it": "Ravioli ripieni di carne, con salsa di pomodoro o ragù, in scatola",
+    "fr": "Raviolis farcis à la viande, avec sauce tomate ou sauce à la viande, en conserve",
+    "es": "Raviolis rellenos de carne, con salsa de tomate o salsa de carne, en conserva",
+    "de": "Ravioli mit Fleischfüllung, mit Tomaten- oder Fleischsauce, aus der Dose",
+    "pt": "Ravióli recheado com carne, com molho de tomate ou molho de carne, enlatado"
+  },
+  "10505": {
+    "it": "Ravioli, ripieno non specificato, senza salsa",
+    "fr": "Raviolis, farce non précisée, sans sauce",
+    "es": "Raviolis, relleno no especificado, sin salsa",
+    "de": "Ravioli, Füllung nicht angegeben, ohne Sauce",
+    "pt": "Ravióli, recheio não especificado, sem molho"
+  },
+  "10506": {
+    "it": "Ravioli, ripieno non specificato, con salsa alla panna",
+    "fr": "Raviolis, farce non précisée, avec sauce à la crème",
+    "es": "Raviolis, relleno no especificado, con salsa de crema",
+    "de": "Ravioli, Füllung nicht angegeben, mit Sahnesauce",
+    "pt": "Ravióli, recheio não especificado, com molho cremoso"
+  },
+  "10507": {
+    "it": "Ravioli, ripieno non specificato, con salsa di pomodoro",
+    "fr": "Raviolis, farce non précisée, avec sauce tomate",
+    "es": "Raviolis, relleno no especificado, con salsa de tomate",
+    "de": "Ravioli, Füllung nicht angegeben, mit Tomatensauce",
+    "pt": "Ravióli, recheio não especificado, com molho de tomate"
+  },
+  "10508": {
+    "it": "Verdura cruda, non ulteriormente specificata",
+    "fr": "Légume cru, non précisé",
+    "es": "Verdura cruda, no especificada",
+    "de": "Rohes Gemüse, nicht näher bezeichnet",
+    "pt": "Vegetal cru, não especificado"
+  },
+  "10509": {
+    "it": "Peperone rosso, cotto, come ingrediente",
+    "fr": "Poivron rouge, cuit, comme ingrédient",
+    "es": "Pimiento rojo, cocido, como ingrediente",
+    "de": "Rote Paprika, gegart, als Zutat",
+    "pt": "Pimentão vermelho, cozido, como ingrediente"
+  },
+  "10510": {
+    "it": "Reddi Wip Fat Free, panna montata senza grassi",
+    "fr": "Reddi Wip Fat Free, garniture fouettée sans matières grasses",
+    "es": "Reddi Wip Fat Free, cobertura batida sin grasa",
+    "de": "Reddi Wip Fat Free, fettfreier Schlagschaum",
+    "pt": "Reddi Wip Fat Free, cobertura batida sem gordura"
+  },
+  "10511": {
+    "it": "Fagioli refritos",
+    "fr": "Haricots frits en purée",
+    "es": "Frijoles refritos",
+    "de": "Refried Beans, püriert und gebraten",
+    "pt": "Feijão refrito"
+  },
+  "10512": {
+    "it": "Fagioli refritos con carne",
+    "fr": "Haricots frits en purée avec viande",
+    "es": "Frijoles refritos con carne",
+    "de": "Refried Beans mit Fleisch",
+    "pt": "Feijão refrito com carne"
+  },
+  "10513": {
+    "it": "Fagioli refritos, in scatola (pinto)",
+    "fr": "Haricots frits en purée, en conserve (pinto)",
+    "es": "Frijoles refritos, en conserva (pinto)",
+    "de": "Refried Beans, aus der Dose (Pintobohnen)",
+    "pt": "Feijão refrito, enlatado (carioca)"
+  },
+  "10514": {
+    "it": "Fagioli refritos, in scatola, senza grassi",
+    "fr": "Haricots frits en purée, en conserve, sans matières grasses",
+    "es": "Frijoles refritos, en conserva, sin grasa",
+    "de": "Refried Beans, aus der Dose, fettfrei",
+    "pt": "Feijão refrito, enlatado, sem gordura"
+  },
+  "10515": {
+    "it": "Fagioli refritos, in scatola, stile tradizionale",
+    "fr": "Haricots frits en purée, en conserve, style traditionnel",
+    "es": "Frijoles refritos, en conserva, estilo tradicional",
+    "de": "Refried Beans, aus der Dose, traditionelle Art",
+    "pt": "Feijão refrito, enlatado, estilo tradicional"
+  },
+  "10516": {
+    "it": "Fagioli refritos, in scatola, stile tradizionale, a ridotto contenuto di sodio",
+    "fr": "Haricots frits en purée, en conserve, style traditionnel, à teneur réduite en sodium",
+    "es": "Frijoles refritos, en conserva, estilo tradicional, con contenido reducido de sodio",
+    "de": "Refried Beans, aus der Dose, traditionelle Art, natriumreduziert",
+    "pt": "Feijão refrito, enlatado, estilo tradicional, com teor reduzido de sódio"
+  },
+  "10517": {
+    "it": "Fagioli refritos, in scatola, vegetariani",
+    "fr": "Haricots frits en purée, en conserve, végétariens",
+    "es": "Frijoles refritos, en conserva, vegetarianos",
+    "de": "Refried Beans, aus der Dose, vegetarisch",
+    "pt": "Feijão refrito, enlatado, vegetariano"
+  },
+  "10518": {
+    "it": "Fagioli refritos, da prodotto in scatola, a ridotto contenuto di sodio",
+    "fr": "Haricots frits en purée, à partir de conserves, à teneur réduite en sodium",
+    "es": "Frijoles refritos, preparados a partir de conserva, con contenido reducido de sodio",
+    "de": "Refried Beans, aus Konserven zubereitet, natriumreduziert",
+    "pt": "Feijão refrito, preparado a partir de enlatado, com teor reduzido de sódio"
+  },
+  "10519": {
+    "it": "Fagioli refritos, da fast food / ristorante",
+    "fr": "Haricots frits en purée, de restauration rapide / restaurant",
+    "es": "Frijoles refritos, de comida rápida / restaurante",
+    "de": "Refried Beans, aus Fast-Food-Restaurant / Restaurant",
+    "pt": "Feijão refrito, de fast-food / restaurante"
+  },
+  "10520": {
+    "it": "Relish di mais",
+    "fr": "Relish de maïs",
+    "es": "Condimento de maíz",
+    "de": "Maisrelish",
+    "pt": "Relish de milho"
+  },
+  "10521": {
+    "it": "Relish di cetriolini sottaceto",
+    "fr": "Relish de cornichons",
+    "es": "Condimento de pepinillos",
+    "de": "Gurkenrelish",
+    "pt": "Relish de pepino em conserva"
+  },
+  "10522": {
+    "it": "Rennin al cioccolato, miscela secca, preparata con latte parzialmente scremato al 2%",
+    "fr": "Rennin au chocolat, préparation sèche, préparée avec du lait à 2 % de matières grasses",
+    "es": "Rennin de chocolate, mezcla seca, preparada con leche al 2 % de grasa",
+    "de": "Rennin mit Schokolade, Trockenmischung, mit Milch mit 2 % Fett zubereitet",
+    "pt": "Rennin de chocolate, mistura em pó, preparada com leite com 2% de gordura"
+  },
+  "10523": {
+    "it": "Rennin al cioccolato, miscela secca, preparata con latte intero",
+    "fr": "Rennin au chocolat, préparation sèche, préparée avec du lait entier",
+    "es": "Rennin de chocolate, mezcla seca, preparada con leche entera",
+    "de": "Rennin mit Schokolade, Trockenmischung, mit Vollmilch zubereitet",
+    "pt": "Rennin de chocolate, mistura em pó, preparada com leite integral"
+  },
+  "10524": {
+    "it": "Rennin alla vaniglia, miscela secca, preparata con latte parzialmente scremato al 2%",
+    "fr": "Rennin à la vanille, préparation sèche, préparée avec du lait à 2 % de matières grasses",
+    "es": "Rennin de vainilla, mezcla seca, preparada con leche al 2 % de grasa",
+    "de": "Rennin mit Vanille, Trockenmischung, mit Milch mit 2 % Fett zubereitet",
+    "pt": "Rennin de baunilha, mistura em pó, preparada com leite com 2% de gordura"
+  },
+  "10525": {
+    "it": "Rennin alla vaniglia, miscela secca, preparata con latte intero",
+    "fr": "Rennin à la vanille, préparation sèche, préparée avec du lait entier",
+    "es": "Rennin de vainilla, mezcla seca, preparada con leche entera",
+    "de": "Rennin mit Vanille, Trockenmischung, mit Vollmilch zubereitet",
+    "pt": "Rennin de baunilha, mistura em pó, preparada com leite integral"
+  },
+  "10526": {
+    "it": "Ristorante cinese, manzo e verdure",
+    "fr": "Restaurant chinois, bœuf et légumes",
+    "es": "Restaurante chino, carne de res y verduras",
+    "de": "Chinesisches Restaurant, Rindfleisch und Gemüse",
+    "pt": "Restaurante chinês, carne bovina e legumes"
+  },
+  "10527": {
+    "it": "Ristorante cinese, pollo e verdure",
+    "fr": "Restaurant chinois, poulet et légumes",
+    "es": "Restaurante chino, pollo y verduras",
+    "de": "Chinesisches Restaurant, Hähnchen und Gemüse",
+    "pt": "Restaurante chinês, frango e legumes"
+  },
+  "10528": {
+    "it": "Ristorante cinese, chow mein di pollo",
+    "fr": "Restaurant chinois, chow mein au poulet",
+    "es": "Restaurante chino, chow mein de pollo",
+    "de": "Chinesisches Restaurant, Chicken Chow Mein",
+    "pt": "Restaurante chinês, chow mein de frango"
+  },
+  "10529": {
+    "it": "Ristorante cinese, involtini primavera assortiti",
+    "fr": "Restaurant chinois, assortiment de rouleaux impériaux",
+    "es": "Restaurante chino, rollitos de primavera variados",
+    "de": "Chinesisches Restaurant, verschiedene Frühlingsrollen",
+    "pt": "Restaurante chinês, rolinhos primavera variados"
   }
 }
