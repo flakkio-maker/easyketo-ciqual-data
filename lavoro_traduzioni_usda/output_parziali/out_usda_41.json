@@ -698,5 +698,355 @@
     "es": "Calabazas de invierno, todas las variedades, crudas",
     "de": "Winterkürbis, alle Sorten, roh",
     "pt": "Abóboras de inverno, todas as variedades, cruas"
+  },
+  "12020": {
+    "it": "Zucche invernali, butternut, cotte, al forno, con sale",
+    "fr": "Courges d'hiver, butternut, cuites au four, avec sel",
+    "es": "Calabazas de invierno, butternut, cocidas al horno, con sal",
+    "de": "Winterkürbis, Butternut, gebacken, mit Salz",
+    "pt": "Abóboras de inverno, butternut, assadas no forno, com sal"
+  },
+  "12021": {
+    "it": "Zucche invernali, butternut, cotte, al forno, senza sale",
+    "fr": "Courges d'hiver, butternut, cuites au four, sans sel",
+    "es": "Calabazas de invierno, butternut, cocidas al horno, sin sal",
+    "de": "Winterkürbis, Butternut, gebacken, ohne Salz",
+    "pt": "Abóboras de inverno, butternut, assadas no forno, sem sal"
+  },
+  "12022": {
+    "it": "Zucche invernali, butternut, surgelate, cotte, bollite, con sale",
+    "fr": "Courges d'hiver, butternut, surgelées, cuites, bouillies, avec sel",
+    "es": "Calabazas de invierno, butternut, congeladas, cocidas, hervidas, con sal",
+    "de": "Winterkürbis, Butternut, tiefgekühlt, gekocht, abgekocht, mit Salz",
+    "pt": "Abóboras de inverno, butternut, congeladas, cozidas, fervidas, com sal"
+  },
+  "12023": {
+    "it": "Zucche invernali, butternut, surgelate, cotte, bollite, senza sale",
+    "fr": "Courges d'hiver, butternut, surgelées, cuites, bouillies, sans sel",
+    "es": "Calabazas de invierno, butternut, congeladas, cocidas, hervidas, sin sal",
+    "de": "Winterkürbis, Butternut, tiefgekühlt, gekocht, abgekocht, ohne Salz",
+    "pt": "Abóboras de inverno, butternut, congeladas, cozidas, fervidas, sem sal"
+  },
+  "12024": {
+    "it": "Zucche invernali, butternut, surgelate, non preparate",
+    "fr": "Courges d'hiver, butternut, surgelées, non préparées",
+    "es": "Calabazas de invierno, butternut, congeladas, sin preparar",
+    "de": "Winterkürbis, Butternut, tiefgekühlt, unzubereitet",
+    "pt": "Abóboras de inverno, butternut, congeladas, não preparadas"
+  },
+  "12025": {
+    "it": "Zucche invernali, butternut, crude",
+    "fr": "Courges d'hiver, butternut, crues",
+    "es": "Calabazas de invierno, butternut, crudas",
+    "de": "Winterkürbis, Butternut, roh",
+    "pt": "Abóboras de inverno, butternut, cruas"
+  },
+  "12026": {
+    "it": "Zucche invernali, hubbard, al forno, con sale",
+    "fr": "Courges d'hiver, hubbard, cuites au four, avec sel",
+    "es": "Calabazas de invierno, hubbard, al horno, con sal",
+    "de": "Winterkürbis, Hubbard, gebacken, mit Salz",
+    "pt": "Abóboras de inverno, hubbard, assadas no forno, com sal"
+  },
+  "12027": {
+    "it": "Zucche invernali, hubbard, al forno, senza sale",
+    "fr": "Courges d'hiver, hubbard, cuites au four, sans sel",
+    "es": "Calabazas de invierno, hubbard, al horno, sin sal",
+    "de": "Winterkürbis, Hubbard, gebacken, ohne Salz",
+    "pt": "Abóboras de inverno, hubbard, assadas no forno, sem sal"
+  },
+  "12028": {
+    "it": "Zucche invernali, hubbard, cotte, bollite, schiacciate, con sale",
+    "fr": "Courges d'hiver, hubbard, cuites, bouillies, écrasées, avec sel",
+    "es": "Calabazas de invierno, hubbard, cocidas, hervidas, trituradas, con sal",
+    "de": "Winterkürbis, Hubbard, gekocht, abgekocht, püriert, mit Salz",
+    "pt": "Abóboras de inverno, hubbard, cozidas, fervidas, amassadas, com sal"
+  },
+  "12029": {
+    "it": "Zucche invernali, hubbard, cotte, bollite, schiacciate, senza sale",
+    "fr": "Courges d'hiver, hubbard, cuites, bouillies, écrasées, sans sel",
+    "es": "Calabazas de invierno, hubbard, cocidas, hervidas, trituradas, sin sal",
+    "de": "Winterkürbis, Hubbard, gekocht, abgekocht, püriert, ohne Salz",
+    "pt": "Abóboras de inverno, hubbard, cozidas, fervidas, amassadas, sem sal"
+  },
+  "12030": {
+    "it": "Zucche invernali, hubbard, crude",
+    "fr": "Courges d'hiver, hubbard, crues",
+    "es": "Calabazas de invierno, hubbard, crudas",
+    "de": "Winterkürbis, Hubbard, roh",
+    "pt": "Abóboras de inverno, hubbard, cruas"
+  },
+  "12031": {
+    "it": "Soufflé di zucca invernale",
+    "fr": "Soufflé de courge d'hiver",
+    "es": "Soufflé de calabaza de invierno",
+    "de": "Winterkürbis-Soufflé",
+    "pt": "Suflê de abóbora de inverno"
+  },
+  "12032": {
+    "it": "Zucche invernali, spaghetti, cotte, bollite e sgocciolate o al forno, con sale",
+    "fr": "Courges d'hiver, spaghetti, cuites, bouillies et égouttées ou au four, avec sel",
+    "es": "Calabazas de invierno, spaghetti, cocidas, hervidas y escurridas o al horno, con sal",
+    "de": "Winterkürbis, Spaghettikürbis, gekocht, abgekocht und abgetropft oder gebacken, mit Salz",
+    "pt": "Abóboras de inverno, spaghetti, cozidas, fervidas e escorridas ou assadas no forno, com sal"
+  },
+  "12033": {
+    "it": "Zucche invernali, spaghetti, cotte, bollite e sgocciolate o al forno, senza sale",
+    "fr": "Courges d'hiver, spaghetti, cuites, bouillies et égouttées ou au four, sans sel",
+    "es": "Calabazas de invierno, spaghetti, cocidas, hervidas y escurridas o al horno, sin sal",
+    "de": "Winterkürbis, Spaghettikürbis, gekocht, abgekocht und abgetropft oder gebacken, ohne Salz",
+    "pt": "Abóboras de inverno, spaghetti, cozidas, fervidas e escorridas ou assadas no forno, sem sal"
+  },
+  "12034": {
+    "it": "Zucche invernali, spaghetti, crude",
+    "fr": "Courges d'hiver, spaghetti, crues",
+    "es": "Calabazas de invierno, spaghetti, crudas",
+    "de": "Winterkürbis, Spaghettikürbis, roh",
+    "pt": "Abóboras de inverno, spaghetti, cruas"
+  },
+  "12035": {
+    "it": "Zucchine, baby, crude",
+    "fr": "Courgettes, jeunes, crues",
+    "es": "Calabacines baby, crudos",
+    "de": "Baby-Zucchini, roh",
+    "pt": "Abobrinhas baby, cruas"
+  },
+  "12036": {
+    "it": "Calamari, surgelati, solo tubi",
+    "fr": "Calmars, surgelés, tubes seulement",
+    "es": "Calamares, congelados, solo tubos",
+    "de": "Tintenfisch (Calamari), tiefgekühlt, nur Tuben",
+    "pt": "Lulas, congeladas, apenas tubos"
+  },
+  "12037": {
+    "it": "Scoiattolo",
+    "fr": "Écureuil",
+    "es": "Ardilla",
+    "de": "Eichhörnchen",
+    "pt": "Esquilo"
+  },
+  "12038": {
+    "it": "Scoiattolo, carne macinata (popolazioni native dell'Alaska)",
+    "fr": "Écureuil, viande hachée (peuples autochtones d'Alaska)",
+    "es": "Ardilla, carne molida (pueblos nativos de Alaska)",
+    "de": "Eichhörnchen, Hackfleisch (indigene Bevölkerung Alaskas)",
+    "pt": "Esquilo, carne moída (povos nativos do Alasca)"
+  },
+  "12039": {
+    "it": "Carambola, cruda",
+    "fr": "Carambole, crue",
+    "es": "Carambola, cruda",
+    "de": "Sternfrucht, roh",
+    "pt": "Carambola, crua"
+  },
+  "12040": {
+    "it": "Panino o sub con bistecca su pane integrale",
+    "fr": "Sandwich ou sous-marin au steak sur pain de blé",
+    "es": "Sándwich o bocadillo de bistec en pan de trigo",
+    "de": "Steak-Sandwich oder Sub auf Weizenbrot",
+    "pt": "Sanduíche ou sub de bife no pão de trigo"
+  },
+  "12041": {
+    "it": "Panino o sub con bistecca su pane bianco",
+    "fr": "Sandwich ou sous-marin au steak sur pain blanc",
+    "es": "Sándwich o bocadillo de bistec en pan blanco",
+    "de": "Steak-Sandwich oder Sub auf Weißbrot",
+    "pt": "Sanduíche ou sub de bife no pão branco"
+  },
+  "12042": {
+    "it": "Salsa per bistecca",
+    "fr": "Sauce pour steak",
+    "es": "Salsa para bistec",
+    "de": "Steaksauce",
+    "pt": "Molho para bife"
+  },
+  "12043": {
+    "it": "Tartare di manzo",
+    "fr": "Steak tartare",
+    "es": "Steak tartar",
+    "de": "Steak Tatar",
+    "pt": "Steak tartare"
+  },
+  "12044": {
+    "it": "Bistecca teriyaki",
+    "fr": "Steak teriyaki",
+    "es": "Bistec teriyaki",
+    "de": "Teriyaki-Steak",
+    "pt": "Bife teriyaki"
+  },
+  "12045": {
+    "it": "Bistecca, tipo di carne non specificato, tipo di grasso consumato non specificato",
+    "fr": "Steak, type de viande non précisé, type de gras consommé non précisé",
+    "es": "Bistec, tipo de carne no especificado, tipo de grasa consumida no especificado",
+    "de": "Steak, Fleischart nicht angegeben, Art des verzehrten Fetts nicht angegeben",
+    "pt": "Bife, tipo de carne não especificado, tipo de gordura consumida não especificado"
+  },
+  "12046": {
+    "it": "Trota steelhead, bollita, in scatola (popolazioni native dell'Alaska)",
+    "fr": "Truite steelhead, bouillie, en conserve (peuples autochtones d'Alaska)",
+    "es": "Trucha steelhead, hervida, en conserva (pueblos nativos de Alaska)",
+    "de": "Steelhead-Forelle, gekocht, aus der Dose (indigene Bevölkerung Alaskas)",
+    "pt": "Truta steelhead, fervida, enlatada (povos nativos do Alasca)"
+  },
+  "12047": {
+    "it": "Trota steelhead, essiccata, polpa (Shoshone Bannock)",
+    "fr": "Truite steelhead, séchée, chair (Shoshone Bannock)",
+    "es": "Trucha steelhead, seca, carne (Shoshone Bannock)",
+    "de": "Steelhead-Forelle, getrocknet, Fleisch (Shoshone Bannock)",
+    "pt": "Truta steelhead, seca, carne (Shoshone Bannock)"
+  },
+  "12048": {
+    "it": "Stufato di manzo",
+    "fr": "Ragoût de bœuf",
+    "es": "Estofado de res",
+    "de": "Rindfleischeintopf",
+    "pt": "Ensopado de carne bovina"
+  },
+  "12049": {
+    "it": "Stufato di manzo, in scatola",
+    "fr": "Ragoût de bœuf, en conserve",
+    "es": "Estofado de res, en conserva",
+    "de": "Rindfleischeintopf, aus der Dose",
+    "pt": "Ensopado de carne bovina, enlatado"
+  },
+  "12050": {
+    "it": "Stufato di manzo, con pasta",
+    "fr": "Ragoût de bœuf, avec pâtes",
+    "es": "Estofado de res, con pasta",
+    "de": "Rindfleischeintopf, mit Nudeln",
+    "pt": "Ensopado de carne bovina, com massa"
+  },
+  "12051": {
+    "it": "Stufato di pollo",
+    "fr": "Ragoût de poulet",
+    "es": "Estofado de pollo",
+    "de": "Hähncheneintopf",
+    "pt": "Ensopado de frango"
+  },
+  "12052": {
+    "it": "Stufato di pollo, con pasta",
+    "fr": "Ragoût de poulet, avec pâtes",
+    "es": "Estofado de pollo, con pasta",
+    "de": "Hähncheneintopf, mit Nudeln",
+    "pt": "Ensopado de frango, com massa"
+  },
+  "12053": {
+    "it": "Stufato di gnocchi di pasta con montone (Navajo)",
+    "fr": "Ragoût de boulettes avec mouton (Navajo)",
+    "es": "Estofado de dumplings con carnero (Navajo)",
+    "de": "Eintopf mit Klößen und Hammelfleisch (Navajo)",
+    "pt": "Ensopado de bolinhos com carne de carneiro (Navajo)"
+  },
+  "12054": {
+    "it": "Stufato di pesce",
+    "fr": "Ragoût de poisson",
+    "es": "Estofado de pescado",
+    "de": "Fischeintopf",
+    "pt": "Ensopado de peixe"
+  },
+  "12055": {
+    "it": "Stufato di hominy con montone (Navajo)",
+    "fr": "Ragoût de hominy avec mouton (Navajo)",
+    "es": "Estofado de maíz hominy con carnero (Navajo)",
+    "de": "Hominy-Eintopf mit Hammelfleisch (Navajo)",
+    "pt": "Ensopado de hominy com carne de carneiro (Navajo)"
+  },
+  "12056": {
+    "it": "Stufato di agnello",
+    "fr": "Ragoût d'agneau",
+    "es": "Estofado de cordero",
+    "de": "Lammenteintopf",
+    "pt": "Ensopado de cordeiro"
+  },
+  "12057": {
+    "it": "Stufato di alce (popolazioni native dell'Alaska)",
+    "fr": "Ragoût d'orignal (peuples autochtones d'Alaska)",
+    "es": "Estofado de alce (pueblos nativos de Alaska)",
+    "de": "Elcheintopf (indigene Bevölkerung Alaskas)",
+    "pt": "Ensopado de alce (povos nativos do Alasca)"
+  },
+  "12058": {
+    "it": "Stufato di montone, mais e zucca (Navajo)",
+    "fr": "Ragoût de mouton, maïs et courge (Navajo)",
+    "es": "Estofado de carnero, maíz y calabaza (Navajo)",
+    "de": "Eintopf mit Hammelfleisch, Mais und Kürbis (Navajo)",
+    "pt": "Ensopado de carneiro, milho e abóbora (Navajo)"
+  },
+  "12059": {
+    "it": "Stufato, non ulteriormente specificato",
+    "fr": "Ragoût, non précisé",
+    "es": "Estofado, no especificado",
+    "de": "Eintopf, nicht näher bezeichnet",
+    "pt": "Ensopado, não especificado"
+  },
+  "12060": {
+    "it": "Stufato di fagioli pinto e hominy, badufsuki (Hopi)",
+    "fr": "Ragoût de haricots pinto et hominy, badufsuki (Hopi)",
+    "es": "Estofado de frijoles pintos y hominy, badufsuki (Hopi)",
+    "de": "Eintopf aus Pintobohnen und Hominy, BaduFsuki (Hopi)",
+    "pt": "Ensopado de feijão-pinto e hominy, badufsuki (Hopi)"
+  },
+  "12061": {
+    "it": "Stufato di maiale",
+    "fr": "Ragoût de porc",
+    "es": "Estofado de cerdo",
+    "de": "Schweinefleischeintopf",
+    "pt": "Ensopado de porco"
+  },
+  "12062": {
+    "it": "Stufato di maiale, con pasta",
+    "fr": "Ragoût de porc, avec pâtes",
+    "es": "Estofado de cerdo, con pasta",
+    "de": "Schweinefleischeintopf, mit Nudeln",
+    "pt": "Ensopado de porco, com massa"
+  },
+  "12063": {
+    "it": "Stufato di mais al vapore (Navajo)",
+    "fr": "Ragoût de maïs cuit à la vapeur (Navajo)",
+    "es": "Estofado de maíz al vapor (Navajo)",
+    "de": "Gedämpfter Maiseintopf (Navajo)",
+    "pt": "Ensopado de milho cozido no vapor (Navajo)"
+  },
+  "12064": {
+    "it": "Stufato di verdure",
+    "fr": "Ragoût de légumes",
+    "es": "Estofado de verduras",
+    "de": "Gemüseeintopf",
+    "pt": "Ensopado de vegetais"
+  },
+  "12065": {
+    "it": "Stufato/zuppa di caribù (popolazioni native dell'Alaska)",
+    "fr": "Ragoût/soupe de caribou (peuples autochtones d'Alaska)",
+    "es": "Estofado/sopa de caribú (pueblos nativos de Alaska)",
+    "de": "Karibu-Eintopf/-suppe (indigene Bevölkerung Alaskas)",
+    "pt": "Ensopado/sopa de caribu (povos nativos do Alasca)"
+  },
+  "12066": {
+    "it": "Pollo stufato con salsa a base di pomodoro, stile messicano",
+    "fr": "Poulet mijoté avec sauce à base de tomate, à la mexicaine",
+    "es": "Pollo guisado con salsa a base de tomate, estilo mexicano",
+    "de": "Geschmortes Hähnchen mit Tomatensauce, mexikanische Art",
+    "pt": "Frango ensopado com molho à base de tomate, estilo mexicano"
+  },
+  "12067": {
+    "it": "Frattaglie di maiale stufate, stile portoricano",
+    "fr": "Tripes de porc mijotés, à la portoricaine",
+    "es": "Tripas de cerdo guisadas, al estilo puertorriqueño",
+    "de": "Geschmorte Schweinedärme, puertoricanische Art",
+    "pt": "Tripas de porco ensopadas, ao estilo porto-riquenho"
+  },
+  "12068": {
+    "it": "Manzo essiccato stufato, stile portoricano",
+    "fr": "Bœuf séché mijoté, à la portoricaine",
+    "es": "Carne de res seca guisada, al estilo puertorriqueño",
+    "de": "Geschmortes Trockenrindfleisch, puertoricanische Art",
+    "pt": "Carne bovina seca ensopada, ao estilo porto-riquenho"
+  },
+  "12069": {
+    "it": "Ventricoli stufati, stile portoricano",
+    "fr": "Gésiers mijotés, à la portoricaine",
+    "es": "Mollejas guisadas, al estilo puertorriqueño",
+    "de": "Geschmorte Hühnermägen, puertoricanische Art",
+    "pt": "Moelas ensopadas, ao estilo porto-riquenho"
   }
 }
