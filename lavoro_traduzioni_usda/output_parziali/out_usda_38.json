@@ -1748,5 +1748,341 @@
     "es": "Camarones y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, sin salsa",
     "de": "Garnelen und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, ohne Sauce",
     "pt": "Camarão e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, sem molho"
+  },
+  "11276": {
+    "it": "Gamberi e verdure escluse carote, broccoli e verdure a foglia verde scuro; senza patate, salsa a base di soia",
+    "fr": "Crevettes et légumes à l'exclusion des carottes, du brocoli et des légumes vert foncé; sans pommes de terre, sauce à base de soja",
+    "es": "Camarones y verduras excluidas zanahorias, brócoli y verduras de hoja verde oscuro; sin papas, salsa a base de soja",
+    "de": "Garnelen und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; ohne Kartoffeln, Sojasauce",
+    "pt": "Camarão e vegetais excluindo cenouras, brócolis e vegetais verde-escuros; sem batatas, molho à base de soja"
+  },
+  "11277": {
+    "it": "Gamberi e verdure in salsa con noodles, pasto dietetico surgelato",
+    "fr": "Crevettes et légumes en sauce avec nouilles, repas diététique surgelé",
+    "es": "Camarones y verduras en salsa con fideos, comida dietética congelada",
+    "de": "Garnelen und Gemüse in Sauce mit Nudeln, tiefgekühlte Diätmahlzeit",
+    "pt": "Camarão e vegetais ao molho com macarrão, refeição diet congelada"
+  },
+  "11278": {
+    "it": "Gamberi e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, senza salsa",
+    "fr": "Crevettes et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, sans sauce",
+    "es": "Camarones y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, sin salsa",
+    "de": "Garnelen und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, ohne Sauce",
+    "pt": "Camarão e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, sem molho"
+  },
+  "11279": {
+    "it": "Gamberi e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; senza patate, salsa a base di soia",
+    "fr": "Crevettes et légumes comprenant carottes, brocoli et/ou légumes vert foncé; sans pommes de terre, sauce à base de soja",
+    "es": "Camarones y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; sin papas, salsa a base de soja",
+    "de": "Garnelen und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; ohne Kartoffeln, Sojasauce",
+    "pt": "Camarão e vegetais incluindo cenouras, brócolis e/ou vegetais verde-escuros; sem batatas, molho à base de soja"
+  },
+  "11280": {
+    "it": "Chips di gamberi",
+    "fr": "Chips aux crevettes",
+    "es": "Chips de camarón",
+    "de": "Krabbenchips",
+    "pt": "Chips de camarão"
+  },
+  "11281": {
+    "it": "Chow mein o chop suey di gamberi con noodles",
+    "fr": "Chow mein ou chop suey aux crevettes avec nouilles",
+    "es": "Chow mein o chop suey de camarones con fideos",
+    "de": "Garnelen-Chow-Mein oder Chop Suey mit Nudeln",
+    "pt": "Chow mein ou chop suey de camarão com macarrão"
+  },
+  "11282": {
+    "it": "Chow mein o chop suey di gamberi, senza noodles",
+    "fr": "Chow mein ou chop suey aux crevettes, sans nouilles",
+    "es": "Chow mein o chop suey de camarones, sin fideos",
+    "de": "Garnelen-Chow-Mein oder Chop Suey, ohne Nudeln",
+    "pt": "Chow mein ou chop suey de camarão, sem macarrão"
+  },
+  "11283": {
+    "it": "Cocktail di gamberi",
+    "fr": "Cocktail de crevettes",
+    "es": "Cóctel de camarones",
+    "de": "Krabbencocktail",
+    "pt": "Coquetel de camarão"
+  },
+  "11284": {
+    "it": "Gamberi creoli, senza riso",
+    "fr": "Crevettes à la créole, sans riz",
+    "es": "Camarones criollos, sin arroz",
+    "de": "Kreolische Garnelen, ohne Reis",
+    "pt": "Camarão crioulo, sem arroz"
+  },
+  "11285": {
+    "it": "Gamberi creoli, con riso",
+    "fr": "Crevettes à la créole, avec riz",
+    "es": "Camarones criollos, con arroz",
+    "de": "Kreolische Garnelen, mit Reis",
+    "pt": "Camarão crioulo, com arroz"
+  },
+  "11286": {
+    "it": "Egg foo yung di gamberi",
+    "fr": "Egg foo yung aux crevettes",
+    "es": "Egg foo yung de camarones",
+    "de": "Egg Foo Yung mit Garnelen",
+    "pt": "Egg foo yung de camarão"
+  },
+  "11287": {
+    "it": "Insalata mista di gamberi con gamberi, lattuga, uova, pomodoro e/o carote, altre verdure, senza condimento",
+    "fr": "Salade composée de crevettes avec crevettes, laitue, œufs, tomate et/ou carottes, autres légumes, sans sauce",
+    "es": "Ensalada de camarones con camarones, lechuga, huevos, tomate y/o zanahorias, otras verduras, sin aderezo",
+    "de": "Garnelen-Gartensalat mit Garnelen, Salat, Eiern, Tomaten und/oder Karotten, anderem Gemüse, ohne Dressing",
+    "pt": "Salada de camarão com camarão, alface, ovos, tomate e/ou cenouras, outros vegetais, sem molho"
+  },
+  "11288": {
+    "it": "Insalata mista di gamberi con gamberi, lattuga, uova, verdure escluse pomodoro e carote, senza condimento",
+    "fr": "Salade composée de crevettes avec crevettes, laitue, œufs, légumes à l'exclusion des tomates et carottes, sans sauce",
+    "es": "Ensalada de camarones con camarones, lechuga, huevos, verduras excepto tomate y zanahoria, sin aderezo",
+    "de": "Garnelen-Gartensalat mit Garnelen, Salat, Eiern, Gemüse ohne Tomaten und Karotten, ohne Dressing",
+    "pt": "Salada de camarão com camarão, alface, ovos, vegetais excluindo tomate e cenoura, sem molho"
+  },
+  "11289": {
+    "it": "Gumbo di gamberi",
+    "fr": "Gumbo aux crevettes",
+    "es": "Gumbo de camarones",
+    "de": "Garnelen-Gumbo",
+    "pt": "Gumbo de camarão"
+  },
+  "11290": {
+    "it": "Gamberi in salsa all'aglio, stile portoricano",
+    "fr": "Crevettes à la sauce à l'ail, à la portoricaine",
+    "es": "Camarones en salsa de ajo, al estilo puertorriqueño",
+    "de": "Garnelen in Knoblauchsauce, puertoricanische Art",
+    "pt": "Camarão ao molho de alho, ao estilo porto-riquenho"
+  },
+  "11291": {
+    "it": "Insalata di gamberi",
+    "fr": "Salade de crevettes",
+    "es": "Ensalada de camarones",
+    "de": "Garnelensalat",
+    "pt": "Salada de camarão"
+  },
+  "11292": {
+    "it": "Gamberi scampi",
+    "fr": "Crevettes scampi",
+    "es": "Camarones scampi",
+    "de": "Garnelen Scampi",
+    "pt": "Camarão scampi"
+  },
+  "11293": {
+    "it": "Spiedino di gamberi con verdure, escluse patate",
+    "fr": "Brochette de crevettes aux légumes, sans pommes de terre",
+    "es": "Brocheta de camarones con verduras, excluidas las papas",
+    "de": "Garnelenspieß mit Gemüse, ohne Kartoffeln",
+    "pt": "Espetinho de camarão com vegetais, sem batatas"
+  },
+  "11294": {
+    "it": "Gamberi teriyaki",
+    "fr": "Crevettes teriyaki",
+    "es": "Camarones teriyaki",
+    "de": "Teriyaki-Garnelen",
+    "pt": "Camarão teriyaki"
+  },
+  "11295": {
+    "it": "Toast ai gamberi",
+    "fr": "Toast aux crevettes",
+    "es": "Tostada de camarones",
+    "de": "Garnelentoast",
+    "pt": "Torrada de camarão"
+  },
+  "11296": {
+    "it": "Gamberi con ripieno di granchio",
+    "fr": "Crevettes farcies au crabe",
+    "es": "Camarones rellenos de cangrejo",
+    "de": "Garnelen mit Krabbenfüllung",
+    "pt": "Camarão recheado com caranguejo"
+  },
+  "11297": {
+    "it": "Gamberi con salsa all'aragosta",
+    "fr": "Crevettes à la sauce au homard",
+    "es": "Camarones con salsa de langosta",
+    "de": "Garnelen mit Hummersauce",
+    "pt": "Camarão com molho de lagosta"
+  },
+  "11298": {
+    "it": "Gamberi, al forno o alla griglia",
+    "fr": "Crevettes, cuites au four ou grillées",
+    "es": "Camarones, al horno o a la parrilla",
+    "de": "Garnelen, gebacken oder gegrillt",
+    "pt": "Camarão, assado no forno ou grelhado"
+  },
+  "11299": {
+    "it": "Gamberi, al forno o alla griglia, impanati",
+    "fr": "Crevettes, cuites au four ou grillées, enrobées",
+    "es": "Camarones, al horno o a la parrilla, rebozados",
+    "de": "Garnelen, gebacken oder gegrillt, paniert",
+    "pt": "Camarão, assado no forno ou grelhado, empanado"
+  },
+  "11300": {
+    "it": "Gamberi, tortino o polpetta",
+    "fr": "Crevettes, gâteau ou galette",
+    "es": "Camarones, pastel o tortita",
+    "de": "Garnelen, Küchlein oder Patty",
+    "pt": "Camarão, bolinho ou hambúrguer"
+  },
+  "11301": {
+    "it": "Gamberi, in scatola",
+    "fr": "Crevettes, en conserve",
+    "es": "Camarones, en conserva",
+    "de": "Garnelen, aus der Dose",
+    "pt": "Camarão, enlatado"
+  },
+  "11302": {
+    "it": "Gamberi, essiccati",
+    "fr": "Crevettes, séchées",
+    "es": "Camarones, secos",
+    "de": "Garnelen, getrocknet",
+    "pt": "Camarão, seco"
+  },
+  "11303": {
+    "it": "Gamberi, fritti",
+    "fr": "Crevettes, frites",
+    "es": "Camarones, fritos",
+    "de": "Garnelen, frittiert",
+    "pt": "Camarão, frito"
+  },
+  "11304": {
+    "it": "Gamberi, alla griglia",
+    "fr": "Crevettes, grillées",
+    "es": "Camarones, a la parrilla",
+    "de": "Garnelen, gegrillt",
+    "pt": "Camarão, grelhado"
+  },
+  "11305": {
+    "it": "Gamberi, non ulteriormente specificati",
+    "fr": "Crevettes, non précisées",
+    "es": "Camarones, no especificados",
+    "de": "Garnelen, nicht näher bezeichnet",
+    "pt": "Camarão, não especificado"
+  },
+  "11306": {
+    "it": "Gamberi, al vapore o bolliti",
+    "fr": "Crevettes, cuites à la vapeur ou bouillies",
+    "es": "Camarones, al vapor o hervidos",
+    "de": "Garnelen, gedämpft oder gekocht",
+    "pt": "Camarão, cozido no vapor ou fervido"
+  },
+  "11307": {
+    "it": "SILK, yogurt di soia banana e fragola",
+    "fr": "SILK, yaourt au soja banane et fraise",
+    "es": "SILK, yogur de soja de plátano y fresa",
+    "de": "SILK, Sojajoghurt Banane-Erdbeere",
+    "pt": "SILK, iogurte de soja banana e morango"
+  },
+  "11308": {
+    "it": "SILK, yogurt di soia amarena",
+    "fr": "SILK, yaourt au soja cerise noire",
+    "es": "SILK, yogur de soja de cereza negra",
+    "de": "SILK, Sojajoghurt Schwarzkirsche",
+    "pt": "SILK, iogurte de soja cereja-preta"
+  },
+  "11309": {
+    "it": "SILK, yogurt di soia ai mirtilli",
+    "fr": "SILK, yaourt au soja aux myrtilles",
+    "es": "SILK, yogur de soja de arándanos",
+    "de": "SILK, Sojajoghurt Blaubeere",
+    "pt": "SILK, iogurte de soja de mirtilo"
+  },
+  "11310": {
+    "it": "SILK, bevanda di soia al chai",
+    "fr": "SILK, boisson au soja chai",
+    "es": "SILK, bebida de soja chai",
+    "de": "SILK, Chai-Sojadrink",
+    "pt": "SILK, bebida de soja chai"
+  },
+  "11311": {
+    "it": "SILK, bevanda di soia al cioccolato",
+    "fr": "SILK, boisson au soja chocolat",
+    "es": "SILK, bebida de soja de chocolate",
+    "de": "SILK, Schokoladen-Sojadrink",
+    "pt": "SILK, bebida de soja com chocolate"
+  },
+  "11312": {
+    "it": "SILK, bevanda di soia al caffè",
+    "fr": "SILK, boisson au soja café",
+    "es": "SILK, bebida de soja de café",
+    "de": "SILK, Kaffee-Sojadrink",
+    "pt": "SILK, bebida de soja com café"
+  },
+  "11313": {
+    "it": "SILK, crema per caffè French Vanilla",
+    "fr": "SILK, crème à café French Vanilla",
+    "es": "SILK, crema para café French Vanilla",
+    "de": "SILK, Kaffeeweißer French Vanilla",
+    "pt": "SILK, creme para café French Vanilla"
+  },
+  "11314": {
+    "it": "SILK, crema per caffè alla nocciola",
+    "fr": "SILK, crème à café noisette",
+    "es": "SILK, crema para café de avellana",
+    "de": "SILK, Kaffeeweißer Haselnuss",
+    "pt": "SILK, creme para café de avelã"
+  },
+  "11315": {
+    "it": "SILK, yogurt di soia Key Lime",
+    "fr": "SILK, yaourt au soja Key Lime",
+    "es": "SILK, yogur de soja Key Lime",
+    "de": "SILK, Sojajoghurt Key Lime",
+    "pt": "SILK, iogurte de soja Key Lime"
+  },
+  "11316": {
+    "it": "SILK, bevanda di soia light al cioccolato",
+    "fr": "SILK, boisson au soja légère au chocolat",
+    "es": "SILK, bebida de soja light de chocolate",
+    "de": "SILK, leichte Schokoladen-Sojadrink",
+    "pt": "SILK, bebida de soja light com chocolate"
+  },
+  "11317": {
+    "it": "SILK, bevanda di soia light naturale",
+    "fr": "SILK, boisson au soja nature légère",
+    "es": "SILK, bebida de soja light natural",
+    "de": "SILK, leichte Sojadrink Natur",
+    "pt": "SILK, bebida de soja light natural"
+  },
+  "11318": {
+    "it": "SILK, bevanda di soia light alla vaniglia",
+    "fr": "SILK, boisson au soja légère à la vanille",
+    "es": "SILK, bebida de soja light de vainilla",
+    "de": "SILK, leichte Vanille-Sojadrink",
+    "pt": "SILK, bebida de soja light de baunilha"
+  },
+  "11319": {
+    "it": "SILK, bevanda di soia al moka",
+    "fr": "SILK, boisson au soja moka",
+    "es": "SILK, bebida de soja moka",
+    "de": "SILK, Mokka-Sojadrink",
+    "pt": "SILK, bebida de soja moka"
+  },
+  "11320": {
+    "it": "SILK, bevanda di soia tipo eggnog",
+    "fr": "SILK, boisson au soja type lait de poule",
+    "es": "SILK, bebida de soja tipo ponche de huevo",
+    "de": "SILK, Sojadrink nach Eggnog-Art",
+    "pt": "SILK, bebida de soja tipo gemada"
+  },
+  "11321": {
+    "it": "SILK, crema per caffè originale",
+    "fr": "SILK, crème à café originale",
+    "es": "SILK, crema para café original",
+    "de": "SILK, Kaffeeweißer Original",
+    "pt": "SILK, creme para café original"
+  },
+  "11322": {
+    "it": "SILK, yogurt di soia alla pesca",
+    "fr": "SILK, yaourt au soja à la pêche",
+    "es": "SILK, yogur de soja de melocotón",
+    "de": "SILK, Sojajoghurt Pfirsich",
+    "pt": "SILK, iogurte de soja de pêssego"
+  },
+  "11323": {
+    "it": "SILK, yogurt di soia naturale",
+    "fr": "SILK, yaourt au soja nature",
+    "es": "SILK, yogur de soja natural",
+    "de": "SILK, Sojajoghurt Natur",
+    "pt": "SILK, iogurte de soja natural"
   }
 }
