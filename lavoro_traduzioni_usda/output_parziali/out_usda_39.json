@@ -1748,5 +1748,341 @@
     "es": "Caldo de res o cubo de caldo, en conserva, listo para servir",
     "de": "Rinderbrühe oder Brühwürfel, aus der Dose, servierfertig",
     "pt": "Caldo de carne bovina ou cubo de caldo, enlatado, pronto para servir"
+  },
+  "11574": {
+    "it": "Zuppa, brodo di manzo o dado da brodo, in polvere, secco",
+    "fr": "Soupe, bouillon de bœuf ou cube de bouillon, en poudre, sec",
+    "es": "Sopa, caldo de res o cubo de caldo, en polvo, seco",
+    "de": "Suppe, Rinderbrühe oder Brühwürfel, Pulver, trocken",
+    "pt": "Sopa, caldo de carne bovina ou cubo de caldo, em pó, seco"
+  },
+  "11575": {
+    "it": "Zuppa, brodo di manzo o dado da brodo, in polvere, preparato con acqua",
+    "fr": "Soupe, bouillon de bœuf ou cube de bouillon, en poudre, préparé avec de l'eau",
+    "es": "Sopa, caldo de res o cubo de caldo, en polvo, preparado con agua",
+    "de": "Suppe, Rinderbrühe oder Brühwürfel, Pulver, mit Wasser zubereitet",
+    "pt": "Sopa, caldo de carne bovina ou cubo de caldo, em pó, preparado com água"
+  },
+  "11576": {
+    "it": "Zuppa, brodo di manzo, dado da brodo, consommé, preparata con pari volume di acqua",
+    "fr": "Soupe, bouillon de bœuf, cube de bouillon, consommé, préparée avec un volume égal d'eau",
+    "es": "Sopa, caldo de res, cubo de caldo, consomé, preparada con igual volumen de agua",
+    "de": "Suppe, Rinderbrühe, Brühwürfel, Consommé, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa, caldo de carne bovina, cubo de caldo, consommé, preparada com igual volume de água"
+  },
+  "11577": {
+    "it": "Zuppa, brodo di manzo, in cubetti, secco",
+    "fr": "Soupe, bouillon de bœuf, en cubes, sec",
+    "es": "Sopa, caldo de res, en cubos, seco",
+    "de": "Suppe, Rinderbrühe, gewürfelt, trocken",
+    "pt": "Sopa, caldo de carne bovina, em cubos, seco"
+  },
+  "11578": {
+    "it": "Zuppa, brodo di manzo, in cubetti, preparato con acqua",
+    "fr": "Soupe, bouillon de bœuf, en cubes, préparé avec de l'eau",
+    "es": "Sopa, caldo de res, en cubos, preparado con agua",
+    "de": "Suppe, Rinderbrühe, gewürfelt, mit Wasser zubereitet",
+    "pt": "Sopa, caldo de carne bovina, em cubos, preparado com água"
+  },
+  "11579": {
+    "it": "Zuppa, brodo di manzo, a ridotto contenuto di sodio, pronta da servire",
+    "fr": "Soupe, bouillon de bœuf, à teneur réduite en sodium, prête à servir",
+    "es": "Sopa, caldo de res, con contenido reducido de sodio, lista para servir",
+    "de": "Suppe, Rinderbrühe, natriumreduziert, servierfertig",
+    "pt": "Sopa, caldo de carne bovina, com teor reduzido de sódio, pronta para servir"
+  },
+  "11580": {
+    "it": "Zuppa, manzo e funghi, in scatola, concentrata",
+    "fr": "Soupe au bœuf et aux champignons, en conserve, concentrée",
+    "es": "Sopa de res y champiñones, en conserva, concentrada",
+    "de": "Rindfleisch-Pilz-Suppe, aus der Dose, konzentriert",
+    "pt": "Sopa de carne bovina e cogumelos, enlatada, concentrada"
+  },
+  "11581": {
+    "it": "Zuppa, manzo e funghi, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe au bœuf et aux champignons, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de res y champiñones, en conserva, preparada con igual volumen de agua",
+    "de": "Rindfleisch-Pilz-Suppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de carne bovina e cogumelos, enlatada, preparada com igual volume de água"
+  },
+  "11582": {
+    "it": "Zuppa, manzo e noodles, in scatola, concentrata",
+    "fr": "Soupe au bœuf et aux nouilles, en conserve, concentrée",
+    "es": "Sopa de res y fideos, en conserva, concentrada",
+    "de": "Rindfleisch-Nudelsuppe, aus der Dose, konzentriert",
+    "pt": "Sopa de carne bovina e macarrão, enlatada, concentrada"
+  },
+  "11583": {
+    "it": "Zuppa, manzo e noodles, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe au bœuf et aux nouilles, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de res y fideos, en conserva, preparada con igual volumen de agua",
+    "de": "Rindfleisch-Nudelsuppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de carne bovina e macarrão, enlatada, preparada com igual volume de água"
+  },
+  "11584": {
+    "it": "Zuppa, manzo alla Stroganoff, in scatola, rustica, pronta da servire",
+    "fr": "Soupe au bœuf Stroganoff, en conserve, épaisse, prête à servir",
+    "es": "Sopa de res stroganoff, en conserva, espesa, lista para servir",
+    "de": "Rindfleisch-Stroganoff-Suppe, aus der Dose, stückig, servierfertig",
+    "pt": "Sopa de carne bovina stroganoff, enlatada, encorpada, pronta para servir"
+  },
+  "11585": {
+    "it": "Zuppa, manzo, in scatola",
+    "fr": "Soupe au bœuf, en conserve",
+    "es": "Sopa de res, en conserva",
+    "de": "Rindfleischsuppe, aus der Dose",
+    "pt": "Sopa de carne bovina, enlatada"
+  },
+  "11586": {
+    "it": "Zuppa, bisque",
+    "fr": "Soupe bisque",
+    "es": "Sopa bisque",
+    "de": "Bisque-Suppe",
+    "pt": "Sopa bisque"
+  },
+  "11587": {
+    "it": "Zuppa, fagioli neri, in scatola, concentrata",
+    "fr": "Soupe aux haricots noirs, en conserve, concentrée",
+    "es": "Sopa de frijoles negros, en conserva, concentrada",
+    "de": "Schwarze Bohnensuppe, aus der Dose, konzentriert",
+    "pt": "Sopa de feijão-preto, enlatada, concentrada"
+  },
+  "11588": {
+    "it": "Zuppa, fagioli neri, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe aux haricots noirs, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de frijoles negros, en conserva, preparada con igual volumen de agua",
+    "de": "Schwarze Bohnensuppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de feijão-preto, enlatada, preparada com igual volume de água"
+  },
+  "11589": {
+    "it": "Zuppa, borscht",
+    "fr": "Soupe, bortsch",
+    "es": "Sopa, borscht",
+    "de": "Borschtsch",
+    "pt": "Sopa, borscht"
+  },
+  "11590": {
+    "it": "Zuppa, bouillabaisse",
+    "fr": "Soupe, bouillabaisse",
+    "es": "Sopa, bullabesa",
+    "de": "Bouillabaisse",
+    "pt": "Sopa, bouillabaisse"
+  },
+  "11591": {
+    "it": "Zuppa, dadi e granuli per brodo, a basso contenuto di sodio, secchi",
+    "fr": "Soupe, cubes et granulés de bouillon, pauvres en sodium, secs",
+    "es": "Sopa, cubos y gránulos de caldo, bajos en sodio, secos",
+    "de": "Suppe, Brühwürfel und -granulat, natriumarm, trocken",
+    "pt": "Sopa, cubos e grânulos de caldo, com baixo teor de sódio, secos"
+  },
+  "11592": {
+    "it": "Zuppa, broccoli e formaggio",
+    "fr": "Soupe au brocoli et au fromage",
+    "es": "Sopa de brócoli y queso",
+    "de": "Brokkoli-Käse-Suppe",
+    "pt": "Sopa de brócolis e queijo"
+  },
+  "11593": {
+    "it": "Zuppa, broccoli e formaggio, in scatola, concentrata, commerciale",
+    "fr": "Soupe au brocoli et au fromage, en conserve, concentrée, commerciale",
+    "es": "Sopa de brócoli y queso, en conserva, concentrada, comercial",
+    "de": "Brokkoli-Käse-Suppe, aus der Dose, konzentriert, handelsüblich",
+    "pt": "Sopa de brócolis e queijo, enlatada, concentrada, comercial"
+  },
+  "11594": {
+    "it": "Zuppa, brodo",
+    "fr": "Soupe, bouillon",
+    "es": "Sopa, caldo",
+    "de": "Suppe, Brühe",
+    "pt": "Sopa, caldo"
+  },
+  "11595": {
+    "it": "Zuppa, formaggio, in scatola, concentrata",
+    "fr": "Soupe au fromage, en conserve, concentrée",
+    "es": "Sopa de queso, en conserva, concentrada",
+    "de": "Käsesuppe, aus der Dose, konzentriert",
+    "pt": "Sopa de queijo, enlatada, concentrada"
+  },
+  "11596": {
+    "it": "Zuppa, formaggio, in scatola, preparata con pari volume di latte",
+    "fr": "Soupe au fromage, en conserve, préparée avec un volume égal de lait",
+    "es": "Sopa de queso, en conserva, preparada con igual volumen de leche",
+    "de": "Käsesuppe, aus der Dose, mit gleicher Milchmenge zubereitet",
+    "pt": "Sopa de queijo, enlatada, preparada com igual volume de leite"
+  },
+  "11597": {
+    "it": "Zuppa, formaggio, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe au fromage, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de queso, en conserva, preparada con igual volumen de agua",
+    "de": "Käsesuppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de queijo, enlatada, preparada com igual volume de água"
+  },
+  "11598": {
+    "it": "Zuppa di pollo",
+    "fr": "Soupe au poulet",
+    "es": "Sopa de pollo",
+    "de": "Hühnersuppe",
+    "pt": "Sopa de frango"
+  },
+  "11599": {
+    "it": "Zuppa di pollo e verdure, in scatola, pronta da servire",
+    "fr": "Soupe au poulet et aux légumes, en conserve, prête à servir",
+    "es": "Sopa de pollo y verduras, en conserva, lista para servir",
+    "de": "Hühner-Gemüsesuppe, aus der Dose, servierfertig",
+    "pt": "Sopa de frango e vegetais, enlatada, pronta para servir"
+  },
+  "11600": {
+    "it": "Zuppa, dadi di brodo di pollo, secchi",
+    "fr": "Soupe, cubes de bouillon de poulet, secs",
+    "es": "Sopa, cubos de caldo de pollo, secos",
+    "de": "Suppe, Hühnerbrühwürfel, trocken",
+    "pt": "Sopa, cubos de caldo de frango, secos"
+  },
+  "11601": {
+    "it": "Zuppa, dadi di brodo di pollo, secchi, preparati con acqua",
+    "fr": "Soupe, cubes de bouillon de poulet, secs, préparés avec de l'eau",
+    "es": "Sopa, cubos de caldo de pollo, secos, preparados con agua",
+    "de": "Suppe, Hühnerbrühwürfel, trocken, mit Wasser zubereitet",
+    "pt": "Sopa, cubos de caldo de frango, secos, preparados com água"
+  },
+  "11602": {
+    "it": "Zuppa, brodo di pollo o dado da brodo, secco",
+    "fr": "Soupe, bouillon de poulet ou cube de bouillon, sec",
+    "es": "Sopa, caldo de pollo o cubo de caldo, seco",
+    "de": "Suppe, Hühnerbrühe oder Brühwürfel, trocken",
+    "pt": "Sopa, caldo de frango ou cubo de caldo, seco"
+  },
+  "11603": {
+    "it": "Zuppa, brodo di pollo o dado da brodo, secco, preparato con acqua",
+    "fr": "Soupe, bouillon de poulet ou cube de bouillon, sec, préparé avec de l'eau",
+    "es": "Sopa, caldo de pollo o cubo de caldo, seco, preparado con agua",
+    "de": "Suppe, Hühnerbrühe oder Brühwürfel, trocken, mit Wasser zubereitet",
+    "pt": "Sopa, caldo de frango ou cubo de caldo, seco, preparado com água"
+  },
+  "11604": {
+    "it": "Zuppa, brodo di pollo, in scatola, concentrato",
+    "fr": "Soupe, bouillon de poulet, en conserve, concentré",
+    "es": "Sopa, caldo de pollo, en conserva, concentrado",
+    "de": "Hühnerbrühe, aus der Dose, konzentriert",
+    "pt": "Sopa, caldo de frango, enlatado, concentrado"
+  },
+  "11605": {
+    "it": "Zuppa, brodo di pollo, in scatola, preparato con pari volume di acqua",
+    "fr": "Soupe, bouillon de poulet, en conserve, préparé avec un volume égal d'eau",
+    "es": "Sopa, caldo de pollo, en conserva, preparado con igual volumen de agua",
+    "de": "Hühnerbrühe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa, caldo de frango, enlatado, preparado com igual volume de água"
+  },
+  "11606": {
+    "it": "Zuppa, brodo di pollo, a ridotto contenuto di sodio, pronta da servire",
+    "fr": "Soupe, bouillon de poulet, à teneur réduite en sodium, prête à servir",
+    "es": "Sopa, caldo de pollo, con contenido reducido de sodio, lista para servir",
+    "de": "Hühnerbrühe, natriumreduziert, servierfertig",
+    "pt": "Sopa, caldo de frango, com teor reduzido de sódio, pronta para servir"
+  },
+  "11607": {
+    "it": "Zuppa, brodo di pollo, a basso contenuto di sodio, in scatola",
+    "fr": "Soupe, bouillon de poulet, pauvre en sodium, en conserve",
+    "es": "Sopa, caldo de pollo, bajo en sodio, en conserva",
+    "de": "Hühnerbrühe, natriumarm, aus der Dose",
+    "pt": "Sopa, caldo de frango, com baixo teor de sódio, enlatado"
+  },
+  "11608": {
+    "it": "Zuppa, brodo di pollo, pronta da servire",
+    "fr": "Soupe, bouillon de poulet, prête à servir",
+    "es": "Sopa, caldo de pollo, listo para servir",
+    "de": "Hühnerbrühe, servierfertig",
+    "pt": "Sopa, caldo de frango, pronto para servir"
+  },
+  "11609": {
+    "it": "Zuppa, chowder di pollo e mais, rustica, pronta da servire, marca singola",
+    "fr": "Soupe chowder au poulet et au maïs, épaisse, prête à servir, marque unique",
+    "es": "Sopa cremosa de pollo y maíz, espesa, lista para servir, marca única",
+    "de": "Hühner-Maissuppe, stückig, servierfertig, Einzelmarke",
+    "pt": "Sopa cremosa de frango e milho, encorpada, pronta para servir, marca única"
+  },
+  "11610": {
+    "it": "Zuppa, gumbo di pollo, in scatola, concentrata",
+    "fr": "Soupe gumbo au poulet, en conserve, concentrée",
+    "es": "Sopa gumbo de pollo, en conserva, concentrada",
+    "de": "Hühner-Gumbo-Suppe, aus der Dose, konzentriert",
+    "pt": "Sopa gumbo de frango, enlatada, concentrada"
+  },
+  "11611": {
+    "it": "Zuppa, gumbo di pollo, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe gumbo au poulet, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa gumbo de pollo, en conserva, preparada con igual volumen de agua",
+    "de": "Hühner-Gumbo-Suppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa gumbo de frango, enlatada, preparada com igual volume de água"
+  },
+  "11612": {
+    "it": "Zuppa, pollo e funghi, in scatola, concentrata",
+    "fr": "Soupe au poulet et aux champignons, en conserve, concentrée",
+    "es": "Sopa de pollo y champiñones, en conserva, concentrada",
+    "de": "Hühner-Pilz-Suppe, aus der Dose, konzentriert",
+    "pt": "Sopa de frango e cogumelos, enlatada, concentrada"
+  },
+  "11613": {
+    "it": "Zuppa, pollo e funghi, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe au poulet et aux champignons, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de pollo y champiñones, en conserva, preparada con igual volumen de agua",
+    "de": "Hühner-Pilz-Suppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de frango e cogumelos, enlatada, preparada com igual volume de água"
+  },
+  "11614": {
+    "it": "Zuppa di pollo e noodles",
+    "fr": "Soupe au poulet et aux nouilles",
+    "es": "Sopa de pollo con fideos",
+    "de": "Hühner-Nudelsuppe",
+    "pt": "Sopa de frango com macarrão"
+  },
+  "11615": {
+    "it": "Zuppa di pollo e noodles, in scatola",
+    "fr": "Soupe au poulet et aux nouilles, en conserve",
+    "es": "Sopa de pollo con fideos, en conserva",
+    "de": "Hühner-Nudelsuppe, aus der Dose",
+    "pt": "Sopa de frango com macarrão, enlatada"
+  },
+  "11616": {
+    "it": "Zuppa di pollo e noodles, in scatola, concentrata",
+    "fr": "Soupe au poulet et aux nouilles, en conserve, concentrée",
+    "es": "Sopa de pollo con fideos, en conserva, concentrada",
+    "de": "Hühner-Nudelsuppe, aus der Dose, konzentriert",
+    "pt": "Sopa de frango com macarrão, enlatada, concentrada"
+  },
+  "11617": {
+    "it": "Zuppa di pollo e noodles, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe au poulet et aux nouilles, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de pollo con fideos, en conserva, preparada con igual volumen de agua",
+    "de": "Hühner-Nudelsuppe, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de frango com macarrão, enlatada, preparada com igual volume de água"
+  },
+  "11618": {
+    "it": "Zuppa di pollo e noodles, miscela secca",
+    "fr": "Soupe au poulet et aux nouilles, préparation sèche",
+    "es": "Sopa de pollo con fideos, mezcla seca",
+    "de": "Hühner-Nudelsuppe, Trockenmischung",
+    "pt": "Sopa de frango com macarrão, mistura seca"
+  },
+  "11619": {
+    "it": "Zuppa di pollo e noodles, miscela secca, preparata con acqua",
+    "fr": "Soupe au poulet et aux nouilles, préparation sèche, préparée avec de l'eau",
+    "es": "Sopa de pollo con fideos, mezcla seca, preparada con agua",
+    "de": "Hühner-Nudelsuppe, Trockenmischung, mit Wasser zubereitet",
+    "pt": "Sopa de frango com macarrão, mistura seca, preparada com água"
+  },
+  "11620": {
+    "it": "Zuppa di pollo e noodles, a basso contenuto di sodio, in scatola, preparata con pari volume di acqua",
+    "fr": "Soupe au poulet et aux nouilles, pauvre en sodium, en conserve, préparée avec un volume égal d'eau",
+    "es": "Sopa de pollo con fideos, baja en sodio, en conserva, preparada con igual volumen de agua",
+    "de": "Hühner-Nudelsuppe, natriumarm, aus der Dose, mit gleicher Wassermenge zubereitet",
+    "pt": "Sopa de frango com macarrão, com baixo teor de sódio, enlatada, preparada com igual volume de água"
+  },
+  "11621": {
+    "it": "Zuppa di pollo e noodles, a ridotto contenuto di sodio, in scatola, pronta da servire",
+    "fr": "Soupe au poulet et aux nouilles, à teneur réduite en sodium, en conserve, prête à servir",
+    "es": "Sopa de pollo con fideos, con contenido reducido de sodio, en conserva, lista para servir",
+    "de": "Hühner-Nudelsuppe, natriumreduziert, aus der Dose, servierfertig",
+    "pt": "Sopa de frango com macarrão, com teor reduzido de sódio, enlatada, pronta para servir"
   }
 }
