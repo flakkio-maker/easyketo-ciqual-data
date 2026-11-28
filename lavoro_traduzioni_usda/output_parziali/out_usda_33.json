@@ -1748,5 +1748,341 @@
     "es": "cerdo, fresco, lomo, paleta (asados), parte magra y grasa separables, con hueso, cocido, asado",
     "de": "Schwein, frisch, Lende, Schulter (Braten), trennbarer magerer Anteil und Fett, mit Knochen, gegart, im Ofen gebraten",
     "pt": "porco, fresco, lombo, paleta (assados), parte magra e gordura separáveis, com osso, cozido, assado"
+  },
+  "9786": {
+    "it": "maiale, fresco, lombata, spalla (arrosti), solo parte magra, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, palette (rôtis), partie maigre seulement, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, paleta (asados), solo parte magra, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, Schulter (Braten), nur magerer Anteil, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, paleta (assados), apenas parte magra, com osso, cozido, assado"
+  },
+  "9787": {
+    "it": "maiale, fresco, lombata, spalla (arrosti), parte magra e grassa separabili, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, palette (rôtis), parties maigre et grasse séparables, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, paleta (asados), parte magra y grasa separables, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, Schulter (Braten), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, paleta (assados), parte magra e gordura separáveis, sem osso, cozido, assado"
+  },
+  "9788": {
+    "it": "maiale, fresco, lombata, spalla (arrosti), solo parte magra, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, palette (rôtis), partie maigre seulement, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, paleta (asados), solo parte magra, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, Schulter (Braten), nur magerer Anteil, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, paleta (assados), apenas parte magra, sem osso, cozido, assado"
+  },
+  "9789": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, con osso, cotto, brasato",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, avec os, cuit, braisé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, con hueso, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, com osso, cozido, refogado"
+  },
+  "9790": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, com osso, cozido, grelhado"
+  },
+  "9791": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, con osso, cotto, fritto in padella",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, avec os, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, con hueso, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, com osso, cozido, frito na frigideira"
+  },
+  "9792": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, con osso, crudo",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, avec os, cru",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, con hueso, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, roh",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, com osso, cru"
+  },
+  "9793": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, con osso, cotto, brasato",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, avec os, cuit, braisé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, con hueso, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, com osso, cozido, refogado"
+  },
+  "9794": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, com osso, cozido, grelhado"
+  },
+  "9795": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, con osso, cotto, fritto in padella",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, avec os, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, con hueso, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, com osso, cozido, frito na frigideira"
+  },
+  "9796": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, con osso, crudo",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, avec os, cru",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, con hueso, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, mit Knochen, roh",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, com osso, cru"
+  },
+  "9797": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, disossato, cotto, alla griglia, cotto alla piastra in padella",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, désossé, cuit, grillé, grillé à la poêle",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, deshuesado, cocido, a la parrilla, a la plancha en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, gegrillt, in der Pfanne gegrillt",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, sem osso, cozido, grelhado, grelhado na frigideira"
+  },
+  "9798": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), parte magra e grassa separabili, disossato, crudo",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), parties maigre et grasse séparables, désossé, cru",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), parte magra y grasa separables, deshuesado, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, roh",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), parte magra e gordura separáveis, sem osso, cru"
+  },
+  "9799": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, disossato, cotto, alla griglia, cotto alla piastra in padella",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, désossé, cuit, grillé, grillé à la poêle",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, deshuesado, cocido, a la parrilla, a la plancha en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, ohne Knochen, gegart, gegrillt, in der Pfanne gegrillt",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, sem osso, cozido, grelhado, grelhado na frigideira"
+  },
+  "9800": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (braciole), solo parte magra, disossato, crudo",
+    "fr": "porc, frais, longe, partie centrale de la longe (côtelettes), partie maigre seulement, désossé, cru",
+    "es": "cerdo, fresco, lomo, parte central del lomo (chuletas), solo parte magra, deshuesado, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Koteletts), nur magerer Anteil, ohne Knochen, roh",
+    "pt": "porco, fresco, lombo, parte central do lombo (costeletas), apenas parte magra, sem osso, cru"
+  },
+  "9801": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (arrosti), parte magra e grassa separabili, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, partie centrale de la longe (rôtis), parties maigre et grasse séparables, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, parte central del lomo (asados), parte magra y grasa separables, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Braten), trennbarer magerer Anteil und Fett, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, parte central do lombo (assados), parte magra e gordura separáveis, com osso, cozido, assado"
+  },
+  "9802": {
+    "it": "maiale, fresco, lombata, parte centrale della lombata (arrosti), solo parte magra, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, partie centrale de la longe (rôtis), partie maigre seulement, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, parte central del lomo (asados), solo parte magra, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Lendenstück (Braten), nur magerer Anteil, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, parte central do lombo (assados), apenas parte magra, com osso, cozido, assado"
+  },
+  "9803": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, con osso, crudo",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, avec os, cru",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, con hueso, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, roh",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, com osso, cru"
+  },
+  "9804": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, con osso, crudo",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, avec os, cru",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, con hueso, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, mit Knochen, roh",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, com osso, cru"
+  },
+  "9805": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, disossato, crudo",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, désossé, cru",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, deshuesado, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, roh",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, sem osso, cru"
+  },
+  "9806": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, disossato, crudo",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, désossé, cru",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, deshuesado, crudo",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, ohne Knochen, roh",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, sem osso, cru"
+  },
+  "9807": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, con osso, cotto, brasato",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, avec os, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, con hueso, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, com osso, cozido, refogado"
+  },
+  "9808": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, com osso, cozido, grelhado"
+  },
+  "9809": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, con osso, cotto, fritto in padella",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, avec os, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, con hueso, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, mit Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, com osso, cozido, frito na frigideira"
+  },
+  "9810": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, con osso, cotto, brasato",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, avec os, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, con hueso, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, com osso, cozido, refogado"
+  },
+  "9811": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, com osso, cozido, grelhado"
+  },
+  "9812": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, con osso, cotto, fritto in padella",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, avec os, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, con hueso, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, mit Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, com osso, cozido, frito na frigideira"
+  },
+  "9813": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, disossato, cotto, brasato",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, désossé, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, deshuesado, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, sem osso, cozido, refogado"
+  },
+  "9814": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, disossato, cotto, alla griglia",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, désossé, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, deshuesado, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, sem osso, cozido, grelhado"
+  },
+  "9815": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), parte magra e grassa separabili, disossato, cotto, fritto in padella",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), parties maigre et grasse séparables, désossé, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), parte magra y grasa separables, deshuesado, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, costela central (costeletas), parte magra e gordura separáveis, sem osso, cozido, frito na frigideira"
+  },
+  "9816": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, disossato, cotto, brasato",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, désossé, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, deshuesado, cocido, estofado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, ohne Knochen, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, sem osso, cozido, refogado"
+  },
+  "9817": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, disossato, cotto, alla griglia",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, désossé, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, deshuesado, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, ohne Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, sem osso, cozido, grelhado"
+  },
+  "9818": {
+    "it": "maiale, fresco, lombata, costata centrale (braciole), solo parte magra, disossato, cotto, fritto in padella",
+    "fr": "porc, frais, longe, côte centrale (côtelettes), partie maigre seulement, désossé, cuit, poêlé",
+    "es": "cerdo, fresco, lomo, costillar central (chuletas), solo parte magra, deshuesado, cocido, frito en sartén",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Koteletts), nur magerer Anteil, ohne Knochen, gegart, in der Pfanne gebraten",
+    "pt": "porco, fresco, lombo, costela central (costeletas), apenas parte magra, sem osso, cozido, frito na frigideira"
+  },
+  "9819": {
+    "it": "maiale, fresco, lombata, costata centrale (arrosti), parte magra e grassa separabili, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, côte centrale (rôtis), parties maigre et grasse séparables, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillar central (asados), parte magra y grasa separables, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Braten), trennbarer magerer Anteil und Fett, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costela central (assados), parte magra e gordura separáveis, com osso, cozido, assado"
+  },
+  "9820": {
+    "it": "maiale, fresco, lombata, costata centrale (arrosti), solo parte magra, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, côte centrale (rôtis), partie maigre seulement, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillar central (asados), solo parte magra, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Braten), nur magerer Anteil, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costela central (assados), apenas parte magra, com osso, cozido, assado"
+  },
+  "9821": {
+    "it": "maiale, fresco, lombata, costata centrale (arrosti), parte magra e grassa separabili, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, côte centrale (rôtis), parties maigre et grasse séparables, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillar central (asados), parte magra y grasa separables, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Braten), trennbarer magerer Anteil und Fett, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costela central (assados), parte magra e gordura separáveis, sem osso, cozido, assado"
+  },
+  "9822": {
+    "it": "maiale, fresco, lombata, costata centrale (arrosti), solo parte magra, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, côte centrale (rôtis), partie maigre seulement, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillar central (asados), solo parte magra, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, mittleres Rippenstück (Braten), nur magerer Anteil, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costela central (assados), apenas parte magra, sem osso, cozido, assado"
+  },
+  "9823": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, com osso, cozido, grelhado"
+  },
+  "9824": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, com osso, cozido, assado"
+  },
+  "9825": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, disossato, cotto, alla griglia",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, désossé, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, deshuesado, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, ohne Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, sem osso, cozido, grelhado"
+  },
+  "9826": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, sem osso, cozido, assado"
+  },
+  "9827": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, cotto, brasato",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, cocido, estofado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, cozido, refogado"
+  },
+  "9828": {
+    "it": "maiale, fresco, lombata, costine stile country, parte magra e grassa separabili, crudo",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, parties maigre et grasse séparables, cru",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, parte magra y grasa separables, crudo",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, trennbarer magerer Anteil und Fett, roh",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, parte magra e gordura separáveis, cru"
+  },
+  "9829": {
+    "it": "maiale, fresco, lombata, costine stile country, solo parte magra, con osso, cotto, alla griglia",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, partie maigre seulement, avec os, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, solo parte magra, con hueso, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, nur magerer Anteil, mit Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, apenas parte magra, com osso, cozido, grelhado"
+  },
+  "9830": {
+    "it": "maiale, fresco, lombata, costine stile country, solo parte magra, con osso, cotto, arrosto",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, partie maigre seulement, avec os, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, solo parte magra, con hueso, cocido, asado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, nur magerer Anteil, mit Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, apenas parte magra, com osso, cozido, assado"
+  },
+  "9831": {
+    "it": "maiale, fresco, lombata, costine stile country, solo parte magra, disossato, cotto, alla griglia",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, partie maigre seulement, désossé, cuit, grillé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, solo parte magra, deshuesado, cocido, a la parrilla",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, nur magerer Anteil, ohne Knochen, gegart, gegrillt",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, apenas parte magra, sem osso, cozido, grelhado"
+  },
+  "9832": {
+    "it": "maiale, fresco, lombata, costine stile country, solo parte magra, disossato, cotto, arrosto",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, partie maigre seulement, désossé, cuit, rôti",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, solo parte magra, deshuesado, cocido, asado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, nur magerer Anteil, ohne Knochen, gegart, im Ofen gebraten",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, apenas parte magra, sem osso, cozido, assado"
+  },
+  "9833": {
+    "it": "maiale, fresco, lombata, costine stile country, solo parte magra, cotto, brasato",
+    "fr": "porc, frais, longe, travers de porc à l’américaine, partie maigre seulement, cuit, braisé",
+    "es": "cerdo, fresco, lomo, costillas estilo campestre, solo parte magra, cocido, estofado",
+    "de": "Schwein, frisch, Lende, Country-Style-Rippchen, nur magerer Anteil, gegart, geschmort",
+    "pt": "porco, fresco, lombo, costelas estilo caipira, apenas parte magra, cozido, refogado"
   }
 }
