@@ -314,6 +314,146 @@
     "de": "Putenbratensoße aus der Dose, servierfertig",
     "pt": "Molho gravy de peru em conserva, pronto para servir"
   },
+  "6601": {
+    "it": "Salsa gravy al tacchino, in polvere",
+    "fr": "Sauce gravy à la dinde, déshydratée",
+    "es": "Salsa gravy de pavo, en polvo",
+    "de": "Putenbratensoße, Pulver",
+    "pt": "Molho gravy de peru, em pó"
+  },
+  "6602": {
+    "it": "Salsa gravy, tipo non specificato, in polvere",
+    "fr": "Sauce gravy, type non précisé, déshydratée",
+    "es": "Salsa gravy, tipo no especificado, en polvo",
+    "de": "Bratensoße, Art nicht angegeben, Pulver",
+    "pt": "Molho gravy, tipo não especificado, em pó"
+  },
+  "6603": {
+    "it": "Salsa gravy vegetariana",
+    "fr": "Sauce gravy végétarienne",
+    "es": "Salsa gravy vegetariana",
+    "de": "Vegetarische Bratensoße",
+    "pt": "Molho gravy vegetariano"
+  },
+  "6604": {
+    "it": "Insalata greca, senza condimento",
+    "fr": "Salade grecque, sans vinaigrette",
+    "es": "Ensalada griega, sin aliño",
+    "de": "Griechischer Salat, ohne Dressing",
+    "pt": "Salada grega, sem molho"
+  },
+  "6605": {
+    "it": "Sformato di fagiolini",
+    "fr": "Gratin de haricots verts",
+    "es": "Cazuela de judías verdes",
+    "de": "Grüne-Bohnen-Auflauf",
+    "pt": "Caçarola de feijão-verde"
+  },
+  "6606": {
+    "it": "Fagiolini in scatola, cotti con burro o margarina",
+    "fr": "Haricots verts en conserve, cuits avec du beurre ou de la margarine",
+    "es": "Judías verdes en conserva, cocidas con mantequilla o margarina",
+    "de": "Grüne Bohnen aus der Dose, mit Butter oder Margarine gegart",
+    "pt": "Feijão-verde em conserva, cozido com manteiga ou margarina"
+  },
+  "6607": {
+    "it": "Fagiolini in scatola, cotti con olio",
+    "fr": "Haricots verts en conserve, cuits avec de l'huile",
+    "es": "Judías verdes en conserva, cocidas con aceite",
+    "de": "Grüne Bohnen aus der Dose, mit Öl gegart",
+    "pt": "Feijão-verde em conserva, cozido com óleo"
+  },
+  "6608": {
+    "it": "Fagiolini in scatola, cotti, con grassi aggiunti, tipo di grasso non specificato",
+    "fr": "Haricots verts en conserve, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Judías verdes en conserva, cocidas, con grasa añadida, tipo no especificado",
+    "de": "Grüne Bohnen aus der Dose, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Feijão-verde em conserva, cozido, com gordura adicionada, tipo não especificado"
+  },
+  "6609": {
+    "it": "Fagiolini in scatola, cotti, senza grassi aggiunti",
+    "fr": "Haricots verts en conserve, cuits, sans matières grasses ajoutées",
+    "es": "Judías verdes en conserva, cocidas, sin grasa añadida",
+    "de": "Grüne Bohnen aus der Dose, gegart, ohne zugesetztes Fett",
+    "pt": "Feijão-verde em conserva, cozido, sem gordura adicionada"
+  },
+  "6610": {
+    "it": "Fagiolini in scatola a ridotto contenuto di sodio, cotti con burro o margarina",
+    "fr": "Haricots verts en conserve à teneur réduite en sodium, cuits avec du beurre ou de la margarine",
+    "es": "Judías verdes en conserva con sodio reducido, cocidas con mantequilla o margarina",
+    "de": "Natriumreduzierte grüne Bohnen aus der Dose, mit Butter oder Margarine gegart",
+    "pt": "Feijão-verde em conserva com teor reduzido de sódio, cozido com manteiga ou margarina"
+  },
+  "6611": {
+    "it": "Fagiolini in scatola a ridotto contenuto di sodio, cotti con olio",
+    "fr": "Haricots verts en conserve à teneur réduite en sodium, cuits avec de l'huile",
+    "es": "Judías verdes en conserva con sodio reducido, cocidas con aceite",
+    "de": "Natriumreduzierte grüne Bohnen aus der Dose, mit Öl gegart",
+    "pt": "Feijão-verde em conserva com teor reduzido de sódio, cozido com óleo"
+  },
+  "6612": {
+    "it": "Fagiolini in scatola a ridotto contenuto di sodio, cotti, con grassi aggiunti, tipo non specificato",
+    "fr": "Haricots verts en conserve à teneur réduite en sodium, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Judías verdes en conserva con sodio reducido, cocidas, con grasa añadida, tipo no especificado",
+    "de": "Natriumreduzierte grüne Bohnen aus der Dose, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Feijão-verde em conserva com teor reduzido de sódio, cozido, com gordura adicionada, tipo não especificado"
+  },
+  "6613": {
+    "it": "Fagiolini in scatola a ridotto contenuto di sodio, cotti, senza grassi aggiunti",
+    "fr": "Haricots verts en conserve à teneur réduite en sodium, cuits, sans matières grasses ajoutées",
+    "es": "Judías verdes en conserva con sodio reducido, cocidas, sin grasa añadida",
+    "de": "Natriumreduzierte grüne Bohnen aus der Dose, gegart, ohne zugesetztes Fett",
+    "pt": "Feijão-verde em conserva com teor reduzido de sódio, cozido, sem gordura adicionada"
+  },
+  "6614": {
+    "it": "Fagiolini cotti, come ingrediente",
+    "fr": "Haricots verts cuits, comme ingrédient",
+    "es": "Judías verdes cocidas, como ingrediente",
+    "de": "Gegarte grüne Bohnen, als Zutat",
+    "pt": "Feijão-verde cozido, como ingrediente"
+  },
+  "6615": {
+    "it": "Fagiolini cotti, da ristorante",
+    "fr": "Haricots verts cuits, provenant d'un restaurant",
+    "es": "Judías verdes cocidas, de restaurante",
+    "de": "Gegarte grüne Bohnen aus dem Restaurant",
+    "pt": "Feijão-verde cozido, de restaurante"
+  },
+  "6616": {
+    "it": "Fagiolini cotti alla sichuanese",
+    "fr": "Haricots verts cuits à la sichuanaise",
+    "es": "Judías verdes cocidas al estilo de Sichuan",
+    "de": "Grüne Bohnen nach Sichuan-Art, gegart",
+    "pt": "Feijão-verde cozido ao estilo de Sichuan"
+  },
+  "6617": {
+    "it": "Fagiolini freschi, cotti con burro o margarina",
+    "fr": "Haricots verts frais, cuits avec du beurre ou de la margarine",
+    "es": "Judías verdes frescas, cocidas con mantequilla o margarina",
+    "de": "Frische grüne Bohnen, mit Butter oder Margarine gegart",
+    "pt": "Feijão-verde fresco, cozido com manteiga ou margarina"
+  },
+  "6618": {
+    "it": "Fagiolini freschi, cotti con olio",
+    "fr": "Haricots verts frais, cuits avec de l'huile",
+    "es": "Judías verdes frescas, cocidas con aceite",
+    "de": "Frische grüne Bohnen, mit Öl gegart",
+    "pt": "Feijão-verde fresco, cozido com óleo"
+  },
+  "6619": {
+    "it": "Fagiolini freschi, cotti, con grassi aggiunti, tipo non specificato",
+    "fr": "Haricots verts frais, cuits, avec matières grasses ajoutées, type non précisé",
+    "es": "Judías verdes frescas, cocidas, con grasa añadida, tipo no especificado",
+    "de": "Frische grüne Bohnen, gegart, mit zugesetztem Fett, Fettart nicht angegeben",
+    "pt": "Feijão-verde fresco, cozido, com gordura adicionada, tipo não especificado"
+  },
+  "6620": {
+    "it": "Fagiolini freschi, cotti, senza grassi aggiunti",
+    "fr": "Haricots verts frais, cuits, sans matières grasses ajoutées",
+    "es": "Judías verdes frescas, cocidas, sin grasa añadida",
+    "de": "Frische grüne Bohnen, gegart, ohne zugesetztes Fett",
+    "pt": "Feijão-verde fresco, cozido, sem gordura adicionada"
+  },
   "6656": {
     "it": "Greyhound",
     "fr": "Greyhound",
