@@ -348,5 +348,355 @@
     "es": "Edulcorantes de mesa, sucralosa, sobres SPLENDA",
     "de": "Tischsüßstoff, Sucralose, SPLENDA-Portionsbeutel",
     "pt": "Adoçantes de mesa, sucralose, sachês SPLENDA"
+  },
+  "12268": {
+    "it": "Bistecca svizzera",
+    "fr": "Steak suisse",
+    "es": "Bistec suizo",
+    "de": "Schweizer Steak",
+    "pt": "Bife suíço"
+  },
+  "12269": {
+    "it": "Bistecca svizzera, con sugo, senza carne",
+    "fr": "Steak suisse, avec sauce brune, sans viande",
+    "es": "Bistec suizo, con salsa de carne, sin carne",
+    "de": "Schweizer Steak, mit Bratensauce, fleischlos",
+    "pt": "Bife suíço, com molho de carne, sem carne"
+  },
+  "12270": {
+    "it": "Swisswurst, maiale e manzo, con formaggio svizzero, affumicata",
+    "fr": "Swisswurst, porc et bœuf, avec fromage suisse, fumée",
+    "es": "Swisswurst, cerdo y res, con queso suizo, ahumada",
+    "de": "Swisswurst, Schwein und Rind, mit Schweizer Käse, geräuchert",
+    "pt": "Swisswurst, porco e carne bovina, com queijo suíço, defumada"
+  },
+  "12271": {
+    "it": "Pesce spada, surgelato, pescato in natura",
+    "fr": "Espadon, surgelé, pêché à l'état sauvage",
+    "es": "Pez espada, congelado, capturado en estado silvestre",
+    "de": "Schwertfisch, tiefgekühlt, wild gefangen",
+    "pt": "Peixe-espada, congelado, capturado na natureza"
+  },
+  "12272": {
+    "it": "Sciroppo di canna",
+    "fr": "Sirop de canne",
+    "es": "Jarabe de caña",
+    "de": "Rohrzuckersirup",
+    "pt": "Xarope de cana"
+  },
+  "12273": {
+    "it": "Sciroppo, aromatizzato alla frutta",
+    "fr": "Sirop, aromatisé aux fruits",
+    "es": "Jarabe, sabor fruta",
+    "de": "Sirup, mit Fruchtgeschmack",
+    "pt": "Xarope, sabor frutas"
+  },
+  "12274": {
+    "it": "Sciroppo d'acero, canadese",
+    "fr": "Sirop d'érable, canadien",
+    "es": "Jarabe de arce, canadiense",
+    "de": "Ahornsirup, kanadisch",
+    "pt": "Xarope de bordo, canadense"
+  },
+  "12275": {
+    "it": "Sciroppo, NESTLE, al cioccolato",
+    "fr": "Sirop, NESTLE, au chocolat",
+    "es": "Jarabe, NESTLE, de chocolate",
+    "de": "Sirup, NESTLE, Schokolade",
+    "pt": "Xarope, NESTLE, chocolate"
+  },
+  "12276": {
+    "it": "Sciroppo, non ulteriormente specificato",
+    "fr": "Sirop, non précisé",
+    "es": "Jarabe, no especificado",
+    "de": "Sirup, nicht näher bezeichnet",
+    "pt": "Xarope, não especificado"
+  },
+  "12277": {
+    "it": "Sciroppi al cioccolato, tipo fudge",
+    "fr": "Sirops au chocolat, type fudge",
+    "es": "Jarabes de chocolate, tipo fudge",
+    "de": "Schokoladensirup, Fudge-Art",
+    "pt": "Xaropes de chocolate, tipo fudge"
+  },
+  "12278": {
+    "it": "Sciroppi al cioccolato, HERSHEY'S Genuine Chocolate Flavored Lite Syrup",
+    "fr": "Sirops au chocolat, HERSHEY'S Genuine Chocolate Flavored Lite Syrup",
+    "es": "Jarabes de chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup",
+    "de": "Schokoladensirup, HERSHEY'S Genuine Chocolate Flavored Lite Syrup",
+    "pt": "Xaropes de chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup"
+  },
+  "12279": {
+    "it": "Sciroppi al cioccolato, HERSHEY'S Sugar Free, Genuine Chocolate Flavored, Lite Syrup",
+    "fr": "Sirops au chocolat, HERSHEY'S Sugar Free, Genuine Chocolate Flavored, Lite Syrup",
+    "es": "Jarabes de chocolate, HERSHEY'S Sugar Free, Genuine Chocolate Flavored, Lite Syrup",
+    "de": "Schokoladensirup, HERSHEY'S Sugar Free, Genuine Chocolate Flavored, Lite Syrup",
+    "pt": "Xaropes de chocolate, HERSHEY'S Sugar Free, Genuine Chocolate Flavored, Lite Syrup"
+  },
+  "12280": {
+    "it": "Sciroppi di mais, scuri",
+    "fr": "Sirops de maïs, foncés",
+    "es": "Jarabes de maíz, oscuros",
+    "de": "Maissirup, dunkel",
+    "pt": "Xaropes de milho, escuros"
+  },
+  "12281": {
+    "it": "Sciroppi di mais, ad alto contenuto di fruttosio",
+    "fr": "Sirops de maïs, à haute teneur en fructose",
+    "es": "Jarabes de maíz, con alto contenido de fructosa",
+    "de": "Maissirup, fructosereich",
+    "pt": "Xaropes de milho, com alto teor de frutose"
+  },
+  "12282": {
+    "it": "Sciroppi di mais, chiari",
+    "fr": "Sirops de maïs, clairs",
+    "es": "Jarabes de maíz, claros",
+    "de": "Maissirup, hell",
+    "pt": "Xaropes de milho, claros"
+  },
+  "12283": {
+    "it": "Sciroppi, granatina",
+    "fr": "Sirops, grenadine",
+    "es": "Jarabes, granadina",
+    "de": "Sirup, Grenadine",
+    "pt": "Xaropes, grenadine"
+  },
+  "12284": {
+    "it": "Sciroppi di malto",
+    "fr": "Sirops de malt",
+    "es": "Jarabes de malta",
+    "de": "Malzsirup",
+    "pt": "Xaropes de malte"
+  },
+  "12285": {
+    "it": "Sciroppi d'acero",
+    "fr": "Sirops d'érable",
+    "es": "Jarabes de arce",
+    "de": "Ahornsirup",
+    "pt": "Xaropes de bordo"
+  },
+  "12286": {
+    "it": "Sciroppi di sorgo",
+    "fr": "Sirops de sorgho",
+    "es": "Jarabes de sorgo",
+    "de": "Sorghumsirup",
+    "pt": "Xaropes de sorgo"
+  },
+  "12287": {
+    "it": "Sciroppi senza zucchero",
+    "fr": "Sirops sans sucre",
+    "es": "Jarabes sin azúcar",
+    "de": "Zuckerfreie Sirupe",
+    "pt": "Xaropes sem açúcar"
+  },
+  "12288": {
+    "it": "Sciroppi, miscele da tavola, mais, raffinato e zucchero",
+    "fr": "Sirops, mélanges de table, maïs, raffiné et sucre",
+    "es": "Jarabes, mezclas de mesa, maíz, refinado y azúcar",
+    "de": "Sirup, Tischmischungen, Mais, raffiniert und Zucker",
+    "pt": "Xaropes, misturas de mesa, milho, refinado e açúcar"
+  },
+  "12289": {
+    "it": "Sciroppi, miscele da tavola, per pancake",
+    "fr": "Sirops, mélanges de table, pour pancakes",
+    "es": "Jarabes, mezclas de mesa, para panqueques",
+    "de": "Sirup, Tischmischungen, für Pfannkuchen",
+    "pt": "Xaropes, misturas de mesa, para panquecas"
+  },
+  "12290": {
+    "it": "Sciroppi, miscele da tavola, per pancake, a ridotto contenuto calorico",
+    "fr": "Sirops, mélanges de table, pour pancakes, à teneur réduite en calories",
+    "es": "Jarabes, mezclas de mesa, para panqueques, reducidos en calorías",
+    "de": "Sirup, Tischmischungen, für Pfannkuchen, kalorienreduziert",
+    "pt": "Xaropes, misturas de mesa, para panquecas, com calorias reduzidas"
+  },
+  "12291": {
+    "it": "Sciroppi, miscele da tavola, per pancake, con il 2% di acero",
+    "fr": "Sirops, mélanges de table, pour pancakes, avec 2 % d'érable",
+    "es": "Jarabes, mezclas de mesa, para panqueques, con 2 % de arce",
+    "de": "Sirup, Tischmischungen, für Pfannkuchen, mit 2 % Ahornsirup",
+    "pt": "Xaropes, misturas de mesa, para panquecas, com 2% de bordo"
+  },
+  "12292": {
+    "it": "Sciroppi, miscele da tavola, per pancake, con il 2% di acero, con potassio aggiunto",
+    "fr": "Sirops, mélanges de table, pour pancakes, avec 2 % d'érable, avec potassium ajouté",
+    "es": "Jarabes, mezclas de mesa, para panqueques, con 2 % de arce, con potasio añadido",
+    "de": "Sirup, Tischmischungen, für Pfannkuchen, mit 2 % Ahornsirup und zugesetztem Kalium",
+    "pt": "Xaropes, misturas de mesa, para panquecas, com 2% de bordo e potássio adicionado"
+  },
+  "12293": {
+    "it": "Sciroppi, miscele da tavola, per pancake, con burro",
+    "fr": "Sirops, mélanges de table, pour pancakes, avec beurre",
+    "es": "Jarabes, mezclas de mesa, para panqueques, con mantequilla",
+    "de": "Sirup, Tischmischungen, für Pfannkuchen, mit Butter",
+    "pt": "Xaropes, misturas de mesa, para panquecas, com manteiga"
+  },
+  "12294": {
+    "it": "Manzo alla Szechuan",
+    "fr": "Bœuf à la sichuanaise",
+    "es": "Carne de res al estilo Sichuan",
+    "de": "Rindfleisch nach Sichuan-Art",
+    "pt": "Carne bovina à moda de Sichuan"
+  },
+  "12295": {
+    "it": "T.G.I. FRIDAY'S, straccetti di pollo",
+    "fr": "T.G.I. FRIDAY'S, aiguillettes de poulet",
+    "es": "T.G.I. FRIDAY'S, tiras de pollo",
+    "de": "T.G.I. FRIDAY'S, Hähnchenstreifen",
+    "pt": "T.G.I. FRIDAY'S, tiras de frango"
+  },
+  "12296": {
+    "it": "T.G.I. FRIDAY'S, straccetti di pollo, dal menu bambini",
+    "fr": "T.G.I. FRIDAY'S, aiguillettes de poulet, menu enfant",
+    "es": "T.G.I. FRIDAY'S, tiras de pollo, del menú infantil",
+    "de": "T.G.I. FRIDAY'S, Hähnchenstreifen, Kindermenü",
+    "pt": "T.G.I. FRIDAY'S, tiras de frango, do menu infantil"
+  },
+  "12297": {
+    "it": "T.G.I. FRIDAY'S, bistecca di controfiletto classica (10 oz)",
+    "fr": "T.G.I. FRIDAY'S, steak de surlonge classique (10 oz)",
+    "es": "T.G.I. FRIDAY'S, bistec de solomillo clásico (10 oz)",
+    "de": "T.G.I. FRIDAY'S, klassisches Sirloin-Steak (10 oz)",
+    "pt": "T.G.I. FRIDAY'S, bife de contrafilé clássico (10 oz)"
+  },
+  "12298": {
+    "it": "T.G.I. FRIDAY'S, patatine fritte",
+    "fr": "T.G.I. FRIDAY'S, frites",
+    "es": "T.G.I. FRIDAY'S, papas fritas",
+    "de": "T.G.I. FRIDAY'S, Pommes frites",
+    "pt": "T.G.I. FRIDAY'S, batatas fritas"
+  },
+  "12299": {
+    "it": "T.G.I. FRIDAY'S, gamberi FRIDAY'S, impanati",
+    "fr": "T.G.I. FRIDAY'S, crevettes FRIDAY'S, panées",
+    "es": "T.G.I. FRIDAY'S, camarones FRIDAY'S, empanizados",
+    "de": "T.G.I. FRIDAY'S, FRIDAY'S-Garnelen, paniert",
+    "pt": "T.G.I. FRIDAY'S, camarões FRIDAY'S, empanados"
+  },
+  "12300": {
+    "it": "T.G.I. FRIDAY'S, mozzarella fritta",
+    "fr": "T.G.I. FRIDAY'S, mozzarella frite",
+    "es": "T.G.I. FRIDAY'S, mozzarella frita",
+    "de": "T.G.I. FRIDAY'S, frittierter Mozzarella",
+    "pt": "T.G.I. FRIDAY'S, muçarela frita"
+  },
+  "12301": {
+    "it": "T.G.I. FRIDAY'S, maccheroni al formaggio, dal menu bambini",
+    "fr": "T.G.I. FRIDAY'S, macaronis au fromage, menu enfant",
+    "es": "T.G.I. FRIDAY'S, macarrones con queso, del menú infantil",
+    "de": "T.G.I. FRIDAY'S, Makkaroni mit Käse, Kindermenü",
+    "pt": "T.G.I. FRIDAY'S, macarrão com queijo, do menu infantil"
+  },
+  "12302": {
+    "it": "Tabbouleh",
+    "fr": "Taboulé",
+    "es": "Tabulé",
+    "de": "Taboulé",
+    "pt": "Tabule"
+  },
+  "12303": {
+    "it": "Grasso da tavola, non ulteriormente specificato",
+    "fr": "Matière grasse de table, non précisée",
+    "es": "Grasa de mesa, no especificada",
+    "de": "Tischfett, nicht näher bezeichnet",
+    "pt": "Gordura de mesa, não especificada"
+  },
+  "12304": {
+    "it": "TACO BELL, burrito ai fagioli",
+    "fr": "TACO BELL, burrito aux haricots",
+    "es": "TACO BELL, burrito de frijoles",
+    "de": "TACO BELL, Bohnen-Burrito",
+    "pt": "TACO BELL, burrito de feijão"
+  },
+  "12305": {
+    "it": "TACO BELL, BURRITO SUPREME con manzo",
+    "fr": "TACO BELL, BURRITO SUPREME au bœuf",
+    "es": "TACO BELL, BURRITO SUPREME con carne de res",
+    "de": "TACO BELL, BURRITO SUPREME mit Rindfleisch",
+    "pt": "TACO BELL, BURRITO SUPREME com carne bovina"
+  },
+  "12306": {
+    "it": "TACO BELL, BURRITO SUPREME con pollo",
+    "fr": "TACO BELL, BURRITO SUPREME au poulet",
+    "es": "TACO BELL, BURRITO SUPREME con pollo",
+    "de": "TACO BELL, BURRITO SUPREME mit Hähnchen",
+    "pt": "TACO BELL, BURRITO SUPREME com frango"
+  },
+  "12307": {
+    "it": "TACO BELL, BURRITO SUPREME con bistecca",
+    "fr": "TACO BELL, BURRITO SUPREME au steak",
+    "es": "TACO BELL, BURRITO SUPREME con bistec",
+    "de": "TACO BELL, BURRITO SUPREME mit Steak",
+    "pt": "TACO BELL, BURRITO SUPREME com bife"
+  },
+  "12308": {
+    "it": "TACO BELL, nachos",
+    "fr": "TACO BELL, nachos",
+    "es": "TACO BELL, nachos",
+    "de": "TACO BELL, Nachos",
+    "pt": "TACO BELL, nachos"
+  },
+  "12309": {
+    "it": "TACO BELL, Nachos Supreme",
+    "fr": "TACO BELL, Nachos Supreme",
+    "es": "TACO BELL, Nachos Supreme",
+    "de": "TACO BELL, Nachos Supreme",
+    "pt": "TACO BELL, Nachos Supreme"
+  },
+  "12310": {
+    "it": "TACO BELL, taco originale con manzo, formaggio e lattuga",
+    "fr": "TACO BELL, taco original au bœuf, fromage et laitue",
+    "es": "TACO BELL, taco original con carne de res, queso y lechuga",
+    "de": "TACO BELL, Original-Taco mit Rindfleisch, Käse und Salat",
+    "pt": "TACO BELL, taco original com carne bovina, queijo e alface"
+  },
+  "12311": {
+    "it": "TACO BELL, taco morbido con manzo, formaggio e lattuga",
+    "fr": "TACO BELL, taco moelleux au bœuf, fromage et laitue",
+    "es": "TACO BELL, taco suave con carne de res, queso y lechuga",
+    "de": "TACO BELL, Soft Taco mit Rindfleisch, Käse und Salat",
+    "pt": "TACO BELL, taco macio com carne bovina, queijo e alface"
+  },
+  "12312": {
+    "it": "TACO BELL, taco morbido con pollo, formaggio e lattuga",
+    "fr": "TACO BELL, taco moelleux au poulet, fromage et laitue",
+    "es": "TACO BELL, taco suave con pollo, queso y lechuga",
+    "de": "TACO BELL, Soft Taco mit Hähnchen, Käse und Salat",
+    "pt": "TACO BELL, taco macio com frango, queijo e alface"
+  },
+  "12313": {
+    "it": "TACO BELL, taco morbido con bistecca",
+    "fr": "TACO BELL, taco moelleux au steak",
+    "es": "TACO BELL, taco suave con bistec",
+    "de": "TACO BELL, Soft Taco mit Steak",
+    "pt": "TACO BELL, taco macio com bife"
+  },
+  "12314": {
+    "it": "TACO BELL, insalata taco",
+    "fr": "TACO BELL, salade taco",
+    "es": "TACO BELL, ensalada de taco",
+    "de": "TACO BELL, Taco-Salat",
+    "pt": "TACO BELL, salada taco"
+  },
+  "12315": {
+    "it": "Insalata di taco o tostada con pollo",
+    "fr": "Salade de taco ou tostada au poulet",
+    "es": "Ensalada de taco o tostada con pollo",
+    "de": "Taco- oder Tostada-Salat mit Hähnchen",
+    "pt": "Salada de taco ou tostada com frango"
+  },
+  "12316": {
+    "it": "Insalata di taco o tostada con pollo e panna acida",
+    "fr": "Salade de taco ou tostada au poulet et à la crème aigre",
+    "es": "Ensalada de taco o tostada con pollo y crema agria",
+    "de": "Taco- oder Tostada-Salat mit Hähnchen und saurer Sahne",
+    "pt": "Salada de taco ou tostada com frango e creme azedo"
+  },
+  "12317": {
+    "it": "Insalata di taco o tostada con carne",
+    "fr": "Salade de taco ou tostada à la viande",
+    "es": "Ensalada de taco o tostada con carne",
+    "de": "Taco- oder Tostada-Salat mit Fleisch",
+    "pt": "Salada de taco ou tostada com carne"
   }
 }
