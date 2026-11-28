@@ -348,5 +348,355 @@
     "es": "Coberturas de piña",
     "de": "Ananas-Toppings",
     "pt": "Coberturas de abacaxi"
+  },
+  "12566": {
+    "it": "Guarnizioni alla fragola",
+    "fr": "Garnitures à la fraise",
+    "es": "Coberturas de fresa",
+    "de": "Erdbeer-Toppings",
+    "pt": "Coberturas de morango"
+  },
+  "12567": {
+    "it": "Tortellini ripieni di formaggio, senza carne, con salsa di pomodoro",
+    "fr": "Tortellinis farcis au fromage, sans viande, avec sauce tomate",
+    "es": "Tortellini rellenos de queso, sin carne, con salsa de tomate",
+    "de": "Käse-Tortellini, fleischlos, mit Tomatensauce",
+    "pt": "Tortellini recheados com queijo, sem carne, com molho de tomate"
+  },
+  "12568": {
+    "it": "Tortellini ripieni di formaggio, senza carne, con salsa di pomodoro, in scatola",
+    "fr": "Tortellinis farcis au fromage, sans viande, avec sauce tomate, en conserve",
+    "es": "Tortellini rellenos de queso, sin carne, con salsa de tomate, en conserva",
+    "de": "Käse-Tortellini, fleischlos, mit Tomatensauce, aus der Dose",
+    "pt": "Tortellini recheados com queijo, sem carne, com molho de tomate, enlatados"
+  },
+  "12569": {
+    "it": "Tortellini ripieni di formaggio, senza carne, con condimento vinaigrette",
+    "fr": "Tortellinis farcis au fromage, sans viande, avec vinaigrette",
+    "es": "Tortellini rellenos de queso, sin carne, con aderezo de vinagreta",
+    "de": "Käse-Tortellini, fleischlos, mit Vinaigrette-Dressing",
+    "pt": "Tortellini recheados com queijo, sem carne, com molho vinagrete"
+  },
+  "12570": {
+    "it": "Tortellini ripieni di formaggio, senza salsa",
+    "fr": "Tortellinis farcis au fromage, sans sauce",
+    "es": "Tortellini rellenos de queso, sin salsa",
+    "de": "Käse-Tortellini, ohne Sauce",
+    "pt": "Tortellini recheados com queijo, sem molho"
+  },
+  "12571": {
+    "it": "Tortellini ripieni di formaggio, con salsa alla panna",
+    "fr": "Tortellinis farcis au fromage, avec sauce à la crème",
+    "es": "Tortellini rellenos de queso, con salsa de crema",
+    "de": "Käse-Tortellini, mit Sahnesauce",
+    "pt": "Tortellini recheados com queijo, com molho cremoso"
+  },
+  "12572": {
+    "it": "Tortellini ripieni di carne, senza salsa",
+    "fr": "Tortellinis farcis à la viande, sans sauce",
+    "es": "Tortellini rellenos de carne, sin salsa",
+    "de": "Fleisch-Tortellini, ohne Sauce",
+    "pt": "Tortellini recheados com carne, sem molho"
+  },
+  "12573": {
+    "it": "Tortellini ripieni di carne, con salsa di pomodoro",
+    "fr": "Tortellinis farcis à la viande, avec sauce tomate",
+    "es": "Tortellini rellenos de carne, con salsa de tomate",
+    "de": "Fleisch-Tortellini, mit Tomatensauce",
+    "pt": "Tortellini recheados com carne, com molho de tomate"
+  },
+  "12574": {
+    "it": "Tortellini ripieni di carne, con salsa di pomodoro, in scatola",
+    "fr": "Tortellinis farcis à la viande, avec sauce tomate, en conserve",
+    "es": "Tortellini rellenos de carne, con salsa de tomate, en conserva",
+    "de": "Fleisch-Tortellini, mit Tomatensauce, aus der Dose",
+    "pt": "Tortellini recheados com carne, com molho de tomate, enlatados"
+  },
+  "12575": {
+    "it": "Tortellini, pasta ripiena di formaggio, freschi-refrigerati, come venduti",
+    "fr": "Tortellinis, pâtes farcies au fromage, frais-réfrigérés, tels que vendus",
+    "es": "Tortellini, pasta rellena de queso, frescos-refrigerados, tal como se venden",
+    "de": "Tortellini, mit Käse gefüllt, frisch gekühlt, wie verkauft",
+    "pt": "Tortellini, massa recheada com queijo, fresca-refrigerada, como vendida"
+  },
+  "12576": {
+    "it": "Tortellini ripieni di spinaci, senza salsa",
+    "fr": "Tortellinis farcis aux épinards, sans sauce",
+    "es": "Tortellini rellenos de espinacas, sin salsa",
+    "de": "Spinat-Tortellini, ohne Sauce",
+    "pt": "Tortellini recheados com espinafre, sem molho"
+  },
+  "12577": {
+    "it": "Tortellini ripieni di spinaci, con salsa di pomodoro",
+    "fr": "Tortellinis farcis aux épinards, avec sauce tomate",
+    "es": "Tortellini rellenos de espinacas, con salsa de tomate",
+    "de": "Spinat-Tortellini, mit Tomatensauce",
+    "pt": "Tortellini recheados com espinafre, com molho de tomate"
+  },
+  "12578": {
+    "it": "Chips di tortilla, gusto ranch fresco (Doritos)",
+    "fr": "Chips de tortilla, saveur ranch fraîche (Doritos)",
+    "es": "Chips de tortilla, sabor cool ranch (Doritos)",
+    "de": "Tortilla-Chips, Cool-Ranch-Geschmack (Doritos)",
+    "pt": "Chips de tortilla, sabor cool ranch (Doritos)"
+  },
+  "12579": {
+    "it": "Chips di tortilla, aromatizzati",
+    "fr": "Chips de tortilla, aromatisées",
+    "es": "Chips de tortilla, saborizadas",
+    "de": "Tortilla-Chips, gewürzt",
+    "pt": "Chips de tortilla, saborizados"
+  },
+  "12580": {
+    "it": "Chips di tortilla, a basso contenuto di grassi, al forno senza grassi",
+    "fr": "Chips de tortilla, pauvres en matières grasses, cuites au four sans matières grasses",
+    "es": "Chips de tortilla, bajas en grasa, horneadas sin grasa",
+    "de": "Tortilla-Chips, fettarm, ohne Fett gebacken",
+    "pt": "Chips de tortilla, com baixo teor de gordura, assados sem gordura"
+  },
+  "12581": {
+    "it": "Chips di tortilla, a basso contenuto di grassi, non salate",
+    "fr": "Chips de tortilla, pauvres en matières grasses, non salées",
+    "es": "Chips de tortilla, bajas en grasa, sin sal",
+    "de": "Tortilla-Chips, fettarm, ungesalzen",
+    "pt": "Chips de tortilla, com baixo teor de gordura, sem sal"
+  },
+  "12582": {
+    "it": "Chips di tortilla, gusto nacho e formaggio (Doritos)",
+    "fr": "Chips de tortilla, saveur nacho et fromage (Doritos)",
+    "es": "Chips de tortilla, sabor nacho y queso (Doritos)",
+    "de": "Tortilla-Chips, Nacho-Käse-Geschmack (Doritos)",
+    "pt": "Chips de tortilla, sabor nacho e queijo (Doritos)"
+  },
+  "12583": {
+    "it": "Chips di tortilla, altri gusti (Doritos)",
+    "fr": "Chips de tortilla, autres saveurs (Doritos)",
+    "es": "Chips de tortilla, otros sabores (Doritos)",
+    "de": "Tortilla-Chips, andere Geschmacksrichtungen (Doritos)",
+    "pt": "Chips de tortilla, outros sabores (Doritos)"
+  },
+  "12584": {
+    "it": "Chips di tortilla, semplici",
+    "fr": "Chips de tortilla, nature",
+    "es": "Chips de tortilla, simples",
+    "de": "Tortilla-Chips, natur",
+    "pt": "Chips de tortilla, simples"
+  },
+  "12585": {
+    "it": "Chips di tortilla, a ridotto contenuto di grassi, aromatizzate",
+    "fr": "Chips de tortilla, à teneur réduite en matières grasses, aromatisées",
+    "es": "Chips de tortilla, reducidas en grasa, saborizadas",
+    "de": "Tortilla-Chips, fettreduziert, gewürzt",
+    "pt": "Chips de tortilla, com teor reduzido de gordura, saborizados"
+  },
+  "12586": {
+    "it": "Chips di tortilla, a ridotto contenuto di grassi, semplici",
+    "fr": "Chips de tortilla, à teneur réduite en matières grasses, nature",
+    "es": "Chips de tortilla, reducidas en grasa, simples",
+    "de": "Tortilla-Chips, fettreduziert, natur",
+    "pt": "Chips de tortilla, com teor reduzido de gordura, simples"
+  },
+  "12587": {
+    "it": "Chips di tortilla, a ridotto contenuto di sodio",
+    "fr": "Chips de tortilla, à teneur réduite en sodium",
+    "es": "Chips de tortilla, con contenido reducido de sodio",
+    "de": "Tortilla-Chips, natriumreduziert",
+    "pt": "Chips de tortilla, com teor reduzido de sódio"
+  },
+  "12588": {
+    "it": "Chips di tortilla gialla, semplici, salate",
+    "fr": "Chips de tortilla jaune, nature, salées",
+    "es": "Chips de tortilla amarilla, simples, saladas",
+    "de": "Gelbe Tortilla-Chips, natur, gesalzen",
+    "pt": "Chips de tortilla amarela, simples, salgados"
+  },
+  "12589": {
+    "it": "Tortilla, mais blu, Sakwavikaviki (Hopi)",
+    "fr": "Tortilla, maïs bleu, Sakwavikaviki (Hopi)",
+    "es": "Tortilla, maíz azul, Sakwavikaviki (Hopi)",
+    "de": "Tortilla, blauer Mais, Sakwavikaviki (Hopi)",
+    "pt": "Tortilla, milho azul, Sakwavikaviki (Hopi)"
+  },
+  "12590": {
+    "it": "Tortilla, mais",
+    "fr": "Tortilla, maïs",
+    "es": "Tortilla, maíz",
+    "de": "Tortilla, Mais",
+    "pt": "Tortilla, milho"
+  },
+  "12591": {
+    "it": "Tortilla, mais, conservabile a temperatura ambiente",
+    "fr": "Tortilla, maïs, stable à température ambiante",
+    "es": "Tortilla, maíz, estable a temperatura ambiente",
+    "de": "Tortilla, Mais, ungekühlt haltbar",
+    "pt": "Tortilla, milho, estável em temperatura ambiente"
+  },
+  "12592": {
+    "it": "Tortilla, farina",
+    "fr": "Tortilla, farine",
+    "es": "Tortilla, harina",
+    "de": "Tortilla, Weizenmehl",
+    "pt": "Tortilla, farinha"
+  },
+  "12593": {
+    "it": "Tortilla, include semplice e da panino con montone (Navajo)",
+    "fr": "Tortilla, comprend nature et pour sandwich au mouton (Navajo)",
+    "es": "Tortilla, incluye simple y para sándwich de carnero (Navajo)",
+    "de": "Tortilla, einschließlich natur und für Hammelfleisch-Sandwich (Navajo)",
+    "pt": "Tortilla, inclui simples e para sanduíche de carneiro (Navajo)"
+  },
+  "12594": {
+    "it": "Tortilla, non ulteriormente specificata",
+    "fr": "Tortilla, non précisée",
+    "es": "Tortilla, no especificada",
+    "de": "Tortilla, nicht näher bezeichnet",
+    "pt": "Tortilla, não especificada"
+  },
+  "12595": {
+    "it": "Tortilla, farina di frumento, conservabile a temperatura ambiente",
+    "fr": "Tortilla, farine de blé, stable à température ambiante",
+    "es": "Tortilla, harina de trigo, estable a temperatura ambiente",
+    "de": "Tortilla, Weizenmehl, ungekühlt haltbar",
+    "pt": "Tortilla, farinha de trigo, estável em temperatura ambiente"
+  },
+  "12596": {
+    "it": "Tortilla integrale",
+    "fr": "Tortilla de blé complet",
+    "es": "Tortilla integral",
+    "de": "Vollkorntortilla",
+    "pt": "Tortilla integral"
+  },
+  "12597": {
+    "it": "Tortillas, pronte da cuocere o friggere, di mais",
+    "fr": "Tortillas, prêtes à cuire ou à frire, au maïs",
+    "es": "Tortillas, listas para hornear o freír, de maíz",
+    "de": "Tortillas, back- oder bratfertig, aus Mais",
+    "pt": "Tortillas, prontas para assar ou fritar, de milho"
+  },
+  "12598": {
+    "it": "Tortillas, pronte da cuocere o friggere, di mais, senza sale aggiunto",
+    "fr": "Tortillas, prêtes à cuire ou à frire, au maïs, sans sel ajouté",
+    "es": "Tortillas, listas para hornear o freír, de maíz, sin sal añadida",
+    "de": "Tortillas, back- oder bratfertig, aus Mais, ohne zugesetztes Salz",
+    "pt": "Tortillas, prontas para assar ou fritar, de milho, sem sal adicionado"
+  },
+  "12599": {
+    "it": "Tortillas, pronte da cuocere o friggere, di farina, refrigerate",
+    "fr": "Tortillas, prêtes à cuire ou à frire, à la farine, réfrigérées",
+    "es": "Tortillas, listas para hornear o freír, de harina, refrigeradas",
+    "de": "Tortillas, back- oder bratfertig, aus Mehl, gekühlt",
+    "pt": "Tortillas, prontas para assar ou fritar, de farinha, refrigeradas"
+  },
+  "12600": {
+    "it": "Tortillas, pronte da cuocere o friggere, di farina, conservabili a temperatura ambiente",
+    "fr": "Tortillas, prêtes à cuire ou à frire, à la farine, stables à température ambiante",
+    "es": "Tortillas, listas para hornear o freír, de harina, estables a temperatura ambiente",
+    "de": "Tortillas, back- oder bratfertig, aus Mehl, ungekühlt haltbar",
+    "pt": "Tortillas, prontas para assar ou fritar, de farinha, estáveis em temperatura ambiente"
+  },
+  "12601": {
+    "it": "Tortillas, pronte da cuocere o friggere, di farina, senza calcio aggiunto",
+    "fr": "Tortillas, prêtes à cuire ou à frire, à la farine, sans calcium ajouté",
+    "es": "Tortillas, listas para hornear o freír, de harina, sin calcio añadido",
+    "de": "Tortillas, back- oder bratfertig, aus Mehl, ohne zugesetztes Kalzium",
+    "pt": "Tortillas, prontas para assar ou fritar, de farinha, sem cálcio adicionado"
+  },
+  "12602": {
+    "it": "Tortillas, pronte da cuocere o friggere, integrali",
+    "fr": "Tortillas, prêtes à cuire ou à frire, au blé complet",
+    "es": "Tortillas, listas para hornear o freír, integrales",
+    "de": "Tortillas, back- oder bratfertig, Vollkorn",
+    "pt": "Tortillas, prontas para assar ou fritar, integrais"
+  },
+  "12603": {
+    "it": "Gusci per tostada, di mais",
+    "fr": "Coques de tostada, au maïs",
+    "es": "Tortillas tostadas, de maíz",
+    "de": "Tostada-Schalen, aus Mais",
+    "pt": "Casquinhas para tostada, de milho"
+  },
+  "12604": {
+    "it": "Trail mix con cioccolato",
+    "fr": "Mélange montagnard au chocolat",
+    "es": "Mezcla de frutos secos con chocolate",
+    "de": "Studentenfutter mit Schokolade",
+    "pt": "Mistura de frutas secas com chocolate"
+  },
+  "12605": {
+    "it": "Trail mix con frutta a guscio",
+    "fr": "Mélange montagnard aux fruits à coque",
+    "es": "Mezcla de frutos secos",
+    "de": "Studentenfutter mit Nüssen",
+    "pt": "Mistura de frutas secas com castanhas"
+  },
+  "12606": {
+    "it": "Trail mix con frutta a guscio e frutta",
+    "fr": "Mélange montagnard aux fruits à coque et aux fruits",
+    "es": "Mezcla de frutos secos y fruta",
+    "de": "Studentenfutter mit Nüssen und Früchten",
+    "pt": "Mistura de frutas secas com castanhas e frutas"
+  },
+  "12607": {
+    "it": "Trail mix con pretzel, cereali o granola",
+    "fr": "Mélange montagnard avec bretzels, céréales ou granola",
+    "es": "Mezcla de frutos secos con pretzels, cereales o granola",
+    "de": "Studentenfutter mit Brezeln, Getreide oder Granola",
+    "pt": "Mistura de frutas secas com pretzels, cereais ou granola"
+  },
+  "12608": {
+    "it": "Trail mix, non ulteriormente specificato",
+    "fr": "Mélange montagnard, non précisé",
+    "es": "Mezcla de frutos secos, no especificada",
+    "de": "Studentenfutter, nicht näher bezeichnet",
+    "pt": "Mistura de frutas secas, não especificada"
+  },
+  "12609": {
+    "it": "Felce arborea, cotta, con sale",
+    "fr": "Fougère arborescente, cuite, avec sel",
+    "es": "Helecho arbóreo, cocido, con sal",
+    "de": "Baumfarn, gekocht, mit Salz",
+    "pt": "Samambaia-arbórea, cozida, com sal"
+  },
+  "12610": {
+    "it": "Felce arborea, cotta, senza sale",
+    "fr": "Fougère arborescente, cuite, sans sel",
+    "es": "Helecho arbóreo, cocido, sin sal",
+    "de": "Baumfarn, gekocht, ohne Salz",
+    "pt": "Samambaia-arbórea, cozida, sem sal"
+  },
+  "12611": {
+    "it": "Trifle",
+    "fr": "Trifle",
+    "es": "Trifle",
+    "de": "Trifle",
+    "pt": "Trifle"
+  },
+  "12612": {
+    "it": "Trippa",
+    "fr": "Tripes",
+    "es": "Callos",
+    "de": "Kutteln",
+    "pt": "Dobradinha"
+  },
+  "12613": {
+    "it": "Triticale",
+    "fr": "Triticale",
+    "es": "Triticale",
+    "de": "Triticale",
+    "pt": "Triticale"
+  },
+  "12614": {
+    "it": "Farina di triticale, integrale",
+    "fr": "Farine de triticale, complète",
+    "es": "Harina de triticale, integral",
+    "de": "Vollkorn-Triticalemehl",
+    "pt": "Farinha de triticale, integral"
+  },
+  "12615": {
+    "it": "Tonno e riso con salsa ai funghi",
+    "fr": "Thon et riz avec sauce aux champignons",
+    "es": "Atún y arroz con salsa de champiñones",
+    "de": "Thunfisch und Reis mit Pilzsauce",
+    "pt": "Atum e arroz com molho de cogumelos"
   }
 }
