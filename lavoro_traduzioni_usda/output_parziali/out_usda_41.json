@@ -348,5 +348,355 @@
     "es": "Guisantes partidos, a partir de secos, con grasa añadida",
     "de": "Schälerbsen, aus getrockneten Erbsen, mit zugesetztem Fett",
     "pt": "Ervilhas partidas, de secas, com gordura adicionada"
+  },
+  "11970": {
+    "it": "Piselli spezzati, da secchi, senza grassi aggiunti",
+    "fr": "Pois cassés, à partir de pois secs, sans matières grasses ajoutées",
+    "es": "Guisantes partidos, a partir de secos, sin grasa añadida",
+    "de": "Schälerbsen, aus getrockneten Erbsen, ohne zugesetztes Fett",
+    "pt": "Ervilhas partidas, de secas, sem gordura adicionada"
+  },
+  "11971": {
+    "it": "Spoonbread",
+    "fr": "Pain de maïs à la cuillère",
+    "es": "Pan de maíz suave",
+    "de": "Spoonbread (weiches Maisbrot)",
+    "pt": "Spoonbread (pão de milho macio)"
+  },
+  "11972": {
+    "it": "Bevanda per sportivi (Gatorade G)",
+    "fr": "Boisson pour sportifs (Gatorade G)",
+    "es": "Bebida deportiva (Gatorade G)",
+    "de": "Sportgetränk (Gatorade G)",
+    "pt": "Bebida esportiva (Gatorade G)"
+  },
+  "11973": {
+    "it": "Bevanda per sportivi (Powerade)",
+    "fr": "Boisson pour sportifs (Powerade)",
+    "es": "Bebida deportiva (Powerade)",
+    "de": "Sportgetränk (Powerade)",
+    "pt": "Bebida esportiva (Powerade)"
+  },
+  "11974": {
+    "it": "Bevanda per sportivi, concentrato secco, non ricostituito",
+    "fr": "Boisson pour sportifs, concentré sec, non reconstitué",
+    "es": "Bebida deportiva, concentrado seco, sin reconstituir",
+    "de": "Sportgetränk, Trockenkonzentrat, nicht rekonstituiert",
+    "pt": "Bebida esportiva, concentrado seco, não reconstituído"
+  },
+  "11975": {
+    "it": "Bevanda per sportivi, ipocalorica",
+    "fr": "Boisson pour sportifs, hypocalorique",
+    "es": "Bebida deportiva, baja en calorías",
+    "de": "Sportgetränk, kalorienarm",
+    "pt": "Bebida esportiva, com baixas calorias"
+  },
+  "11976": {
+    "it": "Bevanda per sportivi, ipocalorica (Gatorade G2)",
+    "fr": "Boisson pour sportifs, hypocalorique (Gatorade G2)",
+    "es": "Bebida deportiva, baja en calorías (Gatorade G2)",
+    "de": "Sportgetränk, kalorienarm (Gatorade G2)",
+    "pt": "Bebida esportiva, com baixas calorias (Gatorade G2)"
+  },
+  "11977": {
+    "it": "Bevanda per sportivi, ipocalorica (Powerade Zero)",
+    "fr": "Boisson pour sportifs, hypocalorique (Powerade Zero)",
+    "es": "Bebida deportiva, baja en calorías (Powerade Zero)",
+    "de": "Sportgetränk, kalorienarm (Powerade Zero)",
+    "pt": "Bebida esportiva, com baixas calorias (Powerade Zero)"
+  },
+  "11978": {
+    "it": "Bevanda per sportivi, non ulteriormente specificata",
+    "fr": "Boisson pour sportifs, non précisée",
+    "es": "Bebida deportiva, no especificada",
+    "de": "Sportgetränk, nicht näher bezeichnet",
+    "pt": "Bebida esportiva, não especificada"
+  },
+  "11979": {
+    "it": "Germogli, non ulteriormente specificati",
+    "fr": "Germes, non précisés",
+    "es": "Brotes, no especificados",
+    "de": "Sprossen, nicht näher bezeichnet",
+    "pt": "Brotos, não especificados"
+  },
+  "11980": {
+    "it": "Piccione, carne chiara senza pelle, crudo",
+    "fr": "Pigeon, viande blanche sans peau, cru",
+    "es": "Pichón, carne clara sin piel, crudo",
+    "de": "Taube, helles Fleisch ohne Haut, roh",
+    "pt": "Pombo, carne clara sem pele, cru"
+  },
+  "11981": {
+    "it": "Piccione, carne e pelle, crudo",
+    "fr": "Pigeon, viande et peau, cru",
+    "es": "Pichón, carne y piel, crudo",
+    "de": "Taube, Fleisch und Haut, roh",
+    "pt": "Pombo, carne e pele, cru"
+  },
+  "11982": {
+    "it": "Piccione, solo carne, crudo",
+    "fr": "Pigeon, viande seule, cru",
+    "es": "Pichón, solo carne, crudo",
+    "de": "Taube, nur Fleisch, roh",
+    "pt": "Pombo, apenas carne, cru"
+  },
+  "11983": {
+    "it": "Zucca indiana, cotta, bollita (Navajo)",
+    "fr": "Courge indienne, cuite, bouillie (Navajo)",
+    "es": "Calabaza india, cocida, hervida (Navajo)",
+    "de": "Indianischer Kürbis, gekocht, abgekocht (Navajo)",
+    "pt": "Abóbora indígena, cozida, fervida (Navajo)"
+  },
+  "11984": {
+    "it": "Zucca indiana, cruda (Navajo)",
+    "fr": "Courge indienne, crue (Navajo)",
+    "es": "Calabaza india, cruda (Navajo)",
+    "de": "Indianischer Kürbis, roh (Navajo)",
+    "pt": "Abóbora indígena, crua (Navajo)"
+  },
+  "11985": {
+    "it": "Zucca da torta, sbucciata, privata dei semi, cruda",
+    "fr": "Courge à tarte, pelée, épépinée, crue",
+    "es": "Calabaza para pastel, pelada, sin semillas, cruda",
+    "de": "Kürbis für Kuchen, geschält, entkernt, roh",
+    "pt": "Abóbora para torta, descascada, sem sementes, crua"
+  },
+  "11986": {
+    "it": "Zucche estive, tutte le varietà, cotte, bollite, sgocciolate, con sale",
+    "fr": "Courges d'été, toutes variétés, cuites, bouillies, égouttées, avec sel",
+    "es": "Calabazas de verano, todas las variedades, cocidas, hervidas, escurridas, con sal",
+    "de": "Sommerkürbis, alle Sorten, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Abóboras de verão, todas as variedades, cozidas, fervidas, escorridas, com sal"
+  },
+  "11987": {
+    "it": "Zucche estive, tutte le varietà, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Courges d'été, toutes variétés, cuites, bouillies, égouttées, sans sel",
+    "es": "Calabazas de verano, todas las variedades, cocidas, hervidas, escurridas, sin sal",
+    "de": "Sommerkürbis, alle Sorten, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Abóboras de verão, todas as variedades, cozidas, fervidas, escorridas, sem sal"
+  },
+  "11988": {
+    "it": "Zucche estive, tutte le varietà, crude",
+    "fr": "Courges d'été, toutes variétés, crues",
+    "es": "Calabazas de verano, todas las variedades, crudas",
+    "de": "Sommerkürbis, alle Sorten, roh",
+    "pt": "Abóboras de verão, todas as variedades, cruas"
+  },
+  "11989": {
+    "it": "Zucche estive, sformato con pomodoro e formaggio",
+    "fr": "Courges d'été, gratin avec tomate et fromage",
+    "es": "Calabazas de verano, cazuela con tomate y queso",
+    "de": "Sommerkürbis, Auflauf mit Tomaten und Käse",
+    "pt": "Abóboras de verão, assado com tomate e queijo"
+  },
+  "11990": {
+    "it": "Zucche estive, sformato con salsa al formaggio",
+    "fr": "Courges d'été, gratin avec sauce au fromage",
+    "es": "Calabazas de verano, cazuela con salsa de queso",
+    "de": "Sommerkürbis, Auflauf mit Käsesauce",
+    "pt": "Abóboras de verão, assado com molho de queijo"
+  },
+  "11991": {
+    "it": "Zucche estive, sformato con riso e salsa di pomodoro",
+    "fr": "Courges d'été, gratin avec riz et sauce tomate",
+    "es": "Calabazas de verano, cazuela con arroz y salsa de tomate",
+    "de": "Sommerkürbis, Auflauf mit Reis und Tomatensauce",
+    "pt": "Abóboras de verão, assado com arroz e molho de tomate"
+  },
+  "11992": {
+    "it": "Zucche estive, crookneck e straightneck, in scatola, sgocciolate, parte solida, senza sale",
+    "fr": "Courges d'été, crookneck et straightneck, en conserve, égouttées, solides, sans sel",
+    "es": "Calabazas de verano, crookneck y straightneck, en conserva, escurridas, parte sólida, sin sal",
+    "de": "Sommerkürbis, Crookneck und Straightneck, aus der Dose, abgetropfte feste Bestandteile, ohne Salz",
+    "pt": "Abóboras de verão, crookneck e straightneck, enlatadas, escorridas, parte sólida, sem sal"
+  },
+  "11993": {
+    "it": "Zucche estive, crookneck e straightneck, cotte, bollite, sgocciolate, con sale",
+    "fr": "Courges d'été, crookneck et straightneck, cuites, bouillies, égouttées, avec sel",
+    "es": "Calabazas de verano, crookneck y straightneck, cocidas, hervidas, escurridas, con sal",
+    "de": "Sommerkürbis, Crookneck und Straightneck, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Abóboras de verão, crookneck e straightneck, cozidas, fervidas, escorridas, com sal"
+  },
+  "11994": {
+    "it": "Zucche estive, crookneck e straightneck, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Courges d'été, crookneck et straightneck, cuites, bouillies, égouttées, sans sel",
+    "es": "Calabazas de verano, crookneck y straightneck, cocidas, hervidas, escurridas, sin sal",
+    "de": "Sommerkürbis, Crookneck und Straightneck, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Abóboras de verão, crookneck e straightneck, cozidas, fervidas, escorridas, sem sal"
+  },
+  "11995": {
+    "it": "Zucche estive, crookneck e straightneck, surgelate, cotte, bollite, sgocciolate, con sale",
+    "fr": "Courges d'été, crookneck et straightneck, surgelées, cuites, bouillies, égouttées, avec sel",
+    "es": "Calabazas de verano, crookneck y straightneck, congeladas, cocidas, hervidas, escurridas, con sal",
+    "de": "Sommerkürbis, Crookneck und Straightneck, tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Abóboras de verão, crookneck e straightneck, congeladas, cozidas, fervidas, escorridas, com sal"
+  },
+  "11996": {
+    "it": "Zucche estive, crookneck e straightneck, surgelate, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Courges d'été, crookneck et straightneck, surgelées, cuites, bouillies, égouttées, sans sel",
+    "es": "Calabazas de verano, crookneck y straightneck, congeladas, cocidas, hervidas, escurridas, sin sal",
+    "de": "Sommerkürbis, Crookneck und Straightneck, tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Abóboras de verão, crookneck e straightneck, congeladas, cozidas, fervidas, escorridas, sem sal"
+  },
+  "11997": {
+    "it": "Zucche estive, crookneck e straightneck, surgelate, non preparate",
+    "fr": "Courges d'été, crookneck et straightneck, surgelées, non préparées",
+    "es": "Calabazas de verano, crookneck y straightneck, congeladas, sin preparar",
+    "de": "Sommerkürbis, Crookneck und Straightneck, tiefgekühlt, unzubereitet",
+    "pt": "Abóboras de verão, crookneck e straightneck, congeladas, não preparadas"
+  },
+  "11998": {
+    "it": "Zucche estive, crookneck e straightneck, crude",
+    "fr": "Courges d'été, crookneck et straightneck, crues",
+    "es": "Calabazas de verano, crookneck y straightneck, crudas",
+    "de": "Sommerkürbis, Crookneck und Straightneck, roh",
+    "pt": "Abóboras de verão, crookneck e straightneck, cruas"
+  },
+  "11999": {
+    "it": "Zucche estive, verdi, zucchine, con buccia, crude",
+    "fr": "Courges d'été, vertes, courgettes, avec peau, crues",
+    "es": "Calabazas de verano, verdes, calabacín, con piel, crudas",
+    "de": "Sommerkürbis, grün, Zucchini, mit Schale, roh",
+    "pt": "Abóboras de verão, verdes, abobrinha, com casca, cruas"
+  },
+  "12000": {
+    "it": "Zucche estive, scallop, cotte, bollite, sgocciolate, con sale",
+    "fr": "Courges d'été, scallop, cuites, bouillies, égouttées, avec sel",
+    "es": "Calabazas de verano, scallop, cocidas, hervidas, escurridas, con sal",
+    "de": "Sommerkürbis, Scallop, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Abóboras de verão, scallop, cozidas, fervidas, escorridas, com sal"
+  },
+  "12001": {
+    "it": "Zucche estive, scallop, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Courges d'été, scallop, cuites, bouillies, égouttées, sans sel",
+    "es": "Calabazas de verano, scallop, cocidas, hervidas, escurridas, sin sal",
+    "de": "Sommerkürbis, Scallop, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Abóboras de verão, scallop, cozidas, fervidas, escorridas, sem sal"
+  },
+  "12002": {
+    "it": "Zucche estive, scallop, crude",
+    "fr": "Courges d'été, scallop, crues",
+    "es": "Calabazas de verano, scallop, crudas",
+    "de": "Sommerkürbis, Scallop, roh",
+    "pt": "Abóboras de verão, scallop, cruas"
+  },
+  "12003": {
+    "it": "Soufflé di zucca estiva",
+    "fr": "Soufflé de courge d'été",
+    "es": "Soufflé de calabaza de verano",
+    "de": "Sommerkürbis-Soufflé",
+    "pt": "Suflê de abóbora de verão"
+  },
+  "12004": {
+    "it": "Zucche estive, gialle, con buccia, crude",
+    "fr": "Courges d'été, jaunes, avec peau, crues",
+    "es": "Calabazas de verano, amarillas, con piel, crudas",
+    "de": "Sommerkürbis, gelb, mit Schale, roh",
+    "pt": "Abóboras de verão, amarelas, com casca, cruas"
+  },
+  "12005": {
+    "it": "Zucche estive, zucchine, con buccia, cotte, bollite, sgocciolate, con sale",
+    "fr": "Courges d'été, courgettes, avec peau, cuites, bouillies, égouttées, avec sel",
+    "es": "Calabazas de verano, calabacín, con piel, cocidas, hervidas, escurridas, con sal",
+    "de": "Sommerkürbis, Zucchini, mit Schale, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Abóboras de verão, abobrinha, com casca, cozidas, fervidas, escorridas, com sal"
+  },
+  "12006": {
+    "it": "Zucche estive, zucchine, con buccia, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Courges d'été, courgettes, avec peau, cuites, bouillies, égouttées, sans sel",
+    "es": "Calabazas de verano, calabacín, con piel, cocidas, hervidas, escurridas, sin sal",
+    "de": "Sommerkürbis, Zucchini, mit Schale, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Abóboras de verão, abobrinha, com casca, cozidas, fervidas, escorridas, sem sal"
+  },
+  "12007": {
+    "it": "Zucche estive, zucchine, con buccia, surgelate, cotte, bollite, sgocciolate, con sale",
+    "fr": "Courges d'été, courgettes, avec peau, surgelées, cuites, bouillies, égouttées, avec sel",
+    "es": "Calabazas de verano, calabacín, con piel, congeladas, cocidas, hervidas, escurridas, con sal",
+    "de": "Sommerkürbis, Zucchini, mit Schale, tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Abóboras de verão, abobrinha, com casca, congeladas, cozidas, fervidas, escorridas, com sal"
+  },
+  "12008": {
+    "it": "Zucche estive, zucchine, con buccia, surgelate, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Courges d'été, courgettes, avec peau, surgelées, cuites, bouillies, égouttées, sans sel",
+    "es": "Calabazas de verano, calabacín, con piel, congeladas, cocidas, hervidas, escurridas, sin sal",
+    "de": "Sommerkürbis, Zucchini, mit Schale, tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Abóboras de verão, abobrinha, com casca, congeladas, cozidas, fervidas, escorridas, sem sal"
+  },
+  "12009": {
+    "it": "Zucche estive, zucchine, con buccia, surgelate, non preparate",
+    "fr": "Courges d'été, courgettes, avec peau, surgelées, non préparées",
+    "es": "Calabazas de verano, calabacín, con piel, congeladas, sin preparar",
+    "de": "Sommerkürbis, Zucchini, mit Schale, tiefgekühlt, unzubereitet",
+    "pt": "Abóboras de verão, abobrinha, com casca, congeladas, não preparadas"
+  },
+  "12010": {
+    "it": "Zucche estive, zucchine, con buccia, crude",
+    "fr": "Courges d'été, courgettes, avec peau, crues",
+    "es": "Calabazas de verano, calabacín, con piel, crudas",
+    "de": "Sommerkürbis, Zucchini, mit Schale, roh",
+    "pt": "Abóboras de verão, abobrinha, com casca, cruas"
+  },
+  "12011": {
+    "it": "Zucche estive, zucchine, stile italiano, in scatola",
+    "fr": "Courges d'été, courgettes, à l'italienne, en conserve",
+    "es": "Calabazas de verano, calabacín, estilo italiano, en conserva",
+    "de": "Sommerkürbis, Zucchini, italienische Art, aus der Dose",
+    "pt": "Abóboras de verão, abobrinha, estilo italiano, enlatadas"
+  },
+  "12012": {
+    "it": "Zucche invernali, ghianda, cotte, al forno, con sale",
+    "fr": "Courges d'hiver, poivrées, cuites au four, avec sel",
+    "es": "Calabazas de invierno, bellota, cocidas al horno, con sal",
+    "de": "Winterkürbis, Eichelkürbis, gebacken, mit Salz",
+    "pt": "Abóboras de inverno, tipo bolota, assadas no forno, com sal"
+  },
+  "12013": {
+    "it": "Zucche invernali, ghianda, cotte, al forno, senza sale",
+    "fr": "Courges d'hiver, poivrées, cuites au four, sans sel",
+    "es": "Calabazas de invierno, bellota, cocidas al horno, sin sal",
+    "de": "Winterkürbis, Eichelkürbis, gebacken, ohne Salz",
+    "pt": "Abóboras de inverno, tipo bolota, assadas no forno, sem sal"
+  },
+  "12014": {
+    "it": "Zucche invernali, ghianda, cotte, bollite, schiacciate, con sale",
+    "fr": "Courges d'hiver, poivrées, cuites, bouillies, écrasées, avec sel",
+    "es": "Calabazas de invierno, bellota, cocidas, hervidas, trituradas, con sal",
+    "de": "Winterkürbis, Eichelkürbis, gekocht, abgekocht, püriert, mit Salz",
+    "pt": "Abóboras de inverno, tipo bolota, cozidas, fervidas, amassadas, com sal"
+  },
+  "12015": {
+    "it": "Zucche invernali, ghianda, cotte, bollite, schiacciate, senza sale",
+    "fr": "Courges d'hiver, poivrées, cuites, bouillies, écrasées, sans sel",
+    "es": "Calabazas de invierno, bellota, cocidas, hervidas, trituradas, sin sal",
+    "de": "Winterkürbis, Eichelkürbis, gekocht, abgekocht, püriert, ohne Salz",
+    "pt": "Abóboras de inverno, tipo bolota, cozidas, fervidas, amassadas, sem sal"
+  },
+  "12016": {
+    "it": "Zucche invernali, ghianda, crude",
+    "fr": "Courges d'hiver, poivrées, crues",
+    "es": "Calabazas de invierno, bellota, crudas",
+    "de": "Winterkürbis, Eichelkürbis, roh",
+    "pt": "Abóboras de inverno, tipo bolota, cruas"
+  },
+  "12017": {
+    "it": "Zucche invernali, tutte le varietà, cotte, al forno, con sale",
+    "fr": "Courges d'hiver, toutes variétés, cuites au four, avec sel",
+    "es": "Calabazas de invierno, todas las variedades, cocidas al horno, con sal",
+    "de": "Winterkürbis, alle Sorten, gebacken, mit Salz",
+    "pt": "Abóboras de inverno, todas as variedades, assadas no forno, com sal"
+  },
+  "12018": {
+    "it": "Zucche invernali, tutte le varietà, cotte, al forno, senza sale",
+    "fr": "Courges d'hiver, toutes variétés, cuites au four, sans sel",
+    "es": "Calabazas de invierno, todas las variedades, cocidas al horno, sin sal",
+    "de": "Winterkürbis, alle Sorten, gebacken, ohne Salz",
+    "pt": "Abóboras de inverno, todas as variedades, assadas no forno, sem sal"
+  },
+  "12019": {
+    "it": "Zucche invernali, tutte le varietà, crude",
+    "fr": "Courges d'hiver, toutes variétés, crues",
+    "es": "Calabazas de invierno, todas las variedades, crudas",
+    "de": "Winterkürbis, alle Sorten, roh",
+    "pt": "Abóboras de inverno, todas as variedades, cruas"
   }
 }
