@@ -1400,39 +1400,39 @@
     "pt": "presunto de porco curado, apenas gordura separável, assado"
   },
   "9736": {
-    "it": "maiale, spalla, parte inferiore, solo grasso separabile",
-    "fr": "porc, épaule, partie inférieure, gras séparable seulement",
-    "es": "cerdo, paleta, parte inferior, solo grasa separable",
-    "de": "Schwein, Schulter, unterer Teil, nur abtrennbares Fett",
-    "pt": "porco, paleta, parte inferior, apenas gordura separável"
+    "it": "Maiale, stagionato, grasso separabile (da prosciutto e spalla picnic), non riscaldato",
+    "fr": "Porc, salé, gras séparable (du jambon et de l’épaule picnic), non réchauffé",
+    "es": "Cerdo, curado, grasa separable (de jamón y paleta picnic), sin calentar",
+    "de": "Schwein, gepökelt, abtrennbares Fett (aus Schinken und Picnic-Schulter), nicht erhitzt",
+    "pt": "Porco, curado, gordura separável (de presunto e paleta picnic), não aquecido"
   },
   "9737": {
-    "it": "maiale, spalla, parte inferiore, parte magra e grassa separabili, arrosto",
-    "fr": "porc, épaule, partie inférieure, parties maigre et grasse séparables, rôti",
-    "es": "cerdo, paleta, parte inferior, parte magra y grasa separables, asado",
-    "de": "Schwein, Schulter, unterer Teil, trennbarer magerer Anteil und Fett, im Ofen gebraten",
-    "pt": "porco, paleta, parte inferior, parte magra e gordura separáveis, assado"
+    "it": "Maiale, stagionato, spalla, parte inferiore (picnic), parte magra e grassa separabili, arrosto",
+    "fr": "Porc, salé, épaule, partie inférieure (picnic), parties maigre et grasse séparables, rôti",
+    "es": "Cerdo, curado, paleta, parte inferior (picnic), parte magra y grasa separables, asado",
+    "de": "Schwein, gepökelt, Schulter, unterer Teil (Picnic), trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "Porco, curado, paleta, parte inferior (picnic), parte magra e gordura separáveis, assado"
   },
   "9738": {
-    "it": "maiale, spalla, parte inferiore, solo parte magra, arrosto",
-    "fr": "porc, épaule, partie inférieure, partie maigre seulement, rôti",
-    "es": "cerdo, paleta, parte inferior, solo parte magra, asado",
-    "de": "Schwein, Schulter, unterer Teil, nur magerer Anteil, im Ofen gebraten",
-    "pt": "porco, paleta, parte inferior, apenas parte magra, assado"
+    "it": "Maiale, stagionato, spalla, parte inferiore (picnic), solo parte magra, arrosto",
+    "fr": "Porc, salé, épaule, partie inférieure (picnic), partie maigre seulement, rôti",
+    "es": "Cerdo, curado, paleta, parte inferior (picnic), solo parte magra, asado",
+    "de": "Schwein, gepökelt, Schulter, unterer Teil (Picnic), nur magerer Anteil, im Ofen gebraten",
+    "pt": "Porco, curado, paleta, parte inferior (picnic), apenas parte magra, assado"
   },
   "9739": {
-    "it": "maiale, rotolo di spalla, parte magra e grassa separabili, arrosto",
-    "fr": "porc, roulé d'épaule, parties maigre et grasse séparables, rôti",
-    "es": "cerdo, rollo de paleta, parte magra y grasa separables, asado",
-    "de": "Schwein, Schulterrollbraten, trennbarer magerer Anteil und Fett, im Ofen gebraten",
-    "pt": "porco, rocambole de paleta, parte magra e gordura separáveis, assado"
+    "it": "Maiale, stagionato, spalla, rotolo della parte della scapola, parte magra e grassa separabili, arrosto",
+    "fr": "Porc, salé, épaule, roulé de palette, parties maigre et grasse séparables, rôti",
+    "es": "Cerdo, curado, paleta, rollo de la parte de la paleta, parte magra y grasa separables, asado",
+    "de": "Schwein, gepökelt, Schulter, Schulterrollbraten, trennbarer magerer Anteil und Fett, im Ofen gebraten",
+    "pt": "Porco, curado, paleta, rocambole da parte da espádua, parte magra e gordura separáveis, assado"
   },
   "9740": {
-    "it": "maiale, rotolo di spalla, parte magra e grassa separabili",
-    "fr": "porc, roulé d'épaule, parties maigre et grasse séparables",
-    "es": "cerdo, rollo de paleta, parte magra y grasa separables",
-    "de": "Schwein, Schulterrollbraten, trennbarer magerer Anteil und Fett",
-    "pt": "porco, rocambole de paleta, parte magra e gordura separáveis"
+    "it": "Maiale, stagionato, spalla, rotolo della parte della scapola, parte magra e grassa separabili, non riscaldato",
+    "fr": "Porc, salé, épaule, roulé de palette, parties maigre et grasse séparables, non réchauffé",
+    "es": "Cerdo, curado, paleta, rollo de la parte de la paleta, parte magra y grasa separables, sin calentar",
+    "de": "Schwein, gepökelt, Schulter, Schulterrollbraten, trennbarer magerer Anteil und Fett, nicht erhitzt",
+    "pt": "Porco, curado, paleta, rocambole da parte da espádua, parte magra e gordura separáveis, não aquecido"
   },
   "9741": {
     "it": "maiale, orecchie",
