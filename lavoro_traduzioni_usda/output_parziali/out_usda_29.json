@@ -1,0 +1,310 @@
+{
+  "8344": {
+    "it": "Tagliatelle piatte croccanti, ristorante cinese",
+    "fr": "Nouilles plates croustillantes, restaurant chinois",
+    "es": "Fideos planos crujientes, restaurante chino",
+    "de": "Knusprige flache Nudeln, chinesisches Restaurant",
+    "pt": "Macarrão achatado crocante, restaurante chinês"
+  },
+  "8345": {
+    "it": "Noodles giapponesi soba, cotti",
+    "fr": "Nouilles japonaises soba, cuites",
+    "es": "Fideos japoneses soba, cocidos",
+    "de": "Japanische Soba-Nudeln, gekocht",
+    "pt": "Macarrão japonês soba, cozido"
+  },
+  "8346": {
+    "it": "Noodles giapponesi soba, secchi",
+    "fr": "Nouilles japonaises soba, sèches",
+    "es": "Fideos japoneses soba, secos",
+    "de": "Japanische Soba-Nudeln, trocken",
+    "pt": "Macarrão japonês soba, seco"
+  },
+  "8347": {
+    "it": "Noodles giapponesi somen, cotti",
+    "fr": "Nouilles japonaises somen, cuites",
+    "es": "Fideos japoneses somen, cocidos",
+    "de": "Japanische Somen-Nudeln, gekocht",
+    "pt": "Macarrão japonês somen, cozido"
+  },
+  "8348": {
+    "it": "Noodles giapponesi somen, secchi",
+    "fr": "Nouilles japonaises somen, sèches",
+    "es": "Fideos japoneses somen, secos",
+    "de": "Japanische Somen-Nudeln, trocken",
+    "pt": "Macarrão japonês somen, seco"
+  },
+  "8349": {
+    "it": "Noodles integrali, cotti",
+    "fr": "Nouilles complètes, cuites",
+    "es": "Fideos integrales, cocidos",
+    "de": "Vollkornnudeln, gekocht",
+    "pt": "Macarrão integral, cozido"
+  },
+  "8350": {
+    "it": "Nopales cotti, senza sale",
+    "fr": "Nopalitos cuits, sans sel",
+    "es": "Nopales cocidos, sin sal",
+    "de": "Gegarte Nopales, ohne Salz",
+    "pt": "Nopales cozidos, sem sal"
+  },
+  "8351": {
+    "it": "Nopales crudi",
+    "fr": "Nopalitos crus",
+    "es": "Nopales crudos",
+    "de": "Nopales, roh",
+    "pt": "Nopales crus"
+  },
+  "8352": {
+    "it": "Panino alla Nutella con pane integrale",
+    "fr": "Sandwich au Nutella avec pain complet",
+    "es": "Sándwich de Nutella con pan integral",
+    "de": "Nutella-Sandwich mit Vollkornbrot",
+    "pt": "Sanduíche de Nutella com pão integral"
+  },
+  "8353": {
+    "it": "Panino alla Nutella con pane bianco",
+    "fr": "Sandwich au Nutella avec pain blanc",
+    "es": "Sándwich de Nutella con pan blanco",
+    "de": "Nutella-Sandwich mit Weißbrot",
+    "pt": "Sanduíche de Nutella com pão branco"
+  },
+  "8354": {
+    "it": "Barretta nutrizionale (Balance Original Bar)",
+    "fr": "Barre nutritionnelle (Balance Original Bar)",
+    "es": "Barrita nutricional (Balance Original Bar)",
+    "de": "Nährstoffriegel (Balance Original Bar)",
+    "pt": "Barra nutricional (Balance Original Bar)"
+  },
+  "8355": {
+    "it": "Barretta nutrizionale (Clif Bar)",
+    "fr": "Barre nutritionnelle (Clif Bar)",
+    "es": "Barrita nutricional (Clif Bar)",
+    "de": "Nährstoffriegel (Clif Bar)",
+    "pt": "Barra nutricional (Clif Bar)"
+  },
+  "8356": {
+    "it": "Barretta nutrizionale (Clif Kids Organic Zbar)",
+    "fr": "Barre nutritionnelle (Clif Kids Organic Zbar)",
+    "es": "Barrita nutricional (Clif Kids Organic Zbar)",
+    "de": "Nährstoffriegel (Clif Kids Organic Zbar)",
+    "pt": "Barra nutricional (Clif Kids Organic Zbar)"
+  },
+  "8357": {
+    "it": "Barretta nutrizionale (PowerBar)",
+    "fr": "Barre nutritionnelle (PowerBar)",
+    "es": "Barrita nutricional (PowerBar)",
+    "de": "Nährstoffriegel (PowerBar)",
+    "pt": "Barra nutricional (PowerBar)"
+  },
+  "8358": {
+    "it": "Barretta sostitutiva del pasto (Slim Fast Original Meal Bar)",
+    "fr": "Barre-repas (Slim Fast Original Meal Bar)",
+    "es": "Barrita sustitutiva de comida (Slim Fast Original Meal Bar)",
+    "de": "Mahlzeitenersatzriegel (Slim Fast Original Meal Bar)",
+    "pt": "Barra substituta de refeição (Slim Fast Original Meal Bar)"
+  },
+  "8359": {
+    "it": "Barretta proteica (Snickers Marathon Protein Bar)",
+    "fr": "Barre protéinée (Snickers Marathon Protein Bar)",
+    "es": "Barrita proteica (Snickers Marathon Protein Bar)",
+    "de": "Proteinriegel (Snickers Marathon Protein Bar)",
+    "pt": "Barra proteica (Snickers Marathon Protein Bar)"
+  },
+  "8360": {
+    "it": "Barretta proteica (South Beach Living High Protein Bar)",
+    "fr": "Barre protéinée (South Beach Living High Protein Bar)",
+    "es": "Barrita proteica (South Beach Living High Protein Bar)",
+    "de": "Proteinriegel (South Beach Living High Protein Bar)",
+    "pt": "Barra proteica (South Beach Living High Protein Bar)"
+  },
+  "8361": {
+    "it": "Barretta sostitutiva del pasto (South Beach Living Meal Bar)",
+    "fr": "Barre-repas (South Beach Living Meal Bar)",
+    "es": "Barrita sustitutiva de comida (South Beach Living Meal Bar)",
+    "de": "Mahlzeitenersatzriegel (South Beach Living Meal Bar)",
+    "pt": "Barra substituta de refeição (South Beach Living Meal Bar)"
+  },
+  "8362": {
+    "it": "Barretta nutrizionale (Tiger's Milk)",
+    "fr": "Barre nutritionnelle (Tiger's Milk)",
+    "es": "Barrita nutricional (Tiger's Milk)",
+    "de": "Nährstoffriegel (Tiger's Milk)",
+    "pt": "Barra nutricional (Tiger's Milk)"
+  },
+  "8363": {
+    "it": "Barretta nutrizionale (Zone Perfect Classic Crunch)",
+    "fr": "Barre nutritionnelle (Zone Perfect Classic Crunch)",
+    "es": "Barrita nutricional (Zone Perfect Classic Crunch)",
+    "de": "Nährstoffriegel (Zone Perfect Classic Crunch)",
+    "pt": "Barra nutricional (Zone Perfect Classic Crunch)"
+  },
+  "8364": {
+    "it": "Barretta nutrizionale o sostitutiva del pasto, tipo non specificato",
+    "fr": "Barre nutritionnelle ou barre-repas, type non précisé",
+    "es": "Barrita nutricional o sustitutiva de comida, tipo no especificado",
+    "de": "Nährstoff- oder Mahlzeitenersatzriegel, Art nicht angegeben",
+    "pt": "Barra nutricional ou substituta de refeição, tipo não especificado"
+  },
+  "8365": {
+    "it": "Bevanda o frullato nutrizionale iperproteico, leggero, pronto da bere, tipo non specificato",
+    "fr": "Boisson ou shake nutritionnel hyperprotéiné, léger, prêt à boire, type non précisé",
+    "es": "Bebida o batido nutricional alto en proteínas, ligero, listo para beber, tipo no especificado",
+    "de": "Nährstoffdrink oder Shake, proteinreich, leicht, trinkfertig, Art nicht angegeben",
+    "pt": "Bebida ou shake nutricional rico em proteínas, leve, pronto para beber, tipo não especificado"
+  },
+  "8366": {
+    "it": "Bevanda o frullato nutrizionale iperproteico pronto da bere (Slim Fast)",
+    "fr": "Boisson ou shake nutritionnel hyperprotéiné prêt à boire (Slim Fast)",
+    "es": "Bebida o batido nutricional alto en proteínas listo para beber (Slim Fast)",
+    "de": "Proteinreicher Nährstoffdrink oder Shake, trinkfertig (Slim Fast)",
+    "pt": "Bebida ou shake nutricional rico em proteínas, pronto para beber (Slim Fast)"
+  },
+  "8367": {
+    "it": "Bevanda o frullato nutrizionale iperproteico pronto da bere, tipo non specificato",
+    "fr": "Boisson ou shake nutritionnel hyperprotéiné prêt à boire, type non précisé",
+    "es": "Bebida o batido nutricional alto en proteínas listo para beber, tipo no especificado",
+    "de": "Proteinreicher Nährstoffdrink oder Shake, trinkfertig, Art nicht angegeben",
+    "pt": "Bebida ou shake nutricional rico em proteínas, pronto para beber, tipo não especificado"
+  },
+  "8368": {
+    "it": "Bevanda nutrizionale liquida o frullato a base di soia",
+    "fr": "Boisson nutritionnelle liquide ou shake à base de soja",
+    "es": "Bebida nutricional líquida o batido a base de soja",
+    "de": "Flüssiger Nährstoffdrink oder Shake auf Sojabasis",
+    "pt": "Bebida nutricional líquida ou shake à base de soja"
+  },
+  "8369": {
+    "it": "Bevanda o frullato nutrizionale pronto da bere (Boost Plus)",
+    "fr": "Boisson ou shake nutritionnel prêt à boire (Boost Plus)",
+    "es": "Bebida o batido nutricional listo para beber (Boost Plus)",
+    "de": "Nährstoffdrink oder Shake, trinkfertig (Boost Plus)",
+    "pt": "Bebida ou shake nutricional pronto para beber (Boost Plus)"
+  },
+  "8370": {
+    "it": "Bevanda o frullato nutrizionale pronto da bere (Boost)",
+    "fr": "Boisson ou shake nutritionnel prêt à boire (Boost)",
+    "es": "Bebida o batido nutricional listo para beber (Boost)",
+    "de": "Nährstoffdrink oder Shake, trinkfertig (Boost)",
+    "pt": "Bebida ou shake nutricional pronto para beber (Boost)"
+  },
+  "8371": {
+    "it": "Bevanda o frullato nutrizionale pronto da bere (Carnation Instant Breakfast)",
+    "fr": "Boisson ou shake nutritionnel prêt à boire (Carnation Instant Breakfast)",
+    "es": "Bebida o batido nutricional listo para beber (Carnation Instant Breakfast)",
+    "de": "Nährstoffdrink oder Shake, trinkfertig (Carnation Instant Breakfast)",
+    "pt": "Bebida ou shake nutricional pronto para beber (Carnation Instant Breakfast)"
+  },
+  "8372": {
+    "it": "Bevanda o frullato nutrizionale pronto da bere (Ensure Plus)",
+    "fr": "Boisson ou shake nutritionnel prêt à boire (Ensure Plus)",
+    "es": "Bebida o batido nutricional listo para beber (Ensure Plus)",
+    "de": "Nährstoffdrink oder Shake, trinkfertig (Ensure Plus)",
+    "pt": "Bebida ou shake nutricional pronto para beber (Ensure Plus)"
+  },
+  "8373": {
+    "it": "Bevanda o frullato nutrizionale pronto da bere (Ensure)",
+    "fr": "Boisson ou shake nutritionnel prêt à boire (Ensure)",
+    "es": "Bebida o batido nutricional listo para beber (Ensure)",
+    "de": "Nährstoffdrink oder Shake, trinkfertig (Ensure)",
+    "pt": "Bebida ou shake nutricional pronto para beber (Ensure)"
+  },
+  "8374": {
+    "it": "Bevanda o frullato nutrizionale pronto da bere (Muscle Milk)",
+    "fr": "Boisson ou shake nutritionnel prêt à boire (Muscle Milk)",
+    "es": "Bebida o batido nutricional listo para beber (Muscle Milk)",
+    "de": "Nährstoffdrink oder Shake, trinkfertig (Muscle Milk)",
+    "pt": "Bebida ou shake nutricional pronto para beber (Muscle Milk)"
+  },
+  "8375": {
+    "it": "Bevanda o frullato nutrizionale pronto da bere (Slim Fast)",
+    "fr": "Boisson ou shake nutritionnel prêt à boire (Slim Fast)",
+    "es": "Bebida o batido nutricional listo para beber (Slim Fast)",
+    "de": "Nährstoffdrink oder Shake, trinkfertig (Slim Fast)",
+    "pt": "Bebida ou shake nutricional pronto para beber (Slim Fast)"
+  },
+  "8376": {
+    "it": "Bevanda o frullato nutrizionale leggero pronto da bere (Muscle Milk)",
+    "fr": "Boisson ou shake nutritionnel léger prêt à boire (Muscle Milk)",
+    "es": "Bebida o batido nutricional ligero listo para beber (Muscle Milk)",
+    "de": "Leichter Nährstoffdrink oder Shake, trinkfertig (Muscle Milk)",
+    "pt": "Bebida ou shake nutricional leve, pronta para beber (Muscle Milk)"
+  },
+  "8377": {
+    "it": "Bevanda o frullato nutrizionale pronto da bere, tipo non specificato",
+    "fr": "Boisson ou shake nutritionnel prêt à boire, type non précisé",
+    "es": "Bebida o batido nutricional listo para beber, tipo no especificado",
+    "de": "Nährstoffdrink oder Shake, trinkfertig, Art nicht angegeben",
+    "pt": "Bebida ou shake nutricional pronto para beber, tipo não especificado"
+  },
+  "8378": {
+    "it": "Bevanda o frullato nutrizionale senza zucchero pronto da bere (Glucerna)",
+    "fr": "Boisson ou shake nutritionnel sans sucre prêt à boire (Glucerna)",
+    "es": "Bebida o batido nutricional sin azúcar listo para beber (Glucerna)",
+    "de": "Zuckerfreier Nährstoffdrink oder Shake, trinkfertig (Glucerna)",
+    "pt": "Bebida ou shake nutricional sem açúcar, pronto para beber (Glucerna)"
+  },
+  "8379": {
+    "it": "Bevanda o frullato nutrizionale senza zucchero pronto da bere (Slim Fast)",
+    "fr": "Boisson ou shake nutritionnel sans sucre prêt à boire (Slim Fast)",
+    "es": "Bebida o batido nutricional sin azúcar listo para beber (Slim Fast)",
+    "de": "Zuckerfreier Nährstoffdrink oder Shake, trinkfertig (Slim Fast)",
+    "pt": "Bebida ou shake nutricional sem açúcar, pronto para beber (Slim Fast)"
+  },
+  "8380": {
+    "it": "Preparato in polvere per bevanda nutrizionale (Carnation Instant Breakfast)",
+    "fr": "Préparation en poudre pour boisson nutritionnelle (Carnation Instant Breakfast)",
+    "es": "Mezcla en polvo para bebida nutricional (Carnation Instant Breakfast)",
+    "de": "Nährstoffpulver zum Anrühren (Carnation Instant Breakfast)",
+    "pt": "Mistura em pó para bebida nutricional (Carnation Instant Breakfast)"
+  },
+  "8381": {
+    "it": "Preparato in polvere per bevanda nutrizionale (EAS Soy Protein Powder)",
+    "fr": "Préparation en poudre pour boisson nutritionnelle (EAS Soy Protein Powder)",
+    "es": "Mezcla en polvo para bebida nutricional (EAS Soy Protein Powder)",
+    "de": "Nährstoffpulver zum Anrühren (EAS Soy Protein Powder)",
+    "pt": "Mistura em pó para bebida nutricional (EAS Soy Protein Powder)"
+  },
+  "8382": {
+    "it": "Preparato in polvere per bevanda nutrizionale (EAS Whey Protein Powder)",
+    "fr": "Préparation en poudre pour boisson nutritionnelle (EAS Whey Protein Powder)",
+    "es": "Mezcla en polvo para bebida nutricional (EAS Whey Protein Powder)",
+    "de": "Nährstoffpulver zum Anrühren (EAS Whey Protein Powder)",
+    "pt": "Mistura em pó para bebida nutricional (EAS Whey Protein Powder)"
+  },
+  "8383": {
+    "it": "Preparato in polvere per bevanda nutrizionale (Isopure)",
+    "fr": "Préparation en poudre pour boisson nutritionnelle (Isopure)",
+    "es": "Mezcla en polvo para bebida nutricional (Isopure)",
+    "de": "Nährstoffpulver zum Anrühren (Isopure)",
+    "pt": "Mistura em pó para bebida nutricional (Isopure)"
+  },
+  "8384": {
+    "it": "Preparato in polvere per bevanda nutrizionale (Muscle Milk)",
+    "fr": "Préparation en poudre pour boisson nutritionnelle (Muscle Milk)",
+    "es": "Mezcla en polvo para bebida nutricional (Muscle Milk)",
+    "de": "Nährstoffpulver zum Anrühren (Muscle Milk)",
+    "pt": "Mistura em pó para bebida nutricional (Muscle Milk)"
+  },
+  "8385": {
+    "it": "Preparato in polvere per bevanda nutrizionale (Slim Fast)",
+    "fr": "Préparation en poudre pour boisson nutritionnelle (Slim Fast)",
+    "es": "Mezcla en polvo para bebida nutricional (Slim Fast)",
+    "de": "Nährstoffpulver zum Anrühren (Slim Fast)",
+    "pt": "Mistura em pó para bebida nutricional (Slim Fast)"
+  },
+  "8386": {
+    "it": "Preparato in polvere per bevanda nutrizionale ad alto contenuto proteico (Herbalife)",
+    "fr": "Préparation en poudre pour boisson nutritionnelle hyperprotéinée (Herbalife)",
+    "es": "Mezcla en polvo para bebida nutricional alta en proteínas (Herbalife)",
+    "de": "Proteinreiches Nährstoffpulver zum Anrühren (Herbalife)",
+    "pt": "Mistura em pó para bebida nutricional rica em proteínas (Herbalife)"
+  },
+  "8387": {
+    "it": "Preparato in polvere per bevanda nutrizionale ad alto contenuto proteico (Slim Fast)",
+    "fr": "Préparation en poudre pour boisson nutritionnelle hyperprotéinée (Slim Fast)",
+    "es": "Mezcla en polvo para bebida nutricional alta en proteínas (Slim Fast)",
+    "de": "Proteinreiches Nährstoffpulver zum Anrühren (Slim Fast)",
+    "pt": "Mistura em pó para bebida nutricional rica em proteínas (Slim Fast)"
+  }
+}
