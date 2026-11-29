@@ -278,5 +278,285 @@
     "es": "Empanadilla, de fruta",
     "de": "Teigtasche, mit Früchten",
     "pt": "Pastel recheado, de frutas"
+  },
+  "12854": {
+    "it": "Fagottino ripieno di carne e formaggio, con salsa a base di pomodoro, a ridotto contenuto di grassi, surgelato",
+    "fr": "Chausson farci à la viande et au fromage, avec sauce à base de tomate, allégé en matières grasses, surgelé",
+    "es": "Empanadilla rellena de carne y queso, con salsa a base de tomate, reducida en grasa, congelada",
+    "de": "Mit Fleisch und Käse gefüllte Teigtasche, mit Tomatensauce, fettreduziert, tiefgekühlt",
+    "pt": "Pastel recheado de carne e queijo, com molho à base de tomate, com teor reduzido de gordura, congelado"
+  },
+  "12855": {
+    "it": "Fagottino, ai frutti di mare",
+    "fr": "Chausson, aux fruits de mer",
+    "es": "Empanadilla, de mariscos",
+    "de": "Teigtasche, mit Meeresfrüchten",
+    "pt": "Pastel recheado, de frutos do mar"
+  },
+  "12856": {
+    "it": "Cime di rapa, forma non specificata, cotte",
+    "fr": "Feuilles de navet, forme non précisée, cuites",
+    "es": "Hojas de nabo, forma no especificada, cocidas",
+    "de": "Rübengrün, Form nicht näher bezeichnet, gekocht",
+    "pt": "Folhas de nabo, forma não especificada, cozidas"
+  },
+  "12857": {
+    "it": "Tartaruga",
+    "fr": "Tortue",
+    "es": "Tortuga",
+    "de": "Schildkröte",
+    "pt": "Tartaruga"
+  },
+  "12858": {
+    "it": "Tartaruga, verde, cruda",
+    "fr": "Tortue, verte, crue",
+    "es": "Tortuga, verde, cruda",
+    "de": "Grüne Schildkröte, roh",
+    "pt": "Tartaruga, verde, crua"
+  },
+  "12859": {
+    "it": "Salsa tzatziki",
+    "fr": "Sauce tzatziki",
+    "es": "Salsa tzatziki",
+    "de": "Tzatziki-Dip",
+    "pt": "Molho tzatziki"
+  },
+  "12860": {
+    "it": "Udi's, senza glutine, panini francesi classici",
+    "fr": "Udi's, sans gluten, petits pains français classiques",
+    "es": "Udi's, sin gluten, panecillos franceses clásicos",
+    "de": "Udi's, glutenfrei, klassische französische Brötchen",
+    "pt": "Udi's, sem glúten, pãezinhos franceses clássicos"
+  },
+  "12861": {
+    "it": "Udi's, senza glutine, pane bianco morbido e delizioso per sandwich",
+    "fr": "Udi's, sans gluten, pain de mie blanc moelleux et délicieux",
+    "es": "Udi's, sin gluten, pan blanco suave y delicioso para sándwich",
+    "de": "Udi's, glutenfrei, weiches und köstliches Weißbrot für Sandwiches",
+    "pt": "Udi's, sem glúten, pão branco macio e delicioso para sanduíches"
+  },
+  "12862": {
+    "it": "Udi's, senza glutine, pane integrale morbido e ricco",
+    "fr": "Udi's, sans gluten, pain complet moelleux et consistant",
+    "es": "Udi's, sin gluten, pan integral suave y consistente",
+    "de": "Udi's, glutenfrei, weiches und herzhaftes Vollkornbrot",
+    "pt": "Udi's, sem glúten, pão integral macio e substancioso"
+  },
+  "12863": {
+    "it": "Udi's, senza glutine, panini integrali",
+    "fr": "Udi's, sans gluten, petits pains complets",
+    "es": "Udi's, sin gluten, panecillos integrales",
+    "de": "Udi's, glutenfrei, Vollkornbrötchen",
+    "pt": "Udi's, sem glúten, pãezinhos integrais"
+  },
+  "12864": {
+    "it": "Upma",
+    "fr": "Upma",
+    "es": "Upma",
+    "de": "Upma",
+    "pt": "Upma"
+  },
+  "12865": {
+    "it": "Vada",
+    "fr": "Vada",
+    "es": "Vada",
+    "de": "Vada",
+    "pt": "Vada"
+  },
+  "12866": {
+    "it": "Van's, senza glutine, pancake originali",
+    "fr": "Van's, sans gluten, pancakes originaux",
+    "es": "Van's, sin gluten, tortitas originales",
+    "de": "Van's, glutenfrei, Original-Pfannkuchen",
+    "pt": "Van's, sem glúten, panquecas originais"
+  },
+  "12867": {
+    "it": "Van's, senza glutine, waffle originali",
+    "fr": "Van's, sans gluten, gaufres originales",
+    "es": "Van's, sin gluten, gofres originales",
+    "de": "Van's, glutenfrei, Original-Waffeln",
+    "pt": "Van's, sem glúten, waffles originais"
+  },
+  "12868": {
+    "it": "Van's, The Perfect 10, cracker croccanti al forno, sei cereali integrali e quattro semi, senza glutine",
+    "fr": "Van's, The Perfect 10, crackers croustillants cuits au four, six céréales complètes et quatre graines, sans gluten",
+    "es": "Van's, The Perfect 10, galletas saladas crujientes horneadas, seis cereales integrales y cuatro semillas, sin gluten",
+    "de": "Van's, The Perfect 10, knusprige gebackene Cracker, sechs Vollkorngetreide und vier Saaten, glutenfrei",
+    "pt": "Van's, The Perfect 10, crackers crocantes assados, seis grãos integrais e quatro sementes, sem glúten"
+  },
+  "12869": {
+    "it": "Estratto di vaniglia",
+    "fr": "Extrait de vanille",
+    "es": "Extracto de vainilla",
+    "de": "Vanilleextrakt",
+    "pt": "Extrato de baunilha"
+  },
+  "12870": {
+    "it": "Estratto di vaniglia, artificiale, con alcol",
+    "fr": "Extrait de vanille, artificiel, avec alcool",
+    "es": "Extracto de vainilla, artificial, con alcohol",
+    "de": "Vanilleextrakt, künstlich, mit Alkohol",
+    "pt": "Extrato de baunilha, artificial, com álcool"
+  },
+  "12871": {
+    "it": "Estratto di vaniglia, artificiale, senza alcol",
+    "fr": "Extrait de vanille, artificiel, sans alcool",
+    "es": "Extracto de vainilla, artificial, sin alcohol",
+    "de": "Vanilleextrakt, künstlich, ohne Alkohol",
+    "pt": "Extrato de baunilha, artificial, sem álcool"
+  },
+  "12872": {
+    "it": "Vitello, cordon bleu",
+    "fr": "Veau, cordon bleu",
+    "es": "Ternera, cordon bleu",
+    "de": "Kalbfleisch, Cordon bleu",
+    "pt": "Vitela, cordon bleu"
+  },
+  "12873": {
+    "it": "Vitello, alla Marsala",
+    "fr": "Veau, au marsala",
+    "es": "Ternera, al Marsala",
+    "de": "Kalbfleisch, Marsala-Art",
+    "pt": "Vitela, à Marsala"
+  },
+  "12874": {
+    "it": "Vitello, alla parmigiana",
+    "fr": "Veau, à la parmigiana",
+    "es": "Ternera, a la parmesana",
+    "de": "Kalbfleisch, Parmigiana-Art",
+    "pt": "Vitela, à parmegiana"
+  },
+  "12875": {
+    "it": "Vitello, scaloppine",
+    "fr": "Veau, escalopes",
+    "es": "Ternera, escalopines",
+    "de": "Kalbfleisch, Schnitzel",
+    "pt": "Vitela, escalopes"
+  },
+  "12876": {
+    "it": "Vitello, australiano, costata, arrosto di costata, magro e grasso separabili, crudo",
+    "fr": "Veau, australien, côte, rôti de côtes, maigre et gras séparables, cru",
+    "es": "Ternera, australiana, costillar, asado de costilla, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, australisch, Rippe, Rippenbraten, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, australiana, costela, assado de costela, magro e gordura separáveis, cru"
+  },
+  "12877": {
+    "it": "Vitello, australiano, costata, arrosto di costata, solo parte magra, crudo",
+    "fr": "Veau, australien, côte, rôti de côtes, partie maigre seulement, cru",
+    "es": "Ternera, australiana, costillar, asado de costilla, solo parte magra, cruda",
+    "de": "Kalbfleisch, australisch, Rippe, Rippenbraten, nur magerer Anteil, roh",
+    "pt": "Vitela, australiana, costela, assado de costela, apenas parte magra, cru"
+  },
+  "12878": {
+    "it": "Vitello, australiano, solo grasso separabile, crudo",
+    "fr": "Veau, australien, gras séparable seulement, cru",
+    "es": "Ternera, australiana, solo grasa separable, cruda",
+    "de": "Kalbfleisch, australisch, nur abtrennbares Fett, roh",
+    "pt": "Vitela, australiana, apenas gordura separável, cru"
+  },
+  "12879": {
+    "it": "Vitello, australiano, stinco anteriore, con osso, magro e grasso separabili, crudo",
+    "fr": "Veau, australien, jarret avant, avec os, maigre et gras séparables, cru",
+    "es": "Ternera, australiana, jarrete delantero, con hueso, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, australisch, Vorderhesse, mit Knochen, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, australiana, músculo dianteiro, com osso, magro e gordura separáveis, cru"
+  },
+  "12880": {
+    "it": "Vitello, australiano, stinco anteriore, con osso, solo parte magra, crudo",
+    "fr": "Veau, australien, jarret avant, avec os, partie maigre seulement, cru",
+    "es": "Ternera, australiana, jarrete delantero, con hueso, solo parte magra, cruda",
+    "de": "Kalbfleisch, australisch, Vorderhesse, mit Knochen, nur magerer Anteil, roh",
+    "pt": "Vitela, australiana, músculo dianteiro, com osso, apenas parte magra, cru"
+  },
+  "12881": {
+    "it": "Vitello, australiano, stinco posteriore, con osso, magro e grasso separabili, crudo",
+    "fr": "Veau, australien, jarret arrière, avec os, maigre et gras séparables, cru",
+    "es": "Ternera, australiana, jarrete trasero, con hueso, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, australisch, Hinterhesse, mit Knochen, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, australiana, músculo traseiro, com osso, magro e gordura separáveis, cru"
+  },
+  "12882": {
+    "it": "Vitello, australiano, stinco posteriore, con osso, solo parte magra, crudo",
+    "fr": "Veau, australien, jarret arrière, avec os, partie maigre seulement, cru",
+    "es": "Ternera, australiana, jarrete trasero, con hueso, solo parte magra, cruda",
+    "de": "Kalbfleisch, australisch, Hinterhesse, mit Knochen, nur magerer Anteil, roh",
+    "pt": "Vitela, australiana, músculo traseiro, com osso, apenas parte magra, cru"
+  },
+  "12883": {
+    "it": "Vitello, petto, metà piatta, disossato, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, poitrine, moitié plate, désossée, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, pecho, mitad plana, deshuesada, magro y grasa separables, cocida, estofada",
+    "de": "Kalbfleisch, Brust, flache Hälfte, ohne Knochen, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, peito, metade plana, sem osso, magro e gordura separáveis, cozida, ensopada"
+  },
+  "12884": {
+    "it": "Vitello, petto, metà della punta, disossato, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, poitrine, moitié de la pointe, désossée, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, pecho, mitad de la punta, deshuesada, magro y grasa separables, cocida, estofada",
+    "de": "Kalbfleisch, Brust, Spitzenhälfte, ohne Knochen, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, peito, metade da ponta, sem osso, magro e gordura separáveis, cozida, ensopada"
+  },
+  "12885": {
+    "it": "Vitello, petto, solo grasso separabile, cotto",
+    "fr": "Veau, poitrine, gras séparable seulement, cuit",
+    "es": "Ternera, pecho, solo grasa separable, cocida",
+    "de": "Kalbfleisch, Brust, nur abtrennbares Fett, gekocht",
+    "pt": "Vitela, peito, apenas gordura separável, cozida"
+  },
+  "12886": {
+    "it": "Vitello, petto intero, disossato, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, poitrine entière, désossée, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, pecho entero, deshuesado, magro y grasa separables, cocido, estofado",
+    "de": "Kalbfleisch, ganze Brust, ohne Knochen, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, peito inteiro, sem osso, magro e gordura separáveis, cozido, ensopado"
+  },
+  "12887": {
+    "it": "Vitello, petto intero, disossato, magro e grasso separabili, crudo",
+    "fr": "Veau, poitrine entière, désossée, maigre et gras séparables, crue",
+    "es": "Ternera, pecho entero, deshuesado, magro y grasa separables, crudo",
+    "de": "Kalbfleisch, ganze Brust, ohne Knochen, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, peito inteiro, sem osso, magro e gordura separáveis, cru"
+  },
+  "12888": {
+    "it": "Vitello, petto intero, disossato, solo parte magra, cotto, brasato",
+    "fr": "Veau, poitrine entière, désossée, partie maigre seulement, cuite, braisée",
+    "es": "Ternera, pecho entero, deshuesado, solo parte magra, cocido, estofado",
+    "de": "Kalbfleisch, ganze Brust, ohne Knochen, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, peito inteiro, sem osso, apenas parte magra, cozido, ensopado"
+  },
+  "12889": {
+    "it": "Vitello, costoletta",
+    "fr": "Veau, côtelette",
+    "es": "Ternera, chuleta",
+    "de": "Kalbfleisch, Kotelett",
+    "pt": "Vitela, costeleta"
+  },
+  "12890": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, solo grasso separabile, cotto",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, gras séparable seulement, cuit",
+    "es": "Ternera, conjunto de cortes comerciales recortados, solo grasa separable, cocida",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, nur abtrennbares Fett, gekocht",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, apenas gordura separável, cozida"
+  },
+  "12891": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, solo grasso separabile, crudo",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, gras séparable seulement, cru",
+    "es": "Ternera, conjunto de cortes comerciales recortados, solo grasa separable, cruda",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, nur abtrennbares Fett, roh",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, apenas gordura separável, cru"
+  },
+  "12892": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, magro e grasso separabili, cotto",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, maigre et gras séparables, cuit",
+    "es": "Ternera, conjunto de cortes comerciales recortados, magro y grasa separables, cocida",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, trennbarer magerer Anteil und Fett, gekocht",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, magro e gordura separáveis, cozida"
+  },
+  "12893": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, magro e grasso separabili, crudo",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, maigre et gras séparables, cru",
+    "es": "Ternera, conjunto de cortes comerciales recortados, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, magro e gordura separáveis, cru"
   }
 }
