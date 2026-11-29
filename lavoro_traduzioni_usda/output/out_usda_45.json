@@ -1,0 +1,2032 @@
+{
+  "13112": {
+    "it": "Tricheco, carne e grasso sottocutaneo, crudi (popolazioni native dell'Alaska)",
+    "fr": "Morse, viande et graisse sous-cutanée, crus (populations autochtones d'Alaska)",
+    "es": "Morsa, carne y grasa subcutánea, crudas (poblaciones nativas de Alaska)",
+    "de": "Walross, Fleisch und Unterhautfett, roh (Ureinwohner Alaskas)",
+    "pt": "Morsa, carne e gordura subcutânea, crus (povos nativos do Alasca)"
+  },
+  "13113": {
+    "it": "Tricheco, carne, essiccata (popolazioni native dell'Alaska)",
+    "fr": "Morse, viande, séchée (populations autochtones d'Alaska)",
+    "es": "Morsa, carne, seca (poblaciones nativas de Alaska)",
+    "de": "Walross, Fleisch, getrocknet (Ureinwohner Alaskas)",
+    "pt": "Morsa, carne, seca (povos nativos do Alasca)"
+  },
+  "13114": {
+    "it": "Tricheco, carne, cruda (popolazioni native dell'Alaska)",
+    "fr": "Morse, viande, crue (populations autochtones d'Alaska)",
+    "es": "Morsa, carne, cruda (poblaciones nativas de Alaska)",
+    "de": "Walross, Fleisch, roh (Ureinwohner Alaskas)",
+    "pt": "Morsa, carne, crua (povos nativos do Alasca)"
+  },
+  "13115": {
+    "it": "Wasabi",
+    "fr": "Wasabi",
+    "es": "Wasabi",
+    "de": "Wasabi",
+    "pt": "Wasabi"
+  },
+  "13116": {
+    "it": "Pasta di wasabi",
+    "fr": "Pâte de wasabi",
+    "es": "Pasta de wasabi",
+    "de": "Wasabipaste",
+    "pt": "Pasta de wasabi"
+  },
+  "13117": {
+    "it": "Piselli al wasabi",
+    "fr": "Pois au wasabi",
+    "es": "Guisantes con wasabi",
+    "de": "Erbsen mit Wasabi",
+    "pt": "Ervilhas com wasabi"
+  },
+  "13118": {
+    "it": "Wasabi, radice, cruda",
+    "fr": "Wasabi, racine, cru",
+    "es": "Wasabi, raíz, crudo",
+    "de": "Wasabi, Wurzel, roh",
+    "pt": "Wasabi, raiz, cru"
+  },
+  "13119": {
+    "it": "Bevanda a base di acqua, aromatizzata alla frutta",
+    "fr": "Boisson à base d'eau, aromatisée aux fruits",
+    "es": "Bebida a base de agua, saborizada con frutas",
+    "de": "Wassergetränk, mit Fruchtgeschmack",
+    "pt": "Bebida à base de água, saborizada com frutas"
+  },
+  "13120": {
+    "it": "Castagna d'acqua cinese",
+    "fr": "Châtaigne d'eau",
+    "es": "Castaña de agua",
+    "de": "Wasserkastanie",
+    "pt": "Castanha-d'água"
+  },
+  "13121": {
+    "it": "Kangkong (spinacio d'acqua), cotto, bollito, sgocciolato, con sale",
+    "fr": "Liseron d'eau, cuit, bouilli, égoutté, avec sel",
+    "es": "Espinaca de agua, cocida, hervida, escurrida, con sal",
+    "de": "Wasserspinat, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Espinafre-d'água, cozido, em água, escorrido, com sal"
+  },
+  "13122": {
+    "it": "Kangkong (spinacio d'acqua), cotto, bollito, sgocciolato, senza sale",
+    "fr": "Liseron d'eau, cuit, bouilli, égoutté, sans sel",
+    "es": "Espinaca de agua, cocida, hervida, escurrida, sin sal",
+    "de": "Wasserspinat, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Espinafre-d'água, cozido, em água, escorrido, sem sal"
+  },
+  "13123": {
+    "it": "Kangkong (spinacio d'acqua), crudo",
+    "fr": "Liseron d'eau, cru",
+    "es": "Espinaca de agua, cruda",
+    "de": "Wasserspinat, roh",
+    "pt": "Espinafre-d'água, cru"
+  },
+  "13124": {
+    "it": "Acqua per neonati",
+    "fr": "Eau pour bébé",
+    "es": "Agua para bebés",
+    "de": "Babywasser",
+    "pt": "Água para bebês"
+  },
+  "13125": {
+    "it": "Acqua in bottiglia, generica",
+    "fr": "Eau en bouteille, générique",
+    "es": "Agua embotellada, genérica",
+    "de": "Flaschenwasser, allgemein",
+    "pt": "Água engarrafada, genérica"
+  },
+  "13126": {
+    "it": "Acqua in bottiglia, non gassata, NAYA",
+    "fr": "Eau en bouteille, non gazeuse, NAYA",
+    "es": "Agua embotellada, sin gas, NAYA",
+    "de": "Flaschenwasser, ohne Kohlensäure, NAYA",
+    "pt": "Água engarrafada, sem gás, NAYA"
+  },
+  "13127": {
+    "it": "Acqua in bottiglia, naturale",
+    "fr": "Eau en bouteille, nature",
+    "es": "Agua embotellada, natural",
+    "de": "Flaschenwasser, still",
+    "pt": "Água engarrafada, sem gás"
+  },
+  "13128": {
+    "it": "Acqua gassata, aromatizzata",
+    "fr": "Eau gazeuse, aromatisée",
+    "es": "Agua carbonatada, saborizada",
+    "de": "Wasser mit Kohlensäure, aromatisiert",
+    "pt": "Água gaseificada, saborizada"
+  },
+  "13129": {
+    "it": "Acqua gassata, naturale",
+    "fr": "Eau gazeuse, nature",
+    "es": "Agua carbonatada, natural",
+    "de": "Wasser mit Kohlensäure, natur",
+    "pt": "Água gaseificada, sem sabor"
+  },
+  "13130": {
+    "it": "Acqua arricchita, dietetica",
+    "fr": "Eau enrichie, diététique",
+    "es": "Agua enriquecida, dietética",
+    "de": "Angereichertes Wasser, Diätvariante",
+    "pt": "Água enriquecida, diet"
+  },
+  "13131": {
+    "it": "Acqua arricchita, normale",
+    "fr": "Eau enrichie, classique",
+    "es": "Agua enriquecida, regular",
+    "de": "Angereichertes Wasser, normal",
+    "pt": "Água enriquecida, tradicional"
+  },
+  "13132": {
+    "it": "Acqua, non ulteriormente specificata",
+    "fr": "Eau, non précisée",
+    "es": "Agua, no especificada",
+    "de": "Wasser, nicht näher bezeichnet",
+    "pt": "Água, não especificada"
+  },
+  "13133": {
+    "it": "Acqua non gassata in bottiglia, aromi naturali di frutta, dolcificata con edulcorante ipocalorico",
+    "fr": "Eau plate en bouteille, arômes naturels de fruits, édulcorée avec un édulcorant hypocalorique",
+    "es": "Agua sin gas embotellada, aromas naturales de frutas, endulzada con edulcorante bajo en calorías",
+    "de": "Stilles Flaschenwasser, natürliche Fruchtaromen, mit kalorienarmem Süßungsmittel gesüßt",
+    "pt": "Água sem gás engarrafada, aromas naturais de frutas, adoçada com edulcorante de baixa caloria"
+  },
+  "13134": {
+    "it": "Acqua non gassata, aromatizzata",
+    "fr": "Eau plate, aromatisée",
+    "es": "Agua sin gas, saborizada",
+    "de": "Stilles Wasser, aromatisiert",
+    "pt": "Água sem gás, saborizada"
+  },
+  "13135": {
+    "it": "Acqua di rubinetto",
+    "fr": "Eau du robinet",
+    "es": "Agua del grifo",
+    "de": "Leitungswasser",
+    "pt": "Água da torneira"
+  },
+  "13136": {
+    "it": "Acqua tonica",
+    "fr": "Eau tonique",
+    "es": "Agua tónica",
+    "de": "Tonic Water",
+    "pt": "Água tônica"
+  },
+  "13137": {
+    "it": "Acqua aromatizzata alla frutta, con sciroppo di mais e/o zucchero e dolcificante ipocalorico",
+    "fr": "Eau aromatisée aux fruits, avec sirop de maïs et/ou sucre et édulcorant hypocalorique",
+    "es": "Agua saborizada con frutas, con jarabe de maíz y/o azúcar y edulcorante bajo en calorías",
+    "de": "Fruchtwassergetränk, mit Maissirup und/oder Zucker und kalorienarmem Süßungsmittel",
+    "pt": "Água saborizada com frutas, com xarope de milho e/ou açúcar e edulcorante de baixa caloria"
+  },
+  "13138": {
+    "it": "Castagne d'acqua cinesi (matai), crude",
+    "fr": "Châtaignes d'eau chinoises (matai), crues",
+    "es": "Castañas de agua chinas (matai), crudas",
+    "de": "Chinesische Wasserkastanien (Matai), roh",
+    "pt": "Castanhas-d'água chinesas (matai), cruas"
+  },
+  "13139": {
+    "it": "Castagne d'acqua cinesi, in scatola, solidi e liquidi",
+    "fr": "Châtaignes d'eau chinoises, en conserve, solides et liquides",
+    "es": "Castañas de agua chinas, en conserva, sólidos y líquidos",
+    "de": "Chinesische Wasserkastanien, aus der Dose, feste und flüssige Bestandteile",
+    "pt": "Castanhas-d'água chinesas, enlatadas, sólidos e líquidos"
+  },
+  "13140": {
+    "it": "Crescione d'acqua, cotto",
+    "fr": "Cresson de fontaine, cuit",
+    "es": "Berro de agua, cocido",
+    "de": "Brunnenkresse, gekocht",
+    "pt": "Agrião, cozido"
+  },
+  "13141": {
+    "it": "Crescione d'acqua, crudo",
+    "fr": "Cresson de fontaine, cru",
+    "es": "Berro de agua, crudo",
+    "de": "Brunnenkresse, roh",
+    "pt": "Agrião, cru"
+  },
+  "13142": {
+    "it": "Succo di anguria, 100%",
+    "fr": "Jus de pastèque, 100 %",
+    "es": "Zumo de sandía, 100 %",
+    "de": "Wassermelonensaft, 100 %",
+    "pt": "Suco de melancia, 100%"
+  },
+  "13143": {
+    "it": "Anguria, cruda",
+    "fr": "Pastèque, crue",
+    "es": "Sandía, cruda",
+    "de": "Wassermelone, roh",
+    "pt": "Melancia, crua"
+  },
+  "13144": {
+    "it": "Anguria, senza semi, solo buccia, cruda",
+    "fr": "Pastèque, sans pépins, écorce seulement, crue",
+    "es": "Sandía, sin semillas, solo corteza, cruda",
+    "de": "Wassermelone, kernlos, nur Schale, roh",
+    "pt": "Melancia, sem sementes, apenas casca, crua"
+  },
+  "13145": {
+    "it": "Zucca cerosa (melone invernale cinese), cotta, bollita, sgocciolata, con sale",
+    "fr": "Courge cireuse (melon d'hiver chinois), cuite, bouillie, égouttée, avec sel",
+    "es": "Calabaza china (melón de invierno), cocida, hervida, escurrida, con sal",
+    "de": "Wachskürbis (chinesische Wintermelone), gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Abóbora-de-inverno chinesa, cozida, em água, escorrida, com sal"
+  },
+  "13146": {
+    "it": "Zucca cerosa (melone invernale cinese), cotta, bollita, sgocciolata, senza sale",
+    "fr": "Courge cireuse (melon d'hiver chinois), cuite, bouillie, égouttée, sans sel",
+    "es": "Calabaza china (melón de invierno), cocida, hervida, escurrida, sin sal",
+    "de": "Wachskürbis (chinesische Wintermelone), gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Abóbora-de-inverno chinesa, cozida, em água, escorrida, sem sal"
+  },
+  "13147": {
+    "it": "Zucca cerosa (melone invernale cinese), cruda",
+    "fr": "Courge cireuse (melon d'hiver chinois), crue",
+    "es": "Calabaza china (melón de invierno), cruda",
+    "de": "Wachskürbis (chinesische Wintermelone), roh",
+    "pt": "Abóbora-de-inverno chinesa, crua"
+  },
+  "13148": {
+    "it": "Welsh rarebit",
+    "fr": "Welsh rarebit",
+    "es": "Welsh rarebit",
+    "de": "Welsh Rarebit",
+    "pt": "Welsh rarebit"
+  },
+  "13149": {
+    "it": "WENDY'S, sandwich di pollo croccante",
+    "fr": "WENDY'S, sandwich au poulet croustillant",
+    "es": "WENDY'S, sándwich de pollo crujiente",
+    "de": "WENDY'S, knuspriges Hähnchensandwich",
+    "pt": "WENDY'S, sanduíche de frango crocante"
+  },
+  "13150": {
+    "it": "WENDY'S, bocconcini di pollo",
+    "fr": "WENDY'S, nuggets de poulet",
+    "es": "WENDY'S, nuggets de pollo",
+    "de": "WENDY'S, Chicken Nuggets",
+    "pt": "WENDY'S, nuggets de frango"
+  },
+  "13151": {
+    "it": "WENDY'S, CLASSIC DOUBLE, con formaggio",
+    "fr": "WENDY'S, CLASSIC DOUBLE, avec fromage",
+    "es": "WENDY'S, CLASSIC DOUBLE, con queso",
+    "de": "WENDY'S, CLASSIC DOUBLE, mit Käse",
+    "pt": "WENDY'S, CLASSIC DOUBLE, com queijo"
+  },
+  "13152": {
+    "it": "WENDY'S, CLASSIC SINGLE hamburger, senza formaggio",
+    "fr": "WENDY'S, CLASSIC SINGLE hamburger, sans fromage",
+    "es": "WENDY'S, CLASSIC SINGLE hamburguesa, sin queso",
+    "de": "WENDY'S, CLASSIC SINGLE Hamburger, ohne Käse",
+    "pt": "WENDY'S, CLASSIC SINGLE hambúrguer, sem queijo"
+  },
+  "13153": {
+    "it": "WENDY'S, CLASSIC SINGLE hamburger, con formaggio",
+    "fr": "WENDY'S, CLASSIC SINGLE hamburger, avec fromage",
+    "es": "WENDY'S, CLASSIC SINGLE hamburguesa, con queso",
+    "de": "WENDY'S, CLASSIC SINGLE Hamburger, mit Käse",
+    "pt": "WENDY'S, CLASSIC SINGLE hambúrguer, com queijo"
+  },
+  "13154": {
+    "it": "WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, singolo",
+    "fr": "WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, simple",
+    "es": "WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, sencillo",
+    "de": "WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, einfach",
+    "pt": "WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, simples"
+  },
+  "13155": {
+    "it": "WENDY'S, Double Stack, con formaggio",
+    "fr": "WENDY'S, Double Stack, avec fromage",
+    "es": "WENDY'S, Double Stack, con queso",
+    "de": "WENDY'S, Double Stack, mit Käse",
+    "pt": "WENDY'S, Double Stack, com queijo"
+  },
+  "13156": {
+    "it": "WENDY'S, patatine fritte",
+    "fr": "WENDY'S, frites",
+    "es": "WENDY'S, patatas fritas",
+    "de": "WENDY'S, Pommes frites",
+    "pt": "WENDY'S, batatas fritas"
+  },
+  "13157": {
+    "it": "WENDY'S, dessert al latte Frosty",
+    "fr": "WENDY'S, dessert lacté Frosty",
+    "es": "WENDY'S, postre lácteo Frosty",
+    "de": "WENDY'S, Milchdessert Frosty",
+    "pt": "WENDY'S, sobremesa láctea Frosty"
+  },
+  "13158": {
+    "it": "WENDY'S, sandwich con filetto di pollo in stile casalingo",
+    "fr": "WENDY'S, sandwich au filet de poulet à la maison",
+    "es": "WENDY'S, sándwich de filete de pollo al estilo casero",
+    "de": "WENDY'S, Hähnchenfilet-Sandwich nach Hausmacherart",
+    "pt": "WENDY'S, sanduíche de filé de frango estilo caseiro"
+  },
+  "13159": {
+    "it": "WENDY'S, hamburger Junior, con formaggio",
+    "fr": "WENDY'S, hamburger Junior, avec fromage",
+    "es": "WENDY'S, hamburguesa Junior, con queso",
+    "de": "WENDY'S, Junior-Hamburger, mit Käse",
+    "pt": "WENDY'S, hambúrguer Jr., com queijo"
+  },
+  "13160": {
+    "it": "WENDY'S, hamburger Junior, senza formaggio",
+    "fr": "WENDY'S, hamburger Junior, sans fromage",
+    "es": "WENDY'S, hamburguesa Junior, sin queso",
+    "de": "WENDY'S, Junior-Hamburger, ohne Käse",
+    "pt": "WENDY'S, hambúrguer Jr., sem queijo"
+  },
+  "13161": {
+    "it": "WENDY'S, sandwich Ultimate Chicken Grill",
+    "fr": "WENDY'S, sandwich Ultimate Chicken Grill",
+    "es": "WENDY'S, sándwich Ultimate Chicken Grill",
+    "de": "WENDY'S, Ultimate Chicken Grill Sandwich",
+    "pt": "WENDY'S, sanduíche Ultimate Chicken Grill"
+  },
+  "13162": {
+    "it": "Balena beluga, occhi (popolazioni native dell'Alaska)",
+    "fr": "Béluga, yeux (populations autochtones d'Alaska)",
+    "es": "Beluga, ojos (poblaciones nativas de Alaska)",
+    "de": "Beluga, Augen (Ureinwohner Alaskas)",
+    "pt": "Beluga, olhos (povos nativos do Alasca)"
+  },
+  "13163": {
+    "it": "Balena beluga, pinna, cruda (popolazioni native dell'Alaska)",
+    "fr": "Béluga, nageoire, crue (populations autochtones d'Alaska)",
+    "es": "Beluga, aleta, cruda (poblaciones nativas de Alaska)",
+    "de": "Beluga, Flosse, roh (Ureinwohner Alaskas)",
+    "pt": "Beluga, nadadeira, crua (povos nativos do Alasca)"
+  },
+  "13164": {
+    "it": "Balena beluga, fegato, crudo (popolazioni native dell'Alaska)",
+    "fr": "Béluga, foie, cru (populations autochtones d'Alaska)",
+    "es": "Beluga, hígado, crudo (poblaciones nativas de Alaska)",
+    "de": "Beluga, Leber, roh (Ureinwohner Alaskas)",
+    "pt": "Beluga, fígado, cru (povos nativos do Alasca)"
+  },
+  "13165": {
+    "it": "Balena beluga, carne, essiccata (popolazioni native dell'Alaska)",
+    "fr": "Béluga, viande, séchée (populations autochtones d'Alaska)",
+    "es": "Beluga, carne, seca (poblaciones nativas de Alaska)",
+    "de": "Beluga, Fleisch, getrocknet (Ureinwohner Alaskas)",
+    "pt": "Beluga, carne, seca (povos nativos do Alasca)"
+  },
+  "13166": {
+    "it": "Balena beluga, carne, cruda (popolazioni native dell'Alaska)",
+    "fr": "Béluga, viande, crue (populations autochtones d'Alaska)",
+    "es": "Beluga, carne, cruda (poblaciones nativas de Alaska)",
+    "de": "Beluga, Fleisch, roh (Ureinwohner Alaskas)",
+    "pt": "Beluga, carne, crua (povos nativos do Alasca)"
+  },
+  "13167": {
+    "it": "Balena della Groenlandia, pelle e grasso sottocutaneo (muktuk) (popolazioni native dell'Alaska)",
+    "fr": "Baleine boréale, peau et graisse sous-cutanée (muktuk) (populations autochtones d'Alaska)",
+    "es": "Ballena boreal, piel y grasa subcutánea (muktuk) (poblaciones nativas de Alaska)",
+    "de": "Grönlandwal, Haut und Unterhautfett (Muktuk) (Ureinwohner Alaskas)",
+    "pt": "Baleia-da-groenlândia, pele e gordura subcutânea (muktuk) (povos nativos do Alasca)"
+  },
+  "13168": {
+    "it": "Balena della Groenlandia, grasso sottocutaneo (blubber) (popolazioni native dell'Alaska)",
+    "fr": "Baleine boréale, graisse sous-cutanée (blubber) (populations autochtones d'Alaska)",
+    "es": "Ballena boreal, grasa subcutánea (blubber) (poblaciones nativas de Alaska)",
+    "de": "Grönlandwal, Unterhautfett (Blubber) (Ureinwohner Alaskas)",
+    "pt": "Baleia-da-groenlândia, gordura subcutânea (blubber) (povos nativos do Alasca)"
+  },
+  "13169": {
+    "it": "Crusca di frumento",
+    "fr": "Son de blé",
+    "es": "Salvado de trigo",
+    "de": "Weizenkleie",
+    "pt": "Farelo de trigo"
+  },
+  "13170": {
+    "it": "Crusca di frumento, grezza",
+    "fr": "Son de blé, brut",
+    "es": "Salvado de trigo, crudo",
+    "de": "Weizenkleie, roh",
+    "pt": "Farelo de trigo, bruto"
+  },
+  "13171": {
+    "it": "Pane di frumento come ingrediente nei sandwich",
+    "fr": "Pain de blé comme ingrédient dans les sandwichs",
+    "es": "Pan de trigo como ingrediente en sándwiches",
+    "de": "Weizenbrot als Zutat in Sandwiches",
+    "pt": "Pão de trigo como ingrediente em sanduíches"
+  },
+  "13172": {
+    "it": "Panino di frumento come ingrediente nei sandwich",
+    "fr": "Petit pain de blé comme ingrédient dans les sandwichs",
+    "es": "Panecillo de trigo como ingrediente en sándwiches",
+    "de": "Weizenbrötchen als Zutat in Sandwiches",
+    "pt": "Pão de trigo para sanduíche como ingrediente"
+  },
+  "13173": {
+    "it": "Cereali di frumento al cioccolato, cotti",
+    "fr": "Céréales de blé au chocolat, cuites",
+    "es": "Cereal de trigo con sabor a chocolate, cocido",
+    "de": "Weizenzerealien mit Schokoladengeschmack, gekocht",
+    "pt": "Cereal de trigo sabor chocolate, cozido"
+  },
+  "13174": {
+    "it": "Farina di frumento bianca (industriale), 10% di proteine, sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 10 % de protéines, blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 10 % de proteína, blanqueada, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 10 % Protein, gebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 10% de proteína, branqueada, enriquecida"
+  },
+  "13175": {
+    "it": "Farina di frumento bianca (industriale), 10% di proteine, sbiancata, non arricchita",
+    "fr": "Farine de blé blanche (industrielle), 10 % de protéines, blanchie, non enrichie",
+    "es": "Harina de trigo blanca (industrial), 10 % de proteína, blanqueada, sin enriquecer",
+    "de": "Weizenmehl, weiß (industriell), 10 % Protein, gebleicht, nicht angereichert",
+    "pt": "Farinha de trigo branca (industrial), 10% de proteína, branqueada, não enriquecida"
+  },
+  "13176": {
+    "it": "Farina di frumento bianca (industriale), 10% di proteine, non sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 10 % de protéines, non blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 10 % de proteína, sin blanquear, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 10 % Protein, ungebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 10% de proteína, não branqueada, enriquecida"
+  },
+  "13177": {
+    "it": "Farina di frumento bianca (industriale), 11,5% di proteine, sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 11,5 % de protéines, blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 11,5 % de proteína, blanqueada, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 11,5 % Protein, gebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 11,5% de proteína, branqueada, enriquecida"
+  },
+  "13178": {
+    "it": "Farina di frumento bianca (industriale), 11,5% di proteine, sbiancata, non arricchita",
+    "fr": "Farine de blé blanche (industrielle), 11,5 % de protéines, blanchie, non enrichie",
+    "es": "Harina de trigo blanca (industrial), 11,5 % de proteína, blanqueada, sin enriquecer",
+    "de": "Weizenmehl, weiß (industriell), 11,5 % Protein, gebleicht, nicht angereichert",
+    "pt": "Farinha de trigo branca (industrial), 11,5% de proteína, branqueada, não enriquecida"
+  },
+  "13179": {
+    "it": "Farina di frumento bianca (industriale), 11,5% di proteine, non sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 11,5 % de protéines, non blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 11,5 % de proteína, sin blanquear, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 11,5 % Protein, ungebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 11,5% de proteína, não branqueada, enriquecida"
+  },
+  "13180": {
+    "it": "Farina di frumento bianca (industriale), 13% di proteine, sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 13 % de protéines, blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 13 % de proteína, blanqueada, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 13 % Protein, gebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 13% de proteína, branqueada, enriquecida"
+  },
+  "13181": {
+    "it": "Farina di frumento bianca (industriale), 13% di proteine, sbiancata, non arricchita",
+    "fr": "Farine de blé blanche (industrielle), 13 % de protéines, blanchie, non enrichie",
+    "es": "Harina de trigo blanca (industrial), 13 % de proteína, blanqueada, sin enriquecer",
+    "de": "Weizenmehl, weiß (industriell), 13 % Protein, gebleicht, nicht angereichert",
+    "pt": "Farinha de trigo branca (industrial), 13% de proteína, branqueada, não enriquecida"
+  },
+  "13182": {
+    "it": "Farina di frumento bianca (industriale), 15% di proteine, sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 15 % de protéines, blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 15 % de proteína, blanqueada, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 15 % Protein, gebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 15% de proteína, branqueada, enriquecida"
+  },
+  "13183": {
+    "it": "Farina di frumento bianca (industriale), 15% di proteine, sbiancata, non arricchita",
+    "fr": "Farine de blé blanche (industrielle), 15 % de protéines, blanchie, non enrichie",
+    "es": "Harina de trigo blanca (industrial), 15 % de proteína, blanqueada, sin enriquecer",
+    "de": "Weizenmehl, weiß (industriell), 15 % Protein, gebleicht, nicht angereichert",
+    "pt": "Farinha de trigo branca (industrial), 15% de proteína, branqueada, não enriquecida"
+  },
+  "13184": {
+    "it": "Farina di frumento bianca (industriale), 9% di proteine, sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 9 % de protéines, blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 9 % de proteína, blanqueada, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 9 % Protein, gebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 9% de proteína, branqueada, enriquecida"
+  },
+  "13185": {
+    "it": "Farina di frumento bianca (industriale), 9% di proteine, sbiancata, non arricchita",
+    "fr": "Farine de blé blanche (industrielle), 9 % de protéines, blanchie, non enrichie",
+    "es": "Harina de trigo blanca (industrial), 9 % de proteína, blanqueada, sin enriquecer",
+    "de": "Weizenmehl, weiß (industriell), 9 % Protein, gebleicht, nicht angereichert",
+    "pt": "Farinha de trigo branca (industrial), 9% de proteína, branqueada, não enriquecida"
+  },
+  "13186": {
+    "it": "Farina di frumento bianca, per tutti gli usi, arricchita, sbiancata",
+    "fr": "Farine de blé blanche, tout usage, enrichie, blanchie",
+    "es": "Harina de trigo blanca, para todo uso, enriquecida, blanqueada",
+    "de": "Weizenmehl, weiß, Allzweckmehl, angereichert, gebleicht",
+    "pt": "Farinha de trigo branca, para todos os usos, enriquecida, branqueada"
+  },
+  "13187": {
+    "it": "Farina di frumento bianca, per tutti gli usi, arricchita, fortificata con calcio",
+    "fr": "Farine de blé blanche, tout usage, enrichie, enrichie en calcium",
+    "es": "Harina de trigo blanca, para todo uso, enriquecida, fortificada con calcio",
+    "de": "Weizenmehl, weiß, Allzweckmehl, angereichert, calciumangereichert",
+    "pt": "Farinha de trigo branca, para todos os usos, enriquecida, fortificada com cálcio"
+  },
+  "13188": {
+    "it": "Farina di frumento bianca, per tutti gli usi, arricchita, non sbiancata",
+    "fr": "Farine de blé blanche, tout usage, enrichie, non blanchie",
+    "es": "Harina de trigo blanca, para todo uso, enriquecida, sin blanquear",
+    "de": "Weizenmehl, weiß, Allzweckmehl, angereichert, ungebleicht",
+    "pt": "Farinha de trigo branca, para todos os usos, enriquecida, não branqueada"
+  },
+  "13189": {
+    "it": "Farina di frumento bianca, per tutti gli usi, autolievitante, arricchita",
+    "fr": "Farine de blé blanche, tout usage, à levure incorporée, enrichie",
+    "es": "Harina de trigo blanca, para todo uso, leudante, enriquecida",
+    "de": "Weizenmehl, weiß, Allzweckmehl, selbsttreibend, angereichert",
+    "pt": "Farinha de trigo branca, para todos os usos, com fermento, enriquecida"
+  },
+  "13190": {
+    "it": "Farina di frumento bianca, per tutti gli usi, non arricchita",
+    "fr": "Farine de blé blanche, tout usage, non enrichie",
+    "es": "Harina de trigo blanca, para todo uso, sin enriquecer",
+    "de": "Weizenmehl, weiß, Allzweckmehl, nicht angereichert",
+    "pt": "Farinha de trigo branca, para todos os usos, não enriquecida"
+  },
+  "13191": {
+    "it": "Farina di frumento bianca, per pane, arricchita",
+    "fr": "Farine de blé blanche, pour pain, enrichie",
+    "es": "Harina de trigo blanca, para pan, enriquecida",
+    "de": "Weizenmehl, weiß, Brotmehl, angereichert",
+    "pt": "Farinha de trigo branca, para pão, enriquecida"
+  },
+  "13192": {
+    "it": "Farina di frumento bianca, per torte, arricchita",
+    "fr": "Farine de blé blanche, pour gâteaux, enrichie",
+    "es": "Harina de trigo blanca, para pasteles, enriquecida",
+    "de": "Weizenmehl, weiß, Kuchenmehl, angereichert",
+    "pt": "Farinha de trigo branca, para bolos, enriquecida"
+  },
+  "13193": {
+    "it": "Farina di frumento bianca, per preparato per tortillas, arricchita",
+    "fr": "Farine de blé blanche, pour préparation à tortillas, enrichie",
+    "es": "Harina de trigo blanca, para mezcla de tortillas, enriquecida",
+    "de": "Weizenmehl, weiß, für Tortilla-Mischung, angereichert",
+    "pt": "Farinha de trigo branca, para mistura de tortilhas, enriquecida"
+  },
+  "13194": {
+    "it": "Farina di frumento integrale (include alimenti del programma di distribuzione alimentare USDA)",
+    "fr": "Farine de blé complète (comprend les aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Harina de trigo integral (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Weizenvollkornmehl (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Farinha de trigo integral (inclui alimentos do Programa de Distribuição de Alimentos do USDA)"
+  },
+  "13195": {
+    "it": "Farina di frumento integrale, grano tenero",
+    "fr": "Farine de blé complète, blé tendre",
+    "es": "Harina de trigo integral, trigo blando",
+    "de": "Weizenvollkornmehl, Weichweizen",
+    "pt": "Farinha de trigo integral, trigo mole"
+  },
+  "13196": {
+    "it": "Farina di frumento per pane, non arricchita",
+    "fr": "Farines de blé pour pain, non enrichies",
+    "es": "Harinas de trigo para pan, sin enriquecer",
+    "de": "Weizenmehl für Brot, nicht angereichert",
+    "pt": "Farinhas de trigo para pão, não enriquecidas"
+  },
+  "13197": {
+    "it": "Germe di frumento",
+    "fr": "Germe de blé",
+    "es": "Germen de trigo",
+    "de": "Weizenkeim",
+    "pt": "Gérmen de trigo"
+  },
+  "13198": {
+    "it": "Olio di germe di frumento",
+    "fr": "Huile de germe de blé",
+    "es": "Aceite de germen de trigo",
+    "de": "Weizenkeimöl",
+    "pt": "Óleo de gérmen de trigo"
+  },
+  "13199": {
+    "it": "Germe di frumento, grezzo",
+    "fr": "Germe de blé, brut",
+    "es": "Germen de trigo, crudo",
+    "de": "Weizenkeim, roh",
+    "pt": "Gérmen de trigo, bruto"
+  },
+  "13200": {
+    "it": "Frumento, duro",
+    "fr": "Blé dur",
+    "es": "Trigo duro",
+    "de": "Hartweizen",
+    "pt": "Trigo duro"
+  },
+  "13201": {
+    "it": "Frumento, duro, soffiato",
+    "fr": "Blé dur, soufflé",
+    "es": "Trigo duro, inflado",
+    "de": "Hartweizen, gepufft",
+    "pt": "Trigo duro, expandido"
+  },
+  "13202": {
+    "it": "Frumento, duro rosso primaverile",
+    "fr": "Blé dur rouge de printemps",
+    "es": "Trigo duro rojo de primavera",
+    "de": "Hartweizen, rot, Sommerweizen",
+    "pt": "Trigo duro vermelho de primavera"
+  },
+  "13203": {
+    "it": "Frumento, duro rosso invernale",
+    "fr": "Blé dur rouge d'hiver",
+    "es": "Trigo duro rojo de invierno",
+    "de": "Hartweizen, rot, Winterweizen",
+    "pt": "Trigo duro vermelho de inverno"
+  },
+  "13204": {
+    "it": "Frumento, duro bianco",
+    "fr": "Blé dur blanc",
+    "es": "Trigo duro blanco",
+    "de": "Hartweizen, weiß",
+    "pt": "Trigo duro branco"
+  },
+  "13205": {
+    "it": "Frumento, khorasan, cotto",
+    "fr": "Blé khorasan, cuit",
+    "es": "Trigo khorasan, cocido",
+    "de": "Khorasan-Weizen, gekocht",
+    "pt": "Trigo khorasan, cozido"
+  },
+  "13206": {
+    "it": "Frumento, khorasan, non cotto",
+    "fr": "Blé khorasan, non cuit",
+    "es": "Trigo khorasan, sin cocinar",
+    "de": "Khorasan-Weizen, ungekocht",
+    "pt": "Trigo khorasan, não cozido"
+  },
+  "13207": {
+    "it": "Frumento, tenero rosso invernale",
+    "fr": "Blé tendre rouge d'hiver",
+    "es": "Trigo blando rojo de invierno",
+    "de": "Weichweizen, rot, Winterweizen",
+    "pt": "Trigo mole vermelho de inverno"
+  },
+  "13208": {
+    "it": "Frumento, tenero bianco",
+    "fr": "Blé tendre blanc",
+    "es": "Trigo blando blanco",
+    "de": "Weichweizen, weiß",
+    "pt": "Trigo mole branco"
+  },
+  "13209": {
+    "it": "Frumento, germogliato",
+    "fr": "Blé germé",
+    "es": "Trigo germinado",
+    "de": "Weizen, gekeimt",
+    "pt": "Trigo germinado"
+  },
+  "13210": {
+    "it": "Siero di latte acido, secco",
+    "fr": "Petit-lait acide, séché",
+    "es": "Suero ácido, seco",
+    "de": "Sauermolke, getrocknet",
+    "pt": "Soro de leite ácido, seco"
+  },
+  "13211": {
+    "it": "Siero di latte acido, liquido",
+    "fr": "Petit-lait acide, liquide",
+    "es": "Suero ácido, líquido",
+    "de": "Sauermolke, flüssig",
+    "pt": "Soro de leite ácido, líquido"
+  },
+  "13212": {
+    "it": "Siero di latte dolce, essiccato",
+    "fr": "Petit-lait doux, séché",
+    "es": "Suero dulce, seco",
+    "de": "Süßmolke, getrocknet",
+    "pt": "Soro de leite doce, seco"
+  },
+  "13213": {
+    "it": "Siero di latte dolce, secco",
+    "fr": "Petit-lait doux, sec",
+    "es": "Suero dulce, seco",
+    "de": "Süßmolke, trocken",
+    "pt": "Soro de leite doce, seco"
+  },
+  "13214": {
+    "it": "Siero di latte dolce, liquido",
+    "fr": "Petit-lait doux, liquide",
+    "es": "Suero dulce, líquido",
+    "de": "Süßmolke, flüssig",
+    "pt": "Soro de leite doce, líquido"
+  },
+  "13215": {
+    "it": "Sostituto della panna montata, dietetico, preparato da miscela in polvere",
+    "fr": "Substitut de crème fouettée, diététique, préparé à partir d'un mélange en poudre",
+    "es": "Sustituto de crema batida, dietético, preparado a partir de mezcla en polvo",
+    "de": "Schlagsahneersatz, diätetisch, aus Pulvermischung zubereitet",
+    "pt": "Substituto de chantilly, dietético, preparado a partir de mistura em pó"
+  },
+  "13216": {
+    "it": "Copertura montata",
+    "fr": "Garniture fouettée",
+    "es": "Cobertura batida",
+    "de": "Schlagcreme",
+    "pt": "Cobertura batida"
+  },
+  "13217": {
+    "it": "Copertura montata, senza grassi",
+    "fr": "Garniture fouettée, sans matières grasses",
+    "es": "Cobertura batida, sin grasa",
+    "de": "Schlagcreme, fettfrei",
+    "pt": "Cobertura batida, sem gordura"
+  },
+  "13218": {
+    "it": "Copertura montata, surgelata, a basso contenuto di grassi",
+    "fr": "Garniture fouettée, surgelée, allégée en matières grasses",
+    "es": "Cobertura batida, congelada, baja en grasa",
+    "de": "Schlagcreme, tiefgekühlt, fettarm",
+    "pt": "Cobertura batida, congelada, com baixo teor de gordura"
+  },
+  "13219": {
+    "it": "Copertura montata, senza zucchero",
+    "fr": "Garniture fouettée, sans sucre",
+    "es": "Cobertura batida, sin azúcar",
+    "de": "Schlagcreme, zuckerfrei",
+    "pt": "Cobertura batida, sem açúcar"
+  },
+  "13220": {
+    "it": "Whisky",
+    "fr": "Whisky",
+    "es": "Whisky",
+    "de": "Whisky",
+    "pt": "Uísque"
+  },
+  "13221": {
+    "it": "Whisky e cola",
+    "fr": "Whisky et cola",
+    "es": "Whisky con cola",
+    "de": "Whisky mit Cola",
+    "pt": "Uísque com refrigerante de cola"
+  },
+  "13222": {
+    "it": "Whisky e cola dietetica",
+    "fr": "Whisky et cola light",
+    "es": "Whisky con cola dietética",
+    "de": "Whisky mit Diät-Cola",
+    "pt": "Uísque com refrigerante de cola diet"
+  },
+  "13223": {
+    "it": "Whisky e ginger ale",
+    "fr": "Whisky et ginger ale",
+    "es": "Whisky con ginger ale",
+    "de": "Whisky mit Ginger Ale",
+    "pt": "Uísque com ginger ale"
+  },
+  "13224": {
+    "it": "Whisky e soda",
+    "fr": "Whisky et eau gazeuse",
+    "es": "Whisky con soda",
+    "de": "Whisky mit Sodawasser",
+    "pt": "Uísque com água com gás"
+  },
+  "13225": {
+    "it": "Whisky e acqua",
+    "fr": "Whisky et eau",
+    "es": "Whisky con agua",
+    "de": "Whisky mit Wasser",
+    "pt": "Uísque com água"
+  },
+  "13226": {
+    "it": "Whisky sour",
+    "fr": "Whisky sour",
+    "es": "Whisky sour",
+    "de": "Whisky Sour",
+    "pt": "Whisky sour"
+  },
+  "13227": {
+    "it": "Preparato per whisky sour, in bottiglia, con potassio e sodio aggiunti",
+    "fr": "Préparation pour whisky sour, en bouteille, avec ajout de potassium et de sodium",
+    "es": "Mezcla para whisky sour, embotellada, con potasio y sodio añadidos",
+    "de": "Whisky-Sour-Mischung, in Flaschen, mit zugesetztem Kalium und Natrium",
+    "pt": "Mistura para whisky sour, engarrafada, com adição de potássio e sódio"
+  },
+  "13228": {
+    "it": "Fagioli bianchi, da prodotto in scatola, con grassi aggiunti",
+    "fr": "Haricots blancs, à partir de conserve, avec matières grasses ajoutées",
+    "es": "Frijoles blancos, de conserva, con grasa añadida",
+    "de": "Weiße Bohnen, aus der Dose, mit zugesetztem Fett",
+    "pt": "Feijão branco, de enlatado, com gordura adicionada"
+  },
+  "13229": {
+    "it": "Fagioli bianchi, da prodotto in scatola, senza grassi aggiunti",
+    "fr": "Haricots blancs, à partir de conserve, sans matières grasses ajoutées",
+    "es": "Frijoles blancos, de conserva, sin grasa añadida",
+    "de": "Weiße Bohnen, aus der Dose, ohne zugesetztes Fett",
+    "pt": "Feijão branco, de enlatado, sem gordura adicionada"
+  },
+  "13230": {
+    "it": "Fagioli bianchi, da prodotto in scatola, a ridotto contenuto di sodio",
+    "fr": "Haricots blancs, à partir de conserve, à teneur réduite en sodium",
+    "es": "Frijoles blancos, de conserva, con sodio reducido",
+    "de": "Weiße Bohnen, aus der Dose, natriumreduziert",
+    "pt": "Feijão branco, de enlatado, com teor reduzido de sódio"
+  },
+  "13231": {
+    "it": "Fagioli bianchi, da secchi, con grassi aggiunti",
+    "fr": "Haricots blancs, à partir de haricots secs, avec matières grasses ajoutées",
+    "es": "Frijoles blancos, de secos, con grasa añadida",
+    "de": "Weiße Bohnen, aus getrockneten Bohnen, mit zugesetztem Fett",
+    "pt": "Feijão branco, de secos, com gordura adicionada"
+  },
+  "13232": {
+    "it": "Fagioli bianchi, da secchi, senza grassi aggiunti",
+    "fr": "Haricots blancs, à partir de haricots secs, sans matières grasses ajoutées",
+    "es": "Frijoles blancos, de secos, sin grasa añadida",
+    "de": "Weiße Bohnen, aus getrockneten Bohnen, ohne zugesetztes Fett",
+    "pt": "Feijão branco, de secos, sem gordura adicionada"
+  },
+  "13233": {
+    "it": "Fagioli bianchi, non ulteriormente specificato",
+    "fr": "Haricots blancs, non précisés",
+    "es": "Frijoles blancos, no especificados",
+    "de": "Weiße Bohnen, nicht näher bezeichnet",
+    "pt": "Feijão branco, não especificado"
+  },
+  "13234": {
+    "it": "Cioccolato bianco, confetto",
+    "fr": "Confiserie au chocolat blanc",
+    "es": "Dulce de chocolate blanco",
+    "de": "Weiße Schokolade, Süßware",
+    "pt": "Doce de chocolate branco"
+  },
+  "13235": {
+    "it": "Pizza bianca, al formaggio, bordo alto",
+    "fr": "Pizza blanche, au fromage, pâte épaisse",
+    "es": "Pizza blanca, de queso, masa gruesa",
+    "de": "Weiße Pizza, mit Käse, dicker Boden",
+    "pt": "Pizza branca, de queijo, massa grossa"
+  },
+  "13236": {
+    "it": "Pizza bianca, al formaggio, bordo sottile",
+    "fr": "Pizza blanche, au fromage, pâte fine",
+    "es": "Pizza blanca, de queso, masa fina",
+    "de": "Weiße Pizza, mit Käse, dünner Boden",
+    "pt": "Pizza branca, de queijo, massa fina"
+  },
+  "13237": {
+    "it": "Pizza bianca, al formaggio, con carne e verdure, bordo alto",
+    "fr": "Pizza blanche, au fromage, avec viande et légumes, pâte épaisse",
+    "es": "Pizza blanca, de queso, con carne y verduras, masa gruesa",
+    "de": "Weiße Pizza, mit Käse, Fleisch und Gemüse, dicker Boden",
+    "pt": "Pizza branca, de queijo, com carne e vegetais, massa grossa"
+  },
+  "13238": {
+    "it": "Pizza bianca, al formaggio, con carne e verdure, bordo sottile",
+    "fr": "Pizza blanche, au fromage, avec viande et légumes, pâte fine",
+    "es": "Pizza blanca, de queso, con carne y verduras, masa fina",
+    "de": "Weiße Pizza, mit Käse, Fleisch und Gemüse, dünner Boden",
+    "pt": "Pizza branca, de queijo, com carne e vegetais, massa fina"
+  },
+  "13239": {
+    "it": "Pizza bianca, al formaggio, con carne, bordo alto",
+    "fr": "Pizza blanche, au fromage, avec viande, pâte épaisse",
+    "es": "Pizza blanca, de queso, con carne, masa gruesa",
+    "de": "Weiße Pizza, mit Käse und Fleisch, dicker Boden",
+    "pt": "Pizza branca, de queijo, com carne, massa grossa"
+  },
+  "13240": {
+    "it": "Pizza bianca, al formaggio, con carne, bordo sottile",
+    "fr": "Pizza blanche, au fromage, avec viande, pâte fine",
+    "es": "Pizza blanca, de queso, con carne, masa fina",
+    "de": "Weiße Pizza, mit Käse und Fleisch, dünner Boden",
+    "pt": "Pizza branca, de queijo, com carne, massa fina"
+  },
+  "13241": {
+    "it": "Pizza bianca, al formaggio, con verdure, bordo alto",
+    "fr": "Pizza blanche, au fromage, avec légumes, pâte épaisse",
+    "es": "Pizza blanca, de queso, con verduras, masa gruesa",
+    "de": "Weiße Pizza, mit Käse und Gemüse, dicker Boden",
+    "pt": "Pizza branca, de queijo, com vegetais, massa grossa"
+  },
+  "13242": {
+    "it": "Pizza bianca, al formaggio, con verdure, bordo sottile",
+    "fr": "Pizza blanche, au fromage, avec légumes, pâte fine",
+    "es": "Pizza blanca, de queso, con verduras, masa fina",
+    "de": "Weiße Pizza, mit Käse und Gemüse, dünner Boden",
+    "pt": "Pizza branca, de queijo, com vegetais, massa fina"
+  },
+  "13243": {
+    "it": "Farina di riso bianco, precotta per gelatinizzazione",
+    "fr": "Farine de riz blanc, prégélatinisée",
+    "es": "Harina de arroz blanco, pregelatinizada",
+    "de": "Weißreismehl, vorgelatiniert",
+    "pt": "Farinha de arroz branco, pré-gelatinizada"
+  },
+  "13244": {
+    "it": "White Russian",
+    "fr": "White Russian",
+    "es": "White Russian",
+    "de": "White Russian",
+    "pt": "White Russian"
+  },
+  "13245": {
+    "it": "Salsa bianca o gravy",
+    "fr": "Sauce blanche ou gravy",
+    "es": "Salsa blanca o gravy",
+    "de": "Weiße Sauce oder Bratensauce",
+    "pt": "Molho branco ou gravy"
+  },
+  "13246": {
+    "it": "Cereali integrali di frumento, cotti",
+    "fr": "Céréales de blé complet, cuites",
+    "es": "Cereal integral de trigo, cocido",
+    "de": "Vollkornweizenzerealien, gekocht",
+    "pt": "Cereal de trigo integral, cozido"
+  },
+  "13247": {
+    "it": "Whopper (Burger King)",
+    "fr": "Whopper (Burger King)",
+    "es": "Whopper (Burger King)",
+    "de": "Whopper (Burger King)",
+    "pt": "Whopper (Burger King)"
+  },
+  "13248": {
+    "it": "Whopper Jr (Burger King)",
+    "fr": "Whopper Jr (Burger King)",
+    "es": "Whopper Jr (Burger King)",
+    "de": "Whopper Jr (Burger King)",
+    "pt": "Whopper Jr (Burger King)"
+  },
+  "13249": {
+    "it": "Whopper Jr con formaggio (Burger King)",
+    "fr": "Whopper Jr avec fromage (Burger King)",
+    "es": "Whopper Jr con queso (Burger King)",
+    "de": "Whopper Jr mit Käse (Burger King)",
+    "pt": "Whopper Jr com queijo (Burger King)"
+  },
+  "13250": {
+    "it": "Whopper con formaggio (Burger King)",
+    "fr": "Whopper avec fromage (Burger King)",
+    "es": "Whopper con queso (Burger King)",
+    "de": "Whopper mit Käse (Burger King)",
+    "pt": "Whopper com queijo (Burger King)"
+  },
+  "13251": {
+    "it": "Cinghiale",
+    "fr": "Sanglier",
+    "es": "Jabalí",
+    "de": "Wildschwein",
+    "pt": "Javali"
+  },
+  "13252": {
+    "it": "Riso selvatico, cotto",
+    "fr": "Riz sauvage, cuit",
+    "es": "Arroz salvaje, cocido",
+    "de": "Wildreis, gekocht",
+    "pt": "Arroz selvagem, cozido"
+  },
+  "13253": {
+    "it": "Riso selvatico, secco, crudo",
+    "fr": "Riz sauvage, sec, cru",
+    "es": "Arroz salvaje, seco, crudo",
+    "de": "Wildreis, trocken, roh",
+    "pt": "Arroz selvagem, seco, cru"
+  },
+  "13254": {
+    "it": "Riso selvatico, crudo",
+    "fr": "Riz sauvage, cru",
+    "es": "Arroz salvaje, crudo",
+    "de": "Wildreis, roh",
+    "pt": "Arroz selvagem, cru"
+  },
+  "13255": {
+    "it": "Salice, foglie sott'olio (popolazioni native dell'Alaska)",
+    "fr": "Saule, feuilles dans l'huile (populations autochtones d'Alaska)",
+    "es": "Sauce, hojas en aceite (poblaciones nativas de Alaska)",
+    "de": "Weide, Blätter in Öl (Ureinwohner Alaskas)",
+    "pt": "Salgueiro, folhas em óleo (povos nativos do Alasca)"
+  },
+  "13256": {
+    "it": "Salice, foglie giovani, tritate (popolazioni native dell'Alaska)",
+    "fr": "Saule, jeunes feuilles, hachées (populations autochtones d'Alaska)",
+    "es": "Sauce, hojas jóvenes, picadas (poblaciones nativas de Alaska)",
+    "de": "Weide, junge Blätter, gehackt (Ureinwohner Alaskas)",
+    "pt": "Salgueiro, folhas jovens, picadas (povos nativos do Alasca)"
+  },
+  "13257": {
+    "it": "Bevanda al vino",
+    "fr": "Boisson à base de vin",
+    "es": "Bebida de vino",
+    "de": "Weinmischgetränk",
+    "pt": "Bebida à base de vinho"
+  },
+  "13258": {
+    "it": "Spritz al vino",
+    "fr": "Spritzer au vin",
+    "es": "Vino con soda",
+    "de": "Weinschorle",
+    "pt": "Spritzer de vinho"
+  },
+  "13259": {
+    "it": "Vino, da dessert, dolce",
+    "fr": "Vin, de dessert, doux",
+    "es": "Vino, de postre, dulce",
+    "de": "Wein, Dessertwein, süß",
+    "pt": "Vinho, de sobremesa, doce"
+  },
+  "13260": {
+    "it": "Vino, leggero",
+    "fr": "Vin, léger",
+    "es": "Vino, ligero",
+    "de": "Wein, leicht",
+    "pt": "Vinho, leve"
+  },
+  "13261": {
+    "it": "Vino, analcolico",
+    "fr": "Vin, sans alcool",
+    "es": "Vino, sin alcohol",
+    "de": "Wein, alkoholfrei",
+    "pt": "Vinho, sem álcool"
+  },
+  "13262": {
+    "it": "Vino, rosso",
+    "fr": "Vin, rouge",
+    "es": "Vino, tinto",
+    "de": "Wein, rot",
+    "pt": "Vinho, tinto"
+  },
+  "13263": {
+    "it": "Vino, di riso",
+    "fr": "Vin, de riz",
+    "es": "Vino, de arroz",
+    "de": "Reiswein",
+    "pt": "Vinho de arroz"
+  },
+  "13264": {
+    "it": "Vino, rosato",
+    "fr": "Vin, rosé",
+    "es": "Vino, rosado",
+    "de": "Wein, Rosé",
+    "pt": "Vinho rosé"
+  },
+  "13265": {
+    "it": "Vino, spumante",
+    "fr": "Vin, mousseux",
+    "es": "Vino, espumoso",
+    "de": "Schaumwein",
+    "pt": "Vinho espumante"
+  },
+  "13266": {
+    "it": "Vino, bianco",
+    "fr": "Vin, blanc",
+    "es": "Vino, blanco",
+    "de": "Wein, weiß",
+    "pt": "Vinho, branco"
+  },
+  "13267": {
+    "it": "Fagiolo alato, foglie, crude",
+    "fr": "Haricot ailé, feuilles, crues",
+    "es": "Frijol alado, hojas, crudas",
+    "de": "Flügelbohne, Blätter, roh",
+    "pt": "Feijão-alado, folhas, cruas"
+  },
+  "13268": {
+    "it": "Fagiolo alato, tubero, crudo",
+    "fr": "Haricot ailé, tubercule, cru",
+    "es": "Frijol alado, tubérculo, crudo",
+    "de": "Flügelbohne, Knolle, roh",
+    "pt": "Feijão-alado, tubérculo, cru"
+  },
+  "13269": {
+    "it": "Fagiolo alato, semi immaturi, cotti, bolliti, sgocciolati, con sale",
+    "fr": "Haricot ailé, graines immatures, cuites, bouillies, égouttées, avec sel",
+    "es": "Frijol alado, semillas inmaduras, cocidas, hervidas, escurridas, con sal",
+    "de": "Flügelbohne, unreife Samen, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Feijão-alado, sementes imaturas, cozidas, em água, escorridas, com sal"
+  },
+  "13270": {
+    "it": "Fagioli alati, semi immaturi, cotti, bolliti, sgocciolati, senza sale",
+    "fr": "Haricots ailés, graines immatures, cuits, bouillis, égouttés, sans sel",
+    "es": "Frijoles alados, semillas inmaduras, cocidos, hervidos, escurridos, sin sal",
+    "de": "Flügelbohnen, unreife Samen, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Feijões-alados, sementes imaturas, cozidos, em água, escorridos, sem sal"
+  },
+  "13271": {
+    "it": "Fagioli alati, semi immaturi, crudi",
+    "fr": "Haricots ailés, graines immatures, crus",
+    "es": "Frijoles alados, semillas inmaduras, crudos",
+    "de": "Flügelbohnen, unreife Samen, roh",
+    "pt": "Feijões-alados, sementes imaturas, crus"
+  },
+  "13272": {
+    "it": "Fagioli alati, semi maturi, cotti, bolliti, con sale",
+    "fr": "Haricots ailés, graines mûres, cuits, bouillis, avec sel",
+    "es": "Frijoles alados, semillas maduras, cocidos, hervidos, con sal",
+    "de": "Flügelbohnen, reife Samen, gekocht, abgekocht, mit Salz",
+    "pt": "Feijões-alados, sementes maduras, cozidos, em água, com sal"
+  },
+  "13273": {
+    "it": "Fagioli alati, semi maturi, cotti, bolliti, senza sale",
+    "fr": "Haricots ailés, graines mûres, cuits, bouillis, sans sel",
+    "es": "Frijoles alados, semillas maduras, cocidos, hervidos, sin sal",
+    "de": "Flügelbohnen, reife Samen, gekocht, abgekocht, ohne Salz",
+    "pt": "Feijões-alados, sementes maduras, cozidos, em água, sem sal"
+  },
+  "13274": {
+    "it": "Fagioli alati, semi maturi, crudi",
+    "fr": "Haricots ailés, graines mûres, crus",
+    "es": "Frijoles alados, semillas maduras, crudos",
+    "de": "Flügelbohnen, reife Samen, roh",
+    "pt": "Feijões-alados, sementes maduras, crus"
+  },
+  "13275": {
+    "it": "Melone invernale, cotto",
+    "fr": "Melon d'hiver, cuit",
+    "es": "Melón de invierno, cocido",
+    "de": "Wintermelone, gekocht",
+    "pt": "Melão-de-inverno, cozido"
+  },
+  "13276": {
+    "it": "Zucca invernale, cotta, con grassi aggiunti",
+    "fr": "Courge d'hiver, cuite, avec matières grasses ajoutées",
+    "es": "Calabaza de invierno, cocida, con grasa añadida",
+    "de": "Winterkürbis, gekocht, mit zugesetztem Fett",
+    "pt": "Abóbora de inverno, cozida, com gordura adicionada"
+  },
+  "13277": {
+    "it": "Zucca invernale, cotta, senza grassi aggiunti",
+    "fr": "Courge d'hiver, cuite, sans matières grasses ajoutées",
+    "es": "Calabaza de invierno, cocida, sin grasa añadida",
+    "de": "Winterkürbis, gekocht, ohne zugesetztes Fett",
+    "pt": "Abóbora de inverno, cozida, sem gordura adicionada"
+  },
+  "13278": {
+    "it": "Zucca invernale, cruda",
+    "fr": "Courge d'hiver, crue",
+    "es": "Calabaza de invierno, cruda",
+    "de": "Winterkürbis, roh",
+    "pt": "Abóbora de inverno, crua"
+  },
+  "13279": {
+    "it": "Frumento invernale, duro rosso, soffiato, biologico",
+    "fr": "Blé d'hiver, dur rouge, soufflé, biologique",
+    "es": "Trigo de invierno, duro rojo, inflado, orgánico",
+    "de": "Winterweizen, rot, Hartweizen, gepufft, biologisch",
+    "pt": "Trigo de inverno, duro vermelho, expandido, orgânico"
+  },
+  "13280": {
+    "it": "Wocas, semi essiccati, Oregon, ninfea gialla (Klamath)",
+    "fr": "Wocas, graines séchées, Oregon, nénuphar jaune (Klamath)",
+    "es": "Wocas, semillas secas, Oregón, nenúfar amarillo (Klamath)",
+    "de": "Wocas, getrocknete Samen, Oregon, Gelbe Teichrose (Klamath)",
+    "pt": "Wocas, sementes secas, Oregon, lírio-d'água amarelo (Klamath)"
+  },
+  "13281": {
+    "it": "Wocas, tubero, cotto, Oregon, ninfea gialla (Klamath)",
+    "fr": "Wocas, tubercule, cuit, Oregon, nénuphar jaune (Klamath)",
+    "es": "Wocas, tubérculo, cocido, Oregón, nenúfar amarillo (Klamath)",
+    "de": "Wocas, Knolle, gekocht, Oregon, Gelbe Teichrose (Klamath)",
+    "pt": "Wocas, tubérculo, cozido, Oregon, lírio-d'água amarelo (Klamath)"
+  },
+  "13282": {
+    "it": "Sfoglie per wonton (incluse sfoglie per involtini primavera)",
+    "fr": "Feuilles de wonton (y compris les feuilles pour rouleaux impériaux)",
+    "es": "Obleas para wonton (incluye obleas para rollitos de primavera)",
+    "de": "Wonton-Teigblätter (einschließlich Teigblätter für Frühlingsrollen)",
+    "pt": "Massa para wonton (inclui massa para rolinhos primavera)"
+  },
+  "13283": {
+    "it": "Wonton, raviolo o pot sticker, fritto",
+    "fr": "Wonton, ravioli ou pot sticker, frit",
+    "es": "Wonton, empanadilla o pot sticker, frito",
+    "de": "Wonton, Teigtasche oder Potsticker, frittiert",
+    "pt": "Wonton, pastelzinho ou pot sticker, frito"
+  },
+  "13284": {
+    "it": "Wonton, raviolo o pot sticker, fritto, senza carne",
+    "fr": "Wonton, ravioli ou pot sticker, frit, sans viande",
+    "es": "Wonton, empanadilla o pot sticker, frito, sin carne",
+    "de": "Wonton, Teigtasche oder Potsticker, frittiert, ohne Fleisch",
+    "pt": "Wonton, pastelzinho ou pot sticker, frito, sem carne"
+  },
+  "13285": {
+    "it": "Wonton, raviolo o pot sticker, al vapore",
+    "fr": "Wonton, ravioli ou pot sticker, cuit à la vapeur",
+    "es": "Wonton, empanadilla o pot sticker, al vapor",
+    "de": "Wonton, Teigtasche oder Potsticker, gedämpft",
+    "pt": "Wonton, pastelzinho ou pot sticker, cozido no vapor"
+  },
+  "13286": {
+    "it": "Salsa Worcestershire",
+    "fr": "Sauce Worcestershire",
+    "es": "Salsa Worcestershire",
+    "de": "Worcestershiresauce",
+    "pt": "Molho Worcestershire"
+  },
+  "13287": {
+    "it": "Yachtwurst, con pistacchi, cotto",
+    "fr": "Yachtwurst, avec pistaches, cuit",
+    "es": "Yachtwurst, con pistachos, cocida",
+    "de": "Yachtwurst, mit Pistazien, gekocht",
+    "pt": "Yachtwurst, com pistaches, cozida"
+  },
+  "13288": {
+    "it": "Igname, cotto, bollito, sgocciolato o al forno, con sale",
+    "fr": "Igname, cuit, bouilli, égoutté ou cuit au four, avec sel",
+    "es": "Ñame, cocido, hervido, escurrido o al horno, con sal",
+    "de": "Yamswurzel, gekocht, abgekocht, abgetropft oder gebacken, mit Salz",
+    "pt": "Inhame, cozido, em água, escorrido ou assado no forno, com sal"
+  },
+  "13289": {
+    "it": "Igname, cotto, bollito, sgocciolato o al forno, senza sale",
+    "fr": "Igname, cuit, bouilli, égoutté ou cuit au four, sans sel",
+    "es": "Ñame, cocido, hervido, escurrido o al horno, sin sal",
+    "de": "Yamswurzel, gekocht, abgekocht, abgetropft oder gebacken, ohne Salz",
+    "pt": "Inhame, cozido, em água, escorrido ou assado no forno, sem sal"
+  },
+  "13290": {
+    "it": "Igname, crudo",
+    "fr": "Igname, cru",
+    "es": "Ñame, crudo",
+    "de": "Yamswurzel, roh",
+    "pt": "Inhame, cru"
+  },
+  "13291": {
+    "it": "Jicama (patata messicana), cotta, bollita, sgocciolata, con sale",
+    "fr": "Jicama (pois-manioc), cuite, bouillie, égouttée, avec sel",
+    "es": "Jícama, cocida, hervida, escurrida, con sal",
+    "de": "Yambohne (Jicama), gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Jicama, cozida, em água, escorrida, com sal"
+  },
+  "13292": {
+    "it": "Jicama (patata messicana), cotta, bollita, sgocciolata, senza sale",
+    "fr": "Jicama (pois-manioc), cuite, bouillie, égouttée, sans sel",
+    "es": "Jícama, cocida, hervida, escurrida, sin sal",
+    "de": "Yambohne (Jicama), gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Jicama, cozida, em água, escorrida, sem sal"
+  },
+  "13293": {
+    "it": "Jicama (patata messicana), cruda",
+    "fr": "Jicama (pois-manioc), crue",
+    "es": "Jícama, cruda",
+    "de": "Yambohne (Jicama), roh",
+    "pt": "Jicama, crua"
+  },
+  "13294": {
+    "it": "Fagiolo dall'occhio lungo, cotto, bollito, sgocciolato, con sale",
+    "fr": "Haricot kilomètre, cuit, bouilli, égoutté, avec sel",
+    "es": "Judía larga, cocida, hervida, escurrida, con sal",
+    "de": "Meterbohne, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Feijão-de-metro, cozido, em água, escorrido, com sal"
+  },
+  "13295": {
+    "it": "Fagiolo dall'occhio lungo, cotto, bollito, sgocciolato, senza sale",
+    "fr": "Haricot kilomètre, cuit, bouilli, égoutté, sans sel",
+    "es": "Judía larga, cocida, hervida, escurrida, sin sal",
+    "de": "Meterbohne, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Feijão-de-metro, cozido, em água, escorrido, sem sal"
+  },
+  "13296": {
+    "it": "Fagiolo dall'occhio lungo, crudo",
+    "fr": "Haricot kilomètre, cru",
+    "es": "Judía larga, cruda",
+    "de": "Meterbohne, roh",
+    "pt": "Feijão-de-metro, cru"
+  },
+  "13297": {
+    "it": "Fagioli dall'occhio lungo, semi maturi, cotti, bolliti, con sale",
+    "fr": "Haricots kilomètre, graines mûres, cuits, bouillis, avec sel",
+    "es": "Judías largas, semillas maduras, cocidas, hervidas, con sal",
+    "de": "Meterbohnen, reife Samen, gekocht, abgekocht, mit Salz",
+    "pt": "Feijões-de-metro, sementes maduras, cozidos, em água, com sal"
+  },
+  "13298": {
+    "it": "Fagioli dall'occhio lungo, semi maturi, cotti, bolliti, senza sale",
+    "fr": "Haricots kilomètre, graines mûres, cuits, bouillis, sans sel",
+    "es": "Judías largas, semillas maduras, cocidas, hervidas, sin sal",
+    "de": "Meterbohnen, reife Samen, gekocht, abgekocht, ohne Salz",
+    "pt": "Feijões-de-metro, sementes maduras, cozidos, em água, sem sal"
+  },
+  "13299": {
+    "it": "Fagioli dall'occhio lungo, semi maturi, crudi",
+    "fr": "Haricots kilomètre, graines mûres, crus",
+    "es": "Judías largas, semillas maduras, crudas",
+    "de": "Meterbohnen, reife Samen, roh",
+    "pt": "Feijões-de-metro, sementes maduras, crus"
+  },
+  "13300": {
+    "it": "Yat Ga Mein con carne, pesce o pollame",
+    "fr": "Yat Ga Mein avec viande, poisson ou volaille",
+    "es": "Yat Ga Mein con carne, pescado o aves",
+    "de": "Yat Ga Mein mit Fleisch, Fisch oder Geflügel",
+    "pt": "Yat Ga Mein com carne, peixe ou aves"
+  },
+  "13301": {
+    "it": "Yautia (tannia), cruda",
+    "fr": "Yautia (tannia), crue",
+    "es": "Yautía (tannia), cruda",
+    "de": "Yautia (Tannia), roh",
+    "pt": "Yautia (tannia), crua"
+  },
+  "13302": {
+    "it": "Lievito",
+    "fr": "Levure",
+    "es": "Levadura",
+    "de": "Hefe",
+    "pt": "Fermento"
+  },
+  "13303": {
+    "it": "Crema spalmabile all'estratto di lievito",
+    "fr": "Pâte à tartiner à l'extrait de levure",
+    "es": "Pasta para untar de extracto de levadura",
+    "de": "Hefeextrakt-Brotaufstrich",
+    "pt": "Pasta de extrato de levedura para passar no pão"
+  },
+  "13304": {
+    "it": "Riso giallo condito, miscela secca in bustina, non preparata",
+    "fr": "Riz jaune assaisonné, mélange sec en sachet, non préparé",
+    "es": "Arroz amarillo sazonado, mezcla seca en sobre, sin preparar",
+    "de": "Gelber Reis mit Würzung, Trockenmischung im Beutel, unzubereitet",
+    "pt": "Arroz amarelo temperado, mistura seca em pacote, não preparado"
+  },
+  "13305": {
+    "it": "Riso giallo, cotto, con grassi aggiunti",
+    "fr": "Riz jaune, cuit, avec matières grasses ajoutées",
+    "es": "Arroz amarillo, cocido, con grasa añadida",
+    "de": "Gelber Reis, gekocht, mit zugesetztem Fett",
+    "pt": "Arroz amarelo, cozido, com gordura adicionada"
+  },
+  "13306": {
+    "it": "Riso giallo, cotto, senza grassi aggiunti",
+    "fr": "Riz jaune, cuit, sans matières grasses ajoutées",
+    "es": "Arroz amarillo, cocido, sin grasa añadida",
+    "de": "Gelber Reis, gekocht, ohne zugesetztes Fett",
+    "pt": "Arroz amarelo, cozido, sem gordura adicionada"
+  },
+  "13307": {
+    "it": "Riso giallo, cotto, contenuto di grassi non specificato",
+    "fr": "Riz jaune, cuit, matières grasses non précisées",
+    "es": "Arroz amarillo, cocido, grasa no especificada",
+    "de": "Gelber Reis, gekocht, Fettgehalt nicht angegeben",
+    "pt": "Arroz amarelo, cozido, teor de gordura não especificado"
+  },
+  "13308": {
+    "it": "Fagiolini gialli, cotti",
+    "fr": "Haricots jaunes, cuits",
+    "es": "Judías amarillas, cocidas",
+    "de": "Gelbe Bohnen, gekocht",
+    "pt": "Vagens amarelas, cozidas"
+  },
+  "13309": {
+    "it": "Parfait allo yogurt, magro, con frutta e granola",
+    "fr": "Parfait au yaourt, allégé, avec fruits et granola",
+    "es": "Parfait de yogur, bajo en grasa, con fruta y granola",
+    "de": "Joghurtparfait, fettarm, mit Früchten und Granola",
+    "pt": "Parfait de iogurte, com baixo teor de gordura, com frutas e granola"
+  },
+  "13310": {
+    "it": "Parfait allo yogurt, con frutta",
+    "fr": "Parfait au yaourt, avec fruits",
+    "es": "Parfait de yogur, con fruta",
+    "de": "Joghurtparfait, mit Früchten",
+    "pt": "Parfait de iogurte, com frutas"
+  },
+  "13311": {
+    "it": "Yogurt in tubetto",
+    "fr": "Yaourt en tube",
+    "es": "Yogur en tubo",
+    "de": "Joghurt im Quetschbeutel",
+    "pt": "Iogurte em tubo"
+  },
+  "13312": {
+    "it": "Yogurt, a base di latte di mandorla",
+    "fr": "Yaourt, à base de lait d'amande",
+    "es": "Yogur, a base de leche de almendra",
+    "de": "Joghurt, auf Mandelmilchbasis",
+    "pt": "Iogurte, à base de leite de amêndoas"
+  },
+  "13313": {
+    "it": "Yogurt, al cioccolato, latte senza grassi",
+    "fr": "Yaourt, au chocolat, lait sans matières grasses",
+    "es": "Yogur, de chocolate, leche sin grasa",
+    "de": "Joghurt, Schokolade, fettfreie Milch",
+    "pt": "Iogurte, de chocolate, leite sem gordura"
+  },
+  "13314": {
+    "it": "Yogurt, al cioccolato, latte senza grassi, fortificato con vitamina D",
+    "fr": "Yaourt, au chocolat, lait sans matières grasses, enrichi en vitamine D",
+    "es": "Yogur, de chocolate, leche sin grasa, fortificado con vitamina D",
+    "de": "Joghurt, Schokolade, fettfreie Milch, mit Vitamin D angereichert",
+    "pt": "Iogurte, de chocolate, leite sem gordura, fortificado com vitamina D"
+  },
+  "13315": {
+    "it": "Yogurt, a base di latte di cocco",
+    "fr": "Yaourt, à base de lait de coco",
+    "es": "Yogur, a base de leche de coco",
+    "de": "Joghurt, auf Kokosmilchbasis",
+    "pt": "Iogurte, à base de leite de coco"
+  },
+  "13316": {
+    "it": "Yogurt gelato, gusti diversi dal cioccolato, latte senza grassi, con edulcorante ipocalorico",
+    "fr": "Yaourt glacé, parfums autres que chocolat, lait sans matières grasses, avec édulcorant hypocalorique",
+    "es": "Yogur helado, sabores distintos del chocolate, leche sin grasa, con edulcorante bajo en calorías",
+    "de": "Gefrorener Joghurt, andere Geschmacksrichtungen als Schokolade, fettfreie Milch, mit kalorienarmem Süßungsmittel",
+    "pt": "Iogurte congelado, sabores diferentes de chocolate, leite sem gordura, com edulcorante de baixa caloria"
+  },
+  "13317": {
+    "it": "Yogurt gelato, gusti diversi dal cioccolato, a basso contenuto di grassi",
+    "fr": "Yaourt glacé, parfums autres que chocolat, allégé en matières grasses",
+    "es": "Yogur helado, sabores distintos del chocolate, bajo en grasa",
+    "de": "Gefrorener Joghurt, andere Geschmacksrichtungen als Schokolade, fettarm",
+    "pt": "Iogurte congelado, sabores diferentes de chocolate, com baixo teor de gordura"
+  },
+  "13318": {
+    "it": "Yogurt, assortimento di frutta, senza grassi",
+    "fr": "Yaourt, assortiment de fruits, sans matières grasses",
+    "es": "Yogur, variedad de frutas, sin grasa",
+    "de": "Joghurt, Fruchtmischung, fettfrei",
+    "pt": "Iogurte, variedade de frutas, sem gordura"
+  },
+  "13319": {
+    "it": "Yogurt, assortimento di frutta, senza grassi, fortificato con vitamina D",
+    "fr": "Yaourt, assortiment de fruits, sans matières grasses, enrichi en vitamine D",
+    "es": "Yogur, variedad de frutas, sin grasa, fortificado con vitamina D",
+    "de": "Joghurt, Fruchtmischung, fettfrei, mit Vitamin D angereichert",
+    "pt": "Iogurte, variedade de frutas, sem gordura, fortificado com vitamina D"
+  },
+  "13320": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, 10 grammi di proteine per 227 g",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, 10 grammes de protéines par 227 g",
+    "es": "Yogur, de frutas, bajo en grasa, 10 gramos de proteína por 227 g",
+    "de": "Joghurt, Frucht, fettarm, 10 Gramm Protein pro 227 g",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, 10 gramas de proteína por 227 g"
+  },
+  "13321": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, 10 grammi di proteine per 227 g, fortificato con vitamina D",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, 10 grammes de protéines par 227 g, enrichi en vitamine D",
+    "es": "Yogur, de frutas, bajo en grasa, 10 gramos de proteína por 227 g, fortificado con vitamina D",
+    "de": "Joghurt, Frucht, fettarm, 10 Gramm Protein pro 227 g, mit Vitamin D angereichert",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, 10 gramas de proteína por 227 g, fortificado com vitamina D"
+  },
+  "13322": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, 11 g di proteine per 227 g",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, 11 g de protéines par 227 g",
+    "es": "Yogur, de frutas, bajo en grasa, 11 g de proteína por 227 g",
+    "de": "Joghurt, Frucht, fettarm, 11 g Protein pro 227 g",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, 11 g de proteína por 227 g"
+  },
+  "13323": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, 9 grammi di proteine per 227 g, fortificato con vitamina D",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, 9 grammes de protéines par 227 g, enrichi en vitamine D",
+    "es": "Yogur, de frutas, bajo en grasa, 9 gramos de proteína por 227 g, fortificado con vitamina D",
+    "de": "Joghurt, Frucht, fettarm, 9 Gramm Protein pro 227 g, mit Vitamin D angereichert",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, 9 gramas de proteína por 227 g, fortificado com vitamina D"
+  },
+  "13324": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, 9 g di proteine per 227 g",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, 9 g de protéines par 227 g",
+    "es": "Yogur, de frutas, bajo en grasa, 9 g de proteína por 227 g",
+    "de": "Joghurt, Frucht, fettarm, 9 g Protein pro 227 g",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, 9 g de proteína por 227 g"
+  },
+  "13325": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, con edulcorante ipocalorico",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, avec édulcorant hypocalorique",
+    "es": "Yogur, de frutas, bajo en grasa, con edulcorante bajo en calorías",
+    "de": "Joghurt, Frucht, fettarm, mit kalorienarmem Süßungsmittel",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, com edulcorante de baixa caloria"
+  },
+  "13326": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, con edulcorante ipocalorico, fortificato con vitamina D",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, avec édulcorant hypocalorique, enrichi en vitamine D",
+    "es": "Yogur, de frutas, bajo en grasa, con edulcorante bajo en calorías, fortificado con vitamina D",
+    "de": "Joghurt, Frucht, fettarm, mit kalorienarmem Süßungsmittel, mit Vitamin D angereichert",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, com edulcorante de baixa caloria, fortificado com vitamina D"
+  },
+  "13327": {
+    "it": "Yogurt greco, 2% di grassi, albicocca, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, abricot, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, albaricoque, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Aprikose, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, damasco, CHOBANI"
+  },
+  "13328": {
+    "it": "Yogurt greco, 2% di grassi, miscela al lime, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, mélange au citron vert, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, mezcla de lima, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Limettenmischung, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, mistura de limão-taiti, CHOBANI"
+  },
+  "13329": {
+    "it": "Yogurt greco, 2% di grassi, mango, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, mangue, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, mango, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Mango, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, manga, CHOBANI"
+  },
+  "13330": {
+    "it": "Yogurt greco, 2% di grassi, ananas, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, ananas, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, piña, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Ananas, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, abacaxi, CHOBANI"
+  },
+  "13331": {
+    "it": "Yogurt greco, 2% di grassi, fragola e banana, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, fraise et banane, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, fresa y plátano, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Erdbeere und Banane, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, morango e banana, CHOBANI"
+  },
+  "13332": {
+    "it": "Yogurt greco, 2% di grassi, miscela di frutti di bosco, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, mélange de fruits rouges, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, mezcla de frutos rojos, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Beerenmischung, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, mistura de frutas vermelhas, CHOBANI"
+  },
+  "13333": {
+    "it": "Yogurt greco, 2% di grassi, miscela al cocco, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, mélange à la noix de coco, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, mezcla de coco, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Kokosnussmischung, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, mistura de coco, CHOBANI"
+  },
+  "13334": {
+    "it": "Yogurt greco, mirtillo, CHOBANI",
+    "fr": "Yaourt grec, myrtille, CHOBANI",
+    "es": "Yogur griego, arándano, CHOBANI",
+    "de": "Griechischer Joghurt, Heidelbeere, CHOBANI",
+    "pt": "Iogurte grego, mirtilo, CHOBANI"
+  },
+  "13335": {
+    "it": "Yogurt greco, alla frutta, latte intero",
+    "fr": "Yaourt grec, aux fruits, lait entier",
+    "es": "Yogur griego, de frutas, leche entera",
+    "de": "Griechischer Joghurt, Frucht, Vollmilch",
+    "pt": "Iogurte grego, de frutas, leite integral"
+  },
+  "13336": {
+    "it": "Yogurt greco, latte a basso contenuto di grassi, gusti diversi dalla frutta",
+    "fr": "Yaourt grec, lait allégé, parfums autres que fruits",
+    "es": "Yogur griego, leche baja en grasa, sabores distintos de frutas",
+    "de": "Griechischer Joghurt, fettarme Milch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte grego, leite com baixo teor de gordura, sabores diferentes de frutas"
+  },
+  "13337": {
+    "it": "Yogurt greco, latte a basso contenuto di grassi, alla frutta",
+    "fr": "Yaourt grec, lait allégé, aux fruits",
+    "es": "Yogur griego, leche baja en grasa, de frutas",
+    "de": "Griechischer Joghurt, fettarme Milch, Frucht",
+    "pt": "Iogurte grego, leite com baixo teor de gordura, de frutas"
+  },
+  "13338": {
+    "it": "Yogurt greco, latte a basso contenuto di grassi, bianco",
+    "fr": "Yaourt grec, lait allégé, nature",
+    "es": "Yogur griego, leche baja en grasa, natural",
+    "de": "Griechischer Joghurt, fettarme Milch, natur",
+    "pt": "Iogurte grego, leite com baixo teor de gordura, natural"
+  },
+  "13339": {
+    "it": "Yogurt greco, latte senza grassi, gusti diversi dalla frutta",
+    "fr": "Yaourt grec, lait sans matières grasses, parfums autres que fruits",
+    "es": "Yogur griego, leche sin grasa, sabores distintos de frutas",
+    "de": "Griechischer Joghurt, fettfreie Milch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte grego, leite sem gordura, sabores diferentes de frutas"
+  },
+  "13340": {
+    "it": "Yogurt greco, latte senza grassi, alla frutta",
+    "fr": "Yaourt grec, lait sans matières grasses, aux fruits",
+    "es": "Yogur griego, leche sin grasa, de frutas",
+    "de": "Griechischer Joghurt, fettfreie Milch, Frucht",
+    "pt": "Iogurte grego, leite sem gordura, de frutas"
+  },
+  "13341": {
+    "it": "Yogurt greco, latte senza grassi, bianco",
+    "fr": "Yaourt grec, lait sans matières grasses, nature",
+    "es": "Yogur griego, leche sin grasa, natural",
+    "de": "Griechischer Joghurt, fettfreie Milch, natur",
+    "pt": "Iogurte grego, leite sem gordura, natural"
+  },
+  "13342": {
+    "it": "Yogurt greco, senza grassi, frutta sul fondo, mora, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, fruits au fond, mûre, CHOBANI",
+    "es": "Yogur griego, sin grasa, fruta en el fondo, mora, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Frucht unten, Brombeere, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, fruta no fundo, amora-preta, CHOBANI"
+  },
+  "13343": {
+    "it": "Yogurt greco, senza grassi, frutta sul fondo, melagrana, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, fruits au fond, grenade, CHOBANI",
+    "es": "Yogur griego, sin grasa, fruta en el fondo, granada, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Frucht unten, Granatapfel, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, fruta no fundo, romã, CHOBANI"
+  },
+  "13344": {
+    "it": "Yogurt greco, senza grassi, frutta sul fondo, fragola, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, fruits au fond, fraise, CHOBANI",
+    "es": "Yogur griego, sin grasa, fruta en el fondo, fresa, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Frucht unten, Erdbeere, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, fruta no fundo, morango, CHOBANI"
+  },
+  "13345": {
+    "it": "Yogurt greco, senza grassi, miscela al limone, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, mélange au citron, CHOBANI",
+    "es": "Yogur griego, sin grasa, mezcla de limón, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Zitronenmischung, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, mistura de limão, CHOBANI"
+  },
+  "13346": {
+    "it": "Yogurt greco, senza grassi, pesca, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, pêche, CHOBANI",
+    "es": "Yogur griego, sin grasa, melocotón, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Pfirsich, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, pêssego, CHOBANI"
+  },
+  "13347": {
+    "it": "Yogurt greco, senza grassi, bianco, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, nature, CHOBANI",
+    "es": "Yogur griego, sin grasa, natural, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, natur, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, natural, CHOBANI"
+  },
+  "13348": {
+    "it": "Yogurt greco, senza grassi, lampone, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, framboise, CHOBANI",
+    "es": "Yogur griego, sin grasa, frambuesa, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Himbeere, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, framboesa, CHOBANI"
+  },
+  "13349": {
+    "it": "Yogurt greco, senza grassi, fragola, DANNON OIKOS",
+    "fr": "Yaourt grec, sans matières grasses, fraise, DANNON OIKOS",
+    "es": "Yogur griego, sin grasa, fresa, DANNON OIKOS",
+    "de": "Griechischer Joghurt, fettfrei, Erdbeere, DANNON OIKOS",
+    "pt": "Iogurte grego, sem gordura, morango, DANNON OIKOS"
+  },
+  "13350": {
+    "it": "Yogurt greco, senza grassi, vaniglia, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, vanille, CHOBANI",
+    "es": "Yogur griego, sin grasa, vainilla, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Vanille, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, baunilha, CHOBANI"
+  },
+  "13351": {
+    "it": "Yogurt greco, senza grassi, vaniglia, DANNON OIKOS",
+    "fr": "Yaourt grec, sans matières grasses, vanille, DANNON OIKOS",
+    "es": "Yogur griego, sin grasa, vainilla, DANNON OIKOS",
+    "de": "Griechischer Joghurt, fettfrei, Vanille, DANNON OIKOS",
+    "pt": "Iogurte grego, sem gordura, baunilha, DANNON OIKOS"
+  },
+  "13352": {
+    "it": "Yogurt greco, tipo di latte o gusto non specificato",
+    "fr": "Yaourt grec, type de lait ou parfum non précisé",
+    "es": "Yogur griego, tipo de leche o sabor no especificado",
+    "de": "Griechischer Joghurt, Milchtyp oder Geschmacksrichtung nicht angegeben",
+    "pt": "Iogurte grego, tipo de leite ou sabor não especificado"
+  },
+  "13353": {
+    "it": "Yogurt greco, tipo di latte non specificato, gusti diversi dalla frutta",
+    "fr": "Yaourt grec, type de lait non précisé, parfums autres que fruits",
+    "es": "Yogur griego, tipo de leche no especificado, sabores distintos de frutas",
+    "de": "Griechischer Joghurt, Milchtyp nicht angegeben, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte grego, tipo de leite não especificado, sabores diferentes de frutas"
+  },
+  "13354": {
+    "it": "Yogurt greco, tipo di latte non specificato, alla frutta",
+    "fr": "Yaourt grec, type de lait non précisé, aux fruits",
+    "es": "Yogur griego, tipo de leche no especificado, de frutas",
+    "de": "Griechischer Joghurt, Milchtyp nicht angegeben, Frucht",
+    "pt": "Iogurte grego, tipo de leite não especificado, de frutas"
+  },
+  "13355": {
+    "it": "Yogurt greco, tipo di latte non specificato, bianco",
+    "fr": "Yaourt grec, type de lait non précisé, nature",
+    "es": "Yogur griego, tipo de leche no especificado, natural",
+    "de": "Griechischer Joghurt, Milchtyp nicht angegeben, natur",
+    "pt": "Iogurte grego, tipo de leite não especificado, natural"
+  },
+  "13356": {
+    "it": "Yogurt greco, bianco, a basso contenuto di grassi",
+    "fr": "Yaourt grec, nature, allégé en matières grasses",
+    "es": "Yogur griego, natural, bajo en grasa",
+    "de": "Griechischer Joghurt, natur, fettarm",
+    "pt": "Iogurte grego, natural, com baixo teor de gordura"
+  },
+  "13357": {
+    "it": "Yogurt greco, bianco, senza grassi",
+    "fr": "Yaourt grec, nature, sans matières grasses",
+    "es": "Yogur griego, natural, sin grasa",
+    "de": "Griechischer Joghurt, natur, fettfrei",
+    "pt": "Iogurte grego, natural, sem gordura"
+  },
+  "13358": {
+    "it": "Yogurt greco, bianco, senza grassi (include alimenti del programma di distribuzione alimentare USDA)",
+    "fr": "Yaourt grec, nature, sans matières grasses (comprend les aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Yogur griego, natural, sin grasa (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Griechischer Joghurt, natur, fettfrei (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Iogurte grego, natural, sem gordura (inclui alimentos do Programa de Distribuição de Alimentos do USDA)"
+  },
+  "13359": {
+    "it": "Yogurt greco, bianco, latte intero",
+    "fr": "Yaourt grec, nature, lait entier",
+    "es": "Yogur griego, natural, leche entera",
+    "de": "Griechischer Joghurt, natur, Vollmilch",
+    "pt": "Iogurte grego, natural, leite integral"
+  },
+  "13360": {
+    "it": "Yogurt greco, fragola, DANNON OIKOS",
+    "fr": "Yaourt grec, fraise, DANNON OIKOS",
+    "es": "Yogur griego, fresa, DANNON OIKOS",
+    "de": "Griechischer Joghurt, Erdbeere, DANNON OIKOS",
+    "pt": "Iogurte grego, morango, DANNON OIKOS"
+  },
+  "13361": {
+    "it": "Yogurt greco, fragola, a basso contenuto di grassi",
+    "fr": "Yaourt grec, fraise, allégé en matières grasses",
+    "es": "Yogur griego, fresa, bajo en grasa",
+    "de": "Griechischer Joghurt, Erdbeere, fettarm",
+    "pt": "Iogurte grego, morango, com baixo teor de gordura"
+  },
+  "13362": {
+    "it": "Yogurt greco, fragola, senza grassi",
+    "fr": "Yaourt grec, fraise, sans matières grasses",
+    "es": "Yogur griego, fresa, sin grasa",
+    "de": "Griechischer Joghurt, Erdbeere, fettfrei",
+    "pt": "Iogurte grego, morango, sem gordura"
+  },
+  "13363": {
+    "it": "Yogurt greco, vaniglia, a basso contenuto di grassi",
+    "fr": "Yaourt grec, vanille, allégé en matières grasses",
+    "es": "Yogur griego, vainilla, bajo en grasa",
+    "de": "Griechischer Joghurt, Vanille, fettarm",
+    "pt": "Iogurte grego, baunilha, com baixo teor de gordura"
+  },
+  "13364": {
+    "it": "Yogurt greco, vaniglia, senza grassi",
+    "fr": "Yaourt grec, vanille, sans matières grasses",
+    "es": "Yogur griego, vainilla, sin grasa",
+    "de": "Griechischer Joghurt, Vanille, fettfrei",
+    "pt": "Iogurte grego, baunilha, sem gordura"
+  },
+  "13365": {
+    "it": "Yogurt greco, latte intero, gusti diversi dalla frutta",
+    "fr": "Yaourt grec, lait entier, parfums autres que fruits",
+    "es": "Yogur griego, leche entera, sabores distintos de frutas",
+    "de": "Griechischer Joghurt, Vollmilch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte grego, leite integral, sabores diferentes de frutas"
+  },
+  "13366": {
+    "it": "Yogurt greco, latte intero, alla frutta",
+    "fr": "Yaourt grec, lait entier, aux fruits",
+    "es": "Yogur griego, leche entera, de frutas",
+    "de": "Griechischer Joghurt, Vollmilch, Frucht",
+    "pt": "Iogurte grego, leite integral, de frutas"
+  },
+  "13367": {
+    "it": "Yogurt greco, latte intero, bianco",
+    "fr": "Yaourt grec, lait entier, nature",
+    "es": "Yogur griego, leche entera, natural",
+    "de": "Griechischer Joghurt, Vollmilch, natur",
+    "pt": "Iogurte grego, leite integral, natural"
+  },
+  "13368": {
+    "it": "Yogurt greco, intero, bianco, CHOBANI",
+    "fr": "Yaourt grec, entier, nature, CHOBANI",
+    "es": "Yogur griego, entero, natural, CHOBANI",
+    "de": "Griechischer Joghurt, vollfett, natur, CHOBANI",
+    "pt": "Iogurte grego, integral, natural, CHOBANI"
+  },
+  "13369": {
+    "it": "Yogurt greco, con avena",
+    "fr": "Yaourt grec, avec avoine",
+    "es": "Yogur griego, con avena",
+    "de": "Griechischer Joghurt, mit Hafer",
+    "pt": "Iogurte grego, com aveia"
+  },
+  "13370": {
+    "it": "Yogurt, liquido",
+    "fr": "Yaourt, liquide",
+    "es": "Yogur, líquido",
+    "de": "Joghurt, flüssig",
+    "pt": "Iogurte, líquido"
+  },
+  "13371": {
+    "it": "Yogurt, latte a basso contenuto di grassi, gusti diversi dalla frutta",
+    "fr": "Yaourt, lait allégé, parfums autres que fruits",
+    "es": "Yogur, leche baja en grasa, sabores distintos de frutas",
+    "de": "Joghurt, fettarme Milch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte, leite com baixo teor de gordura, sabores diferentes de frutas"
+  },
+  "13372": {
+    "it": "Yogurt, latte a basso contenuto di grassi, alla frutta",
+    "fr": "Yaourt, lait allégé, aux fruits",
+    "es": "Yogur, leche baja en grasa, de frutas",
+    "de": "Joghurt, fettarme Milch, Frucht",
+    "pt": "Iogurte, leite com baixo teor de gordura, de frutas"
+  },
+  "13373": {
+    "it": "Yogurt, latte a basso contenuto di grassi, bianco",
+    "fr": "Yaourt, lait allégé, nature",
+    "es": "Yogur, leche baja en grasa, natural",
+    "de": "Joghurt, fettarme Milch, natur",
+    "pt": "Iogurte, leite com baixo teor de gordura, natural"
+  },
+  "13374": {
+    "it": "Yogurt, non ulteriormente specificato",
+    "fr": "Yaourt, non précisé",
+    "es": "Yogur, no especificado",
+    "de": "Joghurt, nicht näher bezeichnet",
+    "pt": "Iogurte, não especificado"
+  },
+  "13375": {
+    "it": "Yogurt, latte senza grassi, gusti diversi dalla frutta",
+    "fr": "Yaourt, lait sans matières grasses, parfums autres que fruits",
+    "es": "Yogur, leche sin grasa, sabores distintos de frutas",
+    "de": "Joghurt, fettfreie Milch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte, leite sem gordura, sabores diferentes de frutas"
+  },
+  "13376": {
+    "it": "Yogurt, latte senza grassi, alla frutta",
+    "fr": "Yaourt, lait sans matières grasses, aux fruits",
+    "es": "Yogur, leche sin grasa, de frutas",
+    "de": "Joghurt, fettfreie Milch, Frucht",
+    "pt": "Iogurte, leite sem gordura, de frutas"
+  },
+  "13377": {
+    "it": "Yogurt, latte senza grassi, bianco",
+    "fr": "Yaourt, lait sans matières grasses, nature",
+    "es": "Yogur, leche sin grasa, natural",
+    "de": "Joghurt, fettfreie Milch, natur",
+    "pt": "Iogurte, leite sem gordura, natural"
+  },
+  "13378": {
+    "it": "Yogurt, tipo di latte o gusto non specificato",
+    "fr": "Yaourt, type de lait ou parfum non précisé",
+    "es": "Yogur, tipo de leche o sabor no especificado",
+    "de": "Joghurt, Milchtyp oder Geschmacksrichtung nicht angegeben",
+    "pt": "Iogurte, tipo de leite ou sabor não especificado"
+  },
+  "13379": {
+    "it": "Yogurt, tipo di latte non specificato, gusti diversi dalla frutta",
+    "fr": "Yaourt, type de lait non précisé, parfums autres que fruits",
+    "es": "Yogur, tipo de leche no especificado, sabores distintos de frutas",
+    "de": "Joghurt, Milchtyp nicht angegeben, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte, tipo de leite não especificado, sabores diferentes de frutas"
+  },
+  "13380": {
+    "it": "Yogurt, tipo di latte non specificato, alla frutta",
+    "fr": "Yaourt, type de lait non précisé, aux fruits",
+    "es": "Yogur, tipo de leche no especificado, de frutas",
+    "de": "Joghurt, Milchtyp nicht angegeben, Frucht",
+    "pt": "Iogurte, tipo de leite não especificado, de frutas"
+  },
+  "13381": {
+    "it": "Yogurt, tipo di latte non specificato, bianco",
+    "fr": "Yaourt, type de lait non précisé, nature",
+    "es": "Yogur, tipo de leche no especificado, natural",
+    "de": "Joghurt, Milchtyp nicht angegeben, natur",
+    "pt": "Iogurte, tipo de leite não especificado, natural"
+  },
+  "13382": {
+    "it": "Yogurt, bianco, a basso contenuto di grassi",
+    "fr": "Yaourt, nature, allégé en matières grasses",
+    "es": "Yogur, natural, bajo en grasa",
+    "de": "Joghurt, natur, fettarm",
+    "pt": "Iogurte, natural, com baixo teor de gordura"
+  },
+  "13383": {
+    "it": "Yogurt, bianco, senza grassi",
+    "fr": "Yaourt, nature, sans matières grasses",
+    "es": "Yogur, natural, sin grasa",
+    "de": "Joghurt, natur, fettfrei",
+    "pt": "Iogurte, natural, sem gordura"
+  },
+  "13384": {
+    "it": "Yogurt, bianco, latte scremato",
+    "fr": "Yaourt, nature, lait écrémé",
+    "es": "Yogur, natural, leche desnatada",
+    "de": "Joghurt, natur, Magermilch",
+    "pt": "Iogurte, natural, leite desnatado"
+  },
+  "13385": {
+    "it": "Yogurt, bianco, latte intero",
+    "fr": "Yaourt, nature, lait entier",
+    "es": "Yogur, natural, leche entera",
+    "de": "Joghurt, natur, Vollmilch",
+    "pt": "Iogurte, natural, leite integral"
+  },
+  "13386": {
+    "it": "Yogurt, di soia",
+    "fr": "Yaourt, au soja",
+    "es": "Yogur, de soja",
+    "de": "Sojajoghurt",
+    "pt": "Iogurte, de soja"
+  },
+  "13387": {
+    "it": "Yogurt, alla vaniglia, latte a basso contenuto di grassi, dolcificato con edulcorante ipocalorico",
+    "fr": "Yaourt, à la vanille, lait allégé, édulcoré avec un édulcorant hypocalorique",
+    "es": "Yogur, de vainilla, leche baja en grasa, endulzado con edulcorante bajo en calorías",
+    "de": "Joghurt, Vanille, fettarme Milch, mit kalorienarmem Süßungsmittel gesüßt",
+    "pt": "Iogurte, de baunilha, leite com baixo teor de gordura, adoçado com edulcorante de baixa caloria"
+  },
+  "13388": {
+    "it": "Yogurt, alla vaniglia o al limone, latte senza grassi, dolcificato con edulcorante ipocalorico",
+    "fr": "Yaourt, à la vanille ou au citron, lait sans matières grasses, édulcoré avec un édulcorant hypocalorique",
+    "es": "Yogur, de vainilla o limón, leche sin grasa, endulzado con edulcorante bajo en calorías",
+    "de": "Joghurt, Vanille oder Zitrone, fettfreie Milch, mit kalorienarmem Süßungsmittel gesüßt",
+    "pt": "Iogurte, de baunilha ou limão, leite sem gordura, adoçado com edulcorante de baixa caloria"
+  },
+  "13389": {
+    "it": "Yogurt, alla vaniglia o al limone, latte senza grassi, dolcificato con edulcorante ipocalorico, fortificato con vitamina D",
+    "fr": "Yaourt, à la vanille ou au citron, lait sans matières grasses, édulcoré avec un édulcorant hypocalorique, enrichi en vitamine D",
+    "es": "Yogur, de vainilla o limón, leche sin grasa, endulzado con edulcorante bajo en calorías, fortificado con vitamina D",
+    "de": "Joghurt, Vanille oder Zitrone, fettfreie Milch, mit kalorienarmem Süßungsmittel gesüßt, mit Vitamin D angereichert",
+    "pt": "Iogurte, de baunilha ou limão, leite sem gordura, adoçado com edulcorante de baixa caloria, fortificado com vitamina D"
+  },
+  "13390": {
+    "it": "Yogurt, alla vaniglia, a basso contenuto di grassi, fortificato con vitamina D",
+    "fr": "Yaourt, à la vanille, allégé en matières grasses, enrichi en vitamine D",
+    "es": "Yogur, de vainilla, bajo en grasa, fortificado con vitamina D",
+    "de": "Joghurt, Vanille, fettarm, mit Vitamin D angereichert",
+    "pt": "Iogurte, de baunilha, com baixo teor de gordura, fortificado com vitamina D"
+  },
+  "13391": {
+    "it": "Yogurt, alla vaniglia, a basso contenuto di grassi",
+    "fr": "Yaourt, à la vanille, allégé en matières grasses",
+    "es": "Yogur, de vainilla, bajo en grasa",
+    "de": "Joghurt, Vanille, fettarm",
+    "pt": "Iogurte, de baunilha, com baixo teor de gordura"
+  },
+  "13392": {
+    "it": "Yogurt, alla vaniglia, senza grassi",
+    "fr": "Yaourt, à la vanille, sans matières grasses",
+    "es": "Yogur, de vainilla, sin grasa",
+    "de": "Joghurt, Vanille, fettfrei",
+    "pt": "Iogurte, de baunilha, sem gordura"
+  },
+  "13393": {
+    "it": "Yogurt, latte intero, gusti diversi dalla frutta",
+    "fr": "Yaourt, lait entier, parfums autres que fruits",
+    "es": "Yogur, leche entera, sabores distintos de frutas",
+    "de": "Joghurt, Vollmilch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte, leite integral, sabores diferentes de frutas"
+  },
+  "13394": {
+    "it": "Yogurt, latte intero, alla frutta",
+    "fr": "Yaourt, lait entier, aux fruits",
+    "es": "Yogur, leche entera, de frutas",
+    "de": "Joghurt, Vollmilch, Frucht",
+    "pt": "Iogurte, leite integral, de frutas"
+  },
+  "13395": {
+    "it": "Yogurt, latte intero, bianco",
+    "fr": "Yaourt, lait entier, nature",
+    "es": "Yogur, leche entera, natural",
+    "de": "Joghurt, Vollmilch, natur",
+    "pt": "Iogurte, leite integral, natural"
+  },
+  "13396": {
+    "it": "Yokan",
+    "fr": "Yokan",
+    "es": "Yokan",
+    "de": "Yokan",
+    "pt": "Yokan"
+  },
+  "13397": {
+    "it": "Yokan, preparato con fagioli azuki e zucchero",
+    "fr": "Yokan, préparé à partir de haricots azuki et de sucre",
+    "es": "Yokan, preparado con judías azuki y azúcar",
+    "de": "Yokan, aus Adzukibohnen und Zucker zubereitet",
+    "pt": "Yokan, preparado com feijão-azuki e açúcar"
+  },
+  "13398": {
+    "it": "Yuca, fritta",
+    "fr": "Yuca, frite",
+    "es": "Yuca, frita",
+    "de": "Yuca, frittiert",
+    "pt": "Mandioca, frita"
+  },
+  "13399": {
+    "it": "Zucchina, in salamoia",
+    "fr": "Courgette, marinée",
+    "es": "Calabacín, encurtido",
+    "de": "Zucchini, eingelegt",
+    "pt": "Abobrinha, em conserva"
+  },
+  "13400": {
+    "it": "Zwieback",
+    "fr": "Biscotte",
+    "es": "Biscote",
+    "de": "Zwieback",
+    "pt": "Zwieback"
+  },
+  "13401": {
+    "it": "Fette biscottate",
+    "fr": "Biscottes",
+    "es": "Tostadas tipo biscote",
+    "de": "Zwieback, geröstet",
+    "pt": "Torrada tipo zwieback"
+  }
+}
