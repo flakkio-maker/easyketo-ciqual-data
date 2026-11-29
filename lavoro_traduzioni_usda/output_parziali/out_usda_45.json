@@ -278,5 +278,285 @@
     "es": "WENDY'S, CLASSIC DOUBLE, con queso",
     "de": "WENDY'S, CLASSIC DOUBLE, mit Käse",
     "pt": "WENDY'S, CLASSIC DOUBLE, com queijo"
+  },
+  "13152": {
+    "it": "WENDY'S, CLASSIC SINGLE hamburger, senza formaggio",
+    "fr": "WENDY'S, CLASSIC SINGLE hamburger, sans fromage",
+    "es": "WENDY'S, CLASSIC SINGLE hamburguesa, sin queso",
+    "de": "WENDY'S, CLASSIC SINGLE Hamburger, ohne Käse",
+    "pt": "WENDY'S, CLASSIC SINGLE hambúrguer, sem queijo"
+  },
+  "13153": {
+    "it": "WENDY'S, CLASSIC SINGLE hamburger, con formaggio",
+    "fr": "WENDY'S, CLASSIC SINGLE hamburger, avec fromage",
+    "es": "WENDY'S, CLASSIC SINGLE hamburguesa, con queso",
+    "de": "WENDY'S, CLASSIC SINGLE Hamburger, mit Käse",
+    "pt": "WENDY'S, CLASSIC SINGLE hambúrguer, com queijo"
+  },
+  "13154": {
+    "it": "WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, singolo",
+    "fr": "WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, simple",
+    "es": "WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, sencillo",
+    "de": "WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, einfach",
+    "pt": "WENDY'S, DAVE'S Hot 'N Juicy 1/4 LB, simples"
+  },
+  "13155": {
+    "it": "WENDY'S, Double Stack, con formaggio",
+    "fr": "WENDY'S, Double Stack, avec fromage",
+    "es": "WENDY'S, Double Stack, con queso",
+    "de": "WENDY'S, Double Stack, mit Käse",
+    "pt": "WENDY'S, Double Stack, com queijo"
+  },
+  "13156": {
+    "it": "WENDY'S, patatine fritte",
+    "fr": "WENDY'S, frites",
+    "es": "WENDY'S, patatas fritas",
+    "de": "WENDY'S, Pommes frites",
+    "pt": "WENDY'S, batatas fritas"
+  },
+  "13157": {
+    "it": "WENDY'S, dessert al latte Frosty",
+    "fr": "WENDY'S, dessert lacté Frosty",
+    "es": "WENDY'S, postre lácteo Frosty",
+    "de": "WENDY'S, Milchdessert Frosty",
+    "pt": "WENDY'S, sobremesa láctea Frosty"
+  },
+  "13158": {
+    "it": "WENDY'S, sandwich con filetto di pollo in stile casalingo",
+    "fr": "WENDY'S, sandwich au filet de poulet à la maison",
+    "es": "WENDY'S, sándwich de filete de pollo al estilo casero",
+    "de": "WENDY'S, Hähnchenfilet-Sandwich nach Hausmacherart",
+    "pt": "WENDY'S, sanduíche de filé de frango estilo caseiro"
+  },
+  "13159": {
+    "it": "WENDY'S, hamburger Junior, con formaggio",
+    "fr": "WENDY'S, hamburger Junior, avec fromage",
+    "es": "WENDY'S, hamburguesa Junior, con queso",
+    "de": "WENDY'S, Junior-Hamburger, mit Käse",
+    "pt": "WENDY'S, hambúrguer Jr., com queijo"
+  },
+  "13160": {
+    "it": "WENDY'S, hamburger Junior, senza formaggio",
+    "fr": "WENDY'S, hamburger Junior, sans fromage",
+    "es": "WENDY'S, hamburguesa Junior, sin queso",
+    "de": "WENDY'S, Junior-Hamburger, ohne Käse",
+    "pt": "WENDY'S, hambúrguer Jr., sem queijo"
+  },
+  "13161": {
+    "it": "WENDY'S, sandwich Ultimate Chicken Grill",
+    "fr": "WENDY'S, sandwich Ultimate Chicken Grill",
+    "es": "WENDY'S, sándwich Ultimate Chicken Grill",
+    "de": "WENDY'S, Ultimate Chicken Grill Sandwich",
+    "pt": "WENDY'S, sanduíche Ultimate Chicken Grill"
+  },
+  "13162": {
+    "it": "Balena beluga, occhi (popolazioni native dell'Alaska)",
+    "fr": "Béluga, yeux (populations autochtones d'Alaska)",
+    "es": "Beluga, ojos (poblaciones nativas de Alaska)",
+    "de": "Beluga, Augen (Ureinwohner Alaskas)",
+    "pt": "Beluga, olhos (povos nativos do Alasca)"
+  },
+  "13163": {
+    "it": "Balena beluga, pinna, cruda (popolazioni native dell'Alaska)",
+    "fr": "Béluga, nageoire, crue (populations autochtones d'Alaska)",
+    "es": "Beluga, aleta, cruda (poblaciones nativas de Alaska)",
+    "de": "Beluga, Flosse, roh (Ureinwohner Alaskas)",
+    "pt": "Beluga, nadadeira, crua (povos nativos do Alasca)"
+  },
+  "13164": {
+    "it": "Balena beluga, fegato, crudo (popolazioni native dell'Alaska)",
+    "fr": "Béluga, foie, cru (populations autochtones d'Alaska)",
+    "es": "Beluga, hígado, crudo (poblaciones nativas de Alaska)",
+    "de": "Beluga, Leber, roh (Ureinwohner Alaskas)",
+    "pt": "Beluga, fígado, cru (povos nativos do Alasca)"
+  },
+  "13165": {
+    "it": "Balena beluga, carne, essiccata (popolazioni native dell'Alaska)",
+    "fr": "Béluga, viande, séchée (populations autochtones d'Alaska)",
+    "es": "Beluga, carne, seca (poblaciones nativas de Alaska)",
+    "de": "Beluga, Fleisch, getrocknet (Ureinwohner Alaskas)",
+    "pt": "Beluga, carne, seca (povos nativos do Alasca)"
+  },
+  "13166": {
+    "it": "Balena beluga, carne, cruda (popolazioni native dell'Alaska)",
+    "fr": "Béluga, viande, crue (populations autochtones d'Alaska)",
+    "es": "Beluga, carne, cruda (poblaciones nativas de Alaska)",
+    "de": "Beluga, Fleisch, roh (Ureinwohner Alaskas)",
+    "pt": "Beluga, carne, crua (povos nativos do Alasca)"
+  },
+  "13167": {
+    "it": "Balena della Groenlandia, pelle e grasso sottocutaneo (muktuk) (popolazioni native dell'Alaska)",
+    "fr": "Baleine boréale, peau et graisse sous-cutanée (muktuk) (populations autochtones d'Alaska)",
+    "es": "Ballena boreal, piel y grasa subcutánea (muktuk) (poblaciones nativas de Alaska)",
+    "de": "Grönlandwal, Haut und Unterhautfett (Muktuk) (Ureinwohner Alaskas)",
+    "pt": "Baleia-da-groenlândia, pele e gordura subcutânea (muktuk) (povos nativos do Alasca)"
+  },
+  "13168": {
+    "it": "Balena della Groenlandia, grasso sottocutaneo (blubber) (popolazioni native dell'Alaska)",
+    "fr": "Baleine boréale, graisse sous-cutanée (blubber) (populations autochtones d'Alaska)",
+    "es": "Ballena boreal, grasa subcutánea (blubber) (poblaciones nativas de Alaska)",
+    "de": "Grönlandwal, Unterhautfett (Blubber) (Ureinwohner Alaskas)",
+    "pt": "Baleia-da-groenlândia, gordura subcutânea (blubber) (povos nativos do Alasca)"
+  },
+  "13169": {
+    "it": "Crusca di frumento",
+    "fr": "Son de blé",
+    "es": "Salvado de trigo",
+    "de": "Weizenkleie",
+    "pt": "Farelo de trigo"
+  },
+  "13170": {
+    "it": "Crusca di frumento, grezza",
+    "fr": "Son de blé, brut",
+    "es": "Salvado de trigo, crudo",
+    "de": "Weizenkleie, roh",
+    "pt": "Farelo de trigo, bruto"
+  },
+  "13171": {
+    "it": "Pane di frumento come ingrediente nei sandwich",
+    "fr": "Pain de blé comme ingrédient dans les sandwichs",
+    "es": "Pan de trigo como ingrediente en sándwiches",
+    "de": "Weizenbrot als Zutat in Sandwiches",
+    "pt": "Pão de trigo como ingrediente em sanduíches"
+  },
+  "13172": {
+    "it": "Panino di frumento come ingrediente nei sandwich",
+    "fr": "Petit pain de blé comme ingrédient dans les sandwichs",
+    "es": "Panecillo de trigo como ingrediente en sándwiches",
+    "de": "Weizenbrötchen als Zutat in Sandwiches",
+    "pt": "Pão de trigo para sanduíche como ingrediente"
+  },
+  "13173": {
+    "it": "Cereali di frumento al cioccolato, cotti",
+    "fr": "Céréales de blé au chocolat, cuites",
+    "es": "Cereal de trigo con sabor a chocolate, cocido",
+    "de": "Weizenzerealien mit Schokoladengeschmack, gekocht",
+    "pt": "Cereal de trigo sabor chocolate, cozido"
+  },
+  "13174": {
+    "it": "Farina di frumento bianca (industriale), 10% di proteine, sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 10 % de protéines, blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 10 % de proteína, blanqueada, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 10 % Protein, gebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 10% de proteína, branqueada, enriquecida"
+  },
+  "13175": {
+    "it": "Farina di frumento bianca (industriale), 10% di proteine, sbiancata, non arricchita",
+    "fr": "Farine de blé blanche (industrielle), 10 % de protéines, blanchie, non enrichie",
+    "es": "Harina de trigo blanca (industrial), 10 % de proteína, blanqueada, sin enriquecer",
+    "de": "Weizenmehl, weiß (industriell), 10 % Protein, gebleicht, nicht angereichert",
+    "pt": "Farinha de trigo branca (industrial), 10% de proteína, branqueada, não enriquecida"
+  },
+  "13176": {
+    "it": "Farina di frumento bianca (industriale), 10% di proteine, non sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 10 % de protéines, non blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 10 % de proteína, sin blanquear, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 10 % Protein, ungebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 10% de proteína, não branqueada, enriquecida"
+  },
+  "13177": {
+    "it": "Farina di frumento bianca (industriale), 11,5% di proteine, sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 11,5 % de protéines, blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 11,5 % de proteína, blanqueada, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 11,5 % Protein, gebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 11,5% de proteína, branqueada, enriquecida"
+  },
+  "13178": {
+    "it": "Farina di frumento bianca (industriale), 11,5% di proteine, sbiancata, non arricchita",
+    "fr": "Farine de blé blanche (industrielle), 11,5 % de protéines, blanchie, non enrichie",
+    "es": "Harina de trigo blanca (industrial), 11,5 % de proteína, blanqueada, sin enriquecer",
+    "de": "Weizenmehl, weiß (industriell), 11,5 % Protein, gebleicht, nicht angereichert",
+    "pt": "Farinha de trigo branca (industrial), 11,5% de proteína, branqueada, não enriquecida"
+  },
+  "13179": {
+    "it": "Farina di frumento bianca (industriale), 11,5% di proteine, non sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 11,5 % de protéines, non blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 11,5 % de proteína, sin blanquear, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 11,5 % Protein, ungebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 11,5% de proteína, não branqueada, enriquecida"
+  },
+  "13180": {
+    "it": "Farina di frumento bianca (industriale), 13% di proteine, sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 13 % de protéines, blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 13 % de proteína, blanqueada, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 13 % Protein, gebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 13% de proteína, branqueada, enriquecida"
+  },
+  "13181": {
+    "it": "Farina di frumento bianca (industriale), 13% di proteine, sbiancata, non arricchita",
+    "fr": "Farine de blé blanche (industrielle), 13 % de protéines, blanchie, non enrichie",
+    "es": "Harina de trigo blanca (industrial), 13 % de proteína, blanqueada, sin enriquecer",
+    "de": "Weizenmehl, weiß (industriell), 13 % Protein, gebleicht, nicht angereichert",
+    "pt": "Farinha de trigo branca (industrial), 13% de proteína, branqueada, não enriquecida"
+  },
+  "13182": {
+    "it": "Farina di frumento bianca (industriale), 15% di proteine, sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 15 % de protéines, blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 15 % de proteína, blanqueada, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 15 % Protein, gebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 15% de proteína, branqueada, enriquecida"
+  },
+  "13183": {
+    "it": "Farina di frumento bianca (industriale), 15% di proteine, sbiancata, non arricchita",
+    "fr": "Farine de blé blanche (industrielle), 15 % de protéines, blanchie, non enrichie",
+    "es": "Harina de trigo blanca (industrial), 15 % de proteína, blanqueada, sin enriquecer",
+    "de": "Weizenmehl, weiß (industriell), 15 % Protein, gebleicht, nicht angereichert",
+    "pt": "Farinha de trigo branca (industrial), 15% de proteína, branqueada, não enriquecida"
+  },
+  "13184": {
+    "it": "Farina di frumento bianca (industriale), 9% di proteine, sbiancata, arricchita",
+    "fr": "Farine de blé blanche (industrielle), 9 % de protéines, blanchie, enrichie",
+    "es": "Harina de trigo blanca (industrial), 9 % de proteína, blanqueada, enriquecida",
+    "de": "Weizenmehl, weiß (industriell), 9 % Protein, gebleicht, angereichert",
+    "pt": "Farinha de trigo branca (industrial), 9% de proteína, branqueada, enriquecida"
+  },
+  "13185": {
+    "it": "Farina di frumento bianca (industriale), 9% di proteine, sbiancata, non arricchita",
+    "fr": "Farine de blé blanche (industrielle), 9 % de protéines, blanchie, non enrichie",
+    "es": "Harina de trigo blanca (industrial), 9 % de proteína, blanqueada, sin enriquecer",
+    "de": "Weizenmehl, weiß (industriell), 9 % Protein, gebleicht, nicht angereichert",
+    "pt": "Farinha de trigo branca (industrial), 9% de proteína, branqueada, não enriquecida"
+  },
+  "13186": {
+    "it": "Farina di frumento bianca, per tutti gli usi, arricchita, sbiancata",
+    "fr": "Farine de blé blanche, tout usage, enrichie, blanchie",
+    "es": "Harina de trigo blanca, para todo uso, enriquecida, blanqueada",
+    "de": "Weizenmehl, weiß, Allzweckmehl, angereichert, gebleicht",
+    "pt": "Farinha de trigo branca, para todos os usos, enriquecida, branqueada"
+  },
+  "13187": {
+    "it": "Farina di frumento bianca, per tutti gli usi, arricchita, fortificata con calcio",
+    "fr": "Farine de blé blanche, tout usage, enrichie, enrichie en calcium",
+    "es": "Harina de trigo blanca, para todo uso, enriquecida, fortificada con calcio",
+    "de": "Weizenmehl, weiß, Allzweckmehl, angereichert, calciumangereichert",
+    "pt": "Farinha de trigo branca, para todos os usos, enriquecida, fortificada com cálcio"
+  },
+  "13188": {
+    "it": "Farina di frumento bianca, per tutti gli usi, arricchita, non sbiancata",
+    "fr": "Farine de blé blanche, tout usage, enrichie, non blanchie",
+    "es": "Harina de trigo blanca, para todo uso, enriquecida, sin blanquear",
+    "de": "Weizenmehl, weiß, Allzweckmehl, angereichert, ungebleicht",
+    "pt": "Farinha de trigo branca, para todos os usos, enriquecida, não branqueada"
+  },
+  "13189": {
+    "it": "Farina di frumento bianca, per tutti gli usi, autolievitante, arricchita",
+    "fr": "Farine de blé blanche, tout usage, à levure incorporée, enrichie",
+    "es": "Harina de trigo blanca, para todo uso, leudante, enriquecida",
+    "de": "Weizenmehl, weiß, Allzweckmehl, selbsttreibend, angereichert",
+    "pt": "Farinha de trigo branca, para todos os usos, com fermento, enriquecida"
+  },
+  "13190": {
+    "it": "Farina di frumento bianca, per tutti gli usi, non arricchita",
+    "fr": "Farine de blé blanche, tout usage, non enrichie",
+    "es": "Harina de trigo blanca, para todo uso, sin enriquecer",
+    "de": "Weizenmehl, weiß, Allzweckmehl, nicht angereichert",
+    "pt": "Farinha de trigo branca, para todos os usos, não enriquecida"
+  },
+  "13191": {
+    "it": "Farina di frumento bianca, per pane, arricchita",
+    "fr": "Farine de blé blanche, pour pain, enrichie",
+    "es": "Harina de trigo blanca, para pan, enriquecida",
+    "de": "Weizenmehl, weiß, Brotmehl, angereichert",
+    "pt": "Farinha de trigo branca, para pão, enriquecida"
   }
 }
