@@ -1398,5 +1398,285 @@
     "es": "Verduras como ingrediente en guisos",
     "de": "Gemüse als Zutat in Eintöpfen",
     "pt": "Vegetais como ingrediente em ensopados"
+  },
+  "13014": {
+    "it": "Verdure miste (mais, fagioli di Lima, piselli, fagiolini, carote), in scatola, senza sale aggiunto",
+    "fr": "Légumes mélangés (maïs, haricots de Lima, pois, haricots verts, carottes), en conserve, sans sel ajouté",
+    "es": "Verduras mixtas (maíz, habas de Lima, guisantes, judías verdes, zanahorias), en conserva, sin sal añadido",
+    "de": "Gemischtes Gemüse (Mais, Limabohnen, Erbsen, grüne Bohnen, Karotten), aus der Dose, ohne Salzzusatz",
+    "pt": "Vegetais mistos (milho, feijão-de-lima, ervilhas, vagem, cenoura), enlatados, sem adição de sal"
+  },
+  "13015": {
+    "it": "Verdure miste, in scatola, parte solida sgocciolata",
+    "fr": "Légumes mélangés, en conserve, solides égouttés",
+    "es": "Verduras mixtas, en conserva, sólidos escurridos",
+    "de": "Gemischtes Gemüse, aus der Dose, abgetropfte feste Bestandteile",
+    "pt": "Vegetais mistos, enlatados, sólidos escorridos"
+  },
+  "13016": {
+    "it": "Verdure miste, in scatola, solidi e liquidi",
+    "fr": "Légumes mélangés, en conserve, solides et liquides",
+    "es": "Verduras mixtas, en conserva, sólidos y líquidos",
+    "de": "Gemischtes Gemüse, aus der Dose, feste und flüssige Bestandteile",
+    "pt": "Vegetais mistos, enlatados, sólidos e líquidos"
+  },
+  "13017": {
+    "it": "Verdure miste, surgelate, cotte, bollite, sgocciolate, con sale",
+    "fr": "Légumes mélangés, surgelés, cuits, bouillis, égouttés, avec sel",
+    "es": "Verduras mixtas, congeladas, cocidas, hervidas, escurridas, con sal",
+    "de": "Gemischtes Gemüse, tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Vegetais mistos, congelados, cozidos, em água, escorridos, com sal"
+  },
+  "13018": {
+    "it": "Verdure miste, surgelate, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Légumes mélangés, surgelés, cuits, bouillis, égouttés, sans sel",
+    "es": "Verduras mixtas, congeladas, cocidas, hervidas, escurridas, sin sal",
+    "de": "Gemischtes Gemüse, tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Vegetais mistos, congelados, cozidos, em água, escorridos, sem sal"
+  },
+  "13019": {
+    "it": "Verdure miste, surgelate, non preparate",
+    "fr": "Légumes mélangés, surgelés, non préparés",
+    "es": "Verduras mixtas, congeladas, sin preparar",
+    "de": "Gemischtes Gemüse, tiefgekühlt, unzubereitet",
+    "pt": "Vegetais mistos, congelados, não preparados"
+  },
+  "13020": {
+    "it": "Verdure, in salamoia",
+    "fr": "Légumes, marinés",
+    "es": "Verduras, encurtidas",
+    "de": "Gemüse, eingelegt",
+    "pt": "Vegetais, em conserva"
+  },
+  "13021": {
+    "it": "Verdure per stufato, cotte, con grassi aggiunti",
+    "fr": "Légumes pour ragoût, cuits, avec matières grasses ajoutées",
+    "es": "Verduras para guiso, cocidas, con grasa añadida",
+    "de": "Eintopfgemüse, gekocht, mit zugesetztem Fett",
+    "pt": "Vegetais para ensopado, cozidos, com gordura adicionada"
+  },
+  "13022": {
+    "it": "Verdure per stufato, cotte, senza grassi aggiunti",
+    "fr": "Légumes pour ragoût, cuits, sans matières grasses ajoutées",
+    "es": "Verduras para guiso, cocidas, sin grasa añadida",
+    "de": "Eintopfgemüse, gekocht, ohne zugesetztes Fett",
+    "pt": "Vegetais para ensopado, cozidos, sem gordura adicionada"
+  },
+  "13023": {
+    "it": "Filetti vegetariani",
+    "fr": "Filets végétariens",
+    "es": "Filetes vegetarianos",
+    "de": "Vegetarische Filets",
+    "pt": "Filés vegetarianos"
+  },
+  "13024": {
+    "it": "Polpettone o polpette vegetariane",
+    "fr": "Pain de viande ou galettes végétariens",
+    "es": "Pastel de carne o hamburguesas vegetarianas",
+    "de": "Vegetarischer Hackbraten oder Bratlinge",
+    "pt": "Rocambole de carne ou hambúrgueres vegetarianos"
+  },
+  "13025": {
+    "it": "Stufato vegetariano",
+    "fr": "Ragoût végétarien",
+    "es": "Guiso vegetariano",
+    "de": "Vegetarischer Eintopf",
+    "pt": "Ensopado vegetariano"
+  },
+  "13026": {
+    "it": "Stroganoff vegetariano",
+    "fr": "Stroganoff végétarien",
+    "es": "Stroganoff vegetariano",
+    "de": "Vegetarisches Stroganoff",
+    "pt": "Strogonoff vegetariano"
+  },
+  "13027": {
+    "it": "Vegetariano, filetto",
+    "fr": "Végétarien, filet",
+    "es": "Vegetariano, filete",
+    "de": "Vegetarisch, Filet",
+    "pt": "Vegetariano, filé"
+  },
+  "13028": {
+    "it": "Hamburger vegetale, senza panino",
+    "fr": "Galette végétale, sans pain",
+    "es": "Hamburguesa vegetal, sin pan",
+    "de": "Gemüseburger-Patty, ohne Brötchen",
+    "pt": "Hambúrguer vegetal, sem pão"
+  },
+  "13029": {
+    "it": "Hamburger vegetale, nel panino",
+    "fr": "Burger végétarien, dans un pain",
+    "es": "Hamburguesa vegetal, en pan",
+    "de": "Gemüseburger, im Brötchen",
+    "pt": "Hambúrguer vegetal, no pão"
+  },
+  "13030": {
+    "it": "Hamburger vegetale, nel panino, con formaggio",
+    "fr": "Burger végétarien, dans un pain, avec fromage",
+    "es": "Hamburguesa vegetal, en pan, con queso",
+    "de": "Gemüseburger, im Brötchen, mit Käse",
+    "pt": "Hambúrguer vegetal, no pão, com queijo"
+  },
+  "13031": {
+    "it": "Hamburger vegetali o di soia, non preparati",
+    "fr": "Burgers végétariens ou burgers de soja, non préparés",
+    "es": "Hamburguesas vegetales o de soja, sin preparar",
+    "de": "Gemüseburger oder Sojaburger, unzubereitet",
+    "pt": "Hambúrgueres vegetais ou de soja, não preparados"
+  },
+  "13032": {
+    "it": "Cervo o cervo nobile con noodles e salsa alla panna o bianca",
+    "fr": "Gibier (cerf ou biche) avec nouilles et sauce à la crème ou blanche",
+    "es": "Venado o ciervo con fideos y salsa de crema o blanca",
+    "de": "Hirsch oder Wild mit Nudeln und Sahne- oder weißer Sauce",
+    "pt": "Carne de veado com macarrão e molho branco ou de creme"
+  },
+  "13033": {
+    "it": "Cervo o cervo nobile con salsa gravy",
+    "fr": "Gibier (cerf ou biche) avec sauce gravy",
+    "es": "Venado o ciervo con salsa gravy",
+    "de": "Hirsch oder Wild mit Bratensauce",
+    "pt": "Carne de veado com molho gravy"
+  },
+  "13034": {
+    "it": "Cervo o cervo nobile con salsa a base di pomodoro",
+    "fr": "Gibier (cerf ou biche) avec sauce à base de tomate",
+    "es": "Venado o ciervo con salsa a base de tomate",
+    "de": "Hirsch oder Wild mit Tomatensauce",
+    "pt": "Carne de veado com molho à base de tomate"
+  },
+  "13035": {
+    "it": "Cervo o cervo nobile, noodles e verdure esclusi carote, broccoli e verdure a foglia verde scuro; salsa a base di pomodoro",
+    "fr": "Gibier (cerf ou biche), nouilles et légumes à l'exclusion des carottes, brocolis et légumes-feuilles vert foncé ; sauce à base de tomate",
+    "es": "Venado o ciervo, fideos y verduras sin zanahorias, brócoli ni verduras de hoja verde oscuro; salsa a base de tomate",
+    "de": "Hirsch oder Wild, Nudeln und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; Tomatensauce",
+    "pt": "Carne de veado, macarrão e vegetais excluindo cenoura, brócolis e folhas verde-escuras; molho à base de tomate"
+  },
+  "13036": {
+    "it": "Cervo o cervo nobile, noodles e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; salsa a base di pomodoro",
+    "fr": "Gibier (cerf ou biche), nouilles et légumes comprenant carottes, brocolis et/ou légumes-feuilles vert foncé ; sauce à base de tomate",
+    "es": "Venado o ciervo, fideos y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; salsa a base de tomate",
+    "de": "Hirsch oder Wild, Nudeln und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; Tomatensauce",
+    "pt": "Carne de veado, macarrão e vegetais incluindo cenoura, brócolis e/ou folhas verde-escuras; molho à base de tomate"
+  },
+  "13037": {
+    "it": "Cervo o cervo nobile, patate e verdure escluse carote, broccoli e verdure a foglia verde scuro; salsa gravy",
+    "fr": "Gibier (cerf ou biche), pommes de terre et légumes à l'exclusion des carottes, brocolis et légumes-feuilles vert foncé ; sauce gravy",
+    "es": "Venado o ciervo, patatas y verduras sin zanahorias, brócoli ni verduras de hoja verde oscuro; salsa gravy",
+    "de": "Hirsch oder Wild, Kartoffeln und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; Bratensauce",
+    "pt": "Carne de veado, batatas e vegetais excluindo cenoura, brócolis e folhas verde-escuras; molho gravy"
+  },
+  "13038": {
+    "it": "Cervo o cervo nobile, patate e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; salsa gravy",
+    "fr": "Gibier (cerf ou biche), pommes de terre et légumes comprenant carottes, brocolis et/ou légumes-feuilles vert foncé ; sauce gravy",
+    "es": "Venado o ciervo, patatas y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; salsa gravy",
+    "de": "Hirsch oder Wild, Kartoffeln und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; Bratensauce",
+    "pt": "Carne de veado, batatas e vegetais incluindo cenoura, brócolis e/ou folhas verde-escuras; molho gravy"
+  },
+  "13039": {
+    "it": "Salsiccia di cervo",
+    "fr": "Saucisse de gibier",
+    "es": "Salchicha de venado",
+    "de": "Hirschwurst",
+    "pt": "Linguiça de veado"
+  },
+  "13040": {
+    "it": "Cervo, non ulteriormente specificato",
+    "fr": "Gibier, non précisé",
+    "es": "Venado, no especificado",
+    "de": "Wild, nicht näher bezeichnet",
+    "pt": "Carne de veado, não especificada"
+  },
+  "13041": {
+    "it": "Cervo, bistecca",
+    "fr": "Gibier, steak",
+    "es": "Venado, filete",
+    "de": "Wild, Steak",
+    "pt": "Carne de veado, bife"
+  },
+  "13042": {
+    "it": "Cervo, carne essiccata",
+    "fr": "Gibier, viande séchée",
+    "es": "Venado, carne seca",
+    "de": "Wild, Trockenfleisch",
+    "pt": "Carne de veado, carne seca"
+  },
+  "13043": {
+    "it": "Vermicelli, a base di soia",
+    "fr": "Vermicelles, à base de soja",
+    "es": "Fideos vermicelli, a base de soja",
+    "de": "Vermicelli, aus Soja hergestellt",
+    "pt": "Vermicelli, feito de soja"
+  },
+  "13044": {
+    "it": "Vermicelli, a base di fagioli di soia",
+    "fr": "Vermicelles, à base de graines de soja",
+    "es": "Fideos vermicelli, hechos de granos de soja",
+    "de": "Vermicelli, aus Sojabohnen hergestellt",
+    "pt": "Vermicelli, feito de grãos de soja"
+  },
+  "13045": {
+    "it": "Salsiccia di Vienna, in scatola",
+    "fr": "Saucisse de Vienne, en conserve",
+    "es": "Salchicha de Viena, en conserva",
+    "de": "Wiener Würstchen, aus der Dose",
+    "pt": "Salsicha tipo Viena, enlatada"
+  },
+  "13046": {
+    "it": "Salsicce di Vienna stufate con patate, stile portoricano",
+    "fr": "Saucisses de Vienne mijotées avec des pommes de terre, à la portoricaine",
+    "es": "Salchichas de Viena guisadas con patatas, estilo puertorriqueño",
+    "de": "Wiener Würstchen, mit Kartoffeln geschmort, puertoricanische Art",
+    "pt": "Salsichas tipo Viena ensopadas com batatas, estilo porto-riquenho"
+  },
+  "13047": {
+    "it": "Aceto",
+    "fr": "Vinaigre",
+    "es": "Vinagre",
+    "de": "Essig",
+    "pt": "Vinagre"
+  },
+  "13048": {
+    "it": "Aceto balsamico",
+    "fr": "Vinaigre balsamique",
+    "es": "Vinagre balsámico",
+    "de": "Balsamico-Essig",
+    "pt": "Vinagre balsâmico"
+  },
+  "13049": {
+    "it": "Aceto di mele",
+    "fr": "Vinaigre de cidre",
+    "es": "Vinagre de sidra",
+    "de": "Apfelessig",
+    "pt": "Vinagre de maçã"
+  },
+  "13050": {
+    "it": "Aceto distillato",
+    "fr": "Vinaigre distillé",
+    "es": "Vinagre destilado",
+    "de": "Destillierter Essig",
+    "pt": "Vinagre destilado"
+  },
+  "13051": {
+    "it": "Aceto di vino rosso",
+    "fr": "Vinaigre de vin rouge",
+    "es": "Vinagre de vino tinto",
+    "de": "Rotweinessig",
+    "pt": "Vinagre de vinho tinto"
+  },
+  "13052": {
+    "it": "Spinacio rampicante (Basella), crudo",
+    "fr": "Épinard de Malabar (Basella), cru",
+    "es": "Espinaca de Malabar (Basella), cruda",
+    "de": "Malabarspinat (Basella), roh",
+    "pt": "Espinafre-de-malabar (Basella), cru"
+  },
+  "13053": {
+    "it": "Glutine vitale di frumento",
+    "fr": "Gluten de blé vital",
+    "es": "Gluten de trigo vital",
+    "de": "Weizengluten, vital",
+    "pt": "Glúten vital de trigo"
   }
 }
