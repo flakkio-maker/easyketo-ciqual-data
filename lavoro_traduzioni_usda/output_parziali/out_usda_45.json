@@ -1958,5 +1958,75 @@
     "es": "Yogur, de vainilla, bajo en grasa",
     "de": "Joghurt, Vanille, fettarm",
     "pt": "Iogurte, de baunilha, com baixo teor de gordura"
+  },
+  "13392": {
+    "it": "Yogurt, alla vaniglia, senza grassi",
+    "fr": "Yaourt, à la vanille, sans matières grasses",
+    "es": "Yogur, de vainilla, sin grasa",
+    "de": "Joghurt, Vanille, fettfrei",
+    "pt": "Iogurte, de baunilha, sem gordura"
+  },
+  "13393": {
+    "it": "Yogurt, latte intero, gusti diversi dalla frutta",
+    "fr": "Yaourt, lait entier, parfums autres que fruits",
+    "es": "Yogur, leche entera, sabores distintos de frutas",
+    "de": "Joghurt, Vollmilch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte, leite integral, sabores diferentes de frutas"
+  },
+  "13394": {
+    "it": "Yogurt, latte intero, alla frutta",
+    "fr": "Yaourt, lait entier, aux fruits",
+    "es": "Yogur, leche entera, de frutas",
+    "de": "Joghurt, Vollmilch, Frucht",
+    "pt": "Iogurte, leite integral, de frutas"
+  },
+  "13395": {
+    "it": "Yogurt, latte intero, bianco",
+    "fr": "Yaourt, lait entier, nature",
+    "es": "Yogur, leche entera, natural",
+    "de": "Joghurt, Vollmilch, natur",
+    "pt": "Iogurte, leite integral, natural"
+  },
+  "13396": {
+    "it": "Yokan",
+    "fr": "Yokan",
+    "es": "Yokan",
+    "de": "Yokan",
+    "pt": "Yokan"
+  },
+  "13397": {
+    "it": "Yokan, preparato con fagioli azuki e zucchero",
+    "fr": "Yokan, préparé à partir de haricots azuki et de sucre",
+    "es": "Yokan, preparado con judías azuki y azúcar",
+    "de": "Yokan, aus Adzukibohnen und Zucker zubereitet",
+    "pt": "Yokan, preparado com feijão-azuki e açúcar"
+  },
+  "13398": {
+    "it": "Yuca, fritta",
+    "fr": "Yuca, frite",
+    "es": "Yuca, frita",
+    "de": "Yuca, frittiert",
+    "pt": "Mandioca, frita"
+  },
+  "13399": {
+    "it": "Zucchina, in salamoia",
+    "fr": "Courgette, marinée",
+    "es": "Calabacín, encurtido",
+    "de": "Zucchini, eingelegt",
+    "pt": "Abobrinha, em conserva"
+  },
+  "13400": {
+    "it": "Zwieback",
+    "fr": "Biscotte",
+    "es": "Biscote",
+    "de": "Zwieback",
+    "pt": "Zwieback"
+  },
+  "13401": {
+    "it": "Fette biscottate",
+    "fr": "Biscottes",
+    "es": "Tostadas tipo biscote",
+    "de": "Zwieback, geröstet",
+    "pt": "Torrada tipo zwieback"
   }
 }
