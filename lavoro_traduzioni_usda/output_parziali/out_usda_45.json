@@ -1118,5 +1118,285 @@
     "es": "Frijoles alados, semillas inmaduras, crudos",
     "de": "Flügelbohnen, unreife Samen, roh",
     "pt": "Feijões-alados, sementes imaturas, crus"
+  },
+  "13272": {
+    "it": "Fagioli alati, semi maturi, cotti, bolliti, con sale",
+    "fr": "Haricots ailés, graines mûres, cuits, bouillis, avec sel",
+    "es": "Frijoles alados, semillas maduras, cocidos, hervidos, con sal",
+    "de": "Flügelbohnen, reife Samen, gekocht, abgekocht, mit Salz",
+    "pt": "Feijões-alados, sementes maduras, cozidos, em água, com sal"
+  },
+  "13273": {
+    "it": "Fagioli alati, semi maturi, cotti, bolliti, senza sale",
+    "fr": "Haricots ailés, graines mûres, cuits, bouillis, sans sel",
+    "es": "Frijoles alados, semillas maduras, cocidos, hervidos, sin sal",
+    "de": "Flügelbohnen, reife Samen, gekocht, abgekocht, ohne Salz",
+    "pt": "Feijões-alados, sementes maduras, cozidos, em água, sem sal"
+  },
+  "13274": {
+    "it": "Fagioli alati, semi maturi, crudi",
+    "fr": "Haricots ailés, graines mûres, crus",
+    "es": "Frijoles alados, semillas maduras, crudos",
+    "de": "Flügelbohnen, reife Samen, roh",
+    "pt": "Feijões-alados, sementes maduras, crus"
+  },
+  "13275": {
+    "it": "Melone invernale, cotto",
+    "fr": "Melon d'hiver, cuit",
+    "es": "Melón de invierno, cocido",
+    "de": "Wintermelone, gekocht",
+    "pt": "Melão-de-inverno, cozido"
+  },
+  "13276": {
+    "it": "Zucca invernale, cotta, con grassi aggiunti",
+    "fr": "Courge d'hiver, cuite, avec matières grasses ajoutées",
+    "es": "Calabaza de invierno, cocida, con grasa añadida",
+    "de": "Winterkürbis, gekocht, mit zugesetztem Fett",
+    "pt": "Abóbora de inverno, cozida, com gordura adicionada"
+  },
+  "13277": {
+    "it": "Zucca invernale, cotta, senza grassi aggiunti",
+    "fr": "Courge d'hiver, cuite, sans matières grasses ajoutées",
+    "es": "Calabaza de invierno, cocida, sin grasa añadida",
+    "de": "Winterkürbis, gekocht, ohne zugesetztes Fett",
+    "pt": "Abóbora de inverno, cozida, sem gordura adicionada"
+  },
+  "13278": {
+    "it": "Zucca invernale, cruda",
+    "fr": "Courge d'hiver, crue",
+    "es": "Calabaza de invierno, cruda",
+    "de": "Winterkürbis, roh",
+    "pt": "Abóbora de inverno, crua"
+  },
+  "13279": {
+    "it": "Frumento invernale, duro rosso, soffiato, biologico",
+    "fr": "Blé d'hiver, dur rouge, soufflé, biologique",
+    "es": "Trigo de invierno, duro rojo, inflado, orgánico",
+    "de": "Winterweizen, rot, Hartweizen, gepufft, biologisch",
+    "pt": "Trigo de inverno, duro vermelho, expandido, orgânico"
+  },
+  "13280": {
+    "it": "Wocas, semi essiccati, Oregon, ninfea gialla (Klamath)",
+    "fr": "Wocas, graines séchées, Oregon, nénuphar jaune (Klamath)",
+    "es": "Wocas, semillas secas, Oregón, nenúfar amarillo (Klamath)",
+    "de": "Wocas, getrocknete Samen, Oregon, Gelbe Teichrose (Klamath)",
+    "pt": "Wocas, sementes secas, Oregon, lírio-d'água amarelo (Klamath)"
+  },
+  "13281": {
+    "it": "Wocas, tubero, cotto, Oregon, ninfea gialla (Klamath)",
+    "fr": "Wocas, tubercule, cuit, Oregon, nénuphar jaune (Klamath)",
+    "es": "Wocas, tubérculo, cocido, Oregón, nenúfar amarillo (Klamath)",
+    "de": "Wocas, Knolle, gekocht, Oregon, Gelbe Teichrose (Klamath)",
+    "pt": "Wocas, tubérculo, cozido, Oregon, lírio-d'água amarelo (Klamath)"
+  },
+  "13282": {
+    "it": "Sfoglie per wonton (incluse sfoglie per involtini primavera)",
+    "fr": "Feuilles de wonton (y compris les feuilles pour rouleaux impériaux)",
+    "es": "Obleas para wonton (incluye obleas para rollitos de primavera)",
+    "de": "Wonton-Teigblätter (einschließlich Teigblätter für Frühlingsrollen)",
+    "pt": "Massa para wonton (inclui massa para rolinhos primavera)"
+  },
+  "13283": {
+    "it": "Wonton, raviolo o pot sticker, fritto",
+    "fr": "Wonton, ravioli ou pot sticker, frit",
+    "es": "Wonton, empanadilla o pot sticker, frito",
+    "de": "Wonton, Teigtasche oder Potsticker, frittiert",
+    "pt": "Wonton, pastelzinho ou pot sticker, frito"
+  },
+  "13284": {
+    "it": "Wonton, raviolo o pot sticker, fritto, senza carne",
+    "fr": "Wonton, ravioli ou pot sticker, frit, sans viande",
+    "es": "Wonton, empanadilla o pot sticker, frito, sin carne",
+    "de": "Wonton, Teigtasche oder Potsticker, frittiert, ohne Fleisch",
+    "pt": "Wonton, pastelzinho ou pot sticker, frito, sem carne"
+  },
+  "13285": {
+    "it": "Wonton, raviolo o pot sticker, al vapore",
+    "fr": "Wonton, ravioli ou pot sticker, cuit à la vapeur",
+    "es": "Wonton, empanadilla o pot sticker, al vapor",
+    "de": "Wonton, Teigtasche oder Potsticker, gedämpft",
+    "pt": "Wonton, pastelzinho ou pot sticker, cozido no vapor"
+  },
+  "13286": {
+    "it": "Salsa Worcestershire",
+    "fr": "Sauce Worcestershire",
+    "es": "Salsa Worcestershire",
+    "de": "Worcestershiresauce",
+    "pt": "Molho Worcestershire"
+  },
+  "13287": {
+    "it": "Yachtwurst, con pistacchi, cotto",
+    "fr": "Yachtwurst, avec pistaches, cuit",
+    "es": "Yachtwurst, con pistachos, cocida",
+    "de": "Yachtwurst, mit Pistazien, gekocht",
+    "pt": "Yachtwurst, com pistaches, cozida"
+  },
+  "13288": {
+    "it": "Igname, cotto, bollito, sgocciolato o al forno, con sale",
+    "fr": "Igname, cuit, bouilli, égoutté ou cuit au four, avec sel",
+    "es": "Ñame, cocido, hervido, escurrido o al horno, con sal",
+    "de": "Yamswurzel, gekocht, abgekocht, abgetropft oder gebacken, mit Salz",
+    "pt": "Inhame, cozido, em água, escorrido ou assado no forno, com sal"
+  },
+  "13289": {
+    "it": "Igname, cotto, bollito, sgocciolato o al forno, senza sale",
+    "fr": "Igname, cuit, bouilli, égoutté ou cuit au four, sans sel",
+    "es": "Ñame, cocido, hervido, escurrido o al horno, sin sal",
+    "de": "Yamswurzel, gekocht, abgekocht, abgetropft oder gebacken, ohne Salz",
+    "pt": "Inhame, cozido, em água, escorrido ou assado no forno, sem sal"
+  },
+  "13290": {
+    "it": "Igname, crudo",
+    "fr": "Igname, cru",
+    "es": "Ñame, crudo",
+    "de": "Yamswurzel, roh",
+    "pt": "Inhame, cru"
+  },
+  "13291": {
+    "it": "Jicama (patata messicana), cotta, bollita, sgocciolata, con sale",
+    "fr": "Jicama (pois-manioc), cuite, bouillie, égouttée, avec sel",
+    "es": "Jícama, cocida, hervida, escurrida, con sal",
+    "de": "Yambohne (Jicama), gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Jicama, cozida, em água, escorrida, com sal"
+  },
+  "13292": {
+    "it": "Jicama (patata messicana), cotta, bollita, sgocciolata, senza sale",
+    "fr": "Jicama (pois-manioc), cuite, bouillie, égouttée, sans sel",
+    "es": "Jícama, cocida, hervida, escurrida, sin sal",
+    "de": "Yambohne (Jicama), gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Jicama, cozida, em água, escorrida, sem sal"
+  },
+  "13293": {
+    "it": "Jicama (patata messicana), cruda",
+    "fr": "Jicama (pois-manioc), crue",
+    "es": "Jícama, cruda",
+    "de": "Yambohne (Jicama), roh",
+    "pt": "Jicama, crua"
+  },
+  "13294": {
+    "it": "Fagiolo dall'occhio lungo, cotto, bollito, sgocciolato, con sale",
+    "fr": "Haricot kilomètre, cuit, bouilli, égoutté, avec sel",
+    "es": "Judía larga, cocida, hervida, escurrida, con sal",
+    "de": "Meterbohne, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Feijão-de-metro, cozido, em água, escorrido, com sal"
+  },
+  "13295": {
+    "it": "Fagiolo dall'occhio lungo, cotto, bollito, sgocciolato, senza sale",
+    "fr": "Haricot kilomètre, cuit, bouilli, égoutté, sans sel",
+    "es": "Judía larga, cocida, hervida, escurrida, sin sal",
+    "de": "Meterbohne, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Feijão-de-metro, cozido, em água, escorrido, sem sal"
+  },
+  "13296": {
+    "it": "Fagiolo dall'occhio lungo, crudo",
+    "fr": "Haricot kilomètre, cru",
+    "es": "Judía larga, cruda",
+    "de": "Meterbohne, roh",
+    "pt": "Feijão-de-metro, cru"
+  },
+  "13297": {
+    "it": "Fagioli dall'occhio lungo, semi maturi, cotti, bolliti, con sale",
+    "fr": "Haricots kilomètre, graines mûres, cuits, bouillis, avec sel",
+    "es": "Judías largas, semillas maduras, cocidas, hervidas, con sal",
+    "de": "Meterbohnen, reife Samen, gekocht, abgekocht, mit Salz",
+    "pt": "Feijões-de-metro, sementes maduras, cozidos, em água, com sal"
+  },
+  "13298": {
+    "it": "Fagioli dall'occhio lungo, semi maturi, cotti, bolliti, senza sale",
+    "fr": "Haricots kilomètre, graines mûres, cuits, bouillis, sans sel",
+    "es": "Judías largas, semillas maduras, cocidas, hervidas, sin sal",
+    "de": "Meterbohnen, reife Samen, gekocht, abgekocht, ohne Salz",
+    "pt": "Feijões-de-metro, sementes maduras, cozidos, em água, sem sal"
+  },
+  "13299": {
+    "it": "Fagioli dall'occhio lungo, semi maturi, crudi",
+    "fr": "Haricots kilomètre, graines mûres, crus",
+    "es": "Judías largas, semillas maduras, crudas",
+    "de": "Meterbohnen, reife Samen, roh",
+    "pt": "Feijões-de-metro, sementes maduras, crus"
+  },
+  "13300": {
+    "it": "Yat Ga Mein con carne, pesce o pollame",
+    "fr": "Yat Ga Mein avec viande, poisson ou volaille",
+    "es": "Yat Ga Mein con carne, pescado o aves",
+    "de": "Yat Ga Mein mit Fleisch, Fisch oder Geflügel",
+    "pt": "Yat Ga Mein com carne, peixe ou aves"
+  },
+  "13301": {
+    "it": "Yautia (tannia), cruda",
+    "fr": "Yautia (tannia), crue",
+    "es": "Yautía (tannia), cruda",
+    "de": "Yautia (Tannia), roh",
+    "pt": "Yautia (tannia), crua"
+  },
+  "13302": {
+    "it": "Lievito",
+    "fr": "Levure",
+    "es": "Levadura",
+    "de": "Hefe",
+    "pt": "Fermento"
+  },
+  "13303": {
+    "it": "Crema spalmabile all'estratto di lievito",
+    "fr": "Pâte à tartiner à l'extrait de levure",
+    "es": "Pasta para untar de extracto de levadura",
+    "de": "Hefeextrakt-Brotaufstrich",
+    "pt": "Pasta de extrato de levedura para passar no pão"
+  },
+  "13304": {
+    "it": "Riso giallo condito, miscela secca in bustina, non preparata",
+    "fr": "Riz jaune assaisonné, mélange sec en sachet, non préparé",
+    "es": "Arroz amarillo sazonado, mezcla seca en sobre, sin preparar",
+    "de": "Gelber Reis mit Würzung, Trockenmischung im Beutel, unzubereitet",
+    "pt": "Arroz amarelo temperado, mistura seca em pacote, não preparado"
+  },
+  "13305": {
+    "it": "Riso giallo, cotto, con grassi aggiunti",
+    "fr": "Riz jaune, cuit, avec matières grasses ajoutées",
+    "es": "Arroz amarillo, cocido, con grasa añadida",
+    "de": "Gelber Reis, gekocht, mit zugesetztem Fett",
+    "pt": "Arroz amarelo, cozido, com gordura adicionada"
+  },
+  "13306": {
+    "it": "Riso giallo, cotto, senza grassi aggiunti",
+    "fr": "Riz jaune, cuit, sans matières grasses ajoutées",
+    "es": "Arroz amarillo, cocido, sin grasa añadida",
+    "de": "Gelber Reis, gekocht, ohne zugesetztes Fett",
+    "pt": "Arroz amarelo, cozido, sem gordura adicionada"
+  },
+  "13307": {
+    "it": "Riso giallo, cotto, contenuto di grassi non specificato",
+    "fr": "Riz jaune, cuit, matières grasses non précisées",
+    "es": "Arroz amarillo, cocido, grasa no especificada",
+    "de": "Gelber Reis, gekocht, Fettgehalt nicht angegeben",
+    "pt": "Arroz amarelo, cozido, teor de gordura não especificado"
+  },
+  "13308": {
+    "it": "Fagiolini gialli, cotti",
+    "fr": "Haricots jaunes, cuits",
+    "es": "Judías amarillas, cocidas",
+    "de": "Gelbe Bohnen, gekocht",
+    "pt": "Vagens amarelas, cozidas"
+  },
+  "13309": {
+    "it": "Parfait allo yogurt, magro, con frutta e granola",
+    "fr": "Parfait au yaourt, allégé, avec fruits et granola",
+    "es": "Parfait de yogur, bajo en grasa, con fruta y granola",
+    "de": "Joghurtparfait, fettarm, mit Früchten und Granola",
+    "pt": "Parfait de iogurte, com baixo teor de gordura, com frutas e granola"
+  },
+  "13310": {
+    "it": "Parfait allo yogurt, con frutta",
+    "fr": "Parfait au yaourt, avec fruits",
+    "es": "Parfait de yogur, con fruta",
+    "de": "Joghurtparfait, mit Früchten",
+    "pt": "Parfait de iogurte, com frutas"
+  },
+  "13311": {
+    "it": "Yogurt in tubetto",
+    "fr": "Yaourt en tube",
+    "es": "Yogur en tubo",
+    "de": "Joghurt im Quetschbeutel",
+    "pt": "Iogurte em tubo"
   }
 }
