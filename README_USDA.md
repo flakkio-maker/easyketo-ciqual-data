@@ -58,8 +58,11 @@ Regole (stesse delle altre fonti):
   legge come 0.0 di default): dimezza il file (8,5 MB invece di 10,7 MB);
 - duplicati per nome (case-insensitive): si tiene la fonte piu' affidabile,
   Foundation > SR Legacy > Survey (196 voci);
-- nomi **in inglese** (lingua nativa della fonte): niente `nome_it/fr/es/de`
-  per ora. L'app ripiega sul nome inglese quando la traduzione manca.
+- nomi originali in inglese (`nome`) conservati; sono disponibili anche `nome_it`, `nome_fr`, `nome_es`, `nome_de` e `nome_pt` (portoghese brasiliano), generati dal processo di traduzione USDA del 29 novembre 2026. L'app puo' continuare a usare il nome inglese come fallback.
+
+## Traduzioni dei nomi
+
+Il dataset include i campi `nome_it`, `nome_fr`, `nome_es`, `nome_de` e `nome_pt` per tutte le 13.402 voci. Il file sorgente delle traduzioni e' `traduzioni_usda.json`; ogni voce conserva `fonte` per controllare che il nome originale coincida prima dell'integrazione. Le traduzioni sono state integrate in `usda_2026.json` sul branch di lavoro `ccr-820dac60-h69k63`; non sono ancora pubblicate su `main`. I controlli automatici verificano copertura e campi non vuoti, ma non sostituiscono una revisione linguistica madrelingua.
 
 ## Aggiornamento
 
