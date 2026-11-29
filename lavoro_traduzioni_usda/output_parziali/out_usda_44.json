@@ -558,5 +558,285 @@
     "es": "Ternera, conjunto de cortes comerciales recortados, magro y grasa separables, cruda",
     "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, trennbarer magerer Anteil und Fett, roh",
     "pt": "Vitela, conjunto de cortes comerciais aparados, magro e gordura separáveis, cru"
+  },
+  "12894": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, solo parte magra, cotto",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, partie maigre seulement, cuit",
+    "es": "Ternera, conjunto de cortes comerciales recortados, solo parte magra, cocida",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, nur magerer Anteil, gekocht",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, apenas parte magra, cozida"
+  },
+  "12895": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, solo parte magra, crudo",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, partie maigre seulement, cru",
+    "es": "Ternera, conjunto de cortes comerciales recortados, solo parte magra, cruda",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, nur magerer Anteil, roh",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, apenas parte magra, cru"
+  },
+  "12896": {
+    "it": "Vitello, a cubetti per stufato (coscia e spalla), solo parte magra, cotto, brasato",
+    "fr": "Veau, en cubes pour ragoût (cuisse et épaule), partie maigre seulement, cuit, braisé",
+    "es": "Ternera, en cubos para estofado (pierna y paleta), solo parte magra, cocida, estofada",
+    "de": "Kalbfleisch, gewürfelt für Eintopf (Keule und Schulter), nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, em cubos para ensopado (perna e paleta), apenas parte magra, cozida, ensopada"
+  },
+  "12897": {
+    "it": "Vitello, a cubetti per stufato (coscia e spalla), solo parte magra, crudo",
+    "fr": "Veau, en cubes pour ragoût (cuisse et épaule), partie maigre seulement, cru",
+    "es": "Ternera, en cubos para estofado (pierna y paleta), solo parte magra, cruda",
+    "de": "Kalbfleisch, gewürfelt für Eintopf (Keule und Schulter), nur magerer Anteil, roh",
+    "pt": "Vitela, em cubos para ensopado (perna e paleta), apenas parte magra, cru"
+  },
+  "12898": {
+    "it": "Vitello, solo grasso esterno, cotto",
+    "fr": "Veau, graisse externe seulement, cuite",
+    "es": "Ternera, solo grasa externa, cocida",
+    "de": "Kalbfleisch, nur äußeres Fett, gekocht",
+    "pt": "Vitela, apenas gordura externa, cozida"
+  },
+  "12899": {
+    "it": "Vitello, solo grasso esterno, crudo",
+    "fr": "Veau, graisse externe seulement, crue",
+    "es": "Ternera, solo grasa externa, cruda",
+    "de": "Kalbfleisch, nur äußeres Fett, roh",
+    "pt": "Vitela, apenas gordura externa, crua"
+  },
+  "12900": {
+    "it": "Vitello, stinco anteriore, ossobuco, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, jarret avant, osso buco, maigre et gras séparables, cuit, braisé",
+    "es": "Ternera, jarrete delantero, osobuco, magro y grasa separables, cocido, estofado",
+    "de": "Kalbfleisch, Vorderhesse, Ossobuco, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, músculo dianteiro, ossobuco, magro e gordura separáveis, cozido, ensopado"
+  },
+  "12901": {
+    "it": "Vitello, stinco anteriore, ossobuco, solo parte magra, cotto, brasato",
+    "fr": "Veau, jarret avant, osso buco, partie maigre seulement, cuit, braisé",
+    "es": "Ternera, jarrete delantero, osobuco, solo parte magra, cocido, estofado",
+    "de": "Kalbfleisch, Vorderhesse, Ossobuco, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, músculo dianteiro, ossobuco, apenas parte magra, cozido, ensopado"
+  },
+  "12902": {
+    "it": "Vitello, macinato",
+    "fr": "Veau, haché",
+    "es": "Ternera, picada",
+    "de": "Kalbfleisch, Hackfleisch",
+    "pt": "Vitela, moída"
+  },
+  "12903": {
+    "it": "Vitello, macinato, cotto, alla griglia",
+    "fr": "Veau, haché, cuit, grillé",
+    "es": "Ternera, picada, cocida, a la parrilla",
+    "de": "Kalbfleisch, Hackfleisch, gekocht, gegrillt",
+    "pt": "Vitela, moída, cozida, grelhada"
+  },
+  "12904": {
+    "it": "Vitello, macinato, cotto, fritto in padella",
+    "fr": "Veau, haché, cuit, poêlé",
+    "es": "Ternera, picada, cocida, frita en sartén",
+    "de": "Kalbfleisch, Hackfleisch, gekocht, in der Pfanne gebraten",
+    "pt": "Vitela, moída, cozida, frita na frigideira"
+  },
+  "12905": {
+    "it": "Vitello, macinato, crudo",
+    "fr": "Veau, haché, cru",
+    "es": "Ternera, picada, cruda",
+    "de": "Kalbfleisch, Hackfleisch, roh",
+    "pt": "Vitela, moída, crua"
+  },
+  "12906": {
+    "it": "Vitello, coscia (noce), magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, cuisse (noix), maigre et gras séparables, cuit, braisé",
+    "es": "Ternera, pierna (bola), magro y grasa separables, cocida, estofada",
+    "de": "Kalbfleisch, Keule (Oberschale), trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, perna (coxão), magro e gordura separáveis, cozida, ensopada"
+  },
+  "12907": {
+    "it": "Vitello, coscia (noce), magro e grasso separabili, cotto, fritto in padella, impanato",
+    "fr": "Veau, cuisse (noix), maigre et gras séparables, cuit, poêlé, pané",
+    "es": "Ternera, pierna (bola), magro y grasa separables, cocida, frita en sartén, empanada",
+    "de": "Kalbfleisch, Keule (Oberschale), trennbarer magerer Anteil und Fett, gekocht, in der Pfanne gebraten, paniert",
+    "pt": "Vitela, perna (coxão), magro e gordura separáveis, cozida, frita na frigideira, empanada"
+  },
+  "12908": {
+    "it": "Vitello, coscia (noce), magro e grasso separabili, cotto, fritto in padella, non impanato",
+    "fr": "Veau, cuisse (noix), maigre et gras séparables, cuit, poêlé, non pané",
+    "es": "Ternera, pierna (bola), magro y grasa separables, cocida, frita en sartén, sin empanar",
+    "de": "Kalbfleisch, Keule (Oberschale), trennbarer magerer Anteil und Fett, gekocht, in der Pfanne gebraten, nicht paniert",
+    "pt": "Vitela, perna (coxão), magro e gordura separáveis, cozida, frita na frigideira, não empanada"
+  },
+  "12909": {
+    "it": "Vitello, coscia (noce), magro e grasso separabili, cotto, arrosto",
+    "fr": "Veau, cuisse (noix), maigre et gras séparables, cuit, rôti",
+    "es": "Ternera, pierna (bola), magro y grasa separables, cocida, asada",
+    "de": "Kalbfleisch, Keule (Oberschale), trennbarer magerer Anteil und Fett, gekocht, gebraten",
+    "pt": "Vitela, perna (coxão), magro e gordura separáveis, cozida, assada"
+  },
+  "12910": {
+    "it": "Vitello, coscia (noce), magro e grasso separabili, crudo",
+    "fr": "Veau, cuisse (noix), maigre et gras séparables, crue",
+    "es": "Ternera, pierna (bola), magro y grasa separables, cruda",
+    "de": "Kalbfleisch, Keule (Oberschale), trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, perna (coxão), magro e gordura separáveis, crua"
+  },
+  "12911": {
+    "it": "Vitello, coscia (noce), solo parte magra, cotto, brasato",
+    "fr": "Veau, cuisse (noix), partie maigre seulement, cuite, braisée",
+    "es": "Ternera, pierna (bola), solo parte magra, cocida, estofada",
+    "de": "Kalbfleisch, Keule (Oberschale), nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, perna (coxão), apenas parte magra, cozida, ensopada"
+  },
+  "12912": {
+    "it": "Vitello, coscia (noce), solo parte magra, cotto, fritto in padella, impanato",
+    "fr": "Veau, cuisse (noix), partie maigre seulement, cuite, poêlée, panée",
+    "es": "Ternera, pierna (bola), solo parte magra, cocida, frita en sartén, empanada",
+    "de": "Kalbfleisch, Keule (Oberschale), nur magerer Anteil, gekocht, in der Pfanne gebraten, paniert",
+    "pt": "Vitela, perna (coxão), apenas parte magra, cozida, frita na frigideira, empanada"
+  },
+  "12913": {
+    "it": "Vitello, coscia (noce), solo parte magra, cotto, fritto in padella, non impanato",
+    "fr": "Veau, cuisse (noix), partie maigre seulement, cuite, poêlée, non panée",
+    "es": "Ternera, pierna (bola), solo parte magra, cocida, frita en sartén, sin empanar",
+    "de": "Kalbfleisch, Keule (Oberschale), nur magerer Anteil, gekocht, in der Pfanne gebraten, nicht paniert",
+    "pt": "Vitela, perna (coxão), apenas parte magra, cozida, frita na frigideira, não empanada"
+  },
+  "12914": {
+    "it": "Vitello, coscia (noce), solo parte magra, cotto, arrosto",
+    "fr": "Veau, cuisse (noix), partie maigre seulement, cuite, rôtie",
+    "es": "Ternera, pierna (bola), solo parte magra, cocida, asada",
+    "de": "Kalbfleisch, Keule (Oberschale), nur magerer Anteil, gekocht, gebraten",
+    "pt": "Vitela, perna (coxão), apenas parte magra, cozida, assada"
+  },
+  "12915": {
+    "it": "Vitello, coscia (noce), solo parte magra, crudo",
+    "fr": "Veau, cuisse (noix), partie maigre seulement, crue",
+    "es": "Ternera, pierna (bola), solo parte magra, cruda",
+    "de": "Kalbfleisch, Keule (Oberschale), nur magerer Anteil, roh",
+    "pt": "Vitela, perna (coxão), apenas parte magra, crua"
+  },
+  "12916": {
+    "it": "Vitello, coscia, noce, senza copertura, fettina, disossata, cotta, alla griglia",
+    "fr": "Veau, cuisse, noix, sans dessus, escalope, désossée, cuite, grillée",
+    "es": "Ternera, pierna, bola, sin tapa, filete, deshuesado, cocido, a la parrilla",
+    "de": "Kalbfleisch, Keule, Oberschale, ohne Deckel, Schnitzel, ohne Knochen, gekocht, gegrillt",
+    "pt": "Vitela, perna, coxão, sem capa, bife, sem osso, cozida, grelhada"
+  },
+  "12917": {
+    "it": "Vitello, coscia, noce, senza copertura, fettina, disossata, cruda",
+    "fr": "Veau, cuisse, noix, sans dessus, escalope, désossée, crue",
+    "es": "Ternera, pierna, bola, sin tapa, filete, deshuesado, crudo",
+    "de": "Kalbfleisch, Keule, Oberschale, ohne Deckel, Schnitzel, ohne Knochen, roh",
+    "pt": "Vitela, perna, coxão, sem capa, bife, sem osso, crua"
+  },
+  "12918": {
+    "it": "Vitello, lombata, costoletta, magro e grasso separabili, cotto, alla griglia",
+    "fr": "Veau, longe, côtelette, maigre et gras séparables, cuite, grillée",
+    "es": "Ternera, lomo, chuleta, magro y grasa separables, cocida, a la parrilla",
+    "de": "Kalbfleisch, Lende, Kotelett, trennbarer magerer Anteil und Fett, gekocht, gegrillt",
+    "pt": "Vitela, lombo, costeleta, magro e gordura separáveis, cozida, grelhada"
+  },
+  "12919": {
+    "it": "Vitello, lombata, costoletta, solo parte magra, cotto, alla griglia",
+    "fr": "Veau, longe, côtelette, partie maigre seulement, cuite, grillée",
+    "es": "Ternera, lomo, chuleta, solo parte magra, cocida, a la parrilla",
+    "de": "Kalbfleisch, Lende, Kotelett, nur magerer Anteil, gekocht, gegrillt",
+    "pt": "Vitela, lombo, costeleta, apenas parte magra, cozida, grelhada"
+  },
+  "12920": {
+    "it": "Vitello, lombata, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, longe, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, lomo, magro y grasa separables, cocido, estofado",
+    "de": "Kalbfleisch, Lende, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, lombo, magro e gordura separáveis, cozido, ensopado"
+  },
+  "12921": {
+    "it": "Vitello, lombata, magro e grasso separabili, cotto, arrosto",
+    "fr": "Veau, longe, maigre et gras séparables, cuite, rôtie",
+    "es": "Ternera, lomo, magro y grasa separables, cocido, asado",
+    "de": "Kalbfleisch, Lende, trennbarer magerer Anteil und Fett, gekocht, gebraten",
+    "pt": "Vitela, lombo, magro e gordura separáveis, cozido, assado"
+  },
+  "12922": {
+    "it": "Vitello, lombata, magro e grasso separabili, crudo",
+    "fr": "Veau, longe, maigre et gras séparables, crue",
+    "es": "Ternera, lomo, magro y grasa separables, crudo",
+    "de": "Kalbfleisch, Lende, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, lombo, magro e gordura separáveis, cru"
+  },
+  "12923": {
+    "it": "Vitello, lombata, solo parte magra, cotto, brasato",
+    "fr": "Veau, longe, partie maigre seulement, cuite, braisée",
+    "es": "Ternera, lomo, solo parte magra, cocido, estofado",
+    "de": "Kalbfleisch, Lende, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, lombo, apenas parte magra, cozido, ensopado"
+  },
+  "12924": {
+    "it": "Vitello, lombata, solo parte magra, cotto, arrosto",
+    "fr": "Veau, longe, partie maigre seulement, cuite, rôtie",
+    "es": "Ternera, lomo, solo parte magra, cocido, asado",
+    "de": "Kalbfleisch, Lende, nur magerer Anteil, gekocht, gebraten",
+    "pt": "Vitela, lombo, apenas parte magra, cozido, assado"
+  },
+  "12925": {
+    "it": "Vitello, lombata, solo parte magra, crudo",
+    "fr": "Veau, longe, partie maigre seulement, crue",
+    "es": "Ternera, lomo, solo parte magra, crudo",
+    "de": "Kalbfleisch, Lende, nur magerer Anteil, roh",
+    "pt": "Vitela, lombo, apenas parte magra, cru"
+  },
+  "12926": {
+    "it": "Vitello, costata, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, côte, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, costilla, magro y grasa separables, cocida, estofada",
+    "de": "Kalbfleisch, Rippe, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, costela, magro e gordura separáveis, cozida, ensopada"
+  },
+  "12927": {
+    "it": "Vitello, costata, magro e grasso separabili, cotto, arrosto",
+    "fr": "Veau, côte, maigre et gras séparables, cuite, rôtie",
+    "es": "Ternera, costilla, magro y grasa separables, cocida, asada",
+    "de": "Kalbfleisch, Rippe, trennbarer magerer Anteil und Fett, gekocht, gebraten",
+    "pt": "Vitela, costela, magro e gordura separáveis, cozida, assada"
+  },
+  "12928": {
+    "it": "Vitello, costata, magro e grasso separabili, crudo",
+    "fr": "Veau, côte, maigre et gras séparables, crue",
+    "es": "Ternera, costilla, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, Rippe, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, costela, magro e gordura separáveis, crua"
+  },
+  "12929": {
+    "it": "Vitello, costata, solo parte magra, cotto, brasato",
+    "fr": "Veau, côte, partie maigre seulement, cuite, braisée",
+    "es": "Ternera, costilla, solo parte magra, cocida, estofada",
+    "de": "Kalbfleisch, Rippe, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, costela, apenas parte magra, cozida, ensopada"
+  },
+  "12930": {
+    "it": "Vitello, costata, solo parte magra, cotto, arrosto",
+    "fr": "Veau, côte, partie maigre seulement, cuite, rôtie",
+    "es": "Ternera, costilla, solo parte magra, cocida, asada",
+    "de": "Kalbfleisch, Rippe, nur magerer Anteil, gekocht, gebraten",
+    "pt": "Vitela, costela, apenas parte magra, cozida, assada"
+  },
+  "12931": {
+    "it": "Vitello, costata, solo parte magra, crudo",
+    "fr": "Veau, côte, partie maigre seulement, crue",
+    "es": "Ternera, costilla, solo parte magra, cruda",
+    "de": "Kalbfleisch, Rippe, nur magerer Anteil, roh",
+    "pt": "Vitela, costela, apenas parte magra, crua"
+  },
+  "12932": {
+    "it": "Vitello, solo grasso intermuscolare, cotto",
+    "fr": "Veau, graisse intermusculaire seulement, cuite",
+    "es": "Ternera, solo grasa intermuscular, cocida",
+    "de": "Kalbfleisch, nur Zwischenmuskelfett, gekocht",
+    "pt": "Vitela, apenas gordura entremeada, cozida"
+  },
+  "12933": {
+    "it": "Vitello, solo grasso intermuscolare, crudo",
+    "fr": "Veau, graisse intermusculaire seulement, crue",
+    "es": "Ternera, solo grasa intermuscular, cruda",
+    "de": "Kalbfleisch, nur Zwischenmuskelfett, roh",
+    "pt": "Vitela, apenas gordura entremeada, crua"
   }
 }
