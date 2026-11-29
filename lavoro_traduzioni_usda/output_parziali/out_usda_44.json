@@ -1118,5 +1118,285 @@
     "es": "Ternera, vísceras y subproductos, hígado, cocido, estofado",
     "de": "Kalbfleisch, Innereien und Nebenprodukte, Leber, gekocht, geschmort",
     "pt": "Vitela, miúdos e subprodutos, fígado, cozido, ensopado"
+  },
+  "12974": {
+    "it": "Vitello, frattaglie e sottoprodotti, fegato, cotto, fritto in padella",
+    "fr": "Veau, abats et sous-produits, foie, cuit, poêlé",
+    "es": "Ternera, vísceras y subproductos, hígado, cocido, frito en sartén",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Leber, gekocht, in der Pfanne gebraten",
+    "pt": "Vitela, miúdos e subprodutos, fígado, cozido, frito na frigideira"
+  },
+  "12975": {
+    "it": "Vitello, frattaglie e sottoprodotti, fegato, crudo",
+    "fr": "Veau, abats et sous-produits, foie, cru",
+    "es": "Ternera, vísceras y subproductos, hígado, crudo",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Leber, roh",
+    "pt": "Vitela, miúdos e subprodutos, fígado, cru"
+  },
+  "12976": {
+    "it": "Vitello, frattaglie e sottoprodotti, polmoni, cotti, brasati",
+    "fr": "Veau, abats et sous-produits, poumons, cuits, braisés",
+    "es": "Ternera, vísceras y subproductos, pulmones, cocidos, estofados",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Lungen, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, pulmões, cozidos, ensopados"
+  },
+  "12977": {
+    "it": "Vitello, frattaglie e sottoprodotti, polmoni, crudi",
+    "fr": "Veau, abats et sous-produits, poumons, crus",
+    "es": "Ternera, vísceras y subproductos, pulmones, crudos",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Lungen, roh",
+    "pt": "Vitela, miúdos e subprodutos, pulmões, crus"
+  },
+  "12978": {
+    "it": "Vitello, frattaglie e sottoprodotti, pancreas, cotto, brasato",
+    "fr": "Veau, abats et sous-produits, pancréas, cuit, braisé",
+    "es": "Ternera, vísceras y subproductos, páncreas, cocido, estofado",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Bauchspeicheldrüse, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, pâncreas, cozido, ensopado"
+  },
+  "12979": {
+    "it": "Vitello, frattaglie e sottoprodotti, pancreas, crudo",
+    "fr": "Veau, abats et sous-produits, pancréas, cru",
+    "es": "Ternera, vísceras y subproductos, páncreas, crudo",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Bauchspeicheldrüse, roh",
+    "pt": "Vitela, miúdos e subprodutos, pâncreas, cru"
+  },
+  "12980": {
+    "it": "Vitello, frattaglie e sottoprodotti, milza, cotta, brasata",
+    "fr": "Veau, abats et sous-produits, rate, cuite, braisée",
+    "es": "Ternera, vísceras y subproductos, bazo, cocido, estofado",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Milz, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, baço, cozido, ensopado"
+  },
+  "12981": {
+    "it": "Vitello, frattaglie e sottoprodotti, milza, cruda",
+    "fr": "Veau, abats et sous-produits, rate, crue",
+    "es": "Ternera, vísceras y subproductos, bazo, crudo",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Milz, roh",
+    "pt": "Vitela, miúdos e subprodutos, baço, cru"
+  },
+  "12982": {
+    "it": "Vitello, frattaglie e sottoprodotti, timo, cotto, brasato",
+    "fr": "Veau, abats et sous-produits, ris de veau, cuits, braisés",
+    "es": "Ternera, vísceras y subproductos, mollejas, cocidas, estofadas",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Kalbsbries, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, timo, cozido, ensopado"
+  },
+  "12983": {
+    "it": "Vitello, frattaglie e sottoprodotti, timo, crudo",
+    "fr": "Veau, abats et sous-produits, ris de veau, crus",
+    "es": "Ternera, vísceras y subproductos, mollejas, crudas",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Kalbsbries, roh",
+    "pt": "Vitela, miúdos e subprodutos, timo, cru"
+  },
+  "12984": {
+    "it": "Vitello, frattaglie e sottoprodotti, lingua, cotta, brasata",
+    "fr": "Veau, abats et sous-produits, langue, cuite, braisée",
+    "es": "Ternera, vísceras y subproductos, lengua, cocida, estofada",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Zunge, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, língua, cozida, ensopada"
+  },
+  "12985": {
+    "it": "Vitello, frattaglie e sottoprodotti, lingua, cruda",
+    "fr": "Veau, abats et sous-produits, langue, crue",
+    "es": "Ternera, vísceras y subproductos, lengua, cruda",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Zunge, roh",
+    "pt": "Vitela, miúdos e subprodutos, língua, crua"
+  },
+  "12986": {
+    "it": "Maionese vegana",
+    "fr": "Mayonnaise végane",
+    "es": "Mayonesa vegana",
+    "de": "Vegane Mayonnaise",
+    "pt": "Maionese vegana"
+  },
+  "12987": {
+    "it": "Bevanda a base di succhi di frutta e verdura, ad alto contenuto di vitamina C",
+    "fr": "Boisson à base de jus de fruits et de légumes, riche en vitamine C",
+    "es": "Bebida de zumo de frutas y verduras, con alto contenido de vitamina C",
+    "de": "Getränk aus Obst- und Gemüsesaft, mit hohem Vitamin-C-Gehalt",
+    "pt": "Bebida de sucos de frutas e vegetais, com alto teor de vitamina C"
+  },
+  "12988": {
+    "it": "Bevanda a base di succhi di frutta e verdura, ad alto contenuto di vitamina C, dietetica",
+    "fr": "Boisson à base de jus de fruits et de légumes, riche en vitamine C, diététique",
+    "es": "Bebida de zumo de frutas y verduras, con alto contenido de vitamina C, dietética",
+    "de": "Getränk aus Obst- und Gemüsesaft, mit hohem Vitamin-C-Gehalt, Diätvariante",
+    "pt": "Bebida de sucos de frutas e vegetais, com alto teor de vitamina C, diet"
+  },
+  "12989": {
+    "it": "Bevanda a base di succhi di frutta e verdura, ad alto contenuto di vitamina C, leggera",
+    "fr": "Boisson à base de jus de fruits et de légumes, riche en vitamine C, allégée",
+    "es": "Bebida de zumo de frutas y verduras, con alto contenido de vitamina C, ligera",
+    "de": "Getränk aus Obst- und Gemüsesaft, mit hohem Vitamin-C-Gehalt, kalorienreduziert",
+    "pt": "Bebida de sucos de frutas e vegetais, com alto teor de vitamina C, light"
+  },
+  "12990": {
+    "it": "Succo di frutta e verdura, 100% succo, ad alto contenuto di vitamina C",
+    "fr": "Jus de fruits et de légumes, 100 % jus, riche en vitamine C",
+    "es": "Zumo de frutas y verduras, 100 % zumo, con alto contenido de vitamina C",
+    "de": "Obst- und Gemüsesaft, 100 % Saft, mit hohem Vitamin-C-Gehalt",
+    "pt": "Suco de frutas e vegetais, 100% suco, com alto teor de vitamina C"
+  },
+  "12991": {
+    "it": "Chips di verdure",
+    "fr": "Chips de légumes",
+    "es": "Chips de verduras",
+    "de": "Gemüsechips",
+    "pt": "Chips de vegetais"
+  },
+  "12992": {
+    "it": "Curry di verdure",
+    "fr": "Curry de légumes",
+    "es": "Curry de verduras",
+    "de": "Gemüsecurry",
+    "pt": "Curry de vegetais"
+  },
+  "12993": {
+    "it": "Curry di verdure con riso",
+    "fr": "Curry de légumes avec riz",
+    "es": "Curry de verduras con arroz",
+    "de": "Gemüsecurry mit Reis",
+    "pt": "Curry de vegetais com arroz"
+  },
+  "12994": {
+    "it": "Salsa per verdure, leggera",
+    "fr": "Trempette pour légumes, allégée",
+    "es": "Dip de verduras, ligero",
+    "de": "Gemüsedip, leicht",
+    "pt": "Molho para vegetais, light"
+  },
+  "12995": {
+    "it": "Salsa per verdure, normale",
+    "fr": "Trempette pour légumes, classique",
+    "es": "Dip de verduras, normal",
+    "de": "Gemüsedip, normal",
+    "pt": "Molho para vegetais, tradicional"
+  },
+  "12996": {
+    "it": "Salsa per verdure, a base di yogurt",
+    "fr": "Trempette pour légumes, à base de yaourt",
+    "es": "Dip de verduras, a base de yogur",
+    "de": "Gemüsedip auf Joghurtbasis",
+    "pt": "Molho para vegetais, à base de iogurte"
+  },
+  "12997": {
+    "it": "Cocktail di succo di verdura, in scatola",
+    "fr": "Cocktail de jus de légumes, en conserve",
+    "es": "Cóctel de zumo de verduras, en conserva",
+    "de": "Gemüsesaftcocktail, aus der Dose",
+    "pt": "Coquetel de suco de vegetais, enlatado"
+  },
+  "12998": {
+    "it": "Cocktail di succo di verdura, a basso contenuto di sodio, in scatola",
+    "fr": "Cocktail de jus de légumes, pauvre en sodium, en conserve",
+    "es": "Cóctel de zumo de verduras, bajo en sodio, en conserva",
+    "de": "Gemüsesaftcocktail, natriumarm, aus der Dose",
+    "pt": "Coquetel de suco de vegetais, com baixo teor de sódio, enlatado"
+  },
+  "12999": {
+    "it": "Succo di verdura, BOLTHOUSE FARMS, DAILY GREENS",
+    "fr": "Jus de légumes, BOLTHOUSE FARMS, DAILY GREENS",
+    "es": "Zumo de verduras, BOLTHOUSE FARMS, DAILY GREENS",
+    "de": "Gemüsesaft, BOLTHOUSE FARMS, DAILY GREENS",
+    "pt": "Suco de vegetais, BOLTHOUSE FARMS, DAILY GREENS"
+  },
+  "13000": {
+    "it": "Misto di verdure, secco",
+    "fr": "Mélange de légumes, séché",
+    "es": "Mezcla de verduras, seca",
+    "de": "Gemüsemischung, getrocknet",
+    "pt": "Mistura de vegetais, seca"
+  },
+  "13001": {
+    "it": "Olio vegetale, non ulteriormente specificato",
+    "fr": "Huile végétale, non précisée",
+    "es": "Aceite vegetal, no especificado",
+    "de": "Pflanzenöl, nicht näher bezeichnet",
+    "pt": "Óleo vegetal, não especificado"
+  },
+  "13002": {
+    "it": "Olio vegetale, di palmisto",
+    "fr": "Huile végétale, de palmiste",
+    "es": "Aceite vegetal, de palmiste",
+    "de": "Pflanzenöl, Palmkernöl",
+    "pt": "Óleo vegetal, de palmiste"
+  },
+  "13003": {
+    "it": "Crema spalmabile a base di olio vegetale e burro, a ridotto contenuto calorico",
+    "fr": "Tartinable à base d'huile végétale et de beurre, à teneur réduite en calories",
+    "es": "Crema para untar de aceite vegetal y mantequilla, con calorías reducidas",
+    "de": "Streichfett aus Pflanzenöl und Butter, kalorienreduziert",
+    "pt": "Creme para passar à base de óleo vegetal e manteiga, com calorias reduzidas"
+  },
+  "13004": {
+    "it": "Sandwich alle verdure su pane integrale",
+    "fr": "Sandwich aux légumes sur pain complet",
+    "es": "Sándwich de verduras en pan integral",
+    "de": "Gemüsesandwich auf Vollkornbrot",
+    "pt": "Sanduíche de vegetais no pão integral"
+  },
+  "13005": {
+    "it": "Sandwich alle verdure su pane integrale, con formaggio",
+    "fr": "Sandwich aux légumes sur pain complet, avec fromage",
+    "es": "Sándwich de verduras en pan integral, con queso",
+    "de": "Gemüsesandwich auf Vollkornbrot, mit Käse",
+    "pt": "Sanduíche de vegetais no pão integral, com queijo"
+  },
+  "13006": {
+    "it": "Sandwich alle verdure su pane bianco",
+    "fr": "Sandwich aux légumes sur pain blanc",
+    "es": "Sándwich de verduras en pan blanco",
+    "de": "Gemüsesandwich auf Weißbrot",
+    "pt": "Sanduíche de vegetais no pão branco"
+  },
+  "13007": {
+    "it": "Sandwich alle verdure su pane bianco, con formaggio",
+    "fr": "Sandwich aux légumes sur pain blanc, avec fromage",
+    "es": "Sándwich de verduras en pan blanco, con queso",
+    "de": "Gemüsesandwich auf Weißbrot, mit Käse",
+    "pt": "Sanduíche de vegetais no pão branco"
+  },
+  "13008": {
+    "it": "Wrap di verdure",
+    "fr": "Wrap aux légumes",
+    "es": "Wrap de verduras",
+    "de": "Gemüse-Wrap",
+    "pt": "Wrap de vegetais"
+  },
+  "13009": {
+    "it": "Frullato di verdure",
+    "fr": "Smoothie de légumes",
+    "es": "Batido de verduras",
+    "de": "Gemüsesmoothie",
+    "pt": "Vitamina de vegetais"
+  },
+  "13010": {
+    "it": "Tempura di verdure",
+    "fr": "Tempura de légumes",
+    "es": "Tempura de verduras",
+    "de": "Gemüsetempura",
+    "pt": "Tempurá de vegetais"
+  },
+  "13011": {
+    "it": "Verdure come ingrediente nel curry",
+    "fr": "Légumes comme ingrédient dans le curry",
+    "es": "Verduras como ingrediente en el curry",
+    "de": "Gemüse als Zutat in Curry",
+    "pt": "Vegetais como ingrediente em curry"
+  },
+  "13012": {
+    "it": "Verdure come ingrediente nelle zuppe",
+    "fr": "Légumes comme ingrédient dans les soupes",
+    "es": "Verduras como ingrediente en sopas",
+    "de": "Gemüse als Zutat in Suppen",
+    "pt": "Vegetais como ingrediente em sopas"
+  },
+  "13013": {
+    "it": "Verdure come ingrediente negli stufati",
+    "fr": "Légumes comme ingrédient dans les ragoûts",
+    "es": "Verduras como ingrediente en guisos",
+    "de": "Gemüse als Zutat in Eintöpfen",
+    "pt": "Vegetais como ingrediente em ensopados"
   }
 }
