@@ -558,5 +558,285 @@
     "es": "Harina de trigo blanca, para pan, enriquecida",
     "de": "Weizenmehl, weiß, Brotmehl, angereichert",
     "pt": "Farinha de trigo branca, para pão, enriquecida"
+  },
+  "13192": {
+    "it": "Farina di frumento bianca, per torte, arricchita",
+    "fr": "Farine de blé blanche, pour gâteaux, enrichie",
+    "es": "Harina de trigo blanca, para pasteles, enriquecida",
+    "de": "Weizenmehl, weiß, Kuchenmehl, angereichert",
+    "pt": "Farinha de trigo branca, para bolos, enriquecida"
+  },
+  "13193": {
+    "it": "Farina di frumento bianca, per preparato per tortillas, arricchita",
+    "fr": "Farine de blé blanche, pour préparation à tortillas, enrichie",
+    "es": "Harina de trigo blanca, para mezcla de tortillas, enriquecida",
+    "de": "Weizenmehl, weiß, für Tortilla-Mischung, angereichert",
+    "pt": "Farinha de trigo branca, para mistura de tortilhas, enriquecida"
+  },
+  "13194": {
+    "it": "Farina di frumento integrale (include alimenti del programma di distribuzione alimentare USDA)",
+    "fr": "Farine de blé complète (comprend les aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Harina de trigo integral (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Weizenvollkornmehl (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Farinha de trigo integral (inclui alimentos do Programa de Distribuição de Alimentos do USDA)"
+  },
+  "13195": {
+    "it": "Farina di frumento integrale, grano tenero",
+    "fr": "Farine de blé complète, blé tendre",
+    "es": "Harina de trigo integral, trigo blando",
+    "de": "Weizenvollkornmehl, Weichweizen",
+    "pt": "Farinha de trigo integral, trigo mole"
+  },
+  "13196": {
+    "it": "Farina di frumento per pane, non arricchita",
+    "fr": "Farines de blé pour pain, non enrichies",
+    "es": "Harinas de trigo para pan, sin enriquecer",
+    "de": "Weizenmehl für Brot, nicht angereichert",
+    "pt": "Farinhas de trigo para pão, não enriquecidas"
+  },
+  "13197": {
+    "it": "Germe di frumento",
+    "fr": "Germe de blé",
+    "es": "Germen de trigo",
+    "de": "Weizenkeim",
+    "pt": "Gérmen de trigo"
+  },
+  "13198": {
+    "it": "Olio di germe di frumento",
+    "fr": "Huile de germe de blé",
+    "es": "Aceite de germen de trigo",
+    "de": "Weizenkeimöl",
+    "pt": "Óleo de gérmen de trigo"
+  },
+  "13199": {
+    "it": "Germe di frumento, grezzo",
+    "fr": "Germe de blé, brut",
+    "es": "Germen de trigo, crudo",
+    "de": "Weizenkeim, roh",
+    "pt": "Gérmen de trigo, bruto"
+  },
+  "13200": {
+    "it": "Frumento, duro",
+    "fr": "Blé dur",
+    "es": "Trigo duro",
+    "de": "Hartweizen",
+    "pt": "Trigo duro"
+  },
+  "13201": {
+    "it": "Frumento, duro, soffiato",
+    "fr": "Blé dur, soufflé",
+    "es": "Trigo duro, inflado",
+    "de": "Hartweizen, gepufft",
+    "pt": "Trigo duro, expandido"
+  },
+  "13202": {
+    "it": "Frumento, duro rosso primaverile",
+    "fr": "Blé dur rouge de printemps",
+    "es": "Trigo duro rojo de primavera",
+    "de": "Hartweizen, rot, Sommerweizen",
+    "pt": "Trigo duro vermelho de primavera"
+  },
+  "13203": {
+    "it": "Frumento, duro rosso invernale",
+    "fr": "Blé dur rouge d'hiver",
+    "es": "Trigo duro rojo de invierno",
+    "de": "Hartweizen, rot, Winterweizen",
+    "pt": "Trigo duro vermelho de inverno"
+  },
+  "13204": {
+    "it": "Frumento, duro bianco",
+    "fr": "Blé dur blanc",
+    "es": "Trigo duro blanco",
+    "de": "Hartweizen, weiß",
+    "pt": "Trigo duro branco"
+  },
+  "13205": {
+    "it": "Frumento, khorasan, cotto",
+    "fr": "Blé khorasan, cuit",
+    "es": "Trigo khorasan, cocido",
+    "de": "Khorasan-Weizen, gekocht",
+    "pt": "Trigo khorasan, cozido"
+  },
+  "13206": {
+    "it": "Frumento, khorasan, non cotto",
+    "fr": "Blé khorasan, non cuit",
+    "es": "Trigo khorasan, sin cocinar",
+    "de": "Khorasan-Weizen, ungekocht",
+    "pt": "Trigo khorasan, não cozido"
+  },
+  "13207": {
+    "it": "Frumento, tenero rosso invernale",
+    "fr": "Blé tendre rouge d'hiver",
+    "es": "Trigo blando rojo de invierno",
+    "de": "Weichweizen, rot, Winterweizen",
+    "pt": "Trigo mole vermelho de inverno"
+  },
+  "13208": {
+    "it": "Frumento, tenero bianco",
+    "fr": "Blé tendre blanc",
+    "es": "Trigo blando blanco",
+    "de": "Weichweizen, weiß",
+    "pt": "Trigo mole branco"
+  },
+  "13209": {
+    "it": "Frumento, germogliato",
+    "fr": "Blé germé",
+    "es": "Trigo germinado",
+    "de": "Weizen, gekeimt",
+    "pt": "Trigo germinado"
+  },
+  "13210": {
+    "it": "Siero di latte acido, secco",
+    "fr": "Petit-lait acide, séché",
+    "es": "Suero ácido, seco",
+    "de": "Sauermolke, getrocknet",
+    "pt": "Soro de leite ácido, seco"
+  },
+  "13211": {
+    "it": "Siero di latte acido, liquido",
+    "fr": "Petit-lait acide, liquide",
+    "es": "Suero ácido, líquido",
+    "de": "Sauermolke, flüssig",
+    "pt": "Soro de leite ácido, líquido"
+  },
+  "13212": {
+    "it": "Siero di latte dolce, essiccato",
+    "fr": "Petit-lait doux, séché",
+    "es": "Suero dulce, seco",
+    "de": "Süßmolke, getrocknet",
+    "pt": "Soro de leite doce, seco"
+  },
+  "13213": {
+    "it": "Siero di latte dolce, secco",
+    "fr": "Petit-lait doux, sec",
+    "es": "Suero dulce, seco",
+    "de": "Süßmolke, trocken",
+    "pt": "Soro de leite doce, seco"
+  },
+  "13214": {
+    "it": "Siero di latte dolce, liquido",
+    "fr": "Petit-lait doux, liquide",
+    "es": "Suero dulce, líquido",
+    "de": "Süßmolke, flüssig",
+    "pt": "Soro de leite doce, líquido"
+  },
+  "13215": {
+    "it": "Sostituto della panna montata, dietetico, preparato da miscela in polvere",
+    "fr": "Substitut de crème fouettée, diététique, préparé à partir d'un mélange en poudre",
+    "es": "Sustituto de crema batida, dietético, preparado a partir de mezcla en polvo",
+    "de": "Schlagsahneersatz, diätetisch, aus Pulvermischung zubereitet",
+    "pt": "Substituto de chantilly, dietético, preparado a partir de mistura em pó"
+  },
+  "13216": {
+    "it": "Copertura montata",
+    "fr": "Garniture fouettée",
+    "es": "Cobertura batida",
+    "de": "Schlagcreme",
+    "pt": "Cobertura batida"
+  },
+  "13217": {
+    "it": "Copertura montata, senza grassi",
+    "fr": "Garniture fouettée, sans matières grasses",
+    "es": "Cobertura batida, sin grasa",
+    "de": "Schlagcreme, fettfrei",
+    "pt": "Cobertura batida, sem gordura"
+  },
+  "13218": {
+    "it": "Copertura montata, surgelata, a basso contenuto di grassi",
+    "fr": "Garniture fouettée, surgelée, allégée en matières grasses",
+    "es": "Cobertura batida, congelada, baja en grasa",
+    "de": "Schlagcreme, tiefgekühlt, fettarm",
+    "pt": "Cobertura batida, congelada, com baixo teor de gordura"
+  },
+  "13219": {
+    "it": "Copertura montata, senza zucchero",
+    "fr": "Garniture fouettée, sans sucre",
+    "es": "Cobertura batida, sin azúcar",
+    "de": "Schlagcreme, zuckerfrei",
+    "pt": "Cobertura batida, sem açúcar"
+  },
+  "13220": {
+    "it": "Whisky",
+    "fr": "Whisky",
+    "es": "Whisky",
+    "de": "Whisky",
+    "pt": "Uísque"
+  },
+  "13221": {
+    "it": "Whisky e cola",
+    "fr": "Whisky et cola",
+    "es": "Whisky con cola",
+    "de": "Whisky mit Cola",
+    "pt": "Uísque com refrigerante de cola"
+  },
+  "13222": {
+    "it": "Whisky e cola dietetica",
+    "fr": "Whisky et cola light",
+    "es": "Whisky con cola dietética",
+    "de": "Whisky mit Diät-Cola",
+    "pt": "Uísque com refrigerante de cola diet"
+  },
+  "13223": {
+    "it": "Whisky e ginger ale",
+    "fr": "Whisky et ginger ale",
+    "es": "Whisky con ginger ale",
+    "de": "Whisky mit Ginger Ale",
+    "pt": "Uísque com ginger ale"
+  },
+  "13224": {
+    "it": "Whisky e soda",
+    "fr": "Whisky et eau gazeuse",
+    "es": "Whisky con soda",
+    "de": "Whisky mit Sodawasser",
+    "pt": "Uísque com água com gás"
+  },
+  "13225": {
+    "it": "Whisky e acqua",
+    "fr": "Whisky et eau",
+    "es": "Whisky con agua",
+    "de": "Whisky mit Wasser",
+    "pt": "Uísque com água"
+  },
+  "13226": {
+    "it": "Whisky sour",
+    "fr": "Whisky sour",
+    "es": "Whisky sour",
+    "de": "Whisky Sour",
+    "pt": "Whisky sour"
+  },
+  "13227": {
+    "it": "Preparato per whisky sour, in bottiglia, con potassio e sodio aggiunti",
+    "fr": "Préparation pour whisky sour, en bouteille, avec ajout de potassium et de sodium",
+    "es": "Mezcla para whisky sour, embotellada, con potasio y sodio añadidos",
+    "de": "Whisky-Sour-Mischung, in Flaschen, mit zugesetztem Kalium und Natrium",
+    "pt": "Mistura para whisky sour, engarrafada, com adição de potássio e sódio"
+  },
+  "13228": {
+    "it": "Fagioli bianchi, da prodotto in scatola, con grassi aggiunti",
+    "fr": "Haricots blancs, à partir de conserve, avec matières grasses ajoutées",
+    "es": "Frijoles blancos, de conserva, con grasa añadida",
+    "de": "Weiße Bohnen, aus der Dose, mit zugesetztem Fett",
+    "pt": "Feijão branco, de enlatado, com gordura adicionada"
+  },
+  "13229": {
+    "it": "Fagioli bianchi, da prodotto in scatola, senza grassi aggiunti",
+    "fr": "Haricots blancs, à partir de conserve, sans matières grasses ajoutées",
+    "es": "Frijoles blancos, de conserva, sin grasa añadida",
+    "de": "Weiße Bohnen, aus der Dose, ohne zugesetztes Fett",
+    "pt": "Feijão branco, de enlatado, sem gordura adicionada"
+  },
+  "13230": {
+    "it": "Fagioli bianchi, da prodotto in scatola, a ridotto contenuto di sodio",
+    "fr": "Haricots blancs, à partir de conserve, à teneur réduite en sodium",
+    "es": "Frijoles blancos, de conserva, con sodio reducido",
+    "de": "Weiße Bohnen, aus der Dose, natriumreduziert",
+    "pt": "Feijão branco, de enlatado, com teor reduzido de sódio"
+  },
+  "13231": {
+    "it": "Fagioli bianchi, da secchi, con grassi aggiunti",
+    "fr": "Haricots blancs, à partir de haricots secs, avec matières grasses ajoutées",
+    "es": "Frijoles blancos, de secos, con grasa añadida",
+    "de": "Weiße Bohnen, aus getrockneten Bohnen, mit zugesetztem Fett",
+    "pt": "Feijão branco, de secos, com gordura adicionada"
   }
 }
