@@ -1,0 +1,282 @@
+{
+  "13112": {
+    "it": "Tricheco, carne e grasso sottocutaneo, crudi (popolazioni native dell'Alaska)",
+    "fr": "Morse, viande et graisse sous-cutanée, crus (populations autochtones d'Alaska)",
+    "es": "Morsa, carne y grasa subcutánea, crudas (poblaciones nativas de Alaska)",
+    "de": "Walross, Fleisch und Unterhautfett, roh (Ureinwohner Alaskas)",
+    "pt": "Morsa, carne e gordura subcutânea, crus (povos nativos do Alasca)"
+  },
+  "13113": {
+    "it": "Tricheco, carne, essiccata (popolazioni native dell'Alaska)",
+    "fr": "Morse, viande, séchée (populations autochtones d'Alaska)",
+    "es": "Morsa, carne, seca (poblaciones nativas de Alaska)",
+    "de": "Walross, Fleisch, getrocknet (Ureinwohner Alaskas)",
+    "pt": "Morsa, carne, seca (povos nativos do Alasca)"
+  },
+  "13114": {
+    "it": "Tricheco, carne, cruda (popolazioni native dell'Alaska)",
+    "fr": "Morse, viande, crue (populations autochtones d'Alaska)",
+    "es": "Morsa, carne, cruda (poblaciones nativas de Alaska)",
+    "de": "Walross, Fleisch, roh (Ureinwohner Alaskas)",
+    "pt": "Morsa, carne, crua (povos nativos do Alasca)"
+  },
+  "13115": {
+    "it": "Wasabi",
+    "fr": "Wasabi",
+    "es": "Wasabi",
+    "de": "Wasabi",
+    "pt": "Wasabi"
+  },
+  "13116": {
+    "it": "Pasta di wasabi",
+    "fr": "Pâte de wasabi",
+    "es": "Pasta de wasabi",
+    "de": "Wasabipaste",
+    "pt": "Pasta de wasabi"
+  },
+  "13117": {
+    "it": "Piselli al wasabi",
+    "fr": "Pois au wasabi",
+    "es": "Guisantes con wasabi",
+    "de": "Erbsen mit Wasabi",
+    "pt": "Ervilhas com wasabi"
+  },
+  "13118": {
+    "it": "Wasabi, radice, cruda",
+    "fr": "Wasabi, racine, cru",
+    "es": "Wasabi, raíz, crudo",
+    "de": "Wasabi, Wurzel, roh",
+    "pt": "Wasabi, raiz, cru"
+  },
+  "13119": {
+    "it": "Bevanda a base di acqua, aromatizzata alla frutta",
+    "fr": "Boisson à base d'eau, aromatisée aux fruits",
+    "es": "Bebida a base de agua, saborizada con frutas",
+    "de": "Wassergetränk, mit Fruchtgeschmack",
+    "pt": "Bebida à base de água, saborizada com frutas"
+  },
+  "13120": {
+    "it": "Castagna d'acqua cinese",
+    "fr": "Châtaigne d'eau",
+    "es": "Castaña de agua",
+    "de": "Wasserkastanie",
+    "pt": "Castanha-d'água"
+  },
+  "13121": {
+    "it": "Kangkong (spinacio d'acqua), cotto, bollito, sgocciolato, con sale",
+    "fr": "Liseron d'eau, cuit, bouilli, égoutté, avec sel",
+    "es": "Espinaca de agua, cocida, hervida, escurrida, con sal",
+    "de": "Wasserspinat, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Espinafre-d'água, cozido, em água, escorrido, com sal"
+  },
+  "13122": {
+    "it": "Kangkong (spinacio d'acqua), cotto, bollito, sgocciolato, senza sale",
+    "fr": "Liseron d'eau, cuit, bouilli, égoutté, sans sel",
+    "es": "Espinaca de agua, cocida, hervida, escurrida, sin sal",
+    "de": "Wasserspinat, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Espinafre-d'água, cozido, em água, escorrido, sem sal"
+  },
+  "13123": {
+    "it": "Kangkong (spinacio d'acqua), crudo",
+    "fr": "Liseron d'eau, cru",
+    "es": "Espinaca de agua, cruda",
+    "de": "Wasserspinat, roh",
+    "pt": "Espinafre-d'água, cru"
+  },
+  "13124": {
+    "it": "Acqua per neonati",
+    "fr": "Eau pour bébé",
+    "es": "Agua para bebés",
+    "de": "Babywasser",
+    "pt": "Água para bebês"
+  },
+  "13125": {
+    "it": "Acqua in bottiglia, generica",
+    "fr": "Eau en bouteille, générique",
+    "es": "Agua embotellada, genérica",
+    "de": "Flaschenwasser, allgemein",
+    "pt": "Água engarrafada, genérica"
+  },
+  "13126": {
+    "it": "Acqua in bottiglia, non gassata, NAYA",
+    "fr": "Eau en bouteille, non gazeuse, NAYA",
+    "es": "Agua embotellada, sin gas, NAYA",
+    "de": "Flaschenwasser, ohne Kohlensäure, NAYA",
+    "pt": "Água engarrafada, sem gás, NAYA"
+  },
+  "13127": {
+    "it": "Acqua in bottiglia, naturale",
+    "fr": "Eau en bouteille, nature",
+    "es": "Agua embotellada, natural",
+    "de": "Flaschenwasser, still",
+    "pt": "Água engarrafada, sem gás"
+  },
+  "13128": {
+    "it": "Acqua gassata, aromatizzata",
+    "fr": "Eau gazeuse, aromatisée",
+    "es": "Agua carbonatada, saborizada",
+    "de": "Wasser mit Kohlensäure, aromatisiert",
+    "pt": "Água gaseificada, saborizada"
+  },
+  "13129": {
+    "it": "Acqua gassata, naturale",
+    "fr": "Eau gazeuse, nature",
+    "es": "Agua carbonatada, natural",
+    "de": "Wasser mit Kohlensäure, natur",
+    "pt": "Água gaseificada, sem sabor"
+  },
+  "13130": {
+    "it": "Acqua arricchita, dietetica",
+    "fr": "Eau enrichie, diététique",
+    "es": "Agua enriquecida, dietética",
+    "de": "Angereichertes Wasser, Diätvariante",
+    "pt": "Água enriquecida, diet"
+  },
+  "13131": {
+    "it": "Acqua arricchita, normale",
+    "fr": "Eau enrichie, classique",
+    "es": "Agua enriquecida, regular",
+    "de": "Angereichertes Wasser, normal",
+    "pt": "Água enriquecida, tradicional"
+  },
+  "13132": {
+    "it": "Acqua, non ulteriormente specificata",
+    "fr": "Eau, non précisée",
+    "es": "Agua, no especificada",
+    "de": "Wasser, nicht näher bezeichnet",
+    "pt": "Água, não especificada"
+  },
+  "13133": {
+    "it": "Acqua non gassata in bottiglia, aromi naturali di frutta, dolcificata con edulcorante ipocalorico",
+    "fr": "Eau plate en bouteille, arômes naturels de fruits, édulcorée avec un édulcorant hypocalorique",
+    "es": "Agua sin gas embotellada, aromas naturales de frutas, endulzada con edulcorante bajo en calorías",
+    "de": "Stilles Flaschenwasser, natürliche Fruchtaromen, mit kalorienarmem Süßungsmittel gesüßt",
+    "pt": "Água sem gás engarrafada, aromas naturais de frutas, adoçada com edulcorante de baixa caloria"
+  },
+  "13134": {
+    "it": "Acqua non gassata, aromatizzata",
+    "fr": "Eau plate, aromatisée",
+    "es": "Agua sin gas, saborizada",
+    "de": "Stilles Wasser, aromatisiert",
+    "pt": "Água sem gás, saborizada"
+  },
+  "13135": {
+    "it": "Acqua di rubinetto",
+    "fr": "Eau du robinet",
+    "es": "Agua del grifo",
+    "de": "Leitungswasser",
+    "pt": "Água da torneira"
+  },
+  "13136": {
+    "it": "Acqua tonica",
+    "fr": "Eau tonique",
+    "es": "Agua tónica",
+    "de": "Tonic Water",
+    "pt": "Água tônica"
+  },
+  "13137": {
+    "it": "Acqua aromatizzata alla frutta, con sciroppo di mais e/o zucchero e dolcificante ipocalorico",
+    "fr": "Eau aromatisée aux fruits, avec sirop de maïs et/ou sucre et édulcorant hypocalorique",
+    "es": "Agua saborizada con frutas, con jarabe de maíz y/o azúcar y edulcorante bajo en calorías",
+    "de": "Fruchtwassergetränk, mit Maissirup und/oder Zucker und kalorienarmem Süßungsmittel",
+    "pt": "Água saborizada com frutas, com xarope de milho e/ou açúcar e edulcorante de baixa caloria"
+  },
+  "13138": {
+    "it": "Castagne d'acqua cinesi (matai), crude",
+    "fr": "Châtaignes d'eau chinoises (matai), crues",
+    "es": "Castañas de agua chinas (matai), crudas",
+    "de": "Chinesische Wasserkastanien (Matai), roh",
+    "pt": "Castanhas-d'água chinesas (matai), cruas"
+  },
+  "13139": {
+    "it": "Castagne d'acqua cinesi, in scatola, solidi e liquidi",
+    "fr": "Châtaignes d'eau chinoises, en conserve, solides et liquides",
+    "es": "Castañas de agua chinas, en conserva, sólidos y líquidos",
+    "de": "Chinesische Wasserkastanien, aus der Dose, feste und flüssige Bestandteile",
+    "pt": "Castanhas-d'água chinesas, enlatadas, sólidos e líquidos"
+  },
+  "13140": {
+    "it": "Crescione d'acqua, cotto",
+    "fr": "Cresson de fontaine, cuit",
+    "es": "Berro de agua, cocido",
+    "de": "Brunnenkresse, gekocht",
+    "pt": "Agrião, cozido"
+  },
+  "13141": {
+    "it": "Crescione d'acqua, crudo",
+    "fr": "Cresson de fontaine, cru",
+    "es": "Berro de agua, crudo",
+    "de": "Brunnenkresse, roh",
+    "pt": "Agrião, cru"
+  },
+  "13142": {
+    "it": "Succo di anguria, 100%",
+    "fr": "Jus de pastèque, 100 %",
+    "es": "Zumo de sandía, 100 %",
+    "de": "Wassermelonensaft, 100 %",
+    "pt": "Suco de melancia, 100%"
+  },
+  "13143": {
+    "it": "Anguria, cruda",
+    "fr": "Pastèque, crue",
+    "es": "Sandía, cruda",
+    "de": "Wassermelone, roh",
+    "pt": "Melancia, crua"
+  },
+  "13144": {
+    "it": "Anguria, senza semi, solo buccia, cruda",
+    "fr": "Pastèque, sans pépins, écorce seulement, crue",
+    "es": "Sandía, sin semillas, solo corteza, cruda",
+    "de": "Wassermelone, kernlos, nur Schale, roh",
+    "pt": "Melancia, sem sementes, apenas casca, crua"
+  },
+  "13145": {
+    "it": "Zucca cerosa (melone invernale cinese), cotta, bollita, sgocciolata, con sale",
+    "fr": "Courge cireuse (melon d'hiver chinois), cuite, bouillie, égouttée, avec sel",
+    "es": "Calabaza china (melón de invierno), cocida, hervida, escurrida, con sal",
+    "de": "Wachskürbis (chinesische Wintermelone), gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Abóbora-de-inverno chinesa, cozida, em água, escorrida, com sal"
+  },
+  "13146": {
+    "it": "Zucca cerosa (melone invernale cinese), cotta, bollita, sgocciolata, senza sale",
+    "fr": "Courge cireuse (melon d'hiver chinois), cuite, bouillie, égouttée, sans sel",
+    "es": "Calabaza china (melón de invierno), cocida, hervida, escurrida, sin sal",
+    "de": "Wachskürbis (chinesische Wintermelone), gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Abóbora-de-inverno chinesa, cozida, em água, escorrida, sem sal"
+  },
+  "13147": {
+    "it": "Zucca cerosa (melone invernale cinese), cruda",
+    "fr": "Courge cireuse (melon d'hiver chinois), crue",
+    "es": "Calabaza china (melón de invierno), cruda",
+    "de": "Wachskürbis (chinesische Wintermelone), roh",
+    "pt": "Abóbora-de-inverno chinesa, crua"
+  },
+  "13148": {
+    "it": "Welsh rarebit",
+    "fr": "Welsh rarebit",
+    "es": "Welsh rarebit",
+    "de": "Welsh Rarebit",
+    "pt": "Welsh rarebit"
+  },
+  "13149": {
+    "it": "WENDY'S, sandwich di pollo croccante",
+    "fr": "WENDY'S, sandwich au poulet croustillant",
+    "es": "WENDY'S, sándwich de pollo crujiente",
+    "de": "WENDY'S, knuspriges Hähnchensandwich",
+    "pt": "WENDY'S, sanduíche de frango crocante"
+  },
+  "13150": {
+    "it": "WENDY'S, bocconcini di pollo",
+    "fr": "WENDY'S, nuggets de poulet",
+    "es": "WENDY'S, nuggets de pollo",
+    "de": "WENDY'S, Chicken Nuggets",
+    "pt": "WENDY'S, nuggets de frango"
+  },
+  "13151": {
+    "it": "WENDY'S, CLASSIC DOUBLE, con formaggio",
+    "fr": "WENDY'S, CLASSIC DOUBLE, avec fromage",
+    "es": "WENDY'S, CLASSIC DOUBLE, con queso",
+    "de": "WENDY'S, CLASSIC DOUBLE, mit Käse",
+    "pt": "WENDY'S, CLASSIC DOUBLE, com queijo"
+  }
+}
