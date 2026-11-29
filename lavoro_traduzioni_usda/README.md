@@ -1,22 +1,22 @@
-# Traduzioni nomi USDA (it, fr, es, de, pt-BR): avanzamento aggiornato il 28 novembre 2026
+# Traduzioni nomi USDA (it, fr, es, de, pt-BR): aggiornamento 29 novembre 2026
 
-`usda_2026.json` (13.402 voci) ha ancora solo il nome inglese. Gli altri 5 database (CIQUAL, BLS, UK, CREA, TACO) sono gia' in 6 lingue.
-I lotti sono di 298 voci: il lotto NN copre le righe (NN-1)*298 ... NN*298-1 (id = indice riga). L'ultimo (45) e' piu' corto.
+`usda_2026.json` contiene 13.402 voci. Gli altri database (CIQUAL, BLS, UK, CREA, TACO) sono gia' disponibili in sei lingue. I lotti USDA sono da 298 voci, salvo il lotto finale.
 
 ## Stato
-- **output/**: 43 lotti completi sul piano strutturale: 01-43.
-- **output_parziali/**: nessun parziale residuo. I lotti 29, 33, 36, 37, 38, 39, 40, 41, 42 e 43 sono stati completati (298/298 ciascuno), verificati per corrispondenza esatta degli ID e presenza delle cinque lingue non vuote, quindi trasferiti in `output/`.
-- **Da fare del tutto**: 44-45 (2 lotti).
-- I lotti 29, 33, 36, 37, 38, 39, 40, 41, 42 e 43 hanno superato un controllo strutturale: 298/298 ID presenti per ciascun lotto, nessun ID extra, cinque campi lingua non vuoti per ogni voce e JSON valido. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per tutti, la verifica non equivale a revisione madrelingua. Per entrambi, la verifica non equivale a revisione madrelingua. Lo script `validate_names.py` non è stato eseguito in questo ambiente e non è stata effettuata una revisione madrelingua: non considerarlo validato linguisticamente.
-- Il README precedente riportava conteggi di mancanti non coerenti con gli input effettivi: i mancanti rilevati erano 25 nel lotto 30, 4 nel 31, 1 nel 32 e 9 nel 34.
 
-## Come proseguire
-1. Per ogni lotto da fare: tradurre `input/in_usda_NN.json` (id, en, categoria, tipo) seguendo `ISTRUZIONI_DB.md` (glossario, regole di stile; pt = portoghese del Brasile). Output `output/out_usda_NN.json`: `{"<id>": {"it":"..","fr":"..","es":"..","de":"..","pt":".."}}` per OGNI id.
-   Con gli agenti: un agente per lotto, ognuno con una cartella di lavoro propria (cartelle condivise hanno causato sovrascritture); massimo ~20 agenti in parallelo.
-2. Validare ogni lotto: `python3 -I validate_names.py input/in_usda_NN.json output/out_usda_NN.json it,fr,es,de,pt` fino a "0 problemi".
-   Per i parziali, completare solo gli id mancanti e unirli ai file gia' presenti.
-3. Quando tutti i 45 lotti sono in `output/`: dalla radice del repo
-   `python3 -I lavoro_traduzioni_usda/prepara_traduzioni_usda.py` (crea `traduzioni_usda.json`; senza tutti i lotti dice quali mancano), poi
-   `python3 -I unisci_traduzioni_nomi.py usda_2026.json traduzioni_usda.json it,fr,es,de,pt`.
-4. Controllare che i campi preesistenti non siano cambiati, aggiornare `README_USDA.md` e `DECISIONI.md` dell'app, committare. Nell'app `UsdaDownloadWorker`/entity/DAO hanno gia' le colonne nome_it/fr/es/de/pt: dopo l'unione verificare solo che compili.
-5. I nomi arrivano agli utenti solo dopo il merge del branch dati su `main` (l'app scarica da raw.githubusercontent.com/.../main).
+- **output/**: presenti tutti i 45 lotti (01-45).
+- **Completamento**: lotti 01-45 tradotti in italiano, francese, spagnolo, tedesco e portoghese brasiliano.
+- **Lotto 44**: 298/298 ID; controllo strutturale superato: nessun ID mancante o extra, cinque campi lingua non vuoti, JSON valido.
+- **Lotto 45**: 290/290 ID; controllo strutturale superato: nessun ID mancante o extra, cinque campi lingua non vuoti, JSON valido.
+- I controlli strutturali non equivalgono a revisione madrelingua. Per i lotti 44 e 45 non e' stata eseguita una revisione linguistica indipendente.
+- Lo script `validate_names.py` non e' stato eseguito in questo ambiente: la verifica riportata sopra e' un controllo strutturale diretto dei file.
+
+## Passi successivi
+
+1. Dalla radice del repository, eseguire `python3 -I lavoro_traduzioni_usda/prepara_traduzioni_usda.py` per generare `traduzioni_usda.json`.
+2. Eseguire `python3 -I unisci_traduzioni_nomi.py usda_2026.json traduzioni_usda.json it,fr,es,de,pt`.
+3. Controllare che i campi preesistenti non siano cambiati e verificare il risultato dell'unione.
+4. Aggiornare `README_USDA.md` e `DECISIONI.md` nel repository dell'app; verificare la compilazione.
+5. Le traduzioni raggiungeranno gli utenti solo dopo il merge del branch dati su `main`, da cui l'app scarica il database.
+
+Non eseguire merge su `main` senza una revisione separata e autorizzazione esplicita.
