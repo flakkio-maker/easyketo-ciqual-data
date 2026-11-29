@@ -1,0 +1,282 @@
+{
+  "12814": {
+    "it": "Tacchino, ala, da animale intero, solo carne, con soluzione aggiunta, arrosto",
+    "fr": "Dinde, aile, provenant de l'animal entier, viande seule, avec solution ajoutée, rôtie",
+    "es": "Pavo, ala, de ave entera, solo carne, con solución añadida, asada",
+    "de": "Pute, Flügel, vom ganzen Tier, nur Fleisch, mit zugesetzter Lösung, gebraten",
+    "pt": "Peru, asa, da ave inteira, apenas carne, com solução adicionada, assada"
+  },
+  "12815": {
+    "it": "Tacchino, ala, affumicata, cotta, con pelle, disossata",
+    "fr": "Dinde, aile, fumée, cuite, avec peau, désossée",
+    "es": "Pavo, ala, ahumada, cocida, con piel, deshuesada",
+    "de": "Pute, Flügel, geräuchert, gekocht, mit Haut, ohne Knochen",
+    "pt": "Peru, asa, defumada, cozida, com pele, sem osso"
+  },
+  "12816": {
+    "it": "Tacchino, gallina giovane, solo pelle, cotta, arrosto",
+    "fr": "Dinde, jeune femelle, peau seule, cuite, rôtie",
+    "es": "Pavo, hembra joven, solo piel, cocida, asada",
+    "de": "Pute, junge Henne, nur Haut, gekocht, gebraten",
+    "pt": "Peru, fêmea jovem, apenas pele, cozida, assada"
+  },
+  "12817": {
+    "it": "Cime di rapa e rape, surgelate, cotte, bollite, sgocciolate, con sale",
+    "fr": "Feuilles et racines de navet, surgelées, cuites, bouillies, égouttées, avec sel",
+    "es": "Hojas y nabos, congelados, cocidos, hervidos, escurridos, con sal",
+    "de": "Rübengrün und Speiserüben, tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Folhas e nabos, congelados, cozidos, em água, escorridos, com sal"
+  },
+  "12818": {
+    "it": "Cime di rapa e rape, surgelate, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Feuilles et racines de navet, surgelées, cuites, bouillies, égouttées, sans sel",
+    "es": "Hojas y nabos, congelados, cocidos, hervidos, escurridos, sin sal",
+    "de": "Rübengrün und Speiserüben, tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Folhas e nabos, congelados, cozidos, em água, escorridos, sem sal"
+  },
+  "12819": {
+    "it": "Cime di rapa e rape, surgelate, non preparate",
+    "fr": "Feuilles et racines de navet, surgelées, non préparées",
+    "es": "Hojas y nabos, congelados, sin preparar",
+    "de": "Rübengrün und Speiserüben, tiefgekühlt, unzubereitet",
+    "pt": "Folhas e nabos, congelados, não preparados"
+  },
+  "12820": {
+    "it": "Cime di rapa, in scatola, senza sale aggiunto",
+    "fr": "Feuilles de navet, en conserve, sans sel ajouté",
+    "es": "Hojas de nabo, en conserva, sin sal añadido",
+    "de": "Rübengrün, aus der Dose, ohne Salzzusatz",
+    "pt": "Folhas de nabo, enlatadas, sem adição de sal"
+  },
+  "12821": {
+    "it": "Cime di rapa, in scatola, solidi e liquidi",
+    "fr": "Feuilles de navet, en conserve, solides et liquides",
+    "es": "Hojas de nabo, en conserva, sólidos y líquidos",
+    "de": "Rübengrün, aus der Dose, feste und flüssige Bestandteile",
+    "pt": "Folhas de nabo, enlatadas, sólidos e líquidos"
+  },
+  "12822": {
+    "it": "Cime di rapa, cotte, bollite, sgocciolate, con sale",
+    "fr": "Feuilles de navet, cuites, bouillies, égouttées, avec sel",
+    "es": "Hojas de nabo, cocidas, hervidas, escurridas, con sal",
+    "de": "Rübengrün, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Folhas de nabo, cozidas, em água, escorridas, com sal"
+  },
+  "12823": {
+    "it": "Cime di rapa, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Feuilles de navet, cuites, bouillies, égouttées, sans sel",
+    "es": "Hojas de nabo, cocidas, hervidas, escurridas, sin sal",
+    "de": "Rübengrün, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Folhas de nabo, cozidas, em água, escorridas, sem sal"
+  },
+  "12824": {
+    "it": "Cime di rapa, fresche, cotte, con grassi aggiunti",
+    "fr": "Feuilles de navet, fraîches, cuites, avec matières grasses ajoutées",
+    "es": "Hojas de nabo, frescas, cocidas, con grasa añadida",
+    "de": "Rübengrün, frisch, gekocht, mit zugesetztem Fett",
+    "pt": "Folhas de nabo, frescas, cozidas, com gordura adicionada"
+  },
+  "12825": {
+    "it": "Cime di rapa, fresche, cotte, senza grassi aggiunti",
+    "fr": "Feuilles de navet, fraîches, cuites, sans matières grasses ajoutées",
+    "es": "Hojas de nabo, frescas, cocidas, sin grasa añadida",
+    "de": "Rübengrün, frisch, gekocht, ohne zugesetztes Fett",
+    "pt": "Folhas de nabo, frescas, cozidas, sem gordura adicionada"
+  },
+  "12826": {
+    "it": "Cime di rapa, surgelate, cotte, bollite, sgocciolate, con sale",
+    "fr": "Feuilles de navet, surgelées, cuites, bouillies, égouttées, avec sel",
+    "es": "Hojas de nabo, congeladas, cocidas, hervidas, escurridas, con sal",
+    "de": "Rübengrün, tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Folhas de nabo, congeladas, cozidas, em água, escorridas, com sal"
+  },
+  "12827": {
+    "it": "Cime di rapa, surgelate, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Feuilles de navet, surgelées, cuites, bouillies, égouttées, sans sel",
+    "es": "Hojas de nabo, congeladas, cocidas, hervidas, escurridas, sin sal",
+    "de": "Rübengrün, tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Folhas de nabo, congeladas, cozidas, em água, escorridas, sem sal"
+  },
+  "12828": {
+    "it": "Cime di rapa, surgelate, cotte, con grassi aggiunti",
+    "fr": "Feuilles de navet, surgelées, cuites, avec matières grasses ajoutées",
+    "es": "Hojas de nabo, congeladas, cocidas, con grasa añadida",
+    "de": "Rübengrün, tiefgekühlt, gekocht, mit zugesetztem Fett",
+    "pt": "Folhas de nabo, congeladas, cozidas, com gordura adicionada"
+  },
+  "12829": {
+    "it": "Cime di rapa, surgelate, cotte, senza grassi aggiunti",
+    "fr": "Feuilles de navet, surgelées, cuites, sans matières grasses ajoutées",
+    "es": "Hojas de nabo, congeladas, cocidas, sin grasa añadida",
+    "de": "Rübengrün, tiefgekühlt, gekocht, ohne zugesetztes Fett",
+    "pt": "Folhas de nabo, congeladas, cozidas, sem gordura adicionada"
+  },
+  "12830": {
+    "it": "Cime di rapa, surgelate, non preparate",
+    "fr": "Feuilles de navet, surgelées, non préparées",
+    "es": "Hojas de nabo, congeladas, sin preparar",
+    "de": "Rübengrün, tiefgekühlt, unzubereitet",
+    "pt": "Folhas de nabo, congeladas, não preparadas"
+  },
+  "12831": {
+    "it": "Cime di rapa, crude",
+    "fr": "Feuilles de navet, crues",
+    "es": "Hojas de nabo, crudas",
+    "de": "Rübengrün, roh",
+    "pt": "Folhas de nabo, cruas"
+  },
+  "12832": {
+    "it": "Rapa, cotta",
+    "fr": "Navet, cuit",
+    "es": "Nabo, cocido",
+    "de": "Speiserübe, gekocht",
+    "pt": "Nabo, cozido"
+  },
+  "12833": {
+    "it": "Rapa, in salamoia",
+    "fr": "Navet, mariné",
+    "es": "Nabo, encurtido",
+    "de": "Speiserübe, eingelegt",
+    "pt": "Nabo, em conserva"
+  },
+  "12834": {
+    "it": "Rapa, cruda",
+    "fr": "Navet, cru",
+    "es": "Nabo, crudo",
+    "de": "Speiserübe, roh",
+    "pt": "Nabo, cru"
+  },
+  "12835": {
+    "it": "Rape, cotte, bollite, sgocciolate, con sale",
+    "fr": "Navets, cuits, bouillis, égouttés, avec sel",
+    "es": "Nabos, cocidos, hervidos, escurridos, con sal",
+    "de": "Speiserüben, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Nabos, cozidos, em água, escorridos, com sal"
+  },
+  "12836": {
+    "it": "Rape, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Navets, cuits, bouillis, égouttés, sans sel",
+    "es": "Nabos, cocidos, hervidos, escurridos, sin sal",
+    "de": "Speiserüben, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Nabos, cozidos, em água, escorridos, sem sal"
+  },
+  "12837": {
+    "it": "Rape, surgelate, cotte, bollite, sgocciolate, con sale",
+    "fr": "Navets, surgelés, cuits, bouillis, égouttés, avec sel",
+    "es": "Nabos, congelados, cocidos, hervidos, escurridos, con sal",
+    "de": "Speiserüben, tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Nabos, congelados, cozidos, em água, escorridos, com sal"
+  },
+  "12838": {
+    "it": "Rape, surgelate, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Navets, surgelés, cuits, bouillis, égouttés, sans sel",
+    "es": "Nabos, congelados, cocidos, hervidos, escurridos, sin sal",
+    "de": "Speiserüben, tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Nabos, congelados, cozidos, em água, escorridos, sem sal"
+  },
+  "12839": {
+    "it": "Rape, surgelate, non preparate",
+    "fr": "Navets, surgelés, non préparés",
+    "es": "Nabos, congelados, sin preparar",
+    "de": "Speiserüben, tiefgekühlt, unzubereitet",
+    "pt": "Nabos, congelados, não preparados"
+  },
+  "12840": {
+    "it": "Rape, crude",
+    "fr": "Navets, crus",
+    "es": "Nabos, crudos",
+    "de": "Speiserüben, roh",
+    "pt": "Nabos, crus"
+  },
+  "12841": {
+    "it": "Fagottino, da colazione, all'uovo",
+    "fr": "Chausson, de petit-déjeuner, à l'œuf",
+    "es": "Empanadilla, de desayuno, de huevo",
+    "de": "Teigtasche, Frühstücksvariante, mit Ei",
+    "pt": "Pastel recheado, de café da manhã, com ovo"
+  },
+  "12842": {
+    "it": "Fagottino o panzerotto, al manzo",
+    "fr": "Chausson ou pocket, au bœuf",
+    "es": "Empanadilla o bolsillo relleno, de carne de res",
+    "de": "Teigtasche oder gefülltes Teiggebäck, mit Rindfleisch",
+    "pt": "Pastel recheado ou pocket, de carne bovina"
+  },
+  "12843": {
+    "it": "Fagottino o panzerotto, al pollo",
+    "fr": "Chausson ou pocket, au poulet",
+    "es": "Empanadilla o bolsillo relleno, de pollo",
+    "de": "Teigtasche oder gefülltes Teiggebäck, mit Hähnchen",
+    "pt": "Pastel recheado ou pocket, de frango"
+  },
+  "12844": {
+    "it": "Fagottino o panzerotto, al prosciutto",
+    "fr": "Chausson ou pocket, au jambon",
+    "es": "Empanadilla o bolsillo relleno, de jamón",
+    "de": "Teigtasche oder gefülltes Teiggebäck, mit Schinken",
+    "pt": "Pastel recheado ou pocket, de presunto"
+  },
+  "12845": {
+    "it": "Fagottino o panzerotto, senza carne",
+    "fr": "Chausson ou pocket, sans viande",
+    "es": "Empanadilla o bolsillo relleno, sin carne",
+    "de": "Teigtasche oder gefülltes Teiggebäck, fleischlos",
+    "pt": "Pastel recheado ou pocket, sem carne"
+  },
+  "12846": {
+    "it": "Fagottino o panzerotto, non ulteriormente specificato",
+    "fr": "Chausson ou pocket, non précisé",
+    "es": "Empanadilla o bolsillo relleno, no especificado",
+    "de": "Teigtasche oder gefülltes Teiggebäck, nicht näher bezeichnet",
+    "pt": "Pastel recheado ou pocket, não especificado"
+  },
+  "12847": {
+    "it": "Fagottino o panzerotto, pizza",
+    "fr": "Chausson ou pocket, pizza",
+    "es": "Empanadilla o bolsillo relleno, de pizza",
+    "de": "Teigtasche oder gefülltes Teiggebäck, Pizza",
+    "pt": "Pastel recheado ou pocket, de pizza"
+  },
+  "12848": {
+    "it": "Fagottino o panzerotto, pizza, con carne",
+    "fr": "Chausson ou pocket, pizza, avec viande",
+    "es": "Empanadilla o bolsillo relleno, de pizza, con carne",
+    "de": "Teigtasche oder gefülltes Teiggebäck, Pizza, mit Fleisch",
+    "pt": "Pastel recheado ou pocket, de pizza, com carne"
+  },
+  "12849": {
+    "it": "Fagottino o panzerotto, magro",
+    "fr": "Chausson ou pocket, allégé",
+    "es": "Empanadilla o bolsillo relleno, ligero",
+    "de": "Teigtasche oder gefülltes Teiggebäck, fettarm",
+    "pt": "Pastel recheado ou pocket, leve"
+  },
+  "12850": {
+    "it": "Fagottino ripieno, al formaggio, con salsa a base di pomodoro, surgelato, non preparato",
+    "fr": "Chausson farci au fromage, avec sauce à base de tomate, surgelé, non préparé",
+    "es": "Empanadilla rellena de queso, con salsa a base de tomate, congelada, sin preparar",
+    "de": "Gefüllte Teigtasche mit Käse, mit Tomatensauce, tiefgekühlt, unzubereitet",
+    "pt": "Pastel recheado de queijo, com molho à base de tomate, congelado, não preparado"
+  },
+  "12851": {
+    "it": "Fagottino ripieno di pollo o tacchino e verdure, a ridotto contenuto di grassi, surgelato",
+    "fr": "Chausson farci au poulet ou à la dinde et aux légumes, allégé en matières grasses, surgelé",
+    "es": "Empanadilla rellena de pollo o pavo y verduras, reducida en grasa, congelada",
+    "de": "Mit Hähnchen oder Pute und Gemüse gefüllte Teigtasche, fettreduziert, tiefgekühlt",
+    "pt": "Pastel recheado de frango ou peru e vegetais, com teor reduzido de gordura, congelado"
+  },
+  "12852": {
+    "it": "Fagottino ripieno di uova, carne e formaggio, surgelato",
+    "fr": "Chausson farci aux œufs, à la viande et au fromage, surgelé",
+    "es": "Empanadilla rellena de huevo, carne y queso, congelada",
+    "de": "Mit Ei, Fleisch und Käse gefüllte Teigtasche, tiefgekühlt",
+    "pt": "Pastel recheado de ovo, carne e queijo, congelado"
+  },
+  "12853": {
+    "it": "Fagottino, alla frutta",
+    "fr": "Chausson, aux fruits",
+    "es": "Empanadilla, de fruta",
+    "de": "Teigtasche, mit Früchten",
+    "pt": "Pastel recheado, de frutas"
+  }
+}
