@@ -1398,5 +1398,285 @@
     "es": "Yogur en tubo",
     "de": "Joghurt im Quetschbeutel",
     "pt": "Iogurte em tubo"
+  },
+  "13312": {
+    "it": "Yogurt, a base di latte di mandorla",
+    "fr": "Yaourt, à base de lait d'amande",
+    "es": "Yogur, a base de leche de almendra",
+    "de": "Joghurt, auf Mandelmilchbasis",
+    "pt": "Iogurte, à base de leite de amêndoas"
+  },
+  "13313": {
+    "it": "Yogurt, al cioccolato, latte senza grassi",
+    "fr": "Yaourt, au chocolat, lait sans matières grasses",
+    "es": "Yogur, de chocolate, leche sin grasa",
+    "de": "Joghurt, Schokolade, fettfreie Milch",
+    "pt": "Iogurte, de chocolate, leite sem gordura"
+  },
+  "13314": {
+    "it": "Yogurt, al cioccolato, latte senza grassi, fortificato con vitamina D",
+    "fr": "Yaourt, au chocolat, lait sans matières grasses, enrichi en vitamine D",
+    "es": "Yogur, de chocolate, leche sin grasa, fortificado con vitamina D",
+    "de": "Joghurt, Schokolade, fettfreie Milch, mit Vitamin D angereichert",
+    "pt": "Iogurte, de chocolate, leite sem gordura, fortificado com vitamina D"
+  },
+  "13315": {
+    "it": "Yogurt, a base di latte di cocco",
+    "fr": "Yaourt, à base de lait de coco",
+    "es": "Yogur, a base de leche de coco",
+    "de": "Joghurt, auf Kokosmilchbasis",
+    "pt": "Iogurte, à base de leite de coco"
+  },
+  "13316": {
+    "it": "Yogurt gelato, gusti diversi dal cioccolato, latte senza grassi, con edulcorante ipocalorico",
+    "fr": "Yaourt glacé, parfums autres que chocolat, lait sans matières grasses, avec édulcorant hypocalorique",
+    "es": "Yogur helado, sabores distintos del chocolate, leche sin grasa, con edulcorante bajo en calorías",
+    "de": "Gefrorener Joghurt, andere Geschmacksrichtungen als Schokolade, fettfreie Milch, mit kalorienarmem Süßungsmittel",
+    "pt": "Iogurte congelado, sabores diferentes de chocolate, leite sem gordura, com edulcorante de baixa caloria"
+  },
+  "13317": {
+    "it": "Yogurt gelato, gusti diversi dal cioccolato, a basso contenuto di grassi",
+    "fr": "Yaourt glacé, parfums autres que chocolat, allégé en matières grasses",
+    "es": "Yogur helado, sabores distintos del chocolate, bajo en grasa",
+    "de": "Gefrorener Joghurt, andere Geschmacksrichtungen als Schokolade, fettarm",
+    "pt": "Iogurte congelado, sabores diferentes de chocolate, com baixo teor de gordura"
+  },
+  "13318": {
+    "it": "Yogurt, assortimento di frutta, senza grassi",
+    "fr": "Yaourt, assortiment de fruits, sans matières grasses",
+    "es": "Yogur, variedad de frutas, sin grasa",
+    "de": "Joghurt, Fruchtmischung, fettfrei",
+    "pt": "Iogurte, variedade de frutas, sem gordura"
+  },
+  "13319": {
+    "it": "Yogurt, assortimento di frutta, senza grassi, fortificato con vitamina D",
+    "fr": "Yaourt, assortiment de fruits, sans matières grasses, enrichi en vitamine D",
+    "es": "Yogur, variedad de frutas, sin grasa, fortificado con vitamina D",
+    "de": "Joghurt, Fruchtmischung, fettfrei, mit Vitamin D angereichert",
+    "pt": "Iogurte, variedade de frutas, sem gordura, fortificado com vitamina D"
+  },
+  "13320": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, 10 grammi di proteine per 227 g",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, 10 grammes de protéines par 227 g",
+    "es": "Yogur, de frutas, bajo en grasa, 10 gramos de proteína por 227 g",
+    "de": "Joghurt, Frucht, fettarm, 10 Gramm Protein pro 227 g",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, 10 gramas de proteína por 227 g"
+  },
+  "13321": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, 10 grammi di proteine per 227 g, fortificato con vitamina D",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, 10 grammes de protéines par 227 g, enrichi en vitamine D",
+    "es": "Yogur, de frutas, bajo en grasa, 10 gramos de proteína por 227 g, fortificado con vitamina D",
+    "de": "Joghurt, Frucht, fettarm, 10 Gramm Protein pro 227 g, mit Vitamin D angereichert",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, 10 gramas de proteína por 227 g, fortificado com vitamina D"
+  },
+  "13322": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, 11 g di proteine per 227 g",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, 11 g de protéines par 227 g",
+    "es": "Yogur, de frutas, bajo en grasa, 11 g de proteína por 227 g",
+    "de": "Joghurt, Frucht, fettarm, 11 g Protein pro 227 g",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, 11 g de proteína por 227 g"
+  },
+  "13323": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, 9 grammi di proteine per 227 g, fortificato con vitamina D",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, 9 grammes de protéines par 227 g, enrichi en vitamine D",
+    "es": "Yogur, de frutas, bajo en grasa, 9 gramos de proteína por 227 g, fortificado con vitamina D",
+    "de": "Joghurt, Frucht, fettarm, 9 Gramm Protein pro 227 g, mit Vitamin D angereichert",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, 9 gramas de proteína por 227 g, fortificado com vitamina D"
+  },
+  "13324": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, 9 g di proteine per 227 g",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, 9 g de protéines par 227 g",
+    "es": "Yogur, de frutas, bajo en grasa, 9 g de proteína por 227 g",
+    "de": "Joghurt, Frucht, fettarm, 9 g Protein pro 227 g",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, 9 g de proteína por 227 g"
+  },
+  "13325": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, con edulcorante ipocalorico",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, avec édulcorant hypocalorique",
+    "es": "Yogur, de frutas, bajo en grasa, con edulcorante bajo en calorías",
+    "de": "Joghurt, Frucht, fettarm, mit kalorienarmem Süßungsmittel",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, com edulcorante de baixa caloria"
+  },
+  "13326": {
+    "it": "Yogurt, alla frutta, a basso contenuto di grassi, con edulcorante ipocalorico, fortificato con vitamina D",
+    "fr": "Yaourt, aux fruits, allégé en matières grasses, avec édulcorant hypocalorique, enrichi en vitamine D",
+    "es": "Yogur, de frutas, bajo en grasa, con edulcorante bajo en calorías, fortificado con vitamina D",
+    "de": "Joghurt, Frucht, fettarm, mit kalorienarmem Süßungsmittel, mit Vitamin D angereichert",
+    "pt": "Iogurte, de frutas, com baixo teor de gordura, com edulcorante de baixa caloria, fortificado com vitamina D"
+  },
+  "13327": {
+    "it": "Yogurt greco, 2% di grassi, albicocca, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, abricot, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, albaricoque, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Aprikose, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, damasco, CHOBANI"
+  },
+  "13328": {
+    "it": "Yogurt greco, 2% di grassi, miscela al lime, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, mélange au citron vert, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, mezcla de lima, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Limettenmischung, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, mistura de limão-taiti, CHOBANI"
+  },
+  "13329": {
+    "it": "Yogurt greco, 2% di grassi, mango, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, mangue, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, mango, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Mango, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, manga, CHOBANI"
+  },
+  "13330": {
+    "it": "Yogurt greco, 2% di grassi, ananas, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, ananas, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, piña, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Ananas, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, abacaxi, CHOBANI"
+  },
+  "13331": {
+    "it": "Yogurt greco, 2% di grassi, fragola e banana, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, fraise et banane, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, fresa y plátano, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Erdbeere und Banane, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, morango e banana, CHOBANI"
+  },
+  "13332": {
+    "it": "Yogurt greco, 2% di grassi, miscela di frutti di bosco, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, mélange de fruits rouges, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, mezcla de frutos rojos, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Beerenmischung, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, mistura de frutas vermelhas, CHOBANI"
+  },
+  "13333": {
+    "it": "Yogurt greco, 2% di grassi, miscela al cocco, CHOBANI",
+    "fr": "Yaourt grec, 2 % de matières grasses, mélange à la noix de coco, CHOBANI",
+    "es": "Yogur griego, 2 % de grasa, mezcla de coco, CHOBANI",
+    "de": "Griechischer Joghurt, 2 % Fett, Kokosnussmischung, CHOBANI",
+    "pt": "Iogurte grego, 2% de gordura, mistura de coco, CHOBANI"
+  },
+  "13334": {
+    "it": "Yogurt greco, mirtillo, CHOBANI",
+    "fr": "Yaourt grec, myrtille, CHOBANI",
+    "es": "Yogur griego, arándano, CHOBANI",
+    "de": "Griechischer Joghurt, Heidelbeere, CHOBANI",
+    "pt": "Iogurte grego, mirtilo, CHOBANI"
+  },
+  "13335": {
+    "it": "Yogurt greco, alla frutta, latte intero",
+    "fr": "Yaourt grec, aux fruits, lait entier",
+    "es": "Yogur griego, de frutas, leche entera",
+    "de": "Griechischer Joghurt, Frucht, Vollmilch",
+    "pt": "Iogurte grego, de frutas, leite integral"
+  },
+  "13336": {
+    "it": "Yogurt greco, latte a basso contenuto di grassi, gusti diversi dalla frutta",
+    "fr": "Yaourt grec, lait allégé, parfums autres que fruits",
+    "es": "Yogur griego, leche baja en grasa, sabores distintos de frutas",
+    "de": "Griechischer Joghurt, fettarme Milch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte grego, leite com baixo teor de gordura, sabores diferentes de frutas"
+  },
+  "13337": {
+    "it": "Yogurt greco, latte a basso contenuto di grassi, alla frutta",
+    "fr": "Yaourt grec, lait allégé, aux fruits",
+    "es": "Yogur griego, leche baja en grasa, de frutas",
+    "de": "Griechischer Joghurt, fettarme Milch, Frucht",
+    "pt": "Iogurte grego, leite com baixo teor de gordura, de frutas"
+  },
+  "13338": {
+    "it": "Yogurt greco, latte a basso contenuto di grassi, bianco",
+    "fr": "Yaourt grec, lait allégé, nature",
+    "es": "Yogur griego, leche baja en grasa, natural",
+    "de": "Griechischer Joghurt, fettarme Milch, natur",
+    "pt": "Iogurte grego, leite com baixo teor de gordura, natural"
+  },
+  "13339": {
+    "it": "Yogurt greco, latte senza grassi, gusti diversi dalla frutta",
+    "fr": "Yaourt grec, lait sans matières grasses, parfums autres que fruits",
+    "es": "Yogur griego, leche sin grasa, sabores distintos de frutas",
+    "de": "Griechischer Joghurt, fettfreie Milch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte grego, leite sem gordura, sabores diferentes de frutas"
+  },
+  "13340": {
+    "it": "Yogurt greco, latte senza grassi, alla frutta",
+    "fr": "Yaourt grec, lait sans matières grasses, aux fruits",
+    "es": "Yogur griego, leche sin grasa, de frutas",
+    "de": "Griechischer Joghurt, fettfreie Milch, Frucht",
+    "pt": "Iogurte grego, leite sem gordura, de frutas"
+  },
+  "13341": {
+    "it": "Yogurt greco, latte senza grassi, bianco",
+    "fr": "Yaourt grec, lait sans matières grasses, nature",
+    "es": "Yogur griego, leche sin grasa, natural",
+    "de": "Griechischer Joghurt, fettfreie Milch, natur",
+    "pt": "Iogurte grego, leite sem gordura, natural"
+  },
+  "13342": {
+    "it": "Yogurt greco, senza grassi, frutta sul fondo, mora, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, fruits au fond, mûre, CHOBANI",
+    "es": "Yogur griego, sin grasa, fruta en el fondo, mora, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Frucht unten, Brombeere, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, fruta no fundo, amora-preta, CHOBANI"
+  },
+  "13343": {
+    "it": "Yogurt greco, senza grassi, frutta sul fondo, melagrana, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, fruits au fond, grenade, CHOBANI",
+    "es": "Yogur griego, sin grasa, fruta en el fondo, granada, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Frucht unten, Granatapfel, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, fruta no fundo, romã, CHOBANI"
+  },
+  "13344": {
+    "it": "Yogurt greco, senza grassi, frutta sul fondo, fragola, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, fruits au fond, fraise, CHOBANI",
+    "es": "Yogur griego, sin grasa, fruta en el fondo, fresa, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Frucht unten, Erdbeere, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, fruta no fundo, morango, CHOBANI"
+  },
+  "13345": {
+    "it": "Yogurt greco, senza grassi, miscela al limone, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, mélange au citron, CHOBANI",
+    "es": "Yogur griego, sin grasa, mezcla de limón, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Zitronenmischung, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, mistura de limão, CHOBANI"
+  },
+  "13346": {
+    "it": "Yogurt greco, senza grassi, pesca, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, pêche, CHOBANI",
+    "es": "Yogur griego, sin grasa, melocotón, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Pfirsich, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, pêssego, CHOBANI"
+  },
+  "13347": {
+    "it": "Yogurt greco, senza grassi, bianco, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, nature, CHOBANI",
+    "es": "Yogur griego, sin grasa, natural, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, natur, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, natural, CHOBANI"
+  },
+  "13348": {
+    "it": "Yogurt greco, senza grassi, lampone, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, framboise, CHOBANI",
+    "es": "Yogur griego, sin grasa, frambuesa, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Himbeere, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, framboesa, CHOBANI"
+  },
+  "13349": {
+    "it": "Yogurt greco, senza grassi, fragola, DANNON OIKOS",
+    "fr": "Yaourt grec, sans matières grasses, fraise, DANNON OIKOS",
+    "es": "Yogur griego, sin grasa, fresa, DANNON OIKOS",
+    "de": "Griechischer Joghurt, fettfrei, Erdbeere, DANNON OIKOS",
+    "pt": "Iogurte grego, sem gordura, morango, DANNON OIKOS"
+  },
+  "13350": {
+    "it": "Yogurt greco, senza grassi, vaniglia, CHOBANI",
+    "fr": "Yaourt grec, sans matières grasses, vanille, CHOBANI",
+    "es": "Yogur griego, sin grasa, vainilla, CHOBANI",
+    "de": "Griechischer Joghurt, fettfrei, Vanille, CHOBANI",
+    "pt": "Iogurte grego, sem gordura, baunilha, CHOBANI"
+  },
+  "13351": {
+    "it": "Yogurt greco, senza grassi, vaniglia, DANNON OIKOS",
+    "fr": "Yaourt grec, sans matières grasses, vanille, DANNON OIKOS",
+    "es": "Yogur griego, sin grasa, vainilla, DANNON OIKOS",
+    "de": "Griechischer Joghurt, fettfrei, Vanille, DANNON OIKOS",
+    "pt": "Iogurte grego, sem gordura, baunilha, DANNON OIKOS"
   }
 }
