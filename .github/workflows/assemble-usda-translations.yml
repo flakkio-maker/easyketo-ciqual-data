@@ -27,7 +27,7 @@ jobs:
       - name: Commit generated database
         run: |
           git add -f traduzioni_usda.json usda_2026.json
-          if git diff --cached --quiet -- traduzioni_usda.json; then
+          if git diff --cached --quiet -- traduzioni_usda.json usda_2026.json; then
             echo "traduzioni_usda.json già aggiornato"
             exit 0
           fi
