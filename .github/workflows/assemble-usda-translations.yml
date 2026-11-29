@@ -1,0 +1,35 @@
+name: Assemble USDA translations
+on:
+  push:
+    branches:
+      - ccr-820dac60-h69k63
+    paths:
+      - 'lavoro_traduzioni_usda/output/**'
+      - 'lavoro_traduzioni_usda/prepara_traduzioni_usda.py'
+      - '.github/workflows/assemble-usda-translations.yml'
+      - 'usda_2026.json'
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ccr-820dac60-h69k63
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Assemble and validate all translations
+        run: python3 -I lavoro_traduzioni_usda/prepara_traduzioni_usda.py
+      - name: Commit generated database
+        run: |
+          if git diff --quiet -- traduzioni_usda.json; then
+            echo "traduzioni_usda.json già aggiornato"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add traduzioni_usda.json
+          git commit -m "Genera database traduzioni USDA"
+          git push origin HEAD:ccr-820dac60-h69k63
