@@ -1,0 +1,2088 @@
+{
+  "12814": {
+    "it": "Tacchino, ala, da animale intero, solo carne, con soluzione aggiunta, arrosto",
+    "fr": "Dinde, aile, provenant de l'animal entier, viande seule, avec solution ajoutée, rôtie",
+    "es": "Pavo, ala, de ave entera, solo carne, con solución añadida, asada",
+    "de": "Pute, Flügel, vom ganzen Tier, nur Fleisch, mit zugesetzter Lösung, gebraten",
+    "pt": "Peru, asa, da ave inteira, apenas carne, com solução adicionada, assada"
+  },
+  "12815": {
+    "it": "Tacchino, ala, affumicata, cotta, con pelle, disossata",
+    "fr": "Dinde, aile, fumée, cuite, avec peau, désossée",
+    "es": "Pavo, ala, ahumada, cocida, con piel, deshuesada",
+    "de": "Pute, Flügel, geräuchert, gekocht, mit Haut, ohne Knochen",
+    "pt": "Peru, asa, defumada, cozida, com pele, sem osso"
+  },
+  "12816": {
+    "it": "Tacchino, gallina giovane, solo pelle, cotta, arrosto",
+    "fr": "Dinde, jeune femelle, peau seule, cuite, rôtie",
+    "es": "Pavo, hembra joven, solo piel, cocida, asada",
+    "de": "Pute, junge Henne, nur Haut, gekocht, gebraten",
+    "pt": "Peru, fêmea jovem, apenas pele, cozida, assada"
+  },
+  "12817": {
+    "it": "Cime di rapa e rape, surgelate, cotte, bollite, sgocciolate, con sale",
+    "fr": "Feuilles et racines de navet, surgelées, cuites, bouillies, égouttées, avec sel",
+    "es": "Hojas y nabos, congelados, cocidos, hervidos, escurridos, con sal",
+    "de": "Rübengrün und Speiserüben, tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Folhas e nabos, congelados, cozidos, em água, escorridos, com sal"
+  },
+  "12818": {
+    "it": "Cime di rapa e rape, surgelate, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Feuilles et racines de navet, surgelées, cuites, bouillies, égouttées, sans sel",
+    "es": "Hojas y nabos, congelados, cocidos, hervidos, escurridos, sin sal",
+    "de": "Rübengrün und Speiserüben, tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Folhas e nabos, congelados, cozidos, em água, escorridos, sem sal"
+  },
+  "12819": {
+    "it": "Cime di rapa e rape, surgelate, non preparate",
+    "fr": "Feuilles et racines de navet, surgelées, non préparées",
+    "es": "Hojas y nabos, congelados, sin preparar",
+    "de": "Rübengrün und Speiserüben, tiefgekühlt, unzubereitet",
+    "pt": "Folhas e nabos, congelados, não preparados"
+  },
+  "12820": {
+    "it": "Cime di rapa, in scatola, senza sale aggiunto",
+    "fr": "Feuilles de navet, en conserve, sans sel ajouté",
+    "es": "Hojas de nabo, en conserva, sin sal añadido",
+    "de": "Rübengrün, aus der Dose, ohne Salzzusatz",
+    "pt": "Folhas de nabo, enlatadas, sem adição de sal"
+  },
+  "12821": {
+    "it": "Cime di rapa, in scatola, solidi e liquidi",
+    "fr": "Feuilles de navet, en conserve, solides et liquides",
+    "es": "Hojas de nabo, en conserva, sólidos y líquidos",
+    "de": "Rübengrün, aus der Dose, feste und flüssige Bestandteile",
+    "pt": "Folhas de nabo, enlatadas, sólidos e líquidos"
+  },
+  "12822": {
+    "it": "Cime di rapa, cotte, bollite, sgocciolate, con sale",
+    "fr": "Feuilles de navet, cuites, bouillies, égouttées, avec sel",
+    "es": "Hojas de nabo, cocidas, hervidas, escurridas, con sal",
+    "de": "Rübengrün, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Folhas de nabo, cozidas, em água, escorridas, com sal"
+  },
+  "12823": {
+    "it": "Cime di rapa, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Feuilles de navet, cuites, bouillies, égouttées, sans sel",
+    "es": "Hojas de nabo, cocidas, hervidas, escurridas, sin sal",
+    "de": "Rübengrün, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Folhas de nabo, cozidas, em água, escorridas, sem sal"
+  },
+  "12824": {
+    "it": "Cime di rapa, fresche, cotte, con grassi aggiunti",
+    "fr": "Feuilles de navet, fraîches, cuites, avec matières grasses ajoutées",
+    "es": "Hojas de nabo, frescas, cocidas, con grasa añadida",
+    "de": "Rübengrün, frisch, gekocht, mit zugesetztem Fett",
+    "pt": "Folhas de nabo, frescas, cozidas, com gordura adicionada"
+  },
+  "12825": {
+    "it": "Cime di rapa, fresche, cotte, senza grassi aggiunti",
+    "fr": "Feuilles de navet, fraîches, cuites, sans matières grasses ajoutées",
+    "es": "Hojas de nabo, frescas, cocidas, sin grasa añadida",
+    "de": "Rübengrün, frisch, gekocht, ohne zugesetztes Fett",
+    "pt": "Folhas de nabo, frescas, cozidas, sem gordura adicionada"
+  },
+  "12826": {
+    "it": "Cime di rapa, surgelate, cotte, bollite, sgocciolate, con sale",
+    "fr": "Feuilles de navet, surgelées, cuites, bouillies, égouttées, avec sel",
+    "es": "Hojas de nabo, congeladas, cocidas, hervidas, escurridas, con sal",
+    "de": "Rübengrün, tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Folhas de nabo, congeladas, cozidas, em água, escorridas, com sal"
+  },
+  "12827": {
+    "it": "Cime di rapa, surgelate, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Feuilles de navet, surgelées, cuites, bouillies, égouttées, sans sel",
+    "es": "Hojas de nabo, congeladas, cocidas, hervidas, escurridas, sin sal",
+    "de": "Rübengrün, tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Folhas de nabo, congeladas, cozidas, em água, escorridas, sem sal"
+  },
+  "12828": {
+    "it": "Cime di rapa, surgelate, cotte, con grassi aggiunti",
+    "fr": "Feuilles de navet, surgelées, cuites, avec matières grasses ajoutées",
+    "es": "Hojas de nabo, congeladas, cocidas, con grasa añadida",
+    "de": "Rübengrün, tiefgekühlt, gekocht, mit zugesetztem Fett",
+    "pt": "Folhas de nabo, congeladas, cozidas, com gordura adicionada"
+  },
+  "12829": {
+    "it": "Cime di rapa, surgelate, cotte, senza grassi aggiunti",
+    "fr": "Feuilles de navet, surgelées, cuites, sans matières grasses ajoutées",
+    "es": "Hojas de nabo, congeladas, cocidas, sin grasa añadida",
+    "de": "Rübengrün, tiefgekühlt, gekocht, ohne zugesetztes Fett",
+    "pt": "Folhas de nabo, congeladas, cozidas, sem gordura adicionada"
+  },
+  "12830": {
+    "it": "Cime di rapa, surgelate, non preparate",
+    "fr": "Feuilles de navet, surgelées, non préparées",
+    "es": "Hojas de nabo, congeladas, sin preparar",
+    "de": "Rübengrün, tiefgekühlt, unzubereitet",
+    "pt": "Folhas de nabo, congeladas, não preparadas"
+  },
+  "12831": {
+    "it": "Cime di rapa, crude",
+    "fr": "Feuilles de navet, crues",
+    "es": "Hojas de nabo, crudas",
+    "de": "Rübengrün, roh",
+    "pt": "Folhas de nabo, cruas"
+  },
+  "12832": {
+    "it": "Rapa, cotta",
+    "fr": "Navet, cuit",
+    "es": "Nabo, cocido",
+    "de": "Speiserübe, gekocht",
+    "pt": "Nabo, cozido"
+  },
+  "12833": {
+    "it": "Rapa, in salamoia",
+    "fr": "Navet, mariné",
+    "es": "Nabo, encurtido",
+    "de": "Speiserübe, eingelegt",
+    "pt": "Nabo, em conserva"
+  },
+  "12834": {
+    "it": "Rapa, cruda",
+    "fr": "Navet, cru",
+    "es": "Nabo, crudo",
+    "de": "Speiserübe, roh",
+    "pt": "Nabo, cru"
+  },
+  "12835": {
+    "it": "Rape, cotte, bollite, sgocciolate, con sale",
+    "fr": "Navets, cuits, bouillis, égouttés, avec sel",
+    "es": "Nabos, cocidos, hervidos, escurridos, con sal",
+    "de": "Speiserüben, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Nabos, cozidos, em água, escorridos, com sal"
+  },
+  "12836": {
+    "it": "Rape, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Navets, cuits, bouillis, égouttés, sans sel",
+    "es": "Nabos, cocidos, hervidos, escurridos, sin sal",
+    "de": "Speiserüben, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Nabos, cozidos, em água, escorridos, sem sal"
+  },
+  "12837": {
+    "it": "Rape, surgelate, cotte, bollite, sgocciolate, con sale",
+    "fr": "Navets, surgelés, cuits, bouillis, égouttés, avec sel",
+    "es": "Nabos, congelados, cocidos, hervidos, escurridos, con sal",
+    "de": "Speiserüben, tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Nabos, congelados, cozidos, em água, escorridos, com sal"
+  },
+  "12838": {
+    "it": "Rape, surgelate, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Navets, surgelés, cuits, bouillis, égouttés, sans sel",
+    "es": "Nabos, congelados, cocidos, hervidos, escurridos, sin sal",
+    "de": "Speiserüben, tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Nabos, congelados, cozidos, em água, escorridos, sem sal"
+  },
+  "12839": {
+    "it": "Rape, surgelate, non preparate",
+    "fr": "Navets, surgelés, non préparés",
+    "es": "Nabos, congelados, sin preparar",
+    "de": "Speiserüben, tiefgekühlt, unzubereitet",
+    "pt": "Nabos, congelados, não preparados"
+  },
+  "12840": {
+    "it": "Rape, crude",
+    "fr": "Navets, crus",
+    "es": "Nabos, crudos",
+    "de": "Speiserüben, roh",
+    "pt": "Nabos, crus"
+  },
+  "12841": {
+    "it": "Fagottino, da colazione, all'uovo",
+    "fr": "Chausson, de petit-déjeuner, à l'œuf",
+    "es": "Empanadilla, de desayuno, de huevo",
+    "de": "Teigtasche, Frühstücksvariante, mit Ei",
+    "pt": "Pastel recheado, de café da manhã, com ovo"
+  },
+  "12842": {
+    "it": "Fagottino o panzerotto, al manzo",
+    "fr": "Chausson ou pocket, au bœuf",
+    "es": "Empanadilla o bolsillo relleno, de carne de res",
+    "de": "Teigtasche oder gefülltes Teiggebäck, mit Rindfleisch",
+    "pt": "Pastel recheado ou pocket, de carne bovina"
+  },
+  "12843": {
+    "it": "Fagottino o panzerotto, al pollo",
+    "fr": "Chausson ou pocket, au poulet",
+    "es": "Empanadilla o bolsillo relleno, de pollo",
+    "de": "Teigtasche oder gefülltes Teiggebäck, mit Hähnchen",
+    "pt": "Pastel recheado ou pocket, de frango"
+  },
+  "12844": {
+    "it": "Fagottino o panzerotto, al prosciutto",
+    "fr": "Chausson ou pocket, au jambon",
+    "es": "Empanadilla o bolsillo relleno, de jamón",
+    "de": "Teigtasche oder gefülltes Teiggebäck, mit Schinken",
+    "pt": "Pastel recheado ou pocket, de presunto"
+  },
+  "12845": {
+    "it": "Fagottino o panzerotto, senza carne",
+    "fr": "Chausson ou pocket, sans viande",
+    "es": "Empanadilla o bolsillo relleno, sin carne",
+    "de": "Teigtasche oder gefülltes Teiggebäck, fleischlos",
+    "pt": "Pastel recheado ou pocket, sem carne"
+  },
+  "12846": {
+    "it": "Fagottino o panzerotto, non ulteriormente specificato",
+    "fr": "Chausson ou pocket, non précisé",
+    "es": "Empanadilla o bolsillo relleno, no especificado",
+    "de": "Teigtasche oder gefülltes Teiggebäck, nicht näher bezeichnet",
+    "pt": "Pastel recheado ou pocket, não especificado"
+  },
+  "12847": {
+    "it": "Fagottino o panzerotto, pizza",
+    "fr": "Chausson ou pocket, pizza",
+    "es": "Empanadilla o bolsillo relleno, de pizza",
+    "de": "Teigtasche oder gefülltes Teiggebäck, Pizza",
+    "pt": "Pastel recheado ou pocket, de pizza"
+  },
+  "12848": {
+    "it": "Fagottino o panzerotto, pizza, con carne",
+    "fr": "Chausson ou pocket, pizza, avec viande",
+    "es": "Empanadilla o bolsillo relleno, de pizza, con carne",
+    "de": "Teigtasche oder gefülltes Teiggebäck, Pizza, mit Fleisch",
+    "pt": "Pastel recheado ou pocket, de pizza, com carne"
+  },
+  "12849": {
+    "it": "Fagottino o panzerotto, magro",
+    "fr": "Chausson ou pocket, allégé",
+    "es": "Empanadilla o bolsillo relleno, ligero",
+    "de": "Teigtasche oder gefülltes Teiggebäck, fettarm",
+    "pt": "Pastel recheado ou pocket, leve"
+  },
+  "12850": {
+    "it": "Fagottino ripieno, al formaggio, con salsa a base di pomodoro, surgelato, non preparato",
+    "fr": "Chausson farci au fromage, avec sauce à base de tomate, surgelé, non préparé",
+    "es": "Empanadilla rellena de queso, con salsa a base de tomate, congelada, sin preparar",
+    "de": "Gefüllte Teigtasche mit Käse, mit Tomatensauce, tiefgekühlt, unzubereitet",
+    "pt": "Pastel recheado de queijo, com molho à base de tomate, congelado, não preparado"
+  },
+  "12851": {
+    "it": "Fagottino ripieno di pollo o tacchino e verdure, a ridotto contenuto di grassi, surgelato",
+    "fr": "Chausson farci au poulet ou à la dinde et aux légumes, allégé en matières grasses, surgelé",
+    "es": "Empanadilla rellena de pollo o pavo y verduras, reducida en grasa, congelada",
+    "de": "Mit Hähnchen oder Pute und Gemüse gefüllte Teigtasche, fettreduziert, tiefgekühlt",
+    "pt": "Pastel recheado de frango ou peru e vegetais, com teor reduzido de gordura, congelado"
+  },
+  "12852": {
+    "it": "Fagottino ripieno di uova, carne e formaggio, surgelato",
+    "fr": "Chausson farci aux œufs, à la viande et au fromage, surgelé",
+    "es": "Empanadilla rellena de huevo, carne y queso, congelada",
+    "de": "Mit Ei, Fleisch und Käse gefüllte Teigtasche, tiefgekühlt",
+    "pt": "Pastel recheado de ovo, carne e queijo, congelado"
+  },
+  "12853": {
+    "it": "Fagottino, alla frutta",
+    "fr": "Chausson, aux fruits",
+    "es": "Empanadilla, de fruta",
+    "de": "Teigtasche, mit Früchten",
+    "pt": "Pastel recheado, de frutas"
+  },
+  "12854": {
+    "it": "Fagottino ripieno di carne e formaggio, con salsa a base di pomodoro, a ridotto contenuto di grassi, surgelato",
+    "fr": "Chausson farci à la viande et au fromage, avec sauce à base de tomate, allégé en matières grasses, surgelé",
+    "es": "Empanadilla rellena de carne y queso, con salsa a base de tomate, reducida en grasa, congelada",
+    "de": "Mit Fleisch und Käse gefüllte Teigtasche, mit Tomatensauce, fettreduziert, tiefgekühlt",
+    "pt": "Pastel recheado de carne e queijo, com molho à base de tomate, com teor reduzido de gordura, congelado"
+  },
+  "12855": {
+    "it": "Fagottino, ai frutti di mare",
+    "fr": "Chausson, aux fruits de mer",
+    "es": "Empanadilla, de mariscos",
+    "de": "Teigtasche, mit Meeresfrüchten",
+    "pt": "Pastel recheado, de frutos do mar"
+  },
+  "12856": {
+    "it": "Cime di rapa, forma non specificata, cotte",
+    "fr": "Feuilles de navet, forme non précisée, cuites",
+    "es": "Hojas de nabo, forma no especificada, cocidas",
+    "de": "Rübengrün, Form nicht näher bezeichnet, gekocht",
+    "pt": "Folhas de nabo, forma não especificada, cozidas"
+  },
+  "12857": {
+    "it": "Tartaruga",
+    "fr": "Tortue",
+    "es": "Tortuga",
+    "de": "Schildkröte",
+    "pt": "Tartaruga"
+  },
+  "12858": {
+    "it": "Tartaruga, verde, cruda",
+    "fr": "Tortue, verte, crue",
+    "es": "Tortuga, verde, cruda",
+    "de": "Grüne Schildkröte, roh",
+    "pt": "Tartaruga, verde, crua"
+  },
+  "12859": {
+    "it": "Salsa tzatziki",
+    "fr": "Sauce tzatziki",
+    "es": "Salsa tzatziki",
+    "de": "Tzatziki-Dip",
+    "pt": "Molho tzatziki"
+  },
+  "12860": {
+    "it": "Udi's, senza glutine, panini francesi classici",
+    "fr": "Udi's, sans gluten, petits pains français classiques",
+    "es": "Udi's, sin gluten, panecillos franceses clásicos",
+    "de": "Udi's, glutenfrei, klassische französische Brötchen",
+    "pt": "Udi's, sem glúten, pãezinhos franceses clássicos"
+  },
+  "12861": {
+    "it": "Udi's, senza glutine, pane bianco morbido e delizioso per sandwich",
+    "fr": "Udi's, sans gluten, pain de mie blanc moelleux et délicieux",
+    "es": "Udi's, sin gluten, pan blanco suave y delicioso para sándwich",
+    "de": "Udi's, glutenfrei, weiches und köstliches Weißbrot für Sandwiches",
+    "pt": "Udi's, sem glúten, pão branco macio e delicioso para sanduíches"
+  },
+  "12862": {
+    "it": "Udi's, senza glutine, pane integrale morbido e ricco",
+    "fr": "Udi's, sans gluten, pain complet moelleux et consistant",
+    "es": "Udi's, sin gluten, pan integral suave y consistente",
+    "de": "Udi's, glutenfrei, weiches und herzhaftes Vollkornbrot",
+    "pt": "Udi's, sem glúten, pão integral macio e substancioso"
+  },
+  "12863": {
+    "it": "Udi's, senza glutine, panini integrali",
+    "fr": "Udi's, sans gluten, petits pains complets",
+    "es": "Udi's, sin gluten, panecillos integrales",
+    "de": "Udi's, glutenfrei, Vollkornbrötchen",
+    "pt": "Udi's, sem glúten, pãezinhos integrais"
+  },
+  "12864": {
+    "it": "Upma",
+    "fr": "Upma",
+    "es": "Upma",
+    "de": "Upma",
+    "pt": "Upma"
+  },
+  "12865": {
+    "it": "Vada",
+    "fr": "Vada",
+    "es": "Vada",
+    "de": "Vada",
+    "pt": "Vada"
+  },
+  "12866": {
+    "it": "Van's, senza glutine, pancake originali",
+    "fr": "Van's, sans gluten, pancakes originaux",
+    "es": "Van's, sin gluten, tortitas originales",
+    "de": "Van's, glutenfrei, Original-Pfannkuchen",
+    "pt": "Van's, sem glúten, panquecas originais"
+  },
+  "12867": {
+    "it": "Van's, senza glutine, waffle originali",
+    "fr": "Van's, sans gluten, gaufres originales",
+    "es": "Van's, sin gluten, gofres originales",
+    "de": "Van's, glutenfrei, Original-Waffeln",
+    "pt": "Van's, sem glúten, waffles originais"
+  },
+  "12868": {
+    "it": "Van's, The Perfect 10, cracker croccanti al forno, sei cereali integrali e quattro semi, senza glutine",
+    "fr": "Van's, The Perfect 10, crackers croustillants cuits au four, six céréales complètes et quatre graines, sans gluten",
+    "es": "Van's, The Perfect 10, galletas saladas crujientes horneadas, seis cereales integrales y cuatro semillas, sin gluten",
+    "de": "Van's, The Perfect 10, knusprige gebackene Cracker, sechs Vollkorngetreide und vier Saaten, glutenfrei",
+    "pt": "Van's, The Perfect 10, crackers crocantes assados, seis grãos integrais e quatro sementes, sem glúten"
+  },
+  "12869": {
+    "it": "Estratto di vaniglia",
+    "fr": "Extrait de vanille",
+    "es": "Extracto de vainilla",
+    "de": "Vanilleextrakt",
+    "pt": "Extrato de baunilha"
+  },
+  "12870": {
+    "it": "Estratto di vaniglia, artificiale, con alcol",
+    "fr": "Extrait de vanille, artificiel, avec alcool",
+    "es": "Extracto de vainilla, artificial, con alcohol",
+    "de": "Vanilleextrakt, künstlich, mit Alkohol",
+    "pt": "Extrato de baunilha, artificial, com álcool"
+  },
+  "12871": {
+    "it": "Estratto di vaniglia, artificiale, senza alcol",
+    "fr": "Extrait de vanille, artificiel, sans alcool",
+    "es": "Extracto de vainilla, artificial, sin alcohol",
+    "de": "Vanilleextrakt, künstlich, ohne Alkohol",
+    "pt": "Extrato de baunilha, artificial, sem álcool"
+  },
+  "12872": {
+    "it": "Vitello, cordon bleu",
+    "fr": "Veau, cordon bleu",
+    "es": "Ternera, cordon bleu",
+    "de": "Kalbfleisch, Cordon bleu",
+    "pt": "Vitela, cordon bleu"
+  },
+  "12873": {
+    "it": "Vitello, alla Marsala",
+    "fr": "Veau, au marsala",
+    "es": "Ternera, al Marsala",
+    "de": "Kalbfleisch, Marsala-Art",
+    "pt": "Vitela, à Marsala"
+  },
+  "12874": {
+    "it": "Vitello, alla parmigiana",
+    "fr": "Veau, à la parmigiana",
+    "es": "Ternera, a la parmesana",
+    "de": "Kalbfleisch, Parmigiana-Art",
+    "pt": "Vitela, à parmegiana"
+  },
+  "12875": {
+    "it": "Vitello, scaloppine",
+    "fr": "Veau, escalopes",
+    "es": "Ternera, escalopines",
+    "de": "Kalbfleisch, Schnitzel",
+    "pt": "Vitela, escalopes"
+  },
+  "12876": {
+    "it": "Vitello, australiano, costata, arrosto di costata, magro e grasso separabili, crudo",
+    "fr": "Veau, australien, côte, rôti de côtes, maigre et gras séparables, cru",
+    "es": "Ternera, australiana, costillar, asado de costilla, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, australisch, Rippe, Rippenbraten, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, australiana, costela, assado de costela, magro e gordura separáveis, cru"
+  },
+  "12877": {
+    "it": "Vitello, australiano, costata, arrosto di costata, solo parte magra, crudo",
+    "fr": "Veau, australien, côte, rôti de côtes, partie maigre seulement, cru",
+    "es": "Ternera, australiana, costillar, asado de costilla, solo parte magra, cruda",
+    "de": "Kalbfleisch, australisch, Rippe, Rippenbraten, nur magerer Anteil, roh",
+    "pt": "Vitela, australiana, costela, assado de costela, apenas parte magra, cru"
+  },
+  "12878": {
+    "it": "Vitello, australiano, solo grasso separabile, crudo",
+    "fr": "Veau, australien, gras séparable seulement, cru",
+    "es": "Ternera, australiana, solo grasa separable, cruda",
+    "de": "Kalbfleisch, australisch, nur abtrennbares Fett, roh",
+    "pt": "Vitela, australiana, apenas gordura separável, cru"
+  },
+  "12879": {
+    "it": "Vitello, australiano, stinco anteriore, con osso, magro e grasso separabili, crudo",
+    "fr": "Veau, australien, jarret avant, avec os, maigre et gras séparables, cru",
+    "es": "Ternera, australiana, jarrete delantero, con hueso, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, australisch, Vorderhesse, mit Knochen, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, australiana, músculo dianteiro, com osso, magro e gordura separáveis, cru"
+  },
+  "12880": {
+    "it": "Vitello, australiano, stinco anteriore, con osso, solo parte magra, crudo",
+    "fr": "Veau, australien, jarret avant, avec os, partie maigre seulement, cru",
+    "es": "Ternera, australiana, jarrete delantero, con hueso, solo parte magra, cruda",
+    "de": "Kalbfleisch, australisch, Vorderhesse, mit Knochen, nur magerer Anteil, roh",
+    "pt": "Vitela, australiana, músculo dianteiro, com osso, apenas parte magra, cru"
+  },
+  "12881": {
+    "it": "Vitello, australiano, stinco posteriore, con osso, magro e grasso separabili, crudo",
+    "fr": "Veau, australien, jarret arrière, avec os, maigre et gras séparables, cru",
+    "es": "Ternera, australiana, jarrete trasero, con hueso, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, australisch, Hinterhesse, mit Knochen, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, australiana, músculo traseiro, com osso, magro e gordura separáveis, cru"
+  },
+  "12882": {
+    "it": "Vitello, australiano, stinco posteriore, con osso, solo parte magra, crudo",
+    "fr": "Veau, australien, jarret arrière, avec os, partie maigre seulement, cru",
+    "es": "Ternera, australiana, jarrete trasero, con hueso, solo parte magra, cruda",
+    "de": "Kalbfleisch, australisch, Hinterhesse, mit Knochen, nur magerer Anteil, roh",
+    "pt": "Vitela, australiana, músculo traseiro, com osso, apenas parte magra, cru"
+  },
+  "12883": {
+    "it": "Vitello, petto, metà piatta, disossato, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, poitrine, moitié plate, désossée, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, pecho, mitad plana, deshuesada, magro y grasa separables, cocida, estofada",
+    "de": "Kalbfleisch, Brust, flache Hälfte, ohne Knochen, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, peito, metade plana, sem osso, magro e gordura separáveis, cozida, ensopada"
+  },
+  "12884": {
+    "it": "Vitello, petto, metà della punta, disossato, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, poitrine, moitié de la pointe, désossée, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, pecho, mitad de la punta, deshuesada, magro y grasa separables, cocida, estofada",
+    "de": "Kalbfleisch, Brust, Spitzenhälfte, ohne Knochen, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, peito, metade da ponta, sem osso, magro e gordura separáveis, cozida, ensopada"
+  },
+  "12885": {
+    "it": "Vitello, petto, solo grasso separabile, cotto",
+    "fr": "Veau, poitrine, gras séparable seulement, cuit",
+    "es": "Ternera, pecho, solo grasa separable, cocida",
+    "de": "Kalbfleisch, Brust, nur abtrennbares Fett, gekocht",
+    "pt": "Vitela, peito, apenas gordura separável, cozida"
+  },
+  "12886": {
+    "it": "Vitello, petto intero, disossato, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, poitrine entière, désossée, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, pecho entero, deshuesado, magro y grasa separables, cocido, estofado",
+    "de": "Kalbfleisch, ganze Brust, ohne Knochen, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, peito inteiro, sem osso, magro e gordura separáveis, cozido, ensopado"
+  },
+  "12887": {
+    "it": "Vitello, petto intero, disossato, magro e grasso separabili, crudo",
+    "fr": "Veau, poitrine entière, désossée, maigre et gras séparables, crue",
+    "es": "Ternera, pecho entero, deshuesado, magro y grasa separables, crudo",
+    "de": "Kalbfleisch, ganze Brust, ohne Knochen, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, peito inteiro, sem osso, magro e gordura separáveis, cru"
+  },
+  "12888": {
+    "it": "Vitello, petto intero, disossato, solo parte magra, cotto, brasato",
+    "fr": "Veau, poitrine entière, désossée, partie maigre seulement, cuite, braisée",
+    "es": "Ternera, pecho entero, deshuesado, solo parte magra, cocido, estofado",
+    "de": "Kalbfleisch, ganze Brust, ohne Knochen, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, peito inteiro, sem osso, apenas parte magra, cozido, ensopado"
+  },
+  "12889": {
+    "it": "Vitello, costoletta",
+    "fr": "Veau, côtelette",
+    "es": "Ternera, chuleta",
+    "de": "Kalbfleisch, Kotelett",
+    "pt": "Vitela, costeleta"
+  },
+  "12890": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, solo grasso separabile, cotto",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, gras séparable seulement, cuit",
+    "es": "Ternera, conjunto de cortes comerciales recortados, solo grasa separable, cocida",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, nur abtrennbares Fett, gekocht",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, apenas gordura separável, cozida"
+  },
+  "12891": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, solo grasso separabile, crudo",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, gras séparable seulement, cru",
+    "es": "Ternera, conjunto de cortes comerciales recortados, solo grasa separable, cruda",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, nur abtrennbares Fett, roh",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, apenas gordura separável, cru"
+  },
+  "12892": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, magro e grasso separabili, cotto",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, maigre et gras séparables, cuit",
+    "es": "Ternera, conjunto de cortes comerciales recortados, magro y grasa separables, cocida",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, trennbarer magerer Anteil und Fett, gekocht",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, magro e gordura separáveis, cozida"
+  },
+  "12893": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, magro e grasso separabili, crudo",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, maigre et gras séparables, cru",
+    "es": "Ternera, conjunto de cortes comerciales recortados, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, magro e gordura separáveis, cru"
+  },
+  "12894": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, solo parte magra, cotto",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, partie maigre seulement, cuit",
+    "es": "Ternera, conjunto de cortes comerciales recortados, solo parte magra, cocida",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, nur magerer Anteil, gekocht",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, apenas parte magra, cozida"
+  },
+  "12895": {
+    "it": "Vitello, insieme di tagli commerciali rifilati, solo parte magra, crudo",
+    "fr": "Veau, assortiment de morceaux parés pour la vente au détail, partie maigre seulement, cru",
+    "es": "Ternera, conjunto de cortes comerciales recortados, solo parte magra, cruda",
+    "de": "Kalbfleisch, Mischung zugeschnittener Einzelhandelsstücke, nur magerer Anteil, roh",
+    "pt": "Vitela, conjunto de cortes comerciais aparados, apenas parte magra, cru"
+  },
+  "12896": {
+    "it": "Vitello, a cubetti per stufato (coscia e spalla), solo parte magra, cotto, brasato",
+    "fr": "Veau, en cubes pour ragoût (cuisse et épaule), partie maigre seulement, cuit, braisé",
+    "es": "Ternera, en cubos para estofado (pierna y paleta), solo parte magra, cocida, estofada",
+    "de": "Kalbfleisch, gewürfelt für Eintopf (Keule und Schulter), nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, em cubos para ensopado (perna e paleta), apenas parte magra, cozida, ensopada"
+  },
+  "12897": {
+    "it": "Vitello, a cubetti per stufato (coscia e spalla), solo parte magra, crudo",
+    "fr": "Veau, en cubes pour ragoût (cuisse et épaule), partie maigre seulement, cru",
+    "es": "Ternera, en cubos para estofado (pierna y paleta), solo parte magra, cruda",
+    "de": "Kalbfleisch, gewürfelt für Eintopf (Keule und Schulter), nur magerer Anteil, roh",
+    "pt": "Vitela, em cubos para ensopado (perna e paleta), apenas parte magra, cru"
+  },
+  "12898": {
+    "it": "Vitello, solo grasso esterno, cotto",
+    "fr": "Veau, graisse externe seulement, cuite",
+    "es": "Ternera, solo grasa externa, cocida",
+    "de": "Kalbfleisch, nur äußeres Fett, gekocht",
+    "pt": "Vitela, apenas gordura externa, cozida"
+  },
+  "12899": {
+    "it": "Vitello, solo grasso esterno, crudo",
+    "fr": "Veau, graisse externe seulement, crue",
+    "es": "Ternera, solo grasa externa, cruda",
+    "de": "Kalbfleisch, nur äußeres Fett, roh",
+    "pt": "Vitela, apenas gordura externa, crua"
+  },
+  "12900": {
+    "it": "Vitello, stinco anteriore, ossobuco, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, jarret avant, osso buco, maigre et gras séparables, cuit, braisé",
+    "es": "Ternera, jarrete delantero, osobuco, magro y grasa separables, cocido, estofado",
+    "de": "Kalbfleisch, Vorderhesse, Ossobuco, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, músculo dianteiro, ossobuco, magro e gordura separáveis, cozido, ensopado"
+  },
+  "12901": {
+    "it": "Vitello, stinco anteriore, ossobuco, solo parte magra, cotto, brasato",
+    "fr": "Veau, jarret avant, osso buco, partie maigre seulement, cuit, braisé",
+    "es": "Ternera, jarrete delantero, osobuco, solo parte magra, cocido, estofado",
+    "de": "Kalbfleisch, Vorderhesse, Ossobuco, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, músculo dianteiro, ossobuco, apenas parte magra, cozido, ensopado"
+  },
+  "12902": {
+    "it": "Vitello, macinato",
+    "fr": "Veau, haché",
+    "es": "Ternera, picada",
+    "de": "Kalbfleisch, Hackfleisch",
+    "pt": "Vitela, moída"
+  },
+  "12903": {
+    "it": "Vitello, macinato, cotto, alla griglia",
+    "fr": "Veau, haché, cuit, grillé",
+    "es": "Ternera, picada, cocida, a la parrilla",
+    "de": "Kalbfleisch, Hackfleisch, gekocht, gegrillt",
+    "pt": "Vitela, moída, cozida, grelhada"
+  },
+  "12904": {
+    "it": "Vitello, macinato, cotto, fritto in padella",
+    "fr": "Veau, haché, cuit, poêlé",
+    "es": "Ternera, picada, cocida, frita en sartén",
+    "de": "Kalbfleisch, Hackfleisch, gekocht, in der Pfanne gebraten",
+    "pt": "Vitela, moída, cozida, frita na frigideira"
+  },
+  "12905": {
+    "it": "Vitello, macinato, crudo",
+    "fr": "Veau, haché, cru",
+    "es": "Ternera, picada, cruda",
+    "de": "Kalbfleisch, Hackfleisch, roh",
+    "pt": "Vitela, moída, crua"
+  },
+  "12906": {
+    "it": "Vitello, coscia (noce), magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, cuisse (noix), maigre et gras séparables, cuit, braisé",
+    "es": "Ternera, pierna (bola), magro y grasa separables, cocida, estofada",
+    "de": "Kalbfleisch, Keule (Oberschale), trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, perna (coxão), magro e gordura separáveis, cozida, ensopada"
+  },
+  "12907": {
+    "it": "Vitello, coscia (noce), magro e grasso separabili, cotto, fritto in padella, impanato",
+    "fr": "Veau, cuisse (noix), maigre et gras séparables, cuit, poêlé, pané",
+    "es": "Ternera, pierna (bola), magro y grasa separables, cocida, frita en sartén, empanada",
+    "de": "Kalbfleisch, Keule (Oberschale), trennbarer magerer Anteil und Fett, gekocht, in der Pfanne gebraten, paniert",
+    "pt": "Vitela, perna (coxão), magro e gordura separáveis, cozida, frita na frigideira, empanada"
+  },
+  "12908": {
+    "it": "Vitello, coscia (noce), magro e grasso separabili, cotto, fritto in padella, non impanato",
+    "fr": "Veau, cuisse (noix), maigre et gras séparables, cuit, poêlé, non pané",
+    "es": "Ternera, pierna (bola), magro y grasa separables, cocida, frita en sartén, sin empanar",
+    "de": "Kalbfleisch, Keule (Oberschale), trennbarer magerer Anteil und Fett, gekocht, in der Pfanne gebraten, nicht paniert",
+    "pt": "Vitela, perna (coxão), magro e gordura separáveis, cozida, frita na frigideira, não empanada"
+  },
+  "12909": {
+    "it": "Vitello, coscia (noce), magro e grasso separabili, cotto, arrosto",
+    "fr": "Veau, cuisse (noix), maigre et gras séparables, cuit, rôti",
+    "es": "Ternera, pierna (bola), magro y grasa separables, cocida, asada",
+    "de": "Kalbfleisch, Keule (Oberschale), trennbarer magerer Anteil und Fett, gekocht, gebraten",
+    "pt": "Vitela, perna (coxão), magro e gordura separáveis, cozida, assada"
+  },
+  "12910": {
+    "it": "Vitello, coscia (noce), magro e grasso separabili, crudo",
+    "fr": "Veau, cuisse (noix), maigre et gras séparables, crue",
+    "es": "Ternera, pierna (bola), magro y grasa separables, cruda",
+    "de": "Kalbfleisch, Keule (Oberschale), trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, perna (coxão), magro e gordura separáveis, crua"
+  },
+  "12911": {
+    "it": "Vitello, coscia (noce), solo parte magra, cotto, brasato",
+    "fr": "Veau, cuisse (noix), partie maigre seulement, cuite, braisée",
+    "es": "Ternera, pierna (bola), solo parte magra, cocida, estofada",
+    "de": "Kalbfleisch, Keule (Oberschale), nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, perna (coxão), apenas parte magra, cozida, ensopada"
+  },
+  "12912": {
+    "it": "Vitello, coscia (noce), solo parte magra, cotto, fritto in padella, impanato",
+    "fr": "Veau, cuisse (noix), partie maigre seulement, cuite, poêlée, panée",
+    "es": "Ternera, pierna (bola), solo parte magra, cocida, frita en sartén, empanada",
+    "de": "Kalbfleisch, Keule (Oberschale), nur magerer Anteil, gekocht, in der Pfanne gebraten, paniert",
+    "pt": "Vitela, perna (coxão), apenas parte magra, cozida, frita na frigideira, empanada"
+  },
+  "12913": {
+    "it": "Vitello, coscia (noce), solo parte magra, cotto, fritto in padella, non impanato",
+    "fr": "Veau, cuisse (noix), partie maigre seulement, cuite, poêlée, non panée",
+    "es": "Ternera, pierna (bola), solo parte magra, cocida, frita en sartén, sin empanar",
+    "de": "Kalbfleisch, Keule (Oberschale), nur magerer Anteil, gekocht, in der Pfanne gebraten, nicht paniert",
+    "pt": "Vitela, perna (coxão), apenas parte magra, cozida, frita na frigideira, não empanada"
+  },
+  "12914": {
+    "it": "Vitello, coscia (noce), solo parte magra, cotto, arrosto",
+    "fr": "Veau, cuisse (noix), partie maigre seulement, cuite, rôtie",
+    "es": "Ternera, pierna (bola), solo parte magra, cocida, asada",
+    "de": "Kalbfleisch, Keule (Oberschale), nur magerer Anteil, gekocht, gebraten",
+    "pt": "Vitela, perna (coxão), apenas parte magra, cozida, assada"
+  },
+  "12915": {
+    "it": "Vitello, coscia (noce), solo parte magra, crudo",
+    "fr": "Veau, cuisse (noix), partie maigre seulement, crue",
+    "es": "Ternera, pierna (bola), solo parte magra, cruda",
+    "de": "Kalbfleisch, Keule (Oberschale), nur magerer Anteil, roh",
+    "pt": "Vitela, perna (coxão), apenas parte magra, crua"
+  },
+  "12916": {
+    "it": "Vitello, coscia, noce, senza copertura, fettina, disossata, cotta, alla griglia",
+    "fr": "Veau, cuisse, noix, sans dessus, escalope, désossée, cuite, grillée",
+    "es": "Ternera, pierna, bola, sin tapa, filete, deshuesado, cocido, a la parrilla",
+    "de": "Kalbfleisch, Keule, Oberschale, ohne Deckel, Schnitzel, ohne Knochen, gekocht, gegrillt",
+    "pt": "Vitela, perna, coxão, sem capa, bife, sem osso, cozida, grelhada"
+  },
+  "12917": {
+    "it": "Vitello, coscia, noce, senza copertura, fettina, disossata, cruda",
+    "fr": "Veau, cuisse, noix, sans dessus, escalope, désossée, crue",
+    "es": "Ternera, pierna, bola, sin tapa, filete, deshuesado, crudo",
+    "de": "Kalbfleisch, Keule, Oberschale, ohne Deckel, Schnitzel, ohne Knochen, roh",
+    "pt": "Vitela, perna, coxão, sem capa, bife, sem osso, crua"
+  },
+  "12918": {
+    "it": "Vitello, lombata, costoletta, magro e grasso separabili, cotto, alla griglia",
+    "fr": "Veau, longe, côtelette, maigre et gras séparables, cuite, grillée",
+    "es": "Ternera, lomo, chuleta, magro y grasa separables, cocida, a la parrilla",
+    "de": "Kalbfleisch, Lende, Kotelett, trennbarer magerer Anteil und Fett, gekocht, gegrillt",
+    "pt": "Vitela, lombo, costeleta, magro e gordura separáveis, cozida, grelhada"
+  },
+  "12919": {
+    "it": "Vitello, lombata, costoletta, solo parte magra, cotto, alla griglia",
+    "fr": "Veau, longe, côtelette, partie maigre seulement, cuite, grillée",
+    "es": "Ternera, lomo, chuleta, solo parte magra, cocida, a la parrilla",
+    "de": "Kalbfleisch, Lende, Kotelett, nur magerer Anteil, gekocht, gegrillt",
+    "pt": "Vitela, lombo, costeleta, apenas parte magra, cozida, grelhada"
+  },
+  "12920": {
+    "it": "Vitello, lombata, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, longe, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, lomo, magro y grasa separables, cocido, estofado",
+    "de": "Kalbfleisch, Lende, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, lombo, magro e gordura separáveis, cozido, ensopado"
+  },
+  "12921": {
+    "it": "Vitello, lombata, magro e grasso separabili, cotto, arrosto",
+    "fr": "Veau, longe, maigre et gras séparables, cuite, rôtie",
+    "es": "Ternera, lomo, magro y grasa separables, cocido, asado",
+    "de": "Kalbfleisch, Lende, trennbarer magerer Anteil und Fett, gekocht, gebraten",
+    "pt": "Vitela, lombo, magro e gordura separáveis, cozido, assado"
+  },
+  "12922": {
+    "it": "Vitello, lombata, magro e grasso separabili, crudo",
+    "fr": "Veau, longe, maigre et gras séparables, crue",
+    "es": "Ternera, lomo, magro y grasa separables, crudo",
+    "de": "Kalbfleisch, Lende, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, lombo, magro e gordura separáveis, cru"
+  },
+  "12923": {
+    "it": "Vitello, lombata, solo parte magra, cotto, brasato",
+    "fr": "Veau, longe, partie maigre seulement, cuite, braisée",
+    "es": "Ternera, lomo, solo parte magra, cocido, estofado",
+    "de": "Kalbfleisch, Lende, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, lombo, apenas parte magra, cozido, ensopado"
+  },
+  "12924": {
+    "it": "Vitello, lombata, solo parte magra, cotto, arrosto",
+    "fr": "Veau, longe, partie maigre seulement, cuite, rôtie",
+    "es": "Ternera, lomo, solo parte magra, cocido, asado",
+    "de": "Kalbfleisch, Lende, nur magerer Anteil, gekocht, gebraten",
+    "pt": "Vitela, lombo, apenas parte magra, cozido, assado"
+  },
+  "12925": {
+    "it": "Vitello, lombata, solo parte magra, crudo",
+    "fr": "Veau, longe, partie maigre seulement, crue",
+    "es": "Ternera, lomo, solo parte magra, crudo",
+    "de": "Kalbfleisch, Lende, nur magerer Anteil, roh",
+    "pt": "Vitela, lombo, apenas parte magra, cru"
+  },
+  "12926": {
+    "it": "Vitello, costata, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, côte, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, costilla, magro y grasa separables, cocida, estofada",
+    "de": "Kalbfleisch, Rippe, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, costela, magro e gordura separáveis, cozida, ensopada"
+  },
+  "12927": {
+    "it": "Vitello, costata, magro e grasso separabili, cotto, arrosto",
+    "fr": "Veau, côte, maigre et gras séparables, cuite, rôtie",
+    "es": "Ternera, costilla, magro y grasa separables, cocida, asada",
+    "de": "Kalbfleisch, Rippe, trennbarer magerer Anteil und Fett, gekocht, gebraten",
+    "pt": "Vitela, costela, magro e gordura separáveis, cozida, assada"
+  },
+  "12928": {
+    "it": "Vitello, costata, magro e grasso separabili, crudo",
+    "fr": "Veau, côte, maigre et gras séparables, crue",
+    "es": "Ternera, costilla, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, Rippe, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, costela, magro e gordura separáveis, crua"
+  },
+  "12929": {
+    "it": "Vitello, costata, solo parte magra, cotto, brasato",
+    "fr": "Veau, côte, partie maigre seulement, cuite, braisée",
+    "es": "Ternera, costilla, solo parte magra, cocida, estofada",
+    "de": "Kalbfleisch, Rippe, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, costela, apenas parte magra, cozida, ensopada"
+  },
+  "12930": {
+    "it": "Vitello, costata, solo parte magra, cotto, arrosto",
+    "fr": "Veau, côte, partie maigre seulement, cuite, rôtie",
+    "es": "Ternera, costilla, solo parte magra, cocida, asada",
+    "de": "Kalbfleisch, Rippe, nur magerer Anteil, gekocht, gebraten",
+    "pt": "Vitela, costela, apenas parte magra, cozida, assada"
+  },
+  "12931": {
+    "it": "Vitello, costata, solo parte magra, crudo",
+    "fr": "Veau, côte, partie maigre seulement, crue",
+    "es": "Ternera, costilla, solo parte magra, cruda",
+    "de": "Kalbfleisch, Rippe, nur magerer Anteil, roh",
+    "pt": "Vitela, costela, apenas parte magra, crua"
+  },
+  "12932": {
+    "it": "Vitello, solo grasso intermuscolare, cotto",
+    "fr": "Veau, graisse intermusculaire seulement, cuite",
+    "es": "Ternera, solo grasa intermuscular, cocida",
+    "de": "Kalbfleisch, nur Zwischenmuskelfett, gekocht",
+    "pt": "Vitela, apenas gordura entremeada, cozida"
+  },
+  "12933": {
+    "it": "Vitello, solo grasso intermuscolare, crudo",
+    "fr": "Veau, graisse intermusculaire seulement, crue",
+    "es": "Ternera, solo grasa intermuscular, cruda",
+    "de": "Kalbfleisch, nur Zwischenmuskelfett, roh",
+    "pt": "Vitela, apenas gordura entremeada, crua"
+  },
+  "12934": {
+    "it": "Vitello, stinco (anteriore e posteriore), magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, jarret (avant et arrière), maigre et gras séparables, cuit, braisé",
+    "es": "Ternera, jarrete (delantero y trasero), magro y grasa separables, cocido, estofado",
+    "de": "Kalbfleisch, Hesse (vordere und hintere), trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, músculo (dianteiro e traseiro), magro e gordura separáveis, cozido, ensopado"
+  },
+  "12935": {
+    "it": "Vitello, stinco (anteriore e posteriore), magro e grasso separabili, crudo",
+    "fr": "Veau, jarret (avant et arrière), maigre et gras séparables, cru",
+    "es": "Ternera, jarrete (delantero y trasero), magro y grasa separables, crudo",
+    "de": "Kalbfleisch, Hesse (vordere und hintere), trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, músculo (dianteiro e traseiro), magro e gordura separáveis, cru"
+  },
+  "12936": {
+    "it": "Vitello, stinco (anteriore e posteriore), solo parte magra, cotto, brasato",
+    "fr": "Veau, jarret (avant et arrière), partie maigre seulement, cuit, braisé",
+    "es": "Ternera, jarrete (delantero y trasero), solo parte magra, cocido, estofado",
+    "de": "Kalbfleisch, Hesse (vordere und hintere), nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, músculo (dianteiro e traseiro), apenas parte magra, cozido, ensopado"
+  },
+  "12937": {
+    "it": "Vitello, stinco (anteriore e posteriore), solo parte magra, crudo",
+    "fr": "Veau, jarret (avant et arrière), partie maigre seulement, cru",
+    "es": "Ternera, jarrete (delantero y trasero), solo parte magra, crudo",
+    "de": "Kalbfleisch, Hesse (vordere und hintere), nur magerer Anteil, roh",
+    "pt": "Vitela, músculo (dianteiro e traseiro), apenas parte magra, cru"
+  },
+  "12938": {
+    "it": "Vitello, stinco, magro e grasso separabili, crudo",
+    "fr": "Veau, jarret, maigre et gras séparables, cru",
+    "es": "Ternera, jarrete, magro y grasa separables, crudo",
+    "de": "Kalbfleisch, Hesse, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, músculo, magro e gordura separáveis, cru"
+  },
+  "12939": {
+    "it": "Vitello, stinco, solo parte magra, crudo",
+    "fr": "Veau, jarret, partie maigre seulement, cru",
+    "es": "Ternera, jarrete, solo parte magra, crudo",
+    "de": "Kalbfleisch, Hesse, nur magerer Anteil, roh",
+    "pt": "Vitela, músculo, apenas parte magra, cru"
+  },
+  "12940": {
+    "it": "Vitello, spalla, braccio, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, épaule, bras, maigre et gras séparables, cuit, braisé",
+    "es": "Ternera, paleta, brazo, magro y grasa separables, cocido, estofado",
+    "de": "Kalbfleisch, Schulter, Schulterarm, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, paleta, braço, magro e gordura separáveis, cozido, ensopado"
+  },
+  "12941": {
+    "it": "Vitello, spalla, braccio, magro e grasso separabili, cotto, arrosto",
+    "fr": "Veau, épaule, bras, maigre et gras séparables, cuit, rôti",
+    "es": "Ternera, paleta, brazo, magro y grasa separables, cocido, asado",
+    "de": "Kalbfleisch, Schulter, Schulterarm, trennbarer magerer Anteil und Fett, gekocht, gebraten",
+    "pt": "Vitela, paleta, braço, magro e gordura separáveis, cozido, assado"
+  },
+  "12942": {
+    "it": "Vitello, spalla, braccio, magro e grasso separabili, crudo",
+    "fr": "Veau, épaule, bras, maigre et gras séparables, cru",
+    "es": "Ternera, paleta, brazo, magro y grasa separables, crudo",
+    "de": "Kalbfleisch, Schulter, Schulterarm, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, paleta, braço, magro e gordura separáveis, cru"
+  },
+  "12943": {
+    "it": "Vitello, spalla, braccio, solo parte magra, cotto, brasato",
+    "fr": "Veau, épaule, bras, partie maigre seulement, cuit, braisé",
+    "es": "Ternera, paleta, brazo, solo parte magra, cocido, estofado",
+    "de": "Kalbfleisch, Schulter, Schulterarm, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, paleta, braço, apenas parte magra, cozido, ensopado"
+  },
+  "12944": {
+    "it": "Vitello, spalla, braccio, solo parte magra, cotto, arrosto",
+    "fr": "Veau, épaule, bras, partie maigre seulement, cuit, rôti",
+    "es": "Ternera, paleta, brazo, solo parte magra, cocido, asado",
+    "de": "Kalbfleisch, Schulter, Schulterarm, nur magerer Anteil, gekocht, gebraten",
+    "pt": "Vitela, paleta, braço, apenas parte magra, cozido, assado"
+  },
+  "12945": {
+    "it": "Vitello, spalla, braccio, solo parte magra, crudo",
+    "fr": "Veau, épaule, bras, partie maigre seulement, cru",
+    "es": "Ternera, paleta, brazo, solo parte magra, crudo",
+    "de": "Kalbfleisch, Schulter, Schulterarm, nur magerer Anteil, roh",
+    "pt": "Vitela, paleta, braço, apenas parte magra, cru"
+  },
+  "12946": {
+    "it": "Vitello, spalla, costoletta di coppa, magro e grasso separabili, cotto, alla griglia",
+    "fr": "Veau, épaule, côte de palette, maigre et gras séparables, cuite, grillée",
+    "es": "Ternera, paleta, chuleta de paleta, magro y grasa separables, cocida, a la parrilla",
+    "de": "Kalbfleisch, Schulter, Schulterkotelett, trennbarer magerer Anteil und Fett, gekocht, gegrillt",
+    "pt": "Vitela, paleta, costeleta da paleta, magro e gordura separáveis, cozida, grelhada"
+  },
+  "12947": {
+    "it": "Vitello, spalla, costoletta di coppa, magro e grasso separabili, crudo",
+    "fr": "Veau, épaule, côte de palette, maigre et gras séparables, crue",
+    "es": "Ternera, paleta, chuleta de paleta, magro y grasa separables, cruda",
+    "de": "Kalbfleisch, Schulter, Schulterkotelett, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, paleta, costeleta da paleta, magro e gordura separáveis, crua"
+  },
+  "12948": {
+    "it": "Vitello, spalla, costoletta di coppa, solo parte magra, cotto, alla griglia",
+    "fr": "Veau, épaule, côte de palette, partie maigre seulement, cuite, grillée",
+    "es": "Ternera, paleta, chuleta de paleta, solo parte magra, cocida, a la parrilla",
+    "de": "Kalbfleisch, Schulter, Schulterkotelett, nur magerer Anteil, gekocht, gegrillt",
+    "pt": "Vitela, paleta, costeleta da paleta, apenas parte magra, cozida, grelhada"
+  },
+  "12949": {
+    "it": "Vitello, spalla, costoletta di coppa, solo parte magra, crudo",
+    "fr": "Veau, épaule, côte de palette, partie maigre seulement, crue",
+    "es": "Ternera, paleta, chuleta de paleta, solo parte magra, cruda",
+    "de": "Kalbfleisch, Schulter, Schulterkotelett, nur magerer Anteil, roh",
+    "pt": "Vitela, paleta, costeleta da paleta, apenas parte magra, crua"
+  },
+  "12950": {
+    "it": "Vitello, spalla, scapola, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, épaule, palette, maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, paleta, espaldilla, magro y grasa separables, cocida, estofada",
+    "de": "Kalbfleisch, Schulter, Schulterblatt, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, paleta, pá, magro e gordura separáveis, cozida, ensopada"
+  },
+  "12951": {
+    "it": "Vitello, spalla, scapola, magro e grasso separabili, cotto, arrosto",
+    "fr": "Veau, épaule, palette, maigre et gras séparables, cuite, rôtie",
+    "es": "Ternera, paleta, espaldilla, magro y grasa separables, cocida, asada",
+    "de": "Kalbfleisch, Schulter, Schulterblatt, trennbarer magerer Anteil und Fett, gekocht, gebraten",
+    "pt": "Vitela, paleta, pá, magro e gordura separáveis, cozida, assada"
+  },
+  "12952": {
+    "it": "Vitello, spalla, scapola, solo parte magra, cotto, brasato",
+    "fr": "Veau, épaule, palette, partie maigre seulement, cuite, braisée",
+    "es": "Ternera, paleta, espaldilla, solo parte magra, cocida, estofada",
+    "de": "Kalbfleisch, Schulter, Schulterblatt, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, paleta, pá, apenas parte magra, cozida, ensopada"
+  },
+  "12953": {
+    "it": "Vitello, spalla, scapola, solo parte magra, cotto, arrosto",
+    "fr": "Veau, épaule, palette, partie maigre seulement, cuite, rôtie",
+    "es": "Ternera, paleta, espaldilla, solo parte magra, cocida, asada",
+    "de": "Kalbfleisch, Schulter, Schulterblatt, nur magerer Anteil, gekocht, gebraten",
+    "pt": "Vitela, paleta, pá, apenas parte magra, cozida, assada"
+  },
+  "12954": {
+    "it": "Vitello, spalla intera (braccio e scapola), magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, épaule entière (bras et palette), maigre et gras séparables, cuite, braisée",
+    "es": "Ternera, paleta entera (brazo y espaldilla), magro y grasa separables, cocida, estofada",
+    "de": "Kalbfleisch, ganze Schulter (Schulterarm und Schulterblatt), trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, paleta inteira (braço e pá), magro e gordura separáveis, cozida, ensopada"
+  },
+  "12955": {
+    "it": "Vitello, spalla intera (braccio e scapola), magro e grasso separabili, cotto, arrosto",
+    "fr": "Veau, épaule entière (bras et palette), maigre et gras séparables, cuite, rôtie",
+    "es": "Ternera, paleta entera (brazo y espaldilla), magro y grasa separables, cocida, asada",
+    "de": "Kalbfleisch, ganze Schulter (Schulterarm und Schulterblatt), trennbarer magerer Anteil und Fett, gekocht, gebraten",
+    "pt": "Vitela, paleta inteira (braço e pá), magro e gordura separáveis, cozida, assada"
+  },
+  "12956": {
+    "it": "Vitello, spalla intera (braccio e scapola), magro e grasso separabili, crudo",
+    "fr": "Veau, épaule entière (bras et palette), maigre et gras séparables, crue",
+    "es": "Ternera, paleta entera (brazo y espaldilla), magro y grasa separables, cruda",
+    "de": "Kalbfleisch, ganze Schulter (Schulterarm und Schulterblatt), trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, paleta inteira (braço e pá), magro e gordura separáveis, crua"
+  },
+  "12957": {
+    "it": "Vitello, spalla intera (braccio e scapola), solo parte magra, cotto, brasato",
+    "fr": "Veau, épaule entière (bras et palette), partie maigre seulement, cuite, braisée",
+    "es": "Ternera, paleta entera (brazo y espaldilla), solo parte magra, cocida, estofada",
+    "de": "Kalbfleisch, ganze Schulter (Schulterarm und Schulterblatt), nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, paleta inteira (braço e pá), apenas parte magra, cozida, ensopada"
+  },
+  "12958": {
+    "it": "Vitello, spalla intera (braccio e scapola), solo parte magra, cotto, arrosto",
+    "fr": "Veau, épaule entière (bras et palette), partie maigre seulement, cuite, rôtie",
+    "es": "Ternera, paleta entera (brazo y espaldilla), solo parte magra, cocida, asada",
+    "de": "Kalbfleisch, ganze Schulter (Schulterarm und Schulterblatt), nur magerer Anteil, gekocht, gebraten",
+    "pt": "Vitela, paleta inteira (braço e pá), apenas parte magra, cozida, assada"
+  },
+  "12959": {
+    "it": "Vitello, spalla intera (braccio e scapola), solo parte magra, crudo",
+    "fr": "Veau, épaule entière (bras et palette), partie maigre seulement, crue",
+    "es": "Ternera, paleta entera (brazo y espaldilla), solo parte magra, cruda",
+    "de": "Kalbfleisch, ganze Schulter (Schulterarm und Schulterblatt), nur magerer Anteil, roh",
+    "pt": "Vitela, paleta inteira (braço e pá), apenas parte magra, crua"
+  },
+  "12960": {
+    "it": "Vitello, controfiletto, magro e grasso separabili, cotto, brasato",
+    "fr": "Veau, aloyau, maigre et gras séparables, cuit, braisé",
+    "es": "Ternera, solomillo, magro y grasa separables, cocido, estofado",
+    "de": "Kalbfleisch, Lendenstück, trennbarer magerer Anteil und Fett, gekocht, geschmort",
+    "pt": "Vitela, contrafilé, magro e gordura separáveis, cozido, ensopado"
+  },
+  "12961": {
+    "it": "Vitello, controfiletto, magro e grasso separabili, cotto, arrosto",
+    "fr": "Veau, aloyau, maigre et gras séparables, cuit, rôti",
+    "es": "Ternera, solomillo, magro y grasa separables, cocido, asado",
+    "de": "Kalbfleisch, Lendenstück, trennbarer magerer Anteil und Fett, gekocht, gebraten",
+    "pt": "Vitela, contrafilé, magro e gordura separáveis, cozido, assado"
+  },
+  "12962": {
+    "it": "Vitello, controfiletto, magro e grasso separabili, crudo",
+    "fr": "Veau, aloyau, maigre et gras séparables, cru",
+    "es": "Ternera, solomillo, magro y grasa separables, crudo",
+    "de": "Kalbfleisch, Lendenstück, trennbarer magerer Anteil und Fett, roh",
+    "pt": "Vitela, contrafilé, magro e gordura separáveis, cru"
+  },
+  "12963": {
+    "it": "Vitello, controfiletto, solo parte magra, cotto, brasato",
+    "fr": "Veau, aloyau, partie maigre seulement, cuit, braisé",
+    "es": "Ternera, solomillo, solo parte magra, cocido, estofado",
+    "de": "Kalbfleisch, Lendenstück, nur magerer Anteil, gekocht, geschmort",
+    "pt": "Vitela, contrafilé, apenas parte magra, cozido, ensopado"
+  },
+  "12964": {
+    "it": "Vitello, controfiletto, solo parte magra, cotto, arrosto",
+    "fr": "Veau, aloyau, partie maigre seulement, cuit, rôti",
+    "es": "Ternera, solomillo, solo parte magra, cocido, asado",
+    "de": "Kalbfleisch, Lendenstück, nur magerer Anteil, gekocht, gebraten",
+    "pt": "Vitela, contrafilé, apenas parte magra, cozido, assado"
+  },
+  "12965": {
+    "it": "Vitello, controfiletto, solo parte magra, crudo",
+    "fr": "Veau, aloyau, partie maigre seulement, cru",
+    "es": "Ternera, solomillo, solo parte magra, crudo",
+    "de": "Kalbfleisch, Lendenstück, nur magerer Anteil, roh",
+    "pt": "Vitela, contrafilé, apenas parte magra, cru"
+  },
+  "12966": {
+    "it": "Vitello, frattaglie e sottoprodotti, cervello, cotto, brasato",
+    "fr": "Veau, abats et sous-produits, cervelle, cuite, braisée",
+    "es": "Ternera, vísceras y subproductos, cerebro, cocido, estofado",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Gehirn, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, cérebro, cozido, ensopado"
+  },
+  "12967": {
+    "it": "Vitello, frattaglie e sottoprodotti, cervello, cotto, fritto in padella",
+    "fr": "Veau, abats et sous-produits, cervelle, cuite, poêlée",
+    "es": "Ternera, vísceras y subproductos, cerebro, cocido, frito en sartén",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Gehirn, gekocht, in der Pfanne gebraten",
+    "pt": "Vitela, miúdos e subprodutos, cérebro, cozido, frito na frigideira"
+  },
+  "12968": {
+    "it": "Vitello, frattaglie e sottoprodotti, cervello, crudo",
+    "fr": "Veau, abats et sous-produits, cervelle, crue",
+    "es": "Ternera, vísceras y subproductos, cerebro, crudo",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Gehirn, roh",
+    "pt": "Vitela, miúdos e subprodutos, cérebro, cru"
+  },
+  "12969": {
+    "it": "Vitello, frattaglie e sottoprodotti, cuore, cotto, brasato",
+    "fr": "Veau, abats et sous-produits, cœur, cuit, braisé",
+    "es": "Ternera, vísceras y subproductos, corazón, cocido, estofado",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Herz, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, coração, cozido, ensopado"
+  },
+  "12970": {
+    "it": "Vitello, frattaglie e sottoprodotti, cuore, crudo",
+    "fr": "Veau, abats et sous-produits, cœur, cru",
+    "es": "Ternera, vísceras y subproductos, corazón, crudo",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Herz, roh",
+    "pt": "Vitela, miúdos e subprodutos, coração, cru"
+  },
+  "12971": {
+    "it": "Vitello, frattaglie e sottoprodotti, reni, cotti, brasati",
+    "fr": "Veau, abats et sous-produits, rognons, cuits, braisés",
+    "es": "Ternera, vísceras y subproductos, riñones, cocidos, estofados",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Nieren, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, rins, cozidos, ensopados"
+  },
+  "12972": {
+    "it": "Vitello, frattaglie e sottoprodotti, reni, crudi",
+    "fr": "Veau, abats et sous-produits, rognons, crus",
+    "es": "Ternera, vísceras y subproductos, riñones, crudos",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Nieren, roh",
+    "pt": "Vitela, miúdos e subprodutos, rins, crus"
+  },
+  "12973": {
+    "it": "Vitello, frattaglie e sottoprodotti, fegato, cotto, brasato",
+    "fr": "Veau, abats et sous-produits, foie, cuit, braisé",
+    "es": "Ternera, vísceras y subproductos, hígado, cocido, estofado",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Leber, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, fígado, cozido, ensopado"
+  },
+  "12974": {
+    "it": "Vitello, frattaglie e sottoprodotti, fegato, cotto, fritto in padella",
+    "fr": "Veau, abats et sous-produits, foie, cuit, poêlé",
+    "es": "Ternera, vísceras y subproductos, hígado, cocido, frito en sartén",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Leber, gekocht, in der Pfanne gebraten",
+    "pt": "Vitela, miúdos e subprodutos, fígado, cozido, frito na frigideira"
+  },
+  "12975": {
+    "it": "Vitello, frattaglie e sottoprodotti, fegato, crudo",
+    "fr": "Veau, abats et sous-produits, foie, cru",
+    "es": "Ternera, vísceras y subproductos, hígado, crudo",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Leber, roh",
+    "pt": "Vitela, miúdos e subprodutos, fígado, cru"
+  },
+  "12976": {
+    "it": "Vitello, frattaglie e sottoprodotti, polmoni, cotti, brasati",
+    "fr": "Veau, abats et sous-produits, poumons, cuits, braisés",
+    "es": "Ternera, vísceras y subproductos, pulmones, cocidos, estofados",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Lungen, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, pulmões, cozidos, ensopados"
+  },
+  "12977": {
+    "it": "Vitello, frattaglie e sottoprodotti, polmoni, crudi",
+    "fr": "Veau, abats et sous-produits, poumons, crus",
+    "es": "Ternera, vísceras y subproductos, pulmones, crudos",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Lungen, roh",
+    "pt": "Vitela, miúdos e subprodutos, pulmões, crus"
+  },
+  "12978": {
+    "it": "Vitello, frattaglie e sottoprodotti, pancreas, cotto, brasato",
+    "fr": "Veau, abats et sous-produits, pancréas, cuit, braisé",
+    "es": "Ternera, vísceras y subproductos, páncreas, cocido, estofado",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Bauchspeicheldrüse, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, pâncreas, cozido, ensopado"
+  },
+  "12979": {
+    "it": "Vitello, frattaglie e sottoprodotti, pancreas, crudo",
+    "fr": "Veau, abats et sous-produits, pancréas, cru",
+    "es": "Ternera, vísceras y subproductos, páncreas, crudo",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Bauchspeicheldrüse, roh",
+    "pt": "Vitela, miúdos e subprodutos, pâncreas, cru"
+  },
+  "12980": {
+    "it": "Vitello, frattaglie e sottoprodotti, milza, cotta, brasata",
+    "fr": "Veau, abats et sous-produits, rate, cuite, braisée",
+    "es": "Ternera, vísceras y subproductos, bazo, cocido, estofado",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Milz, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, baço, cozido, ensopado"
+  },
+  "12981": {
+    "it": "Vitello, frattaglie e sottoprodotti, milza, cruda",
+    "fr": "Veau, abats et sous-produits, rate, crue",
+    "es": "Ternera, vísceras y subproductos, bazo, crudo",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Milz, roh",
+    "pt": "Vitela, miúdos e subprodutos, baço, cru"
+  },
+  "12982": {
+    "it": "Vitello, frattaglie e sottoprodotti, timo, cotto, brasato",
+    "fr": "Veau, abats et sous-produits, ris de veau, cuits, braisés",
+    "es": "Ternera, vísceras y subproductos, mollejas, cocidas, estofadas",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Kalbsbries, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, timo, cozido, ensopado"
+  },
+  "12983": {
+    "it": "Vitello, frattaglie e sottoprodotti, timo, crudo",
+    "fr": "Veau, abats et sous-produits, ris de veau, crus",
+    "es": "Ternera, vísceras y subproductos, mollejas, crudas",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Kalbsbries, roh",
+    "pt": "Vitela, miúdos e subprodutos, timo, cru"
+  },
+  "12984": {
+    "it": "Vitello, frattaglie e sottoprodotti, lingua, cotta, brasata",
+    "fr": "Veau, abats et sous-produits, langue, cuite, braisée",
+    "es": "Ternera, vísceras y subproductos, lengua, cocida, estofada",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Zunge, gekocht, geschmort",
+    "pt": "Vitela, miúdos e subprodutos, língua, cozida, ensopada"
+  },
+  "12985": {
+    "it": "Vitello, frattaglie e sottoprodotti, lingua, cruda",
+    "fr": "Veau, abats et sous-produits, langue, crue",
+    "es": "Ternera, vísceras y subproductos, lengua, cruda",
+    "de": "Kalbfleisch, Innereien und Nebenprodukte, Zunge, roh",
+    "pt": "Vitela, miúdos e subprodutos, língua, crua"
+  },
+  "12986": {
+    "it": "Maionese vegana",
+    "fr": "Mayonnaise végane",
+    "es": "Mayonesa vegana",
+    "de": "Vegane Mayonnaise",
+    "pt": "Maionese vegana"
+  },
+  "12987": {
+    "it": "Bevanda a base di succhi di frutta e verdura, ad alto contenuto di vitamina C",
+    "fr": "Boisson à base de jus de fruits et de légumes, riche en vitamine C",
+    "es": "Bebida de zumo de frutas y verduras, con alto contenido de vitamina C",
+    "de": "Getränk aus Obst- und Gemüsesaft, mit hohem Vitamin-C-Gehalt",
+    "pt": "Bebida de sucos de frutas e vegetais, com alto teor de vitamina C"
+  },
+  "12988": {
+    "it": "Bevanda a base di succhi di frutta e verdura, ad alto contenuto di vitamina C, dietetica",
+    "fr": "Boisson à base de jus de fruits et de légumes, riche en vitamine C, diététique",
+    "es": "Bebida de zumo de frutas y verduras, con alto contenido de vitamina C, dietética",
+    "de": "Getränk aus Obst- und Gemüsesaft, mit hohem Vitamin-C-Gehalt, Diätvariante",
+    "pt": "Bebida de sucos de frutas e vegetais, com alto teor de vitamina C, diet"
+  },
+  "12989": {
+    "it": "Bevanda a base di succhi di frutta e verdura, ad alto contenuto di vitamina C, leggera",
+    "fr": "Boisson à base de jus de fruits et de légumes, riche en vitamine C, allégée",
+    "es": "Bebida de zumo de frutas y verduras, con alto contenido de vitamina C, ligera",
+    "de": "Getränk aus Obst- und Gemüsesaft, mit hohem Vitamin-C-Gehalt, kalorienreduziert",
+    "pt": "Bebida de sucos de frutas e vegetais, com alto teor de vitamina C, light"
+  },
+  "12990": {
+    "it": "Succo di frutta e verdura, 100% succo, ad alto contenuto di vitamina C",
+    "fr": "Jus de fruits et de légumes, 100 % jus, riche en vitamine C",
+    "es": "Zumo de frutas y verduras, 100 % zumo, con alto contenido de vitamina C",
+    "de": "Obst- und Gemüsesaft, 100 % Saft, mit hohem Vitamin-C-Gehalt",
+    "pt": "Suco de frutas e vegetais, 100% suco, com alto teor de vitamina C"
+  },
+  "12991": {
+    "it": "Chips di verdure",
+    "fr": "Chips de légumes",
+    "es": "Chips de verduras",
+    "de": "Gemüsechips",
+    "pt": "Chips de vegetais"
+  },
+  "12992": {
+    "it": "Curry di verdure",
+    "fr": "Curry de légumes",
+    "es": "Curry de verduras",
+    "de": "Gemüsecurry",
+    "pt": "Curry de vegetais"
+  },
+  "12993": {
+    "it": "Curry di verdure con riso",
+    "fr": "Curry de légumes avec riz",
+    "es": "Curry de verduras con arroz",
+    "de": "Gemüsecurry mit Reis",
+    "pt": "Curry de vegetais com arroz"
+  },
+  "12994": {
+    "it": "Salsa per verdure, leggera",
+    "fr": "Trempette pour légumes, allégée",
+    "es": "Dip de verduras, ligero",
+    "de": "Gemüsedip, leicht",
+    "pt": "Molho para vegetais, light"
+  },
+  "12995": {
+    "it": "Salsa per verdure, normale",
+    "fr": "Trempette pour légumes, classique",
+    "es": "Dip de verduras, normal",
+    "de": "Gemüsedip, normal",
+    "pt": "Molho para vegetais, tradicional"
+  },
+  "12996": {
+    "it": "Salsa per verdure, a base di yogurt",
+    "fr": "Trempette pour légumes, à base de yaourt",
+    "es": "Dip de verduras, a base de yogur",
+    "de": "Gemüsedip auf Joghurtbasis",
+    "pt": "Molho para vegetais, à base de iogurte"
+  },
+  "12997": {
+    "it": "Cocktail di succo di verdura, in scatola",
+    "fr": "Cocktail de jus de légumes, en conserve",
+    "es": "Cóctel de zumo de verduras, en conserva",
+    "de": "Gemüsesaftcocktail, aus der Dose",
+    "pt": "Coquetel de suco de vegetais, enlatado"
+  },
+  "12998": {
+    "it": "Cocktail di succo di verdura, a basso contenuto di sodio, in scatola",
+    "fr": "Cocktail de jus de légumes, pauvre en sodium, en conserve",
+    "es": "Cóctel de zumo de verduras, bajo en sodio, en conserva",
+    "de": "Gemüsesaftcocktail, natriumarm, aus der Dose",
+    "pt": "Coquetel de suco de vegetais, com baixo teor de sódio, enlatado"
+  },
+  "12999": {
+    "it": "Succo di verdura, BOLTHOUSE FARMS, DAILY GREENS",
+    "fr": "Jus de légumes, BOLTHOUSE FARMS, DAILY GREENS",
+    "es": "Zumo de verduras, BOLTHOUSE FARMS, DAILY GREENS",
+    "de": "Gemüsesaft, BOLTHOUSE FARMS, DAILY GREENS",
+    "pt": "Suco de vegetais, BOLTHOUSE FARMS, DAILY GREENS"
+  },
+  "13000": {
+    "it": "Misto di verdure, secco",
+    "fr": "Mélange de légumes, séché",
+    "es": "Mezcla de verduras, seca",
+    "de": "Gemüsemischung, getrocknet",
+    "pt": "Mistura de vegetais, seca"
+  },
+  "13001": {
+    "it": "Olio vegetale, non ulteriormente specificato",
+    "fr": "Huile végétale, non précisée",
+    "es": "Aceite vegetal, no especificado",
+    "de": "Pflanzenöl, nicht näher bezeichnet",
+    "pt": "Óleo vegetal, não especificado"
+  },
+  "13002": {
+    "it": "Olio vegetale, di palmisto",
+    "fr": "Huile végétale, de palmiste",
+    "es": "Aceite vegetal, de palmiste",
+    "de": "Pflanzenöl, Palmkernöl",
+    "pt": "Óleo vegetal, de palmiste"
+  },
+  "13003": {
+    "it": "Crema spalmabile a base di olio vegetale e burro, a ridotto contenuto calorico",
+    "fr": "Tartinable à base d'huile végétale et de beurre, à teneur réduite en calories",
+    "es": "Crema para untar de aceite vegetal y mantequilla, con calorías reducidas",
+    "de": "Streichfett aus Pflanzenöl und Butter, kalorienreduziert",
+    "pt": "Creme para passar à base de óleo vegetal e manteiga, com calorias reduzidas"
+  },
+  "13004": {
+    "it": "Sandwich alle verdure su pane integrale",
+    "fr": "Sandwich aux légumes sur pain complet",
+    "es": "Sándwich de verduras en pan integral",
+    "de": "Gemüsesandwich auf Vollkornbrot",
+    "pt": "Sanduíche de vegetais no pão integral"
+  },
+  "13005": {
+    "it": "Sandwich alle verdure su pane integrale, con formaggio",
+    "fr": "Sandwich aux légumes sur pain complet, avec fromage",
+    "es": "Sándwich de verduras en pan integral, con queso",
+    "de": "Gemüsesandwich auf Vollkornbrot, mit Käse",
+    "pt": "Sanduíche de vegetais no pão integral, com queijo"
+  },
+  "13006": {
+    "it": "Sandwich alle verdure su pane bianco",
+    "fr": "Sandwich aux légumes sur pain blanc",
+    "es": "Sándwich de verduras en pan blanco",
+    "de": "Gemüsesandwich auf Weißbrot",
+    "pt": "Sanduíche de vegetais no pão branco"
+  },
+  "13007": {
+    "it": "Sandwich alle verdure su pane bianco, con formaggio",
+    "fr": "Sandwich aux légumes sur pain blanc, avec fromage",
+    "es": "Sándwich de verduras en pan blanco, con queso",
+    "de": "Gemüsesandwich auf Weißbrot, mit Käse",
+    "pt": "Sanduíche de vegetais no pão branco"
+  },
+  "13008": {
+    "it": "Wrap di verdure",
+    "fr": "Wrap aux légumes",
+    "es": "Wrap de verduras",
+    "de": "Gemüse-Wrap",
+    "pt": "Wrap de vegetais"
+  },
+  "13009": {
+    "it": "Frullato di verdure",
+    "fr": "Smoothie de légumes",
+    "es": "Batido de verduras",
+    "de": "Gemüsesmoothie",
+    "pt": "Vitamina de vegetais"
+  },
+  "13010": {
+    "it": "Tempura di verdure",
+    "fr": "Tempura de légumes",
+    "es": "Tempura de verduras",
+    "de": "Gemüsetempura",
+    "pt": "Tempurá de vegetais"
+  },
+  "13011": {
+    "it": "Verdure come ingrediente nel curry",
+    "fr": "Légumes comme ingrédient dans le curry",
+    "es": "Verduras como ingrediente en el curry",
+    "de": "Gemüse als Zutat in Curry",
+    "pt": "Vegetais como ingrediente em curry"
+  },
+  "13012": {
+    "it": "Verdure come ingrediente nelle zuppe",
+    "fr": "Légumes comme ingrédient dans les soupes",
+    "es": "Verduras como ingrediente en sopas",
+    "de": "Gemüse als Zutat in Suppen",
+    "pt": "Vegetais como ingrediente em sopas"
+  },
+  "13013": {
+    "it": "Verdure come ingrediente negli stufati",
+    "fr": "Légumes comme ingrédient dans les ragoûts",
+    "es": "Verduras como ingrediente en guisos",
+    "de": "Gemüse als Zutat in Eintöpfen",
+    "pt": "Vegetais como ingrediente em ensopados"
+  },
+  "13014": {
+    "it": "Verdure miste (mais, fagioli di Lima, piselli, fagiolini, carote), in scatola, senza sale aggiunto",
+    "fr": "Légumes mélangés (maïs, haricots de Lima, pois, haricots verts, carottes), en conserve, sans sel ajouté",
+    "es": "Verduras mixtas (maíz, habas de Lima, guisantes, judías verdes, zanahorias), en conserva, sin sal añadido",
+    "de": "Gemischtes Gemüse (Mais, Limabohnen, Erbsen, grüne Bohnen, Karotten), aus der Dose, ohne Salzzusatz",
+    "pt": "Vegetais mistos (milho, feijão-de-lima, ervilhas, vagem, cenoura), enlatados, sem adição de sal"
+  },
+  "13015": {
+    "it": "Verdure miste, in scatola, parte solida sgocciolata",
+    "fr": "Légumes mélangés, en conserve, solides égouttés",
+    "es": "Verduras mixtas, en conserva, sólidos escurridos",
+    "de": "Gemischtes Gemüse, aus der Dose, abgetropfte feste Bestandteile",
+    "pt": "Vegetais mistos, enlatados, sólidos escorridos"
+  },
+  "13016": {
+    "it": "Verdure miste, in scatola, solidi e liquidi",
+    "fr": "Légumes mélangés, en conserve, solides et liquides",
+    "es": "Verduras mixtas, en conserva, sólidos y líquidos",
+    "de": "Gemischtes Gemüse, aus der Dose, feste und flüssige Bestandteile",
+    "pt": "Vegetais mistos, enlatados, sólidos e líquidos"
+  },
+  "13017": {
+    "it": "Verdure miste, surgelate, cotte, bollite, sgocciolate, con sale",
+    "fr": "Légumes mélangés, surgelés, cuits, bouillis, égouttés, avec sel",
+    "es": "Verduras mixtas, congeladas, cocidas, hervidas, escurridas, con sal",
+    "de": "Gemischtes Gemüse, tiefgekühlt, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Vegetais mistos, congelados, cozidos, em água, escorridos, com sal"
+  },
+  "13018": {
+    "it": "Verdure miste, surgelate, cotte, bollite, sgocciolate, senza sale",
+    "fr": "Légumes mélangés, surgelés, cuits, bouillis, égouttés, sans sel",
+    "es": "Verduras mixtas, congeladas, cocidas, hervidas, escurridas, sin sal",
+    "de": "Gemischtes Gemüse, tiefgekühlt, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Vegetais mistos, congelados, cozidos, em água, escorridos, sem sal"
+  },
+  "13019": {
+    "it": "Verdure miste, surgelate, non preparate",
+    "fr": "Légumes mélangés, surgelés, non préparés",
+    "es": "Verduras mixtas, congeladas, sin preparar",
+    "de": "Gemischtes Gemüse, tiefgekühlt, unzubereitet",
+    "pt": "Vegetais mistos, congelados, não preparados"
+  },
+  "13020": {
+    "it": "Verdure, in salamoia",
+    "fr": "Légumes, marinés",
+    "es": "Verduras, encurtidas",
+    "de": "Gemüse, eingelegt",
+    "pt": "Vegetais, em conserva"
+  },
+  "13021": {
+    "it": "Verdure per stufato, cotte, con grassi aggiunti",
+    "fr": "Légumes pour ragoût, cuits, avec matières grasses ajoutées",
+    "es": "Verduras para guiso, cocidas, con grasa añadida",
+    "de": "Eintopfgemüse, gekocht, mit zugesetztem Fett",
+    "pt": "Vegetais para ensopado, cozidos, com gordura adicionada"
+  },
+  "13022": {
+    "it": "Verdure per stufato, cotte, senza grassi aggiunti",
+    "fr": "Légumes pour ragoût, cuits, sans matières grasses ajoutées",
+    "es": "Verduras para guiso, cocidas, sin grasa añadida",
+    "de": "Eintopfgemüse, gekocht, ohne zugesetztes Fett",
+    "pt": "Vegetais para ensopado, cozidos, sem gordura adicionada"
+  },
+  "13023": {
+    "it": "Filetti vegetariani",
+    "fr": "Filets végétariens",
+    "es": "Filetes vegetarianos",
+    "de": "Vegetarische Filets",
+    "pt": "Filés vegetarianos"
+  },
+  "13024": {
+    "it": "Polpettone o polpette vegetariane",
+    "fr": "Pain de viande ou galettes végétariens",
+    "es": "Pastel de carne o hamburguesas vegetarianas",
+    "de": "Vegetarischer Hackbraten oder Bratlinge",
+    "pt": "Rocambole de carne ou hambúrgueres vegetarianos"
+  },
+  "13025": {
+    "it": "Stufato vegetariano",
+    "fr": "Ragoût végétarien",
+    "es": "Guiso vegetariano",
+    "de": "Vegetarischer Eintopf",
+    "pt": "Ensopado vegetariano"
+  },
+  "13026": {
+    "it": "Stroganoff vegetariano",
+    "fr": "Stroganoff végétarien",
+    "es": "Stroganoff vegetariano",
+    "de": "Vegetarisches Stroganoff",
+    "pt": "Strogonoff vegetariano"
+  },
+  "13027": {
+    "it": "Vegetariano, filetto",
+    "fr": "Végétarien, filet",
+    "es": "Vegetariano, filete",
+    "de": "Vegetarisch, Filet",
+    "pt": "Vegetariano, filé"
+  },
+  "13028": {
+    "it": "Hamburger vegetale, senza panino",
+    "fr": "Galette végétale, sans pain",
+    "es": "Hamburguesa vegetal, sin pan",
+    "de": "Gemüseburger-Patty, ohne Brötchen",
+    "pt": "Hambúrguer vegetal, sem pão"
+  },
+  "13029": {
+    "it": "Hamburger vegetale, nel panino",
+    "fr": "Burger végétarien, dans un pain",
+    "es": "Hamburguesa vegetal, en pan",
+    "de": "Gemüseburger, im Brötchen",
+    "pt": "Hambúrguer vegetal, no pão"
+  },
+  "13030": {
+    "it": "Hamburger vegetale, nel panino, con formaggio",
+    "fr": "Burger végétarien, dans un pain, avec fromage",
+    "es": "Hamburguesa vegetal, en pan, con queso",
+    "de": "Gemüseburger, im Brötchen, mit Käse",
+    "pt": "Hambúrguer vegetal, no pão, com queijo"
+  },
+  "13031": {
+    "it": "Hamburger vegetali o di soia, non preparati",
+    "fr": "Burgers végétariens ou burgers de soja, non préparés",
+    "es": "Hamburguesas vegetales o de soja, sin preparar",
+    "de": "Gemüseburger oder Sojaburger, unzubereitet",
+    "pt": "Hambúrgueres vegetais ou de soja, não preparados"
+  },
+  "13032": {
+    "it": "Cervo o cervo nobile con noodles e salsa alla panna o bianca",
+    "fr": "Gibier (cerf ou biche) avec nouilles et sauce à la crème ou blanche",
+    "es": "Venado o ciervo con fideos y salsa de crema o blanca",
+    "de": "Hirsch oder Wild mit Nudeln und Sahne- oder weißer Sauce",
+    "pt": "Carne de veado com macarrão e molho branco ou de creme"
+  },
+  "13033": {
+    "it": "Cervo o cervo nobile con salsa gravy",
+    "fr": "Gibier (cerf ou biche) avec sauce gravy",
+    "es": "Venado o ciervo con salsa gravy",
+    "de": "Hirsch oder Wild mit Bratensauce",
+    "pt": "Carne de veado com molho gravy"
+  },
+  "13034": {
+    "it": "Cervo o cervo nobile con salsa a base di pomodoro",
+    "fr": "Gibier (cerf ou biche) avec sauce à base de tomate",
+    "es": "Venado o ciervo con salsa a base de tomate",
+    "de": "Hirsch oder Wild mit Tomatensauce",
+    "pt": "Carne de veado com molho à base de tomate"
+  },
+  "13035": {
+    "it": "Cervo o cervo nobile, noodles e verdure esclusi carote, broccoli e verdure a foglia verde scuro; salsa a base di pomodoro",
+    "fr": "Gibier (cerf ou biche), nouilles et légumes à l'exclusion des carottes, brocolis et légumes-feuilles vert foncé ; sauce à base de tomate",
+    "es": "Venado o ciervo, fideos y verduras sin zanahorias, brócoli ni verduras de hoja verde oscuro; salsa a base de tomate",
+    "de": "Hirsch oder Wild, Nudeln und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; Tomatensauce",
+    "pt": "Carne de veado, macarrão e vegetais excluindo cenoura, brócolis e folhas verde-escuras; molho à base de tomate"
+  },
+  "13036": {
+    "it": "Cervo o cervo nobile, noodles e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; salsa a base di pomodoro",
+    "fr": "Gibier (cerf ou biche), nouilles et légumes comprenant carottes, brocolis et/ou légumes-feuilles vert foncé ; sauce à base de tomate",
+    "es": "Venado o ciervo, fideos y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; salsa a base de tomate",
+    "de": "Hirsch oder Wild, Nudeln und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; Tomatensauce",
+    "pt": "Carne de veado, macarrão e vegetais incluindo cenoura, brócolis e/ou folhas verde-escuras; molho à base de tomate"
+  },
+  "13037": {
+    "it": "Cervo o cervo nobile, patate e verdure escluse carote, broccoli e verdure a foglia verde scuro; salsa gravy",
+    "fr": "Gibier (cerf ou biche), pommes de terre et légumes à l'exclusion des carottes, brocolis et légumes-feuilles vert foncé ; sauce gravy",
+    "es": "Venado o ciervo, patatas y verduras sin zanahorias, brócoli ni verduras de hoja verde oscuro; salsa gravy",
+    "de": "Hirsch oder Wild, Kartoffeln und Gemüse ohne Karotten, Brokkoli und dunkelgrünes Blattgemüse; Bratensauce",
+    "pt": "Carne de veado, batatas e vegetais excluindo cenoura, brócolis e folhas verde-escuras; molho gravy"
+  },
+  "13038": {
+    "it": "Cervo o cervo nobile, patate e verdure incluse carote, broccoli e/o verdure a foglia verde scuro; salsa gravy",
+    "fr": "Gibier (cerf ou biche), pommes de terre et légumes comprenant carottes, brocolis et/ou légumes-feuilles vert foncé ; sauce gravy",
+    "es": "Venado o ciervo, patatas y verduras que incluyen zanahorias, brócoli y/o verduras de hoja verde oscuro; salsa gravy",
+    "de": "Hirsch oder Wild, Kartoffeln und Gemüse einschließlich Karotten, Brokkoli und/oder dunkelgrünem Blattgemüse; Bratensauce",
+    "pt": "Carne de veado, batatas e vegetais incluindo cenoura, brócolis e/ou folhas verde-escuras; molho gravy"
+  },
+  "13039": {
+    "it": "Salsiccia di cervo",
+    "fr": "Saucisse de gibier",
+    "es": "Salchicha de venado",
+    "de": "Hirschwurst",
+    "pt": "Linguiça de veado"
+  },
+  "13040": {
+    "it": "Cervo, non ulteriormente specificato",
+    "fr": "Gibier, non précisé",
+    "es": "Venado, no especificado",
+    "de": "Wild, nicht näher bezeichnet",
+    "pt": "Carne de veado, não especificada"
+  },
+  "13041": {
+    "it": "Cervo, bistecca",
+    "fr": "Gibier, steak",
+    "es": "Venado, filete",
+    "de": "Wild, Steak",
+    "pt": "Carne de veado, bife"
+  },
+  "13042": {
+    "it": "Cervo, carne essiccata",
+    "fr": "Gibier, viande séchée",
+    "es": "Venado, carne seca",
+    "de": "Wild, Trockenfleisch",
+    "pt": "Carne de veado, carne seca"
+  },
+  "13043": {
+    "it": "Vermicelli, a base di soia",
+    "fr": "Vermicelles, à base de soja",
+    "es": "Fideos vermicelli, a base de soja",
+    "de": "Vermicelli, aus Soja hergestellt",
+    "pt": "Vermicelli, feito de soja"
+  },
+  "13044": {
+    "it": "Vermicelli, a base di fagioli di soia",
+    "fr": "Vermicelles, à base de graines de soja",
+    "es": "Fideos vermicelli, hechos de granos de soja",
+    "de": "Vermicelli, aus Sojabohnen hergestellt",
+    "pt": "Vermicelli, feito de grãos de soja"
+  },
+  "13045": {
+    "it": "Salsiccia di Vienna, in scatola",
+    "fr": "Saucisse de Vienne, en conserve",
+    "es": "Salchicha de Viena, en conserva",
+    "de": "Wiener Würstchen, aus der Dose",
+    "pt": "Salsicha tipo Viena, enlatada"
+  },
+  "13046": {
+    "it": "Salsicce di Vienna stufate con patate, stile portoricano",
+    "fr": "Saucisses de Vienne mijotées avec des pommes de terre, à la portoricaine",
+    "es": "Salchichas de Viena guisadas con patatas, estilo puertorriqueño",
+    "de": "Wiener Würstchen, mit Kartoffeln geschmort, puertoricanische Art",
+    "pt": "Salsichas tipo Viena ensopadas com batatas, estilo porto-riquenho"
+  },
+  "13047": {
+    "it": "Aceto",
+    "fr": "Vinaigre",
+    "es": "Vinagre",
+    "de": "Essig",
+    "pt": "Vinagre"
+  },
+  "13048": {
+    "it": "Aceto balsamico",
+    "fr": "Vinaigre balsamique",
+    "es": "Vinagre balsámico",
+    "de": "Balsamico-Essig",
+    "pt": "Vinagre balsâmico"
+  },
+  "13049": {
+    "it": "Aceto di mele",
+    "fr": "Vinaigre de cidre",
+    "es": "Vinagre de sidra",
+    "de": "Apfelessig",
+    "pt": "Vinagre de maçã"
+  },
+  "13050": {
+    "it": "Aceto distillato",
+    "fr": "Vinaigre distillé",
+    "es": "Vinagre destilado",
+    "de": "Destillierter Essig",
+    "pt": "Vinagre destilado"
+  },
+  "13051": {
+    "it": "Aceto di vino rosso",
+    "fr": "Vinaigre de vin rouge",
+    "es": "Vinagre de vino tinto",
+    "de": "Rotweinessig",
+    "pt": "Vinagre de vinho tinto"
+  },
+  "13052": {
+    "it": "Spinacio rampicante (Basella), crudo",
+    "fr": "Épinard de Malabar (Basella), cru",
+    "es": "Espinaca de Malabar (Basella), cruda",
+    "de": "Malabarspinat (Basella), roh",
+    "pt": "Espinafre-de-malabar (Basella), cru"
+  },
+  "13053": {
+    "it": "Glutine vitale di frumento",
+    "fr": "Gluten de blé vital",
+    "es": "Gluten de trigo vital",
+    "de": "Weizengluten, vital",
+    "pt": "Glúten vital de trigo"
+  },
+  "13054": {
+    "it": "Vitasoy USA Azumaya, tofu extra sodo",
+    "fr": "Vitasoy USA Azumaya, tofu extra ferme",
+    "es": "Vitasoy USA Azumaya, tofu extrafirme",
+    "de": "Vitasoy USA Azumaya, extra fester Tofu",
+    "pt": "Vitasoy USA Azumaya, tofu extra firme"
+  },
+  "13055": {
+    "it": "Vitasoy USA Azumaya, tofu sodo",
+    "fr": "Vitasoy USA Azumaya, tofu ferme",
+    "es": "Vitasoy USA Azumaya, tofu firme",
+    "de": "Vitasoy USA Azumaya, fester Tofu",
+    "pt": "Vitasoy USA Azumaya, tofu firme"
+  },
+  "13056": {
+    "it": "Vitasoy USA Azumaya, tofu vellutato",
+    "fr": "Vitasoy USA Azumaya, tofu soyeux",
+    "es": "Vitasoy USA Azumaya, tofu sedoso",
+    "de": "Vitasoy USA Azumaya, Seidentofu",
+    "pt": "Vitasoy USA Azumaya, tofu sedoso"
+  },
+  "13057": {
+    "it": "Vitasoy USA Nasoya, tofu vellutato leggero",
+    "fr": "Vitasoy USA Nasoya, tofu soyeux léger",
+    "es": "Vitasoy USA Nasoya, tofu sedoso ligero",
+    "de": "Vitasoy USA Nasoya, leichter Seidentofu",
+    "pt": "Vitasoy USA Nasoya, tofu sedoso light"
+  },
+  "13058": {
+    "it": "Vitasoy USA Organic Nasoya Sprouted, tofu Plus extra sodo",
+    "fr": "Vitasoy USA Organic Nasoya Sprouted, tofu Plus extra ferme",
+    "es": "Vitasoy USA Organic Nasoya Sprouted, tofu Plus extrafirme",
+    "de": "Vitasoy USA Organic Nasoya Sprouted, Tofu Plus extra fest",
+    "pt": "Vitasoy USA Organic Nasoya Sprouted, tofu Plus extra firme"
+  },
+  "13059": {
+    "it": "Vitasoy USA Organic Nasoya, tofu morbido",
+    "fr": "Vitasoy USA Organic Nasoya, tofu mou",
+    "es": "Vitasoy USA Organic Nasoya, tofu suave",
+    "de": "Vitasoy USA Organic Nasoya, weicher Tofu",
+    "pt": "Vitasoy USA Organic Nasoya, tofu macio"
+  },
+  "13060": {
+    "it": "Vitasoy USA Organic Nasoya, tofu Plus extra sodo",
+    "fr": "Vitasoy USA Organic Nasoya, tofu Plus extra ferme",
+    "es": "Vitasoy USA Organic Nasoya, tofu Plus extrafirme",
+    "de": "Vitasoy USA Organic Nasoya, Tofu Plus extra fest",
+    "pt": "Vitasoy USA Organic Nasoya, tofu Plus extra firme"
+  },
+  "13061": {
+    "it": "Vitasoy USA Organic Nasoya, tofu Plus sodo",
+    "fr": "Vitasoy USA Organic Nasoya, tofu Plus ferme",
+    "es": "Vitasoy USA Organic Nasoya, tofu Plus firme",
+    "de": "Vitasoy USA Organic Nasoya, Tofu Plus fest",
+    "pt": "Vitasoy USA Organic Nasoya, tofu Plus firme"
+  },
+  "13062": {
+    "it": "Vitasoy USA, Nasoya, tofu sodo leggero",
+    "fr": "Vitasoy USA, Nasoya, tofu ferme léger",
+    "es": "Vitasoy USA, Nasoya, tofu firme ligero",
+    "de": "Vitasoy USA, Nasoya, leichter fester Tofu",
+    "pt": "Vitasoy USA, Nasoya, tofu firme light"
+  },
+  "13063": {
+    "it": "Vitasoy USA, Organic Nasoya, tofu extra sodo",
+    "fr": "Vitasoy USA, Organic Nasoya, tofu extra ferme",
+    "es": "Vitasoy USA, Organic Nasoya, tofu extrafirme",
+    "de": "Vitasoy USA, Organic Nasoya, extra fester Tofu",
+    "pt": "Vitasoy USA, Organic Nasoya, tofu extra firme"
+  },
+  "13064": {
+    "it": "Vitasoy USA, Organic Nasoya, tofu sodo",
+    "fr": "Vitasoy USA, Organic Nasoya, tofu ferme",
+    "es": "Vitasoy USA, Organic Nasoya, tofu firme",
+    "de": "Vitasoy USA, Organic Nasoya, fester Tofu",
+    "pt": "Vitasoy USA, Organic Nasoya, tofu firme"
+  },
+  "13065": {
+    "it": "Vitasoy USA, Organic Nasoya, tofu vellutato",
+    "fr": "Vitasoy USA, Organic Nasoya, tofu soyeux",
+    "es": "Vitasoy USA, Organic Nasoya, tofu sedoso",
+    "de": "Vitasoy USA, Organic Nasoya, Seidentofu",
+    "pt": "Vitasoy USA, Organic Nasoya, tofu sedoso"
+  },
+  "13066": {
+    "it": "Vitasoy USA, Organic Nasoya, tofu extra sodo a cubetti",
+    "fr": "Vitasoy USA, Organic Nasoya, tofu extra ferme en cubes",
+    "es": "Vitasoy USA, Organic Nasoya, tofu extrafirme en cubos",
+    "de": "Vitasoy USA, Organic Nasoya, extra fester Tofu in Würfeln",
+    "pt": "Vitasoy USA, Organic Nasoya, tofu extra firme em cubos"
+  },
+  "13067": {
+    "it": "Vitasoy USA, Vitasoy, bevanda di soia leggera alla vaniglia",
+    "fr": "Vitasoy USA, Vitasoy, boisson de soja légère à la vanille",
+    "es": "Vitasoy USA, Vitasoy, bebida de soja ligera de vainilla",
+    "de": "Vitasoy USA, Vitasoy, leichte Vanille-Sojamilch",
+    "pt": "Vitasoy USA, Vitasoy, bebida de soja light sabor baunilha"
+  },
+  "13068": {
+    "it": "Vitasoy USA, Vitasoy, bevanda di soia biologica classica originale",
+    "fr": "Vitasoy USA, Vitasoy, boisson de soja biologique classique originale",
+    "es": "Vitasoy USA, Vitasoy, bebida de soja orgánica clásica original",
+    "de": "Vitasoy USA, Vitasoy, klassische originale Bio-Sojamilch",
+    "pt": "Vitasoy USA, Vitasoy, bebida de soja orgânica clássica original"
+  },
+  "13069": {
+    "it": "Vitasoy USA, Vitasoy, bevanda di soia biologica cremosa originale",
+    "fr": "Vitasoy USA, Vitasoy, boisson de soja biologique crémeuse originale",
+    "es": "Vitasoy USA, Vitasoy, bebida de soja orgánica cremosa original",
+    "de": "Vitasoy USA, Vitasoy, cremige originale Bio-Sojamilch",
+    "pt": "Vitasoy USA, Vitasoy, bebida de soja orgânica cremosa original"
+  },
+  "13070": {
+    "it": "Vodka",
+    "fr": "Vodka",
+    "es": "Vodka",
+    "de": "Wodka",
+    "pt": "Vodca"
+  },
+  "13071": {
+    "it": "Vodka e cola",
+    "fr": "Vodka et cola",
+    "es": "Vodka con cola",
+    "de": "Wodka mit Cola",
+    "pt": "Vodca com refrigerante de cola"
+  },
+  "13072": {
+    "it": "Vodka e cola dietetica",
+    "fr": "Vodka et cola light",
+    "es": "Vodka con cola dietética",
+    "de": "Wodka mit Diät-Cola",
+    "pt": "Vodca com refrigerante de cola diet"
+  },
+  "13073": {
+    "it": "Vodka e bevanda energetica",
+    "fr": "Vodka et boisson énergisante",
+    "es": "Vodka con bebida energética",
+    "de": "Wodka mit Energy-Drink",
+    "pt": "Vodca com energético"
+  },
+  "13074": {
+    "it": "Vodka e limonata",
+    "fr": "Vodka et limonade",
+    "es": "Vodka con limonada",
+    "de": "Wodka mit Limonade",
+    "pt": "Vodca com limonada"
+  },
+  "13075": {
+    "it": "Vodka e acqua gassata",
+    "fr": "Vodka et eau gazeuse",
+    "es": "Vodka con soda",
+    "de": "Wodka mit Sodawasser",
+    "pt": "Vodca com água com gás"
+  },
+  "13076": {
+    "it": "Vodka e acqua tonica",
+    "fr": "Vodka et tonic",
+    "es": "Vodka con tónica",
+    "de": "Wodka mit Tonic Water",
+    "pt": "Vodca com água tônica"
+  },
+  "13077": {
+    "it": "Vodka e acqua",
+    "fr": "Vodka et eau",
+    "es": "Vodka con agua",
+    "de": "Wodka mit Wasser",
+    "pt": "Vodca com água"
+  },
+  "13078": {
+    "it": "Salsa alla vodka con pomodori e panna",
+    "fr": "Sauce à la vodka avec tomates et crème",
+    "es": "Salsa de vodka con tomates y crema",
+    "de": "Wodkasauce mit Tomaten und Sahne",
+    "pt": "Molho de vodca com tomates e creme de leite"
+  },
+  "13079": {
+    "it": "Waffle, al latticello, surgelato, pronto da riscaldare, cotto al microonde",
+    "fr": "Gaufre, au babeurre, surgelée, prête à réchauffer, passée au micro-ondes",
+    "es": "Gofre, de suero de mantequilla, congelado, listo para calentar, calentado en microondas",
+    "de": "Waffel, mit Buttermilch, tiefgekühlt, fertig zum Erhitzen, in der Mikrowelle erhitzt",
+    "pt": "Waffle, de leitelho, congelado, pronto para aquecer, aquecido no micro-ondas"
+  },
+  "13080": {
+    "it": "Waffle, al latticello, surgelato, pronto da riscaldare, tostato",
+    "fr": "Gaufre, au babeurre, surgelée, prête à réchauffer, grillée",
+    "es": "Gofre, de suero de mantequilla, congelado, listo para calentar, tostado",
+    "de": "Waffel, mit Buttermilch, tiefgekühlt, fertig zum Erhitzen, getoastet",
+    "pt": "Waffle, de leitelho, congelado, pronto para aquecer, tostado"
+  },
+  "13081": {
+    "it": "Waffle, al cioccolato",
+    "fr": "Gaufre, au chocolat",
+    "es": "Gofre, de chocolate",
+    "de": "Waffel, Schokolade",
+    "pt": "Waffle, de chocolate"
+  },
+  "13082": {
+    "it": "Waffle, al cioccolato, da fast food o ristorante",
+    "fr": "Gaufre, au chocolat, de restauration rapide ou de restaurant",
+    "es": "Gofre, de chocolate, de comida rápida o restaurante",
+    "de": "Waffel, Schokolade, aus Fast Food oder Restaurant",
+    "pt": "Waffle, de chocolate, de fast food ou restaurante"
+  },
+  "13083": {
+    "it": "Waffle, al cioccolato, surgelato",
+    "fr": "Gaufre, au chocolat, surgelée",
+    "es": "Gofre, de chocolate, congelado",
+    "de": "Waffel, Schokolade, tiefgekühlt",
+    "pt": "Waffle, de chocolate, congelado"
+  },
+  "13084": {
+    "it": "Waffle, alla cannella",
+    "fr": "Gaufre, à la cannelle",
+    "es": "Gofre, de canela",
+    "de": "Waffel, Zimt",
+    "pt": "Waffle, de canela"
+  },
+  "13085": {
+    "it": "Waffle, alla frutta",
+    "fr": "Gaufre, aux fruits",
+    "es": "Gofre, de frutas",
+    "de": "Waffel, Früchte",
+    "pt": "Waffle, de frutas"
+  },
+  "13086": {
+    "it": "Waffle, alla frutta, da fast food o ristorante",
+    "fr": "Gaufre, aux fruits, de restauration rapide ou de restaurant",
+    "es": "Gofre, de frutas, de comida rápida o restaurante",
+    "de": "Waffel, Früchte, aus Fast Food oder Restaurant",
+    "pt": "Waffle, de frutas, de fast food ou restaurante"
+  },
+  "13087": {
+    "it": "Waffle, alla frutta, surgelato",
+    "fr": "Gaufre, aux fruits, surgelée",
+    "es": "Gofre, de frutas, congelado",
+    "de": "Waffel, Früchte, tiefgekühlt",
+    "pt": "Waffle, de frutas, congelado"
+  },
+  "13088": {
+    "it": "Waffle, senza glutine",
+    "fr": "Gaufre, sans gluten",
+    "es": "Gofre, sin gluten",
+    "de": "Waffel, glutenfrei",
+    "pt": "Waffle, sem glúten"
+  },
+  "13089": {
+    "it": "Waffle, non ulteriormente specificato",
+    "fr": "Gaufre, non précisée",
+    "es": "Gofre, no especificado",
+    "de": "Waffel, nicht näher bezeichnet",
+    "pt": "Waffle, não especificado"
+  },
+  "13090": {
+    "it": "Waffle, semplice",
+    "fr": "Gaufre, nature",
+    "es": "Gofre, natural",
+    "de": "Waffel, natur",
+    "pt": "Waffle, simples"
+  },
+  "13091": {
+    "it": "Waffle, semplice, da fast food o ristorante",
+    "fr": "Gaufre, nature, de restauration rapide ou de restaurant",
+    "es": "Gofre, natural, de comida rápida o restaurante",
+    "de": "Waffel, natur, aus Fast Food oder Restaurant",
+    "pt": "Waffle, simples, de fast food ou restaurante"
+  },
+  "13092": {
+    "it": "Waffle, semplice, surgelato",
+    "fr": "Gaufre, nature, surgelée",
+    "es": "Gofre, natural, congelado",
+    "de": "Waffel, natur, tiefgekühlt",
+    "pt": "Waffle, simples, congelado"
+  },
+  "13093": {
+    "it": "Waffle, semplice, surgelato, pronto da riscaldare, al microonde",
+    "fr": "Gaufre, nature, surgelée, prête à réchauffer, au micro-ondes",
+    "es": "Gofre, natural, congelado, listo para calentar, en microondas",
+    "de": "Waffel, natur, tiefgekühlt, fertig zum Erhitzen, Mikrowelle",
+    "pt": "Waffle, simples, congelado, pronto para aquecer, no micro-ondas"
+  },
+  "13094": {
+    "it": "Waffle, semplice, a ridotto contenuto di grassi",
+    "fr": "Gaufre, nature, allégée en matières grasses",
+    "es": "Gofre, natural, reducida en grasa",
+    "de": "Waffel, natur, fettreduziert",
+    "pt": "Waffle, simples, com teor reduzido de gordura"
+  },
+  "13095": {
+    "it": "Waffle, scolastico",
+    "fr": "Gaufre, scolaire",
+    "es": "Gofre, escolar",
+    "de": "Waffel, Schulverpflegung",
+    "pt": "Waffle, escolar"
+  },
+  "13096": {
+    "it": "Waffle, integrale",
+    "fr": "Gaufre, aux céréales complètes",
+    "es": "Gofre, integral",
+    "de": "Waffel, Vollkorn",
+    "pt": "Waffle, integral"
+  },
+  "13097": {
+    "it": "Waffle, integrale, da fast food o ristorante",
+    "fr": "Gaufre, aux céréales complètes, de restauration rapide ou de restaurant",
+    "es": "Gofre, integral, de comida rápida o restaurante",
+    "de": "Waffel, Vollkorn, aus Fast Food oder Restaurant",
+    "pt": "Waffle, integral, de fast food ou restaurante"
+  },
+  "13098": {
+    "it": "Waffle, integrale, surgelato",
+    "fr": "Gaufre, aux céréales complètes, surgelée",
+    "es": "Gofre, integral, congelado",
+    "de": "Waffel, Vollkorn, tiefgekühlt",
+    "pt": "Waffle, integral, congelado"
+  },
+  "13099": {
+    "it": "Waffle, integrale, alla frutta, surgelato",
+    "fr": "Gaufre, aux céréales complètes, aux fruits, surgelée",
+    "es": "Gofre, integral, de frutas, congelado",
+    "de": "Waffel, Vollkorn, mit Früchten, tiefgekühlt",
+    "pt": "Waffle, integral, de frutas, congelado"
+  },
+  "13100": {
+    "it": "Waffle, integrale, a ridotto contenuto di grassi",
+    "fr": "Gaufre, aux céréales complètes, allégée en matières grasses",
+    "es": "Gofre, integral, reducida en grasa",
+    "de": "Waffel, Vollkorn, fettreduziert",
+    "pt": "Waffle, integral, com teor reduzido de gordura"
+  },
+  "13101": {
+    "it": "Waffle, al latticello, surgelati, pronti da riscaldare",
+    "fr": "Gaufres, au babeurre, surgelées, prêtes à réchauffer",
+    "es": "Gofres, de suero de mantequilla, congelados, listos para calentar",
+    "de": "Waffeln, mit Buttermilch, tiefgekühlt, fertig zum Erhitzen",
+    "pt": "Waffles, de leitelho, congelados, prontos para aquecer"
+  },
+  "13102": {
+    "it": "Waffle, con gocce di cioccolato, surgelati, pronti da riscaldare",
+    "fr": "Gaufres, aux pépites de chocolat, surgelées, prêtes à réchauffer",
+    "es": "Gofres, con chispas de chocolate, congelados, listos para calentar",
+    "de": "Waffeln, mit Schokoladenstückchen, tiefgekühlt, fertig zum Erhitzen",
+    "pt": "Waffles, com gotas de chocolate, congelados, prontos para aquecer"
+  },
+  "13103": {
+    "it": "Waffle, senza glutine, surgelati, pronti da riscaldare",
+    "fr": "Gaufres, sans gluten, surgelées, prêtes à réchauffer",
+    "es": "Gofres, sin gluten, congelados, listos para calentar",
+    "de": "Waffeln, glutenfrei, tiefgekühlt, fertig zum Erhitzen",
+    "pt": "Waffles, sem glúten, congelados, prontos para aquecer"
+  },
+  "13104": {
+    "it": "Waffle, semplici, surgelati, pronti da riscaldare, tostati",
+    "fr": "Gaufres, nature, surgelées, prêtes à réchauffer, grillées",
+    "es": "Gofres, naturales, congelados, listos para calentar, tostados",
+    "de": "Waffeln, natur, tiefgekühlt, fertig zum Erhitzen, getoastet",
+    "pt": "Waffles, simples, congelados, prontos para aquecer, tostados"
+  },
+  "13105": {
+    "it": "Waffle, semplici, surgelati, pronti da riscaldare",
+    "fr": "Gaufres, nature, surgelées, prêtes à réchauffer",
+    "es": "Gofres, naturales, congelados, listos para calentar",
+    "de": "Waffeln, natur, tiefgekühlt, fertig zum Erhitzen",
+    "pt": "Waffles, simples, congelados, prontos para aquecer"
+  },
+  "13106": {
+    "it": "Waffle, semplici, preparati secondo ricetta",
+    "fr": "Gaufres, nature, préparées selon une recette",
+    "es": "Gofres, naturales, preparados según receta",
+    "de": "Waffeln, natur, nach Rezept zubereitet",
+    "pt": "Waffles, simples, preparados conforme receita"
+  },
+  "13107": {
+    "it": "Waffle, integrali, a base di frumento integrale, a basso contenuto di grassi, surgelati, pronti da riscaldare",
+    "fr": "Gaufres, au blé complet, allégées en matières grasses, surgelées, prêtes à réchauffer",
+    "es": "Gofres, de trigo integral, bajas en grasa, congeladas, listas para calentar",
+    "de": "Waffeln, aus Vollkornweizen, fettarm, tiefgekühlt, fertig zum Erhitzen",
+    "pt": "Waffles, de trigo integral, com baixo teor de gordura, congelados, prontos para aquecer"
+  },
+  "13108": {
+    "it": "Olio di noci",
+    "fr": "Huile de noix",
+    "es": "Aceite de nuez",
+    "de": "Walnussöl",
+    "pt": "Óleo de noz"
+  },
+  "13109": {
+    "it": "Noci, escluso quelle tostate al miele",
+    "fr": "Noix, à l'exclusion de celles grillées au miel",
+    "es": "Nueces, excluidas las tostadas con miel",
+    "de": "Walnüsse, außer honiggerösteten",
+    "pt": "Nozes, exceto as torradas com mel"
+  },
+  "13110": {
+    "it": "Noci, tostate al miele",
+    "fr": "Noix, grillées au miel",
+    "es": "Nueces, tostadas con miel",
+    "de": "Walnüsse, honiggeröstet",
+    "pt": "Nozes, torradas com mel"
+  },
+  "13111": {
+    "it": "Tricheco, fegato, crudo (popolazioni native dell'Alaska)",
+    "fr": "Morse, foie, cru (populations autochtones d'Alaska)",
+    "es": "Morsa, hígado, crudo (poblaciones nativas de Alaska)",
+    "de": "Walross, Leber, roh (Ureinwohner Alaskas)",
+    "pt": "Morsa, fígado, cru (povos nativos do Alasca)"
+  }
+}
