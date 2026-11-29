@@ -1958,5 +1958,131 @@
     "es": "Gofre, natural, congelado, listo para calentar, en microondas",
     "de": "Waffel, natur, tiefgekühlt, fertig zum Erhitzen, Mikrowelle",
     "pt": "Waffle, simples, congelado, pronto para aquecer, no micro-ondas"
+  },
+  "13094": {
+    "it": "Waffle, semplice, a ridotto contenuto di grassi",
+    "fr": "Gaufre, nature, allégée en matières grasses",
+    "es": "Gofre, natural, reducida en grasa",
+    "de": "Waffel, natur, fettreduziert",
+    "pt": "Waffle, simples, com teor reduzido de gordura"
+  },
+  "13095": {
+    "it": "Waffle, scolastico",
+    "fr": "Gaufre, scolaire",
+    "es": "Gofre, escolar",
+    "de": "Waffel, Schulverpflegung",
+    "pt": "Waffle, escolar"
+  },
+  "13096": {
+    "it": "Waffle, integrale",
+    "fr": "Gaufre, aux céréales complètes",
+    "es": "Gofre, integral",
+    "de": "Waffel, Vollkorn",
+    "pt": "Waffle, integral"
+  },
+  "13097": {
+    "it": "Waffle, integrale, da fast food o ristorante",
+    "fr": "Gaufre, aux céréales complètes, de restauration rapide ou de restaurant",
+    "es": "Gofre, integral, de comida rápida o restaurante",
+    "de": "Waffel, Vollkorn, aus Fast Food oder Restaurant",
+    "pt": "Waffle, integral, de fast food ou restaurante"
+  },
+  "13098": {
+    "it": "Waffle, integrale, surgelato",
+    "fr": "Gaufre, aux céréales complètes, surgelée",
+    "es": "Gofre, integral, congelado",
+    "de": "Waffel, Vollkorn, tiefgekühlt",
+    "pt": "Waffle, integral, congelado"
+  },
+  "13099": {
+    "it": "Waffle, integrale, alla frutta, surgelato",
+    "fr": "Gaufre, aux céréales complètes, aux fruits, surgelée",
+    "es": "Gofre, integral, de frutas, congelado",
+    "de": "Waffel, Vollkorn, mit Früchten, tiefgekühlt",
+    "pt": "Waffle, integral, de frutas, congelado"
+  },
+  "13100": {
+    "it": "Waffle, integrale, a ridotto contenuto di grassi",
+    "fr": "Gaufre, aux céréales complètes, allégée en matières grasses",
+    "es": "Gofre, integral, reducida en grasa",
+    "de": "Waffel, Vollkorn, fettreduziert",
+    "pt": "Waffle, integral, com teor reduzido de gordura"
+  },
+  "13101": {
+    "it": "Waffle, al latticello, surgelati, pronti da riscaldare",
+    "fr": "Gaufres, au babeurre, surgelées, prêtes à réchauffer",
+    "es": "Gofres, de suero de mantequilla, congelados, listos para calentar",
+    "de": "Waffeln, mit Buttermilch, tiefgekühlt, fertig zum Erhitzen",
+    "pt": "Waffles, de leitelho, congelados, prontos para aquecer"
+  },
+  "13102": {
+    "it": "Waffle, con gocce di cioccolato, surgelati, pronti da riscaldare",
+    "fr": "Gaufres, aux pépites de chocolat, surgelées, prêtes à réchauffer",
+    "es": "Gofres, con chispas de chocolate, congelados, listos para calentar",
+    "de": "Waffeln, mit Schokoladenstückchen, tiefgekühlt, fertig zum Erhitzen",
+    "pt": "Waffles, com gotas de chocolate, congelados, prontos para aquecer"
+  },
+  "13103": {
+    "it": "Waffle, senza glutine, surgelati, pronti da riscaldare",
+    "fr": "Gaufres, sans gluten, surgelées, prêtes à réchauffer",
+    "es": "Gofres, sin gluten, congelados, listos para calentar",
+    "de": "Waffeln, glutenfrei, tiefgekühlt, fertig zum Erhitzen",
+    "pt": "Waffles, sem glúten, congelados, prontos para aquecer"
+  },
+  "13104": {
+    "it": "Waffle, semplici, surgelati, pronti da riscaldare, tostati",
+    "fr": "Gaufres, nature, surgelées, prêtes à réchauffer, grillées",
+    "es": "Gofres, naturales, congelados, listos para calentar, tostados",
+    "de": "Waffeln, natur, tiefgekühlt, fertig zum Erhitzen, getoastet",
+    "pt": "Waffles, simples, congelados, prontos para aquecer, tostados"
+  },
+  "13105": {
+    "it": "Waffle, semplici, surgelati, pronti da riscaldare",
+    "fr": "Gaufres, nature, surgelées, prêtes à réchauffer",
+    "es": "Gofres, naturales, congelados, listos para calentar",
+    "de": "Waffeln, natur, tiefgekühlt, fertig zum Erhitzen",
+    "pt": "Waffles, simples, congelados, prontos para aquecer"
+  },
+  "13106": {
+    "it": "Waffle, semplici, preparati secondo ricetta",
+    "fr": "Gaufres, nature, préparées selon une recette",
+    "es": "Gofres, naturales, preparados según receta",
+    "de": "Waffeln, natur, nach Rezept zubereitet",
+    "pt": "Waffles, simples, preparados conforme receita"
+  },
+  "13107": {
+    "it": "Waffle, integrali, a base di frumento integrale, a basso contenuto di grassi, surgelati, pronti da riscaldare",
+    "fr": "Gaufres, au blé complet, allégées en matières grasses, surgelées, prêtes à réchauffer",
+    "es": "Gofres, de trigo integral, bajas en grasa, congeladas, listas para calentar",
+    "de": "Waffeln, aus Vollkornweizen, fettarm, tiefgekühlt, fertig zum Erhitzen",
+    "pt": "Waffles, de trigo integral, com baixo teor de gordura, congelados, prontos para aquecer"
+  },
+  "13108": {
+    "it": "Olio di noci",
+    "fr": "Huile de noix",
+    "es": "Aceite de nuez",
+    "de": "Walnussöl",
+    "pt": "Óleo de noz"
+  },
+  "13109": {
+    "it": "Noci, escluso quelle tostate al miele",
+    "fr": "Noix, à l'exclusion de celles grillées au miel",
+    "es": "Nueces, excluidas las tostadas con miel",
+    "de": "Walnüsse, außer honiggerösteten",
+    "pt": "Nozes, exceto as torradas com mel"
+  },
+  "13110": {
+    "it": "Noci, tostate al miele",
+    "fr": "Noix, grillées au miel",
+    "es": "Nueces, tostadas con miel",
+    "de": "Walnüsse, honiggeröstet",
+    "pt": "Nozes, torradas com mel"
+  },
+  "13111": {
+    "it": "Tricheco, fegato, crudo (popolazioni native dell'Alaska)",
+    "fr": "Morse, foie, cru (populations autochtones d'Alaska)",
+    "es": "Morsa, hígado, crudo (poblaciones nativas de Alaska)",
+    "de": "Walross, Leber, roh (Ureinwohner Alaskas)",
+    "pt": "Morsa, fígado, cru (povos nativos do Alasca)"
   }
 }
