@@ -1678,5 +1678,285 @@
     "es": "Yogur griego, sin grasa, vainilla, DANNON OIKOS",
     "de": "Griechischer Joghurt, fettfrei, Vanille, DANNON OIKOS",
     "pt": "Iogurte grego, sem gordura, baunilha, DANNON OIKOS"
+  },
+  "13352": {
+    "it": "Yogurt greco, tipo di latte o gusto non specificato",
+    "fr": "Yaourt grec, type de lait ou parfum non précisé",
+    "es": "Yogur griego, tipo de leche o sabor no especificado",
+    "de": "Griechischer Joghurt, Milchtyp oder Geschmacksrichtung nicht angegeben",
+    "pt": "Iogurte grego, tipo de leite ou sabor não especificado"
+  },
+  "13353": {
+    "it": "Yogurt greco, tipo di latte non specificato, gusti diversi dalla frutta",
+    "fr": "Yaourt grec, type de lait non précisé, parfums autres que fruits",
+    "es": "Yogur griego, tipo de leche no especificado, sabores distintos de frutas",
+    "de": "Griechischer Joghurt, Milchtyp nicht angegeben, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte grego, tipo de leite não especificado, sabores diferentes de frutas"
+  },
+  "13354": {
+    "it": "Yogurt greco, tipo di latte non specificato, alla frutta",
+    "fr": "Yaourt grec, type de lait non précisé, aux fruits",
+    "es": "Yogur griego, tipo de leche no especificado, de frutas",
+    "de": "Griechischer Joghurt, Milchtyp nicht angegeben, Frucht",
+    "pt": "Iogurte grego, tipo de leite não especificado, de frutas"
+  },
+  "13355": {
+    "it": "Yogurt greco, tipo di latte non specificato, bianco",
+    "fr": "Yaourt grec, type de lait non précisé, nature",
+    "es": "Yogur griego, tipo de leche no especificado, natural",
+    "de": "Griechischer Joghurt, Milchtyp nicht angegeben, natur",
+    "pt": "Iogurte grego, tipo de leite não especificado, natural"
+  },
+  "13356": {
+    "it": "Yogurt greco, bianco, a basso contenuto di grassi",
+    "fr": "Yaourt grec, nature, allégé en matières grasses",
+    "es": "Yogur griego, natural, bajo en grasa",
+    "de": "Griechischer Joghurt, natur, fettarm",
+    "pt": "Iogurte grego, natural, com baixo teor de gordura"
+  },
+  "13357": {
+    "it": "Yogurt greco, bianco, senza grassi",
+    "fr": "Yaourt grec, nature, sans matières grasses",
+    "es": "Yogur griego, natural, sin grasa",
+    "de": "Griechischer Joghurt, natur, fettfrei",
+    "pt": "Iogurte grego, natural, sem gordura"
+  },
+  "13358": {
+    "it": "Yogurt greco, bianco, senza grassi (include alimenti del programma di distribuzione alimentare USDA)",
+    "fr": "Yaourt grec, nature, sans matières grasses (comprend les aliments du programme de distribution alimentaire de l'USDA)",
+    "es": "Yogur griego, natural, sin grasa (incluye alimentos del programa de distribución de alimentos del USDA)",
+    "de": "Griechischer Joghurt, natur, fettfrei (einschließlich Lebensmittel des USDA-Lebensmittelverteilungsprogramms)",
+    "pt": "Iogurte grego, natural, sem gordura (inclui alimentos do Programa de Distribuição de Alimentos do USDA)"
+  },
+  "13359": {
+    "it": "Yogurt greco, bianco, latte intero",
+    "fr": "Yaourt grec, nature, lait entier",
+    "es": "Yogur griego, natural, leche entera",
+    "de": "Griechischer Joghurt, natur, Vollmilch",
+    "pt": "Iogurte grego, natural, leite integral"
+  },
+  "13360": {
+    "it": "Yogurt greco, fragola, DANNON OIKOS",
+    "fr": "Yaourt grec, fraise, DANNON OIKOS",
+    "es": "Yogur griego, fresa, DANNON OIKOS",
+    "de": "Griechischer Joghurt, Erdbeere, DANNON OIKOS",
+    "pt": "Iogurte grego, morango, DANNON OIKOS"
+  },
+  "13361": {
+    "it": "Yogurt greco, fragola, a basso contenuto di grassi",
+    "fr": "Yaourt grec, fraise, allégé en matières grasses",
+    "es": "Yogur griego, fresa, bajo en grasa",
+    "de": "Griechischer Joghurt, Erdbeere, fettarm",
+    "pt": "Iogurte grego, morango, com baixo teor de gordura"
+  },
+  "13362": {
+    "it": "Yogurt greco, fragola, senza grassi",
+    "fr": "Yaourt grec, fraise, sans matières grasses",
+    "es": "Yogur griego, fresa, sin grasa",
+    "de": "Griechischer Joghurt, Erdbeere, fettfrei",
+    "pt": "Iogurte grego, morango, sem gordura"
+  },
+  "13363": {
+    "it": "Yogurt greco, vaniglia, a basso contenuto di grassi",
+    "fr": "Yaourt grec, vanille, allégé en matières grasses",
+    "es": "Yogur griego, vainilla, bajo en grasa",
+    "de": "Griechischer Joghurt, Vanille, fettarm",
+    "pt": "Iogurte grego, baunilha, com baixo teor de gordura"
+  },
+  "13364": {
+    "it": "Yogurt greco, vaniglia, senza grassi",
+    "fr": "Yaourt grec, vanille, sans matières grasses",
+    "es": "Yogur griego, vainilla, sin grasa",
+    "de": "Griechischer Joghurt, Vanille, fettfrei",
+    "pt": "Iogurte grego, baunilha, sem gordura"
+  },
+  "13365": {
+    "it": "Yogurt greco, latte intero, gusti diversi dalla frutta",
+    "fr": "Yaourt grec, lait entier, parfums autres que fruits",
+    "es": "Yogur griego, leche entera, sabores distintos de frutas",
+    "de": "Griechischer Joghurt, Vollmilch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte grego, leite integral, sabores diferentes de frutas"
+  },
+  "13366": {
+    "it": "Yogurt greco, latte intero, alla frutta",
+    "fr": "Yaourt grec, lait entier, aux fruits",
+    "es": "Yogur griego, leche entera, de frutas",
+    "de": "Griechischer Joghurt, Vollmilch, Frucht",
+    "pt": "Iogurte grego, leite integral, de frutas"
+  },
+  "13367": {
+    "it": "Yogurt greco, latte intero, bianco",
+    "fr": "Yaourt grec, lait entier, nature",
+    "es": "Yogur griego, leche entera, natural",
+    "de": "Griechischer Joghurt, Vollmilch, natur",
+    "pt": "Iogurte grego, leite integral, natural"
+  },
+  "13368": {
+    "it": "Yogurt greco, intero, bianco, CHOBANI",
+    "fr": "Yaourt grec, entier, nature, CHOBANI",
+    "es": "Yogur griego, entero, natural, CHOBANI",
+    "de": "Griechischer Joghurt, vollfett, natur, CHOBANI",
+    "pt": "Iogurte grego, integral, natural, CHOBANI"
+  },
+  "13369": {
+    "it": "Yogurt greco, con avena",
+    "fr": "Yaourt grec, avec avoine",
+    "es": "Yogur griego, con avena",
+    "de": "Griechischer Joghurt, mit Hafer",
+    "pt": "Iogurte grego, com aveia"
+  },
+  "13370": {
+    "it": "Yogurt, liquido",
+    "fr": "Yaourt, liquide",
+    "es": "Yogur, líquido",
+    "de": "Joghurt, flüssig",
+    "pt": "Iogurte, líquido"
+  },
+  "13371": {
+    "it": "Yogurt, latte a basso contenuto di grassi, gusti diversi dalla frutta",
+    "fr": "Yaourt, lait allégé, parfums autres que fruits",
+    "es": "Yogur, leche baja en grasa, sabores distintos de frutas",
+    "de": "Joghurt, fettarme Milch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte, leite com baixo teor de gordura, sabores diferentes de frutas"
+  },
+  "13372": {
+    "it": "Yogurt, latte a basso contenuto di grassi, alla frutta",
+    "fr": "Yaourt, lait allégé, aux fruits",
+    "es": "Yogur, leche baja en grasa, de frutas",
+    "de": "Joghurt, fettarme Milch, Frucht",
+    "pt": "Iogurte, leite com baixo teor de gordura, de frutas"
+  },
+  "13373": {
+    "it": "Yogurt, latte a basso contenuto di grassi, bianco",
+    "fr": "Yaourt, lait allégé, nature",
+    "es": "Yogur, leche baja en grasa, natural",
+    "de": "Joghurt, fettarme Milch, natur",
+    "pt": "Iogurte, leite com baixo teor de gordura, natural"
+  },
+  "13374": {
+    "it": "Yogurt, non ulteriormente specificato",
+    "fr": "Yaourt, non précisé",
+    "es": "Yogur, no especificado",
+    "de": "Joghurt, nicht näher bezeichnet",
+    "pt": "Iogurte, não especificado"
+  },
+  "13375": {
+    "it": "Yogurt, latte senza grassi, gusti diversi dalla frutta",
+    "fr": "Yaourt, lait sans matières grasses, parfums autres que fruits",
+    "es": "Yogur, leche sin grasa, sabores distintos de frutas",
+    "de": "Joghurt, fettfreie Milch, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte, leite sem gordura, sabores diferentes de frutas"
+  },
+  "13376": {
+    "it": "Yogurt, latte senza grassi, alla frutta",
+    "fr": "Yaourt, lait sans matières grasses, aux fruits",
+    "es": "Yogur, leche sin grasa, de frutas",
+    "de": "Joghurt, fettfreie Milch, Frucht",
+    "pt": "Iogurte, leite sem gordura, de frutas"
+  },
+  "13377": {
+    "it": "Yogurt, latte senza grassi, bianco",
+    "fr": "Yaourt, lait sans matières grasses, nature",
+    "es": "Yogur, leche sin grasa, natural",
+    "de": "Joghurt, fettfreie Milch, natur",
+    "pt": "Iogurte, leite sem gordura, natural"
+  },
+  "13378": {
+    "it": "Yogurt, tipo di latte o gusto non specificato",
+    "fr": "Yaourt, type de lait ou parfum non précisé",
+    "es": "Yogur, tipo de leche o sabor no especificado",
+    "de": "Joghurt, Milchtyp oder Geschmacksrichtung nicht angegeben",
+    "pt": "Iogurte, tipo de leite ou sabor não especificado"
+  },
+  "13379": {
+    "it": "Yogurt, tipo di latte non specificato, gusti diversi dalla frutta",
+    "fr": "Yaourt, type de lait non précisé, parfums autres que fruits",
+    "es": "Yogur, tipo de leche no especificado, sabores distintos de frutas",
+    "de": "Joghurt, Milchtyp nicht angegeben, andere Geschmacksrichtungen als Frucht",
+    "pt": "Iogurte, tipo de leite não especificado, sabores diferentes de frutas"
+  },
+  "13380": {
+    "it": "Yogurt, tipo di latte non specificato, alla frutta",
+    "fr": "Yaourt, type de lait non précisé, aux fruits",
+    "es": "Yogur, tipo de leche no especificado, de frutas",
+    "de": "Joghurt, Milchtyp nicht angegeben, Frucht",
+    "pt": "Iogurte, tipo de leite não especificado, de frutas"
+  },
+  "13381": {
+    "it": "Yogurt, tipo di latte non specificato, bianco",
+    "fr": "Yaourt, type de lait non précisé, nature",
+    "es": "Yogur, tipo de leche no especificado, natural",
+    "de": "Joghurt, Milchtyp nicht angegeben, natur",
+    "pt": "Iogurte, tipo de leite não especificado, natural"
+  },
+  "13382": {
+    "it": "Yogurt, bianco, a basso contenuto di grassi",
+    "fr": "Yaourt, nature, allégé en matières grasses",
+    "es": "Yogur, natural, bajo en grasa",
+    "de": "Joghurt, natur, fettarm",
+    "pt": "Iogurte, natural, com baixo teor de gordura"
+  },
+  "13383": {
+    "it": "Yogurt, bianco, senza grassi",
+    "fr": "Yaourt, nature, sans matières grasses",
+    "es": "Yogur, natural, sin grasa",
+    "de": "Joghurt, natur, fettfrei",
+    "pt": "Iogurte, natural, sem gordura"
+  },
+  "13384": {
+    "it": "Yogurt, bianco, latte scremato",
+    "fr": "Yaourt, nature, lait écrémé",
+    "es": "Yogur, natural, leche desnatada",
+    "de": "Joghurt, natur, Magermilch",
+    "pt": "Iogurte, natural, leite desnatado"
+  },
+  "13385": {
+    "it": "Yogurt, bianco, latte intero",
+    "fr": "Yaourt, nature, lait entier",
+    "es": "Yogur, natural, leche entera",
+    "de": "Joghurt, natur, Vollmilch",
+    "pt": "Iogurte, natural, leite integral"
+  },
+  "13386": {
+    "it": "Yogurt, di soia",
+    "fr": "Yaourt, au soja",
+    "es": "Yogur, de soja",
+    "de": "Sojajoghurt",
+    "pt": "Iogurte, de soja"
+  },
+  "13387": {
+    "it": "Yogurt, alla vaniglia, latte a basso contenuto di grassi, dolcificato con edulcorante ipocalorico",
+    "fr": "Yaourt, à la vanille, lait allégé, édulcoré avec un édulcorant hypocalorique",
+    "es": "Yogur, de vainilla, leche baja en grasa, endulzado con edulcorante bajo en calorías",
+    "de": "Joghurt, Vanille, fettarme Milch, mit kalorienarmem Süßungsmittel gesüßt",
+    "pt": "Iogurte, de baunilha, leite com baixo teor de gordura, adoçado com edulcorante de baixa caloria"
+  },
+  "13388": {
+    "it": "Yogurt, alla vaniglia o al limone, latte senza grassi, dolcificato con edulcorante ipocalorico",
+    "fr": "Yaourt, à la vanille ou au citron, lait sans matières grasses, édulcoré avec un édulcorant hypocalorique",
+    "es": "Yogur, de vainilla o limón, leche sin grasa, endulzado con edulcorante bajo en calorías",
+    "de": "Joghurt, Vanille oder Zitrone, fettfreie Milch, mit kalorienarmem Süßungsmittel gesüßt",
+    "pt": "Iogurte, de baunilha ou limão, leite sem gordura, adoçado com edulcorante de baixa caloria"
+  },
+  "13389": {
+    "it": "Yogurt, alla vaniglia o al limone, latte senza grassi, dolcificato con edulcorante ipocalorico, fortificato con vitamina D",
+    "fr": "Yaourt, à la vanille ou au citron, lait sans matières grasses, édulcoré avec un édulcorant hypocalorique, enrichi en vitamine D",
+    "es": "Yogur, de vainilla o limón, leche sin grasa, endulzado con edulcorante bajo en calorías, fortificado con vitamina D",
+    "de": "Joghurt, Vanille oder Zitrone, fettfreie Milch, mit kalorienarmem Süßungsmittel gesüßt, mit Vitamin D angereichert",
+    "pt": "Iogurte, de baunilha ou limão, leite sem gordura, adoçado com edulcorante de baixa caloria, fortificado com vitamina D"
+  },
+  "13390": {
+    "it": "Yogurt, alla vaniglia, a basso contenuto di grassi, fortificato con vitamina D",
+    "fr": "Yaourt, à la vanille, allégé en matières grasses, enrichi en vitamine D",
+    "es": "Yogur, de vainilla, bajo en grasa, fortificado con vitamina D",
+    "de": "Joghurt, Vanille, fettarm, mit Vitamin D angereichert",
+    "pt": "Iogurte, de baunilha, com baixo teor de gordura, fortificado com vitamina D"
+  },
+  "13391": {
+    "it": "Yogurt, alla vaniglia, a basso contenuto di grassi",
+    "fr": "Yaourt, à la vanille, allégé en matières grasses",
+    "es": "Yogur, de vainilla, bajo en grasa",
+    "de": "Joghurt, Vanille, fettarm",
+    "pt": "Iogurte, de baunilha, com baixo teor de gordura"
   }
 }
