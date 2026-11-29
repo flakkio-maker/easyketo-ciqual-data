@@ -24,12 +24,12 @@ jobs:
         run: python3 -I lavoro_traduzioni_usda/prepara_traduzioni_usda.py
       - name: Commit generated database
         run: |
-          if git diff --quiet -- traduzioni_usda.json; then
+          git add -f traduzioni_usda.json
+          if git diff --cached --quiet -- traduzioni_usda.json; then
             echo "traduzioni_usda.json già aggiornato"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add traduzioni_usda.json
           git commit -m "Genera database traduzioni USDA"
           git push origin HEAD:ccr-820dac60-h69k63
