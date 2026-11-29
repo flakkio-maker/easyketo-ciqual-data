@@ -838,5 +838,285 @@
     "es": "Frijoles blancos, de secos, con grasa añadida",
     "de": "Weiße Bohnen, aus getrockneten Bohnen, mit zugesetztem Fett",
     "pt": "Feijão branco, de secos, com gordura adicionada"
+  },
+  "13232": {
+    "it": "Fagioli bianchi, da secchi, senza grassi aggiunti",
+    "fr": "Haricots blancs, à partir de haricots secs, sans matières grasses ajoutées",
+    "es": "Frijoles blancos, de secos, sin grasa añadida",
+    "de": "Weiße Bohnen, aus getrockneten Bohnen, ohne zugesetztes Fett",
+    "pt": "Feijão branco, de secos, sem gordura adicionada"
+  },
+  "13233": {
+    "it": "Fagioli bianchi, non ulteriormente specificato",
+    "fr": "Haricots blancs, non précisés",
+    "es": "Frijoles blancos, no especificados",
+    "de": "Weiße Bohnen, nicht näher bezeichnet",
+    "pt": "Feijão branco, não especificado"
+  },
+  "13234": {
+    "it": "Cioccolato bianco, confetto",
+    "fr": "Confiserie au chocolat blanc",
+    "es": "Dulce de chocolate blanco",
+    "de": "Weiße Schokolade, Süßware",
+    "pt": "Doce de chocolate branco"
+  },
+  "13235": {
+    "it": "Pizza bianca, al formaggio, bordo alto",
+    "fr": "Pizza blanche, au fromage, pâte épaisse",
+    "es": "Pizza blanca, de queso, masa gruesa",
+    "de": "Weiße Pizza, mit Käse, dicker Boden",
+    "pt": "Pizza branca, de queijo, massa grossa"
+  },
+  "13236": {
+    "it": "Pizza bianca, al formaggio, bordo sottile",
+    "fr": "Pizza blanche, au fromage, pâte fine",
+    "es": "Pizza blanca, de queso, masa fina",
+    "de": "Weiße Pizza, mit Käse, dünner Boden",
+    "pt": "Pizza branca, de queijo, massa fina"
+  },
+  "13237": {
+    "it": "Pizza bianca, al formaggio, con carne e verdure, bordo alto",
+    "fr": "Pizza blanche, au fromage, avec viande et légumes, pâte épaisse",
+    "es": "Pizza blanca, de queso, con carne y verduras, masa gruesa",
+    "de": "Weiße Pizza, mit Käse, Fleisch und Gemüse, dicker Boden",
+    "pt": "Pizza branca, de queijo, com carne e vegetais, massa grossa"
+  },
+  "13238": {
+    "it": "Pizza bianca, al formaggio, con carne e verdure, bordo sottile",
+    "fr": "Pizza blanche, au fromage, avec viande et légumes, pâte fine",
+    "es": "Pizza blanca, de queso, con carne y verduras, masa fina",
+    "de": "Weiße Pizza, mit Käse, Fleisch und Gemüse, dünner Boden",
+    "pt": "Pizza branca, de queijo, com carne e vegetais, massa fina"
+  },
+  "13239": {
+    "it": "Pizza bianca, al formaggio, con carne, bordo alto",
+    "fr": "Pizza blanche, au fromage, avec viande, pâte épaisse",
+    "es": "Pizza blanca, de queso, con carne, masa gruesa",
+    "de": "Weiße Pizza, mit Käse und Fleisch, dicker Boden",
+    "pt": "Pizza branca, de queijo, com carne, massa grossa"
+  },
+  "13240": {
+    "it": "Pizza bianca, al formaggio, con carne, bordo sottile",
+    "fr": "Pizza blanche, au fromage, avec viande, pâte fine",
+    "es": "Pizza blanca, de queso, con carne, masa fina",
+    "de": "Weiße Pizza, mit Käse und Fleisch, dünner Boden",
+    "pt": "Pizza branca, de queijo, com carne, massa fina"
+  },
+  "13241": {
+    "it": "Pizza bianca, al formaggio, con verdure, bordo alto",
+    "fr": "Pizza blanche, au fromage, avec légumes, pâte épaisse",
+    "es": "Pizza blanca, de queso, con verduras, masa gruesa",
+    "de": "Weiße Pizza, mit Käse und Gemüse, dicker Boden",
+    "pt": "Pizza branca, de queijo, com vegetais, massa grossa"
+  },
+  "13242": {
+    "it": "Pizza bianca, al formaggio, con verdure, bordo sottile",
+    "fr": "Pizza blanche, au fromage, avec légumes, pâte fine",
+    "es": "Pizza blanca, de queso, con verduras, masa fina",
+    "de": "Weiße Pizza, mit Käse und Gemüse, dünner Boden",
+    "pt": "Pizza branca, de queijo, com vegetais, massa fina"
+  },
+  "13243": {
+    "it": "Farina di riso bianco, precotta per gelatinizzazione",
+    "fr": "Farine de riz blanc, prégélatinisée",
+    "es": "Harina de arroz blanco, pregelatinizada",
+    "de": "Weißreismehl, vorgelatiniert",
+    "pt": "Farinha de arroz branco, pré-gelatinizada"
+  },
+  "13244": {
+    "it": "White Russian",
+    "fr": "White Russian",
+    "es": "White Russian",
+    "de": "White Russian",
+    "pt": "White Russian"
+  },
+  "13245": {
+    "it": "Salsa bianca o gravy",
+    "fr": "Sauce blanche ou gravy",
+    "es": "Salsa blanca o gravy",
+    "de": "Weiße Sauce oder Bratensauce",
+    "pt": "Molho branco ou gravy"
+  },
+  "13246": {
+    "it": "Cereali integrali di frumento, cotti",
+    "fr": "Céréales de blé complet, cuites",
+    "es": "Cereal integral de trigo, cocido",
+    "de": "Vollkornweizenzerealien, gekocht",
+    "pt": "Cereal de trigo integral, cozido"
+  },
+  "13247": {
+    "it": "Whopper (Burger King)",
+    "fr": "Whopper (Burger King)",
+    "es": "Whopper (Burger King)",
+    "de": "Whopper (Burger King)",
+    "pt": "Whopper (Burger King)"
+  },
+  "13248": {
+    "it": "Whopper Jr (Burger King)",
+    "fr": "Whopper Jr (Burger King)",
+    "es": "Whopper Jr (Burger King)",
+    "de": "Whopper Jr (Burger King)",
+    "pt": "Whopper Jr (Burger King)"
+  },
+  "13249": {
+    "it": "Whopper Jr con formaggio (Burger King)",
+    "fr": "Whopper Jr avec fromage (Burger King)",
+    "es": "Whopper Jr con queso (Burger King)",
+    "de": "Whopper Jr mit Käse (Burger King)",
+    "pt": "Whopper Jr com queijo (Burger King)"
+  },
+  "13250": {
+    "it": "Whopper con formaggio (Burger King)",
+    "fr": "Whopper avec fromage (Burger King)",
+    "es": "Whopper con queso (Burger King)",
+    "de": "Whopper mit Käse (Burger King)",
+    "pt": "Whopper com queijo (Burger King)"
+  },
+  "13251": {
+    "it": "Cinghiale",
+    "fr": "Sanglier",
+    "es": "Jabalí",
+    "de": "Wildschwein",
+    "pt": "Javali"
+  },
+  "13252": {
+    "it": "Riso selvatico, cotto",
+    "fr": "Riz sauvage, cuit",
+    "es": "Arroz salvaje, cocido",
+    "de": "Wildreis, gekocht",
+    "pt": "Arroz selvagem, cozido"
+  },
+  "13253": {
+    "it": "Riso selvatico, secco, crudo",
+    "fr": "Riz sauvage, sec, cru",
+    "es": "Arroz salvaje, seco, crudo",
+    "de": "Wildreis, trocken, roh",
+    "pt": "Arroz selvagem, seco, cru"
+  },
+  "13254": {
+    "it": "Riso selvatico, crudo",
+    "fr": "Riz sauvage, cru",
+    "es": "Arroz salvaje, crudo",
+    "de": "Wildreis, roh",
+    "pt": "Arroz selvagem, cru"
+  },
+  "13255": {
+    "it": "Salice, foglie sott'olio (popolazioni native dell'Alaska)",
+    "fr": "Saule, feuilles dans l'huile (populations autochtones d'Alaska)",
+    "es": "Sauce, hojas en aceite (poblaciones nativas de Alaska)",
+    "de": "Weide, Blätter in Öl (Ureinwohner Alaskas)",
+    "pt": "Salgueiro, folhas em óleo (povos nativos do Alasca)"
+  },
+  "13256": {
+    "it": "Salice, foglie giovani, tritate (popolazioni native dell'Alaska)",
+    "fr": "Saule, jeunes feuilles, hachées (populations autochtones d'Alaska)",
+    "es": "Sauce, hojas jóvenes, picadas (poblaciones nativas de Alaska)",
+    "de": "Weide, junge Blätter, gehackt (Ureinwohner Alaskas)",
+    "pt": "Salgueiro, folhas jovens, picadas (povos nativos do Alasca)"
+  },
+  "13257": {
+    "it": "Bevanda al vino",
+    "fr": "Boisson à base de vin",
+    "es": "Bebida de vino",
+    "de": "Weinmischgetränk",
+    "pt": "Bebida à base de vinho"
+  },
+  "13258": {
+    "it": "Spritz al vino",
+    "fr": "Spritzer au vin",
+    "es": "Vino con soda",
+    "de": "Weinschorle",
+    "pt": "Spritzer de vinho"
+  },
+  "13259": {
+    "it": "Vino, da dessert, dolce",
+    "fr": "Vin, de dessert, doux",
+    "es": "Vino, de postre, dulce",
+    "de": "Wein, Dessertwein, süß",
+    "pt": "Vinho, de sobremesa, doce"
+  },
+  "13260": {
+    "it": "Vino, leggero",
+    "fr": "Vin, léger",
+    "es": "Vino, ligero",
+    "de": "Wein, leicht",
+    "pt": "Vinho, leve"
+  },
+  "13261": {
+    "it": "Vino, analcolico",
+    "fr": "Vin, sans alcool",
+    "es": "Vino, sin alcohol",
+    "de": "Wein, alkoholfrei",
+    "pt": "Vinho, sem álcool"
+  },
+  "13262": {
+    "it": "Vino, rosso",
+    "fr": "Vin, rouge",
+    "es": "Vino, tinto",
+    "de": "Wein, rot",
+    "pt": "Vinho, tinto"
+  },
+  "13263": {
+    "it": "Vino, di riso",
+    "fr": "Vin, de riz",
+    "es": "Vino, de arroz",
+    "de": "Reiswein",
+    "pt": "Vinho de arroz"
+  },
+  "13264": {
+    "it": "Vino, rosato",
+    "fr": "Vin, rosé",
+    "es": "Vino, rosado",
+    "de": "Wein, Rosé",
+    "pt": "Vinho rosé"
+  },
+  "13265": {
+    "it": "Vino, spumante",
+    "fr": "Vin, mousseux",
+    "es": "Vino, espumoso",
+    "de": "Schaumwein",
+    "pt": "Vinho espumante"
+  },
+  "13266": {
+    "it": "Vino, bianco",
+    "fr": "Vin, blanc",
+    "es": "Vino, blanco",
+    "de": "Wein, weiß",
+    "pt": "Vinho, branco"
+  },
+  "13267": {
+    "it": "Fagiolo alato, foglie, crude",
+    "fr": "Haricot ailé, feuilles, crues",
+    "es": "Frijol alado, hojas, crudas",
+    "de": "Flügelbohne, Blätter, roh",
+    "pt": "Feijão-alado, folhas, cruas"
+  },
+  "13268": {
+    "it": "Fagiolo alato, tubero, crudo",
+    "fr": "Haricot ailé, tubercule, cru",
+    "es": "Frijol alado, tubérculo, crudo",
+    "de": "Flügelbohne, Knolle, roh",
+    "pt": "Feijão-alado, tubérculo, cru"
+  },
+  "13269": {
+    "it": "Fagiolo alato, semi immaturi, cotti, bolliti, sgocciolati, con sale",
+    "fr": "Haricot ailé, graines immatures, cuites, bouillies, égouttées, avec sel",
+    "es": "Frijol alado, semillas inmaduras, cocidas, hervidas, escurridas, con sal",
+    "de": "Flügelbohne, unreife Samen, gekocht, abgekocht, abgetropft, mit Salz",
+    "pt": "Feijão-alado, sementes imaturas, cozidas, em água, escorridas, com sal"
+  },
+  "13270": {
+    "it": "Fagioli alati, semi immaturi, cotti, bolliti, sgocciolati, senza sale",
+    "fr": "Haricots ailés, graines immatures, cuits, bouillis, égouttés, sans sel",
+    "es": "Frijoles alados, semillas inmaduras, cocidos, hervidos, escurridos, sin sal",
+    "de": "Flügelbohnen, unreife Samen, gekocht, abgekocht, abgetropft, ohne Salz",
+    "pt": "Feijões-alados, sementes imaturas, cozidos, em água, escorridos, sem sal"
+  },
+  "13271": {
+    "it": "Fagioli alati, semi immaturi, crudi",
+    "fr": "Haricots ailés, graines immatures, crus",
+    "es": "Frijoles alados, semillas inmaduras, crudos",
+    "de": "Flügelbohnen, unreife Samen, roh",
+    "pt": "Feijões-alados, sementes imaturas, crus"
   }
 }
