@@ -1678,5 +1678,285 @@
     "es": "Gluten de trigo vital",
     "de": "Weizengluten, vital",
     "pt": "Glúten vital de trigo"
+  },
+  "13054": {
+    "it": "Vitasoy USA Azumaya, tofu extra sodo",
+    "fr": "Vitasoy USA Azumaya, tofu extra ferme",
+    "es": "Vitasoy USA Azumaya, tofu extrafirme",
+    "de": "Vitasoy USA Azumaya, extra fester Tofu",
+    "pt": "Vitasoy USA Azumaya, tofu extra firme"
+  },
+  "13055": {
+    "it": "Vitasoy USA Azumaya, tofu sodo",
+    "fr": "Vitasoy USA Azumaya, tofu ferme",
+    "es": "Vitasoy USA Azumaya, tofu firme",
+    "de": "Vitasoy USA Azumaya, fester Tofu",
+    "pt": "Vitasoy USA Azumaya, tofu firme"
+  },
+  "13056": {
+    "it": "Vitasoy USA Azumaya, tofu vellutato",
+    "fr": "Vitasoy USA Azumaya, tofu soyeux",
+    "es": "Vitasoy USA Azumaya, tofu sedoso",
+    "de": "Vitasoy USA Azumaya, Seidentofu",
+    "pt": "Vitasoy USA Azumaya, tofu sedoso"
+  },
+  "13057": {
+    "it": "Vitasoy USA Nasoya, tofu vellutato leggero",
+    "fr": "Vitasoy USA Nasoya, tofu soyeux léger",
+    "es": "Vitasoy USA Nasoya, tofu sedoso ligero",
+    "de": "Vitasoy USA Nasoya, leichter Seidentofu",
+    "pt": "Vitasoy USA Nasoya, tofu sedoso light"
+  },
+  "13058": {
+    "it": "Vitasoy USA Organic Nasoya Sprouted, tofu Plus extra sodo",
+    "fr": "Vitasoy USA Organic Nasoya Sprouted, tofu Plus extra ferme",
+    "es": "Vitasoy USA Organic Nasoya Sprouted, tofu Plus extrafirme",
+    "de": "Vitasoy USA Organic Nasoya Sprouted, Tofu Plus extra fest",
+    "pt": "Vitasoy USA Organic Nasoya Sprouted, tofu Plus extra firme"
+  },
+  "13059": {
+    "it": "Vitasoy USA Organic Nasoya, tofu morbido",
+    "fr": "Vitasoy USA Organic Nasoya, tofu mou",
+    "es": "Vitasoy USA Organic Nasoya, tofu suave",
+    "de": "Vitasoy USA Organic Nasoya, weicher Tofu",
+    "pt": "Vitasoy USA Organic Nasoya, tofu macio"
+  },
+  "13060": {
+    "it": "Vitasoy USA Organic Nasoya, tofu Plus extra sodo",
+    "fr": "Vitasoy USA Organic Nasoya, tofu Plus extra ferme",
+    "es": "Vitasoy USA Organic Nasoya, tofu Plus extrafirme",
+    "de": "Vitasoy USA Organic Nasoya, Tofu Plus extra fest",
+    "pt": "Vitasoy USA Organic Nasoya, tofu Plus extra firme"
+  },
+  "13061": {
+    "it": "Vitasoy USA Organic Nasoya, tofu Plus sodo",
+    "fr": "Vitasoy USA Organic Nasoya, tofu Plus ferme",
+    "es": "Vitasoy USA Organic Nasoya, tofu Plus firme",
+    "de": "Vitasoy USA Organic Nasoya, Tofu Plus fest",
+    "pt": "Vitasoy USA Organic Nasoya, tofu Plus firme"
+  },
+  "13062": {
+    "it": "Vitasoy USA, Nasoya, tofu sodo leggero",
+    "fr": "Vitasoy USA, Nasoya, tofu ferme léger",
+    "es": "Vitasoy USA, Nasoya, tofu firme ligero",
+    "de": "Vitasoy USA, Nasoya, leichter fester Tofu",
+    "pt": "Vitasoy USA, Nasoya, tofu firme light"
+  },
+  "13063": {
+    "it": "Vitasoy USA, Organic Nasoya, tofu extra sodo",
+    "fr": "Vitasoy USA, Organic Nasoya, tofu extra ferme",
+    "es": "Vitasoy USA, Organic Nasoya, tofu extrafirme",
+    "de": "Vitasoy USA, Organic Nasoya, extra fester Tofu",
+    "pt": "Vitasoy USA, Organic Nasoya, tofu extra firme"
+  },
+  "13064": {
+    "it": "Vitasoy USA, Organic Nasoya, tofu sodo",
+    "fr": "Vitasoy USA, Organic Nasoya, tofu ferme",
+    "es": "Vitasoy USA, Organic Nasoya, tofu firme",
+    "de": "Vitasoy USA, Organic Nasoya, fester Tofu",
+    "pt": "Vitasoy USA, Organic Nasoya, tofu firme"
+  },
+  "13065": {
+    "it": "Vitasoy USA, Organic Nasoya, tofu vellutato",
+    "fr": "Vitasoy USA, Organic Nasoya, tofu soyeux",
+    "es": "Vitasoy USA, Organic Nasoya, tofu sedoso",
+    "de": "Vitasoy USA, Organic Nasoya, Seidentofu",
+    "pt": "Vitasoy USA, Organic Nasoya, tofu sedoso"
+  },
+  "13066": {
+    "it": "Vitasoy USA, Organic Nasoya, tofu extra sodo a cubetti",
+    "fr": "Vitasoy USA, Organic Nasoya, tofu extra ferme en cubes",
+    "es": "Vitasoy USA, Organic Nasoya, tofu extrafirme en cubos",
+    "de": "Vitasoy USA, Organic Nasoya, extra fester Tofu in Würfeln",
+    "pt": "Vitasoy USA, Organic Nasoya, tofu extra firme em cubos"
+  },
+  "13067": {
+    "it": "Vitasoy USA, Vitasoy, bevanda di soia leggera alla vaniglia",
+    "fr": "Vitasoy USA, Vitasoy, boisson de soja légère à la vanille",
+    "es": "Vitasoy USA, Vitasoy, bebida de soja ligera de vainilla",
+    "de": "Vitasoy USA, Vitasoy, leichte Vanille-Sojamilch",
+    "pt": "Vitasoy USA, Vitasoy, bebida de soja light sabor baunilha"
+  },
+  "13068": {
+    "it": "Vitasoy USA, Vitasoy, bevanda di soia biologica classica originale",
+    "fr": "Vitasoy USA, Vitasoy, boisson de soja biologique classique originale",
+    "es": "Vitasoy USA, Vitasoy, bebida de soja orgánica clásica original",
+    "de": "Vitasoy USA, Vitasoy, klassische originale Bio-Sojamilch",
+    "pt": "Vitasoy USA, Vitasoy, bebida de soja orgânica clássica original"
+  },
+  "13069": {
+    "it": "Vitasoy USA, Vitasoy, bevanda di soia biologica cremosa originale",
+    "fr": "Vitasoy USA, Vitasoy, boisson de soja biologique crémeuse originale",
+    "es": "Vitasoy USA, Vitasoy, bebida de soja orgánica cremosa original",
+    "de": "Vitasoy USA, Vitasoy, cremige originale Bio-Sojamilch",
+    "pt": "Vitasoy USA, Vitasoy, bebida de soja orgânica cremosa original"
+  },
+  "13070": {
+    "it": "Vodka",
+    "fr": "Vodka",
+    "es": "Vodka",
+    "de": "Wodka",
+    "pt": "Vodca"
+  },
+  "13071": {
+    "it": "Vodka e cola",
+    "fr": "Vodka et cola",
+    "es": "Vodka con cola",
+    "de": "Wodka mit Cola",
+    "pt": "Vodca com refrigerante de cola"
+  },
+  "13072": {
+    "it": "Vodka e cola dietetica",
+    "fr": "Vodka et cola light",
+    "es": "Vodka con cola dietética",
+    "de": "Wodka mit Diät-Cola",
+    "pt": "Vodca com refrigerante de cola diet"
+  },
+  "13073": {
+    "it": "Vodka e bevanda energetica",
+    "fr": "Vodka et boisson énergisante",
+    "es": "Vodka con bebida energética",
+    "de": "Wodka mit Energy-Drink",
+    "pt": "Vodca com energético"
+  },
+  "13074": {
+    "it": "Vodka e limonata",
+    "fr": "Vodka et limonade",
+    "es": "Vodka con limonada",
+    "de": "Wodka mit Limonade",
+    "pt": "Vodca com limonada"
+  },
+  "13075": {
+    "it": "Vodka e acqua gassata",
+    "fr": "Vodka et eau gazeuse",
+    "es": "Vodka con soda",
+    "de": "Wodka mit Sodawasser",
+    "pt": "Vodca com água com gás"
+  },
+  "13076": {
+    "it": "Vodka e acqua tonica",
+    "fr": "Vodka et tonic",
+    "es": "Vodka con tónica",
+    "de": "Wodka mit Tonic Water",
+    "pt": "Vodca com água tônica"
+  },
+  "13077": {
+    "it": "Vodka e acqua",
+    "fr": "Vodka et eau",
+    "es": "Vodka con agua",
+    "de": "Wodka mit Wasser",
+    "pt": "Vodca com água"
+  },
+  "13078": {
+    "it": "Salsa alla vodka con pomodori e panna",
+    "fr": "Sauce à la vodka avec tomates et crème",
+    "es": "Salsa de vodka con tomates y crema",
+    "de": "Wodkasauce mit Tomaten und Sahne",
+    "pt": "Molho de vodca com tomates e creme de leite"
+  },
+  "13079": {
+    "it": "Waffle, al latticello, surgelato, pronto da riscaldare, cotto al microonde",
+    "fr": "Gaufre, au babeurre, surgelée, prête à réchauffer, passée au micro-ondes",
+    "es": "Gofre, de suero de mantequilla, congelado, listo para calentar, calentado en microondas",
+    "de": "Waffel, mit Buttermilch, tiefgekühlt, fertig zum Erhitzen, in der Mikrowelle erhitzt",
+    "pt": "Waffle, de leitelho, congelado, pronto para aquecer, aquecido no micro-ondas"
+  },
+  "13080": {
+    "it": "Waffle, al latticello, surgelato, pronto da riscaldare, tostato",
+    "fr": "Gaufre, au babeurre, surgelée, prête à réchauffer, grillée",
+    "es": "Gofre, de suero de mantequilla, congelado, listo para calentar, tostado",
+    "de": "Waffel, mit Buttermilch, tiefgekühlt, fertig zum Erhitzen, getoastet",
+    "pt": "Waffle, de leitelho, congelado, pronto para aquecer, tostado"
+  },
+  "13081": {
+    "it": "Waffle, al cioccolato",
+    "fr": "Gaufre, au chocolat",
+    "es": "Gofre, de chocolate",
+    "de": "Waffel, Schokolade",
+    "pt": "Waffle, de chocolate"
+  },
+  "13082": {
+    "it": "Waffle, al cioccolato, da fast food o ristorante",
+    "fr": "Gaufre, au chocolat, de restauration rapide ou de restaurant",
+    "es": "Gofre, de chocolate, de comida rápida o restaurante",
+    "de": "Waffel, Schokolade, aus Fast Food oder Restaurant",
+    "pt": "Waffle, de chocolate, de fast food ou restaurante"
+  },
+  "13083": {
+    "it": "Waffle, al cioccolato, surgelato",
+    "fr": "Gaufre, au chocolat, surgelée",
+    "es": "Gofre, de chocolate, congelado",
+    "de": "Waffel, Schokolade, tiefgekühlt",
+    "pt": "Waffle, de chocolate, congelado"
+  },
+  "13084": {
+    "it": "Waffle, alla cannella",
+    "fr": "Gaufre, à la cannelle",
+    "es": "Gofre, de canela",
+    "de": "Waffel, Zimt",
+    "pt": "Waffle, de canela"
+  },
+  "13085": {
+    "it": "Waffle, alla frutta",
+    "fr": "Gaufre, aux fruits",
+    "es": "Gofre, de frutas",
+    "de": "Waffel, Früchte",
+    "pt": "Waffle, de frutas"
+  },
+  "13086": {
+    "it": "Waffle, alla frutta, da fast food o ristorante",
+    "fr": "Gaufre, aux fruits, de restauration rapide ou de restaurant",
+    "es": "Gofre, de frutas, de comida rápida o restaurante",
+    "de": "Waffel, Früchte, aus Fast Food oder Restaurant",
+    "pt": "Waffle, de frutas, de fast food ou restaurante"
+  },
+  "13087": {
+    "it": "Waffle, alla frutta, surgelato",
+    "fr": "Gaufre, aux fruits, surgelée",
+    "es": "Gofre, de frutas, congelado",
+    "de": "Waffel, Früchte, tiefgekühlt",
+    "pt": "Waffle, de frutas, congelado"
+  },
+  "13088": {
+    "it": "Waffle, senza glutine",
+    "fr": "Gaufre, sans gluten",
+    "es": "Gofre, sin gluten",
+    "de": "Waffel, glutenfrei",
+    "pt": "Waffle, sem glúten"
+  },
+  "13089": {
+    "it": "Waffle, non ulteriormente specificato",
+    "fr": "Gaufre, non précisée",
+    "es": "Gofre, no especificado",
+    "de": "Waffel, nicht näher bezeichnet",
+    "pt": "Waffle, não especificado"
+  },
+  "13090": {
+    "it": "Waffle, semplice",
+    "fr": "Gaufre, nature",
+    "es": "Gofre, natural",
+    "de": "Waffel, natur",
+    "pt": "Waffle, simples"
+  },
+  "13091": {
+    "it": "Waffle, semplice, da fast food o ristorante",
+    "fr": "Gaufre, nature, de restauration rapide ou de restaurant",
+    "es": "Gofre, natural, de comida rápida o restaurante",
+    "de": "Waffel, natur, aus Fast Food oder Restaurant",
+    "pt": "Waffle, simples, de fast food ou restaurante"
+  },
+  "13092": {
+    "it": "Waffle, semplice, surgelato",
+    "fr": "Gaufre, nature, surgelée",
+    "es": "Gofre, natural, congelado",
+    "de": "Waffel, natur, tiefgekühlt",
+    "pt": "Waffle, simples, congelado"
+  },
+  "13093": {
+    "it": "Waffle, semplice, surgelato, pronto da riscaldare, al microonde",
+    "fr": "Gaufre, nature, surgelée, prête à réchauffer, au micro-ondes",
+    "es": "Gofre, natural, congelado, listo para calentar, en microondas",
+    "de": "Waffel, natur, tiefgekühlt, fertig zum Erhitzen, Mikrowelle",
+    "pt": "Waffle, simples, congelado, pronto para aquecer, no micro-ondas"
   }
 }
